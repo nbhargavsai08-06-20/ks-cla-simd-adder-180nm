@@ -1,0 +1,194 @@
+* NGSPICE file created from sum_top.ext - technology: scmos
+
+.subckt sum_top c2b c3b g10 pb1 pb2 pb3 pb4 qcin s0 s1 s2 s3 vddc gnd
+M1000 XS3o/c pb4 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=7.614p ps=43.56u
+M1001 XS3n/a_13_43# pb4 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=15.228p ps=75.96u
+M1002 gnd c3b XS3o/c gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 XS3o/c c3b XS3n/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1004 XS3o/a_13_11# pb4 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1005 vddc pb4 XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1006 s3 c3b XS3o/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1007 XS3o/a_6_43# c3b vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1008 gnd XS3o/c s3 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 s3 XS3o/c XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1010 XS2o/a_13_11# pb3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1011 vddc pb3 XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1012 s2 c2b XS2o/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1013 XS2o/a_6_43# c2b vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1014 gnd XS2o/c s2 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1015 s2 XS2o/c XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1016 XS2o/c pb3 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1017 XS2n/a_13_43# pb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1018 gnd c2b XS2o/c gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1019 XS2o/c c2b XS2n/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1020 XS1n/a_13_11# pb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1021 XS1o/c pb2 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1022 XS1o/c g10 XS1n/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1023 vddc g10 XS1o/c vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1024 gnd pb2 XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1025 XS1o/a_13_43# pb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1026 vddc XS1o/c s1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1027 XS1o/a_6_11# g10 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1028 s1 g10 XS1o/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1029 s1 XS1o/c XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1030 XS0n/a_13_11# pb1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1031 XS0o/c pb1 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1032 XS0o/c qcin XS0n/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1033 vddc qcin XS0o/c vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1034 gnd pb1 XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1035 XS0o/a_13_43# pb1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1036 vddc XS0o/c s0 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1037 XS0o/a_6_11# qcin gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1038 s0 qcin XS0o/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1039 s0 XS0o/c XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+C0 s3 gnd 0.75fF
+C1 s3 XS3o/c 0.28fF
+C2 XS2o/a_6_43# pb3 0.64fF
+C3 qcin s0 0.11fF
+C4 g10 s0 0.13fF
+C5 vddc s1 0.43fF
+C6 XS1o/c c2b 0.11fF
+C7 XS0o/c XS0n/a_13_11# 0.02fF
+C8 XS3n/a_13_43# XS3o/c 0.02fF
+C9 XS2o/a_6_43# XS2o/c 0.09fF
+C10 vddc pb2 2.12fF
+C11 c3b XS3o/a_13_11# 0.01fF
+C12 XS1o/a_6_11# c2b 0.10fF
+C13 g10 qcin 0.01fF
+C14 XS1o/a_13_43# g10 0.02fF
+C15 s3 vddc 0.13fF
+C16 s2 c2b 0.25fF
+C17 XS1o/c s1 0.21fF
+C18 c3b pb4 0.27fF
+C19 pb3 gnd 0.39fF
+C20 s2 c3b 0.07fF
+C21 pb1 qcin 0.42fF
+C22 g10 pb1 0.15fF
+C23 XS1o/c pb2 0.16fF
+C24 s0 gnd 0.46fF
+C25 s0 XS0o/c 0.33fF
+C26 XS1o/a_6_11# s1 0.21fF
+C27 XS2o/c gnd 0.56fF
+C28 c3b c2b 0.00fF
+C29 XS1o/a_6_11# pb2 0.16fF
+C30 vddc pb3 1.63fF
+C31 qcin gnd 0.34fF
+C32 g10 gnd 0.33fF
+C33 s1 c2b 0.07fF
+C34 qcin XS0o/c 0.43fF
+C35 g10 XS0o/c 0.05fF
+C36 vddc s0 0.43fF
+C37 vddc XS2o/c 0.37fF
+C38 pb2 c2b 0.01fF
+C39 pb1 gnd 0.36fF
+C40 XS3o/c XS3o/a_6_43# 0.12fF
+C41 pb1 XS0o/c 0.08fF
+C42 vddc qcin 0.71fF
+C43 g10 vddc 1.37fF
+C44 s3 c3b 0.28fF
+C45 XS2o/a_6_43# vddc 0.94fF
+C46 pb4 pb3 0.16fF
+C47 vddc XS3o/a_6_43# 0.94fF
+C48 vddc pb1 2.12fF
+C49 XS3o/c gnd 0.58fF
+C50 XS0o/c gnd 0.68fF
+C51 g10 XS1o/c 0.63fF
+C52 XS1o/a_13_43# XS1o/c 0.00fF
+C53 s2 XS2o/c 0.28fF
+C54 pb3 c2b 0.24fF
+C55 c3b pb3 0.00fF
+C56 XS1o/a_6_11# g10 0.13fF
+C57 XS2o/c c2b 0.57fF
+C58 XS3o/c vddc 0.37fF
+C59 vddc XS0o/c 0.71fF
+C60 c3b XS2o/c 0.00fF
+C61 s0 XS0o/a_6_11# 0.21fF
+C62 XS2o/a_6_43# s2 0.41fF
+C63 pb4 XS3o/a_6_43# 0.64fF
+C64 pb3 pb2 0.16fF
+C65 g10 c2b 0.01fF
+C66 XS1o/c gnd 0.32fF
+C67 XS2o/a_6_43# c2b 0.13fF
+C68 qcin XS0o/a_6_11# 0.13fF
+C69 XS1o/c XS1n/a_13_11# 0.02fF
+C70 XS2o/a_13_11# c2b 0.01fF
+C71 c3b XS3o/a_6_43# 0.13fF
+C72 XS1o/a_6_11# gnd 0.51fF
+C73 pb1 XS0o/a_6_11# 0.16fF
+C74 g10 s1 0.35fF
+C75 pb4 gnd 0.39fF
+C76 XS3o/c pb4 0.16fF
+C77 s2 gnd 0.75fF
+C78 g10 pb2 0.46fF
+C79 XS1o/c vddc 0.85fF
+C80 XS2n/a_13_43# XS2o/c 0.02fF
+C81 c2b gnd 1.00fF
+C82 pb1 pb2 0.07fF
+C83 qcin XS0o/a_13_43# 0.00fF
+C84 g10 XS0o/a_13_43# 0.00fF
+C85 c2b XS1n/a_13_11# 0.00fF
+C86 c3b gnd 2.05fF
+C87 XS3o/c c3b 0.65fF
+C88 vddc pb4 1.63fF
+C89 XS0o/a_6_11# gnd 0.51fF
+C90 s2 vddc 0.13fF
+C91 XS0o/c XS0o/a_6_11# 0.13fF
+C92 s3 XS3o/a_6_43# 0.41fF
+C93 XS2o/c pb3 0.15fF
+C94 s1 gnd 0.46fF
+C95 vddc c2b 0.28fF
+C96 pb2 gnd 0.36fF
+C97 vddc c3b 0.29fF
+C98 gnd 0 0.53fF
+C99 vddc 0 23.76fF
+C100 s0 0 0.03fF
+C101 XS0o/a_6_11# 0 0.00fF
+C102 pb1 0 0.99fF
+C103 s1 0 0.03fF
+C104 XS1o/a_6_11# 0 0.00fF
+C105 pb2 0 0.07fF
+C106 pb3 0 0.96fF
+C107 s2 0 0.03fF
+C108 s3 0 0.03fF
+C109 pb4 0 0.82fF
+.ends

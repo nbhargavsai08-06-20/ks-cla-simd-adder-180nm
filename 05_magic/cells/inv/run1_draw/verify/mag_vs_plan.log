@@ -1,0 +1,12 @@
+Step 5C INV: inv.mag vs approved rev-1 table (1-lambda raster per plane)
+file: ../magic/inv.mag
+plane well   : drawn area by type (lambda^2) {'nwell': 1368, 'pwell': 888}; differing squares: 0
+plane active : drawn area by type (lambda^2) {'ndc': 80, 'ndiff': 20, 'nsc': 16, 'ntransistor': 20, 'pc': 16, 'pdc': 160, 'pdiff': 40, 'poly': 70, 'psc': 16, 'ptransistor': 40}; differing squares: 0
+plane metal1 : drawn area by type (lambda^2) {'m1': 570, 'ndc': 80, 'nsc': 16, 'pc': 16, 'pdc': 160, 'psc': 16}; differing squares: 0
+labels in inv.mag (name, layer, x1, y1, x2, y2, port):
+   ('in', 'metal1', 4, 34, 11, 40, 1)
+   ('out', 'metal1', 14, 28, 18, 32, 2)
+   ('vdd', 'metal1', 0, 86, 24, 94, 3)
+   ('gnd', 'metal1', 0, 0, 24, 8, 4)
+painted extent (lambda): x 0..24, y 0..94
+RESULT: PASS, drawn geometry and ports equal the rev-1 plan

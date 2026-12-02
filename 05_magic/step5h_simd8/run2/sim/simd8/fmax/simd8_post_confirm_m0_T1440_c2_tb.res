@@ -1,0 +1,1 @@
+CHECK_RESULT simd8_post_confirm_m0_T1440_c2 checks=1280 failures=0

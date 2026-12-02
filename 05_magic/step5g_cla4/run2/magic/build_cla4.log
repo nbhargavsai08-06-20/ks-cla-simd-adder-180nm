@@ -1,0 +1,98 @@
+=== Step 5G cla4_top build ===
+OK   | version | 
+OK   | tech name | scmos
+OK   | tech filename | ../../../../SCN6M_DEEP.09.tech27
+OK   | tech lambda | 1 1
+OK   | drc style | 
+OK   | extract style | 
+OK   | drc on | 
+OK   | addpath ../lib | 
+--- DRC self-test: 1-lambda poly line must be flagged ---
+DRC  | cla4_drc_selftest | box 0 0 1 10 | errors 1
+SELFTEST | PASS | 1 error(s)
+--- load the placed top cell and paint the parent geometry ---
+OK   | load cla4_top | 
+OK   | cellname list children cla4_top | tspc11 inv nor2 oai21 aoi21 nand2
+PAINT | build_paint.tcl sourced
+OK   | save cla4_top | 
+BBOX | cla4_top | 0 0 788 470
+DRC  | cla4_top | box 0 0 788 470 | errors 0
+--- extraction (hierarchical extract, flat netlists) ---
+OK   | extract warn all | 
+OK   | extract all | 
+FEEDBACK | count 312
+FB | 1 | 65 105 69 109 |  | 
+FB | 2 | 38 73 42 83 |  | 
+FB | 3 | 45 11 51 51 |  | 
+FB | 4 | 53 63 59 83 |  | 
+FB | 5 | 61 63 62 83 |  | 
+FB | 6 | 91 94 112 109 |  | 
+FB | 7 | 196 94 209 109 |  | 
+FB | 8 | 182 57 209 94 |  | 
+FB | 9 | 182 0 209 57 |  | 
+FB | 10 | 195 11 201 51 |  | 
+FB | 11 | 188 73 192 83 |  | 
+FB | 12 | 191 94 196 109 |  | 
+FB | 13 | 218 105 222 109 |  | 
+FB | 14 | 191 94 196 102 |  | 
+FB | 15 | 304 94 309 109 |  | 
+FB | 16 | 304 94 309 102 |  | 
+FB | 17 | 195 11 201 51 |  | 
+FB | 18 | 211 63 212 83 |  | 
+FB | 19 | 191 73 192 83 |  | 
+FB | 20 | 291 94 304 109 |  | 
+FB | 21 | 326 105 330 109 |  | 
+FB | 22 | 291 94 304 102 |  | 
+FB | 23 | 345 11 351 51 |  | 
+FB | 24 | 338 73 342 83 |  | 
+FB | 25 | 361 63 362 83 |  | 
+FB | 26 | 325 105 326 109 |  | 
+FB | 27 | 391 94 412 109 |  | 
+FB | 28 | 442 105 446 109 |  | 
+FB | 29 | 482 57 509 94 |  | 
+FB | 30 | 495 11 501 51 |  | 
+FB | 31 | 488 73 492 83 |  | 
+FB | 32 | 482 0 509 57 |  | 
+FB | 33 | 401 105 402 109 |  | 
+FB | 34 | 491 94 496 109 |  | 
+FB | 35 | 491 94 496 102 |  | 
+FB | 36 | 592 105 596 109 |  | 
+FB | 37 | 552 105 556 109 |  | 
+FB | 38 | 491 73 492 83 |  | 
+FB | 39 | 495 11 501 51 |  | 
+FB | 40 | 511 63 512 83 |  | 
+OK   | ext2spice lvs | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o cla4_top_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o cla4_top_pex.spice | 
+OK   | cif write cla4_top | 
+OK   | gds write cla4_top | 
+--- flattened copy: DRC again and save (for the n-well gap check) ---
+OK   | flatten cla4_top_flat | 
+OK   | load cla4_top_flat | 
+OK   | save cla4_top_flat | 
+DRC  | cla4_top_flat | box 0 0 788 470 | errors 0
+--- fallback netlists from the flattened cell (used only if cla4_top_lvs.spice is still hierarchical) ---
+OK   | extract warn all | 
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o cla4_top_flat_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o cla4_top_flat_pex.spice | 
+=== end: DRC hierarchical 0, flattened 0 ===

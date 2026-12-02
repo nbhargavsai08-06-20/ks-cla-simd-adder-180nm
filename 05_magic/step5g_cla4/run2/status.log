@@ -1,0 +1,121 @@
+=== Step 5G full registered CLA4, run2 ===
+child cell copies: 7 (md5 = accepted/verified sources)
+magic exit code: 0
+SELFTEST | PASS | 1 error(s)
+magic ERR lines: 0
+BBOX | cla4_top | 0 0 788 470
+DRC cla4_top: drc list count total = 0
+DRC cla4_top_flat: drc list count total = 0
+made: magic/cla4_top.mag
+made: magic/cla4_top_flat.mag
+made: magic/cla4_top.ext
+made: magic/cla4_top_lvs.spice
+made: magic/cla4_top_pex.spice
+made: magic/cla4_top_flat_lvs.spice
+made: magic/cla4_top_flat_pex.spice
+made: magic/cla4_top.gds
+extract feedback: FEEDBACK | count 312
+  FB | 1 | 65 105 69 109 |  |
+  FB | 2 | 38 73 42 83 |  |
+  FB | 3 | 45 11 51 51 |  |
+  FB | 4 | 53 63 59 83 |  |
+  FB | 5 | 61 63 62 83 |  |
+  FB | 6 | 91 94 112 109 |  |
+netlist used: magic/cla4_top_lvs.spice + cla4_top_pex.spice (M lines 310, X lines 0)
+K2 n-well gaps: RESULT: PASS, 0 failed check(s); K2 stays PROVISIONAL (18 lambda is an assumption, not TA-approved)
+  PASS | min n-well gap vddl-vddo = 18 lambda (need >= 18: different supply, SUBM 1.2 assumption)
+model map lvs: RESULT: OK, 310 device line(s) changed, only field 6 (model name) differs
+model map pex: RESULT: OK, 310 device line(s) changed, only field 6 (model name) differs
+pex capacitors: 799
+netgen exit code: 0
+netgen: Circuits match uniquely. Netlists match uniquely. Result: Circuits match uniquely. 
+LVS + netlist checks: RESULT: PASS, 0 failed check(s)
+existing files: ALL 1915 UNCHANGED
+BUILD: PASS (DRC 0/0, LVS match, K2 check PASS [provisional])
+=== sim: post-layout functional / critical path / hold, Mon Nov  9 14:58:20 UTC 2026 ===
+testbenches: RESULT: OK
+  running cla4_func_c0_tb.sp (14:58:21)
+  cla4_func_c0_tb.sp: FUNC_RESULT func_c0 checks=1280 failures=0 | ngspice exit code: 0
+  running cla4_func_c1_tb.sp (14:58:55)
+  cla4_func_c1_tb.sp: FUNC_RESULT func_c1 checks=1290 failures=0 | ngspice exit code: 0
+  running cla4_func_c2_tb.sp (14:59:31)
+  cla4_func_c2_tb.sp: FUNC_RESULT func_c2 checks=1290 failures=0 | ngspice exit code: 0
+  running cla4_func_c3_tb.sp (15:00:08)
+  cla4_func_c3_tb.sp: FUNC_RESULT func_c3 checks=1290 failures=0 | ngspice exit code: 0
+  running cla4_tpd_tb.sp (15:00:48)
+  cla4_tpd_tb.sp: FUNC_RESULT tpd checks=140 failures=0 | ngspice exit code: 0
+  running cla4_tpdscreen_tb.sp (15:01:17)
+  cla4_tpdscreen_tb.sp: FUNC_RESULT tpdscreen checks=240 failures=0 | ngspice exit code: 0
+  running cla4_hold_tb.sp (15:02:02)
+  cla4_hold_tb.sp: FUNC_RESULT hold checks=330 failures=0 | ngspice exit code: 0
+  running pre_cla4_tpd_tb.sp (15:03:03)
+  pre_cla4_tpd_tb.sp: FUNC_RESULT tpd checks=140 failures=0 | ngspice exit code: 0
+  post tpd: WORST_TPD 652.14 ps k=14 V5_rev 1111/0000/1->1110/0000/1 launch=a0 out=s2 LH MIN_CLK_TO_FIRST_CROSS 235.33 ps k=2 out=s0 HL launch=cin 
+  post tpdscreen: WORST_TPD 666.62 ps k=5 S2_fwd 1101/0001/1->1001/0110/1 launch=b0 out=s2 HL MIN_CLK_TO_FIRST_CROSS 411.86 ps k=19 out=s3 HL launch=b0 
+  post hold: WORST_TPD 596.20 ps k=25  1111/0000/0->1111/0000/1 launch=cin out=s3 HL MIN_CLK_TO_FIRST_CROSS 232.91 ps k=11 out=s0 HL launch=cin 
+  pre-layout rerun tpd (this ngspice): WORST_TPD 483.30 ps k=9  1010/0010/0->0111/0000/1 launch=b1 out=s2 HL
+SIM: PASS (every functional check 0 failures)
+=== fmax: targeted period sweep (4F 41-vector sequence), Mon Nov  9 15:04:32 UTC 2026 ===
+  SWEEP per_ps=1100.0 failures=0
+  SWEEP per_ps=1075.0 failures=80
+  SWEEP per_ps=1050.0 failures=0
+  SWEEP per_ps=1025.0 failures=80
+  SWEEP per_ps=1000.0 failures=0
+  SWEEP per_ps=975.0 failures=78
+  SWEEP per_ps=950.0 failures=0
+  SWEEP per_ps=925.0 failures=78
+  SWEEP per_ps=900.0 failures=3
+  SWEEP per_ps=875.0 failures=78
+  SWEEP per_ps=850.0 failures=11
+  SWEEP per_ps=825.0 failures=77
+  SWEEP per_ps=800.0 failures=26
+  SWEEP per_ps=775.0 failures=77
+  SWEEP per_ps=750.0 failures=42
+  SWEEP per_ps=725.0 failures=50
+  SWEEP per_ps=700.0 failures=55
+  SWEEP per_ps=1095.0 failures=80
+  SWEEP per_ps=1090.0 failures=0
+  SWEEP per_ps=1085.0 failures=80
+  SWEEP per_ps=1080.0 failures=0
+targeted sweep: last passing period 1100 ps
+  confirm T=1100 c0: FUNC_RESULT confirm_T1100_c0 checks=1280 failures=9 registered_failures=0 core_window_failures=9
+  confirm T=1100 c1: FUNC_RESULT confirm_T1100_c1 checks=1280 failures=13 registered_failures=0 core_window_failures=13
+  confirm T=1100 c2: FUNC_RESULT confirm_T1100_c2 checks=1280 failures=14 registered_failures=0 core_window_failures=14
+  confirm T=1100 c3: FUNC_RESULT confirm_T1100_c3 checks=1280 failures=8 registered_failures=0 core_window_failures=8
+  confirm T=1100: registered-output failures 0 (core-window failures are expected at short periods, as in 4F)
+FMAX: PASS, f_op confirmed at T = 1100 ps (all 512 vectors, registered outputs)
+=== fmax2 (rev2): standalone-period targeted sweep, Mon Nov  9 15:16:20 UTC 2026 ===
+coarse: FileNotFoundError: [Errno 2] No such file or directory: 'sim/fmax2/coarse/cla4_sweep_coarse_tb.sp'
+  P=1100 ps: INVALID (aborted or no SWEEP line) 
+FMAX2: STOP, period 1100 ps run is INVALID (see its log). No fmax claimed.
+=== fmax3 (rev2): standalone-period targeted sweep, Mon Nov  9 15:19:12 UTC 2026 ===
+coarse: RESULT: OK, 17 standalone period testbenches from cla4_sweep_coarse_tb.sp
+  SWEEP per_ps=1100.0 failures=0
+  P=1075 ps: INVALID (aborted or no SWEEP line) SWEEP per_ps=1075.0 failures=80
+FMAX3: STOP, period 1075 ps run is INVALID (see its log). No fmax claimed.
+=== fmax4 (rev4, 10 ps grid): standalone-period targeted sweep, Mon Nov  9 15:21:41 UTC 2026 ===
+coarse: RESULT: OK, 9 standalone period testbenches from cla4_sweep_coarse_tb.sp
+  SWEEP per_ps=1100.0 failures=0
+  SWEEP per_ps=1050.0 failures=0
+  SWEEP per_ps=1000.0 failures=0
+  SWEEP per_ps=950.0 failures=0
+  SWEEP per_ps=900.0 failures=3
+coarse: last passing period 950 ps (descending, stop at first failure)
+fine: RESULT: OK, 4 standalone period testbenches from cla4_sweep_fine_tb.sp
+  SWEEP per_ps=940.0 failures=0
+  SWEEP per_ps=930.0 failures=0
+  SWEEP per_ps=920.0 failures=0
+  SWEEP per_ps=910.0 failures=0
+targeted sweep: last passing period 910 ps
+  confirm T=910 c0: FUNC_RESULT confirm_T910_c0 checks=1280 failures=61 registered_failures=0 core_window_failures=61
+  confirm T=910 c1: FUNC_RESULT confirm_T910_c1 checks=1280 failures=62 registered_failures=0 core_window_failures=62
+  confirm T=910 c2: FUNC_RESULT confirm_T910_c2 checks=1280 failures=73 registered_failures=0 core_window_failures=73
+  confirm T=910 c3: FUNC_RESULT confirm_T910_c3 checks=1280 failures=67 registered_failures=0 core_window_failures=67
+FMAX4: PASS, f_op confirmed at T = 910 ps (all 512 vectors, registered outputs 0 failures)
+=== power4: P1/P2 at 250 MHz and at f_op (T = 910 ps), Mon Nov  9 15:25:41 UTC 2026 ===
+  cla4_power_P1_250M_tb.sp: p_dut = 5.257090e-04 | FUNC_RESULT power_P1_250M checks=120 failures=0 registered_failures=0 core_window_failures=0
+  cla4_power_P2_250M_tb.sp: p_dut = 5.744847e-04 | FUNC_RESULT power_P2_250M checks=120 failures=0 registered_failures=0 core_window_failures=0
+  cla4_power_P1_fop_tb.sp: p_dut = 2.331141e-03 | FUNC_RESULT power_P1_fop checks=120 failures=12 registered_failures=0 core_window_failures=12
+  cla4_power_P2_fop_tb.sp: p_dut = 2.532353e-03 | FUNC_RESULT power_P2_fop checks=120 failures=1 registered_failures=0 core_window_failures=1
+report4: RESULT: summary written
+existing files: ALL 1915 files of md5_before.txt UNCHANGED

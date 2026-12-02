@@ -1,0 +1,43 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Fri Nov  6 16:48:35 2026
+[*]
+[dumpfile] "../simd_adder8_reg/sim/tb_simd_adder8_reg_postsynth.vcd"
+[timestart] 239500
+[size] 1600 900
+[pos] -1 -1
+*-14.462617 -1 285000 295000 305000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[markername] Ae29 in m0
+[markername] Be30 out 10
+[markername] Ce31 out 00
+[signals_width] 510
+@200
+---- clock ---
+@28
+tb_simd_adder8_reg_postsynth.clk
+@420
+tb_simd_adder8_reg_postsynth.edge_k
+@200
+---- inputs to the post-synthesis netlist ---
+@28
+tb_simd_adder8_reg_postsynth.simd_mode
+@22
+tb_simd_adder8_reg_postsynth.A[7:0]
+tb_simd_adder8_reg_postsynth.B[7:0]
+@28
+tb_simd_adder8_reg_postsynth.Cin
+@200
+---- netlist outputs (after the 10 output FDREs) ---
+@22
+tb_simd_adder8_reg_postsynth.Sum[7:0]
+@28
+tb_simd_adder8_reg_postsynth.cout0
+tb_simd_adder8_reg_postsynth.Cout
+@200
+---- testbench reference {Cout,cout0,Sum} and error count ---
+@23
+tb_simd_adder8_reg_postsynth.exp_prev[9:0]
+@421
+tb_simd_adder8_reg_postsynth.errors
+[pattern_trace] 1
+[pattern_trace] 0

@@ -1,0 +1,482 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.gnd.t2                        8.45911e-08
+xdut.d.t0                                    0
+xdut.x.t0                                  1.8
+xdut.s1                                    1.8
+xdut.d.t1                                    0
+xdut.vdd.t2                                1.8
+xdut.gnd.t3                        3.05944e-07
+xdut.y.t2                                  1.8
+xdut.s3                            3.08579e-07
+xdut.s2                                1.41112
+xdut.clk.t0                                  0
+xdut.gnd.t1                        8.45865e-08
+xdut.vdd.t1                                1.8
+xdut.clk.t1                                  0
+xdut.y.t1                                  1.8
+xdut.q.t1                              1.79918
+xdut.qb9.t2                           0.418871
+xdut.gnd.t0                        4.69895e-06
+xdut.x.t1                                  1.8
+xdut.clk.t2                                  0
+xdut.q.t0                              1.79919
+xdut.qb9.t3                           0.418871
+xdut.vdd.t0                                1.8
+xdut.y.t0                                  1.8
+xdut.x.t2                                  1.8
+xdut.qb9.t1                           0.418871
+xdut.y.t3                                  1.8
+xdut.vdd.t3                                1.8
+xdut.clk.t3                                  0
+xdut.qb9.t0                           0.418871
+xdut.y                                     1.8
+xdut.x                                     1.8
+qb9                                   0.418871
+q                                      1.79918
+xdut.d.n0                                    0
+xdut.gnd.n1                        3.05888e-07
+xdut.gnd.n2                        8.43864e-08
+xdut.gnd.n0                        8.45682e-08
+xdut.vdd.n1                                1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n0                                1.8
+xdut.y.n0                                  1.8
+xdut.clk.n0                                  0
+xdut.qb9.n0                           0.418871
+xdut.qb9.n1                           0.418871
+ql                                 7.25129e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09059e-11
+vdd#branch                        -5.27424e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.00000e-14 Reference value :  8.00000e-14 Reference value :  3.20000e-13 Reference value :  6.40000e-13 Reference value :  1.28000e-12 Reference value :  2.28000e-12 Reference value :  3.28000e-12 Reference value :  4.28280e-10 Reference value :  4.29280e-10 Reference value :  4.30280e-10 Reference value :  4.32280e-10 Reference value :  4.61280e-10 Reference value :  1.19528e-09 Reference value :  1.87428e-09 Reference value :  2.63750e-09 Reference value :  3.42150e-09 Reference value :  4.13050e-09 Reference value :  4.79050e-09 Reference value :  5.52050e-09 Reference value :  6.16550e-09 Reference value :  6.94150e-09 Reference value :  7.70550e-09 Reference value :  8.48250e-09 Reference value :  9.13950e-09 Reference value :  9.87150e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.618859e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.393262e-02 at=  6.035500e-09
+qmax                =  1.800276e+00 at=  8.071500e-09
+yhi                 =  1.748246e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.365812e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.942032e-11 targ=  6.079420e-09 trig=  6.000000e-09
+NOMINAL setup1 tsu=1E-09 tcq_nom=7.94203E-11 limit=8.73624E-11
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.gnd.t2                        8.45911e-08
+xdut.d.t0                                    0
+xdut.x.t0                                  1.8
+xdut.s1                                    1.8
+xdut.d.t1                                    0
+xdut.vdd.t2                                1.8
+xdut.gnd.t3                        3.05944e-07
+xdut.y.t2                                  1.8
+xdut.s3                            3.08579e-07
+xdut.s2                                1.41112
+xdut.clk.t0                                  0
+xdut.gnd.t1                        8.45865e-08
+xdut.vdd.t1                                1.8
+xdut.clk.t1                                  0
+xdut.y.t1                                  1.8
+xdut.q.t1                              1.79918
+xdut.qb9.t2                           0.418871
+xdut.gnd.t0                        4.69895e-06
+xdut.x.t1                                  1.8
+xdut.clk.t2                                  0
+xdut.q.t0                              1.79919
+xdut.qb9.t3                           0.418871
+xdut.vdd.t0                                1.8
+xdut.y.t0                                  1.8
+xdut.x.t2                                  1.8
+xdut.qb9.t1                           0.418871
+xdut.y.t3                                  1.8
+xdut.vdd.t3                                1.8
+xdut.clk.t3                                  0
+xdut.qb9.t0                           0.418871
+xdut.y                                     1.8
+xdut.x                                     1.8
+qb9                                   0.418871
+q                                      1.79918
+xdut.d.n0                                    0
+xdut.gnd.n1                        3.05888e-07
+xdut.gnd.n2                        8.43864e-08
+xdut.gnd.n0                        8.45682e-08
+xdut.vdd.n1                                1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n0                                1.8
+xdut.y.n0                                  1.8
+xdut.clk.n0                                  0
+xdut.qb9.n0                           0.418871
+xdut.qb9.n1                           0.418871
+ql                                 7.25129e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09059e-11
+vdd#branch                        -5.27424e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.86280e-10 Reference value :  9.00280e-10 Reference value :  1.53928e-09 Reference value :  2.27750e-09 Reference value :  3.04650e-09 Reference value :  3.74650e-09 Reference value :  4.46450e-09 Reference value :  5.11950e-09 Reference value :  5.79150e-09 Reference value :  6.45050e-09 Reference value :  7.14450e-09 Reference value :  7.87650e-09 Reference value :  8.50950e-09 Reference value :  8.98250e-09 Reference value :  9.62450e-09
+No. of Data Rows : 9938
+qend                =  1.799995e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.218674e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.825280e-02 at=  6.034500e-09
+qmax                =  1.813433e+00 at=  8.034500e-09
+yhi                 =  8.642447e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.323936e-01 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  8.674565e-11 targ=  6.086746e-09 trig=  6.000000e-09
+RES setup1 tsu=-4E-12 qend=1.8 qb9end=0.221867 tcq=8.67456E-11 fcap=1 pass=1 qmin=-0.0982528 qmax=1.81343 yhi=0.864245 qb9hi=0.132394
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.gnd.t2                        8.45911e-08
+xdut.d.t0                                    0
+xdut.x.t0                                  1.8
+xdut.s1                                    1.8
+xdut.d.t1                                    0
+xdut.vdd.t2                                1.8
+xdut.gnd.t3                        3.05944e-07
+xdut.y.t2                                  1.8
+xdut.s3                            3.08579e-07
+xdut.s2                                1.41112
+xdut.clk.t0                                  0
+xdut.gnd.t1                        8.45865e-08
+xdut.vdd.t1                                1.8
+xdut.clk.t1                                  0
+xdut.y.t1                                  1.8
+xdut.q.t1                              1.79918
+xdut.qb9.t2                           0.418871
+xdut.gnd.t0                        4.69895e-06
+xdut.x.t1                                  1.8
+xdut.clk.t2                                  0
+xdut.q.t0                              1.79919
+xdut.qb9.t3                           0.418871
+xdut.vdd.t0                                1.8
+xdut.y.t0                                  1.8
+xdut.x.t2                                  1.8
+xdut.qb9.t1                           0.418871
+xdut.y.t3                                  1.8
+xdut.vdd.t3                                1.8
+xdut.clk.t3                                  0
+xdut.qb9.t0                           0.418871
+xdut.y                                     1.8
+xdut.x                                     1.8
+qb9                                   0.418871
+q                                      1.79918
+xdut.d.n0                                    0
+xdut.gnd.n1                        3.05888e-07
+xdut.gnd.n2                        8.43864e-08
+xdut.gnd.n0                        8.45682e-08
+xdut.vdd.n1                                1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n0                                1.8
+xdut.y.n0                                  1.8
+xdut.clk.n0                                  0
+xdut.qb9.n0                           0.418871
+xdut.qb9.n1                           0.418871
+ql                                 7.25129e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09059e-11
+vdd#branch                        -5.27424e-07
+
+ Reference value :  0.00000e+00 Reference value :  1.24280e-10 Reference value :  8.38280e-10 Reference value :  1.37328e-09 Reference value :  2.07250e-09 Reference value :  2.74150e-09 Reference value :  3.35050e-09 Reference value :  3.96750e-09 Reference value :  4.62450e-09 Reference value :  5.37750e-09 Reference value :  5.99350e-09 Reference value :  6.61750e-09 Reference value :  7.36550e-09 Reference value :  8.07550e-09 Reference value :  8.61750e-09 Reference value :  9.40150e-09
+No. of Data Rows : 9938
+qend                =  1.799987e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.539997e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.843249e-02 at=  6.034500e-09
+qmax                =  1.814589e+00 at=  8.034500e-09
+yhi                 =  8.465628e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.526501e-01 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  8.748898e-11 targ=  6.087489e-09 trig=  6.000000e-09
+RES setup1 tsu=-5E-12 qend=1.79999 qb9end=0.254 tcq=8.7489E-11 fcap=1 pass=0 qmin=-0.0984325 qmax=1.81459 yhi=0.846563 qb9hi=0.15265
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.gnd.t2                        8.45911e-08
+xdut.d.t0                                    0
+xdut.x.t0                                  1.8
+xdut.s1                                    1.8
+xdut.d.t1                                    0
+xdut.vdd.t2                                1.8
+xdut.gnd.t3                        3.05944e-07
+xdut.y.t2                                  1.8
+xdut.s3                            3.08579e-07
+xdut.s2                                1.41112
+xdut.clk.t0                                  0
+xdut.gnd.t1                        8.45865e-08
+xdut.vdd.t1                                1.8
+xdut.clk.t1                                  0
+xdut.y.t1                                  1.8
+xdut.q.t1                              1.79918
+xdut.qb9.t2                           0.418871
+xdut.gnd.t0                        4.69895e-06
+xdut.x.t1                                  1.8
+xdut.clk.t2                                  0
+xdut.q.t0                              1.79919
+xdut.qb9.t3                           0.418871
+xdut.vdd.t0                                1.8
+xdut.y.t0                                  1.8
+xdut.x.t2                                  1.8
+xdut.qb9.t1                           0.418871
+xdut.y.t3                                  1.8
+xdut.vdd.t3                                1.8
+xdut.clk.t3                                  0
+xdut.qb9.t0                           0.418871
+xdut.y                                     1.8
+xdut.x                                     1.8
+qb9                                   0.418871
+q                                      1.79918
+xdut.d.n0                                    0
+xdut.gnd.n1                        3.05888e-07
+xdut.gnd.n2                        8.43864e-08
+xdut.gnd.n0                        8.45682e-08
+xdut.vdd.n1                                1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n0                                1.8
+xdut.y.n0                                  1.8
+xdut.clk.n0                                  0
+xdut.qb9.n0                           0.418871
+xdut.qb9.n1                           0.418871
+ql                                 7.25129e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09059e-11
+vdd#branch                        -5.27424e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.70280e-10 Reference value :  1.23228e-09 Reference value :  2.01350e-09 Reference value :  2.76450e-09 Reference value :  3.55950e-09 Reference value :  4.30950e-09 Reference value :  4.90850e-09 Reference value :  5.61050e-09 Reference value :  6.38950e-09 Reference value :  7.11050e-09 Reference value :  7.86050e-09 Reference value :  8.43650e-09 Reference value :  9.02850e-09 Reference value :  9.82250e-09
+No. of Data Rows : 9938
+qend                =  1.744234e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  6.489788e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.903068e-02 at=  6.034500e-09
+qmax                =  1.819851e+00 at=  8.029500e-09
+yhi                 =  7.858984e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  4.660115e-01 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  9.312538e-11 targ=  6.093125e-09 trig=  6.000000e-09
+RES setup1 tsu=-1E-11 qend=1.74423 qb9end=0.648979 tcq=9.31254E-11 fcap=1 pass=0 qmin=-0.0990307 qmax=1.81985 yhi=0.785898 qb9hi=0.466012
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.gnd.t2                        8.45911e-08
+xdut.d.t0                                    0
+xdut.x.t0                                  1.8
+xdut.s1                                    1.8
+xdut.d.t1                                    0
+xdut.vdd.t2                                1.8
+xdut.gnd.t3                        3.05944e-07
+xdut.y.t2                                  1.8
+xdut.s3                            3.08579e-07
+xdut.s2                                1.41112
+xdut.clk.t0                                  0
+xdut.gnd.t1                        8.45865e-08
+xdut.vdd.t1                                1.8
+xdut.clk.t1                                  0
+xdut.y.t1                                  1.8
+xdut.q.t1                              1.79918
+xdut.qb9.t2                           0.418871
+xdut.gnd.t0                        4.69895e-06
+xdut.x.t1                                  1.8
+xdut.clk.t2                                  0
+xdut.q.t0                              1.79919
+xdut.qb9.t3                           0.418871
+xdut.vdd.t0                                1.8
+xdut.y.t0                                  1.8
+xdut.x.t2                                  1.8
+xdut.qb9.t1                           0.418871
+xdut.y.t3                                  1.8
+xdut.vdd.t3                                1.8
+xdut.clk.t3                                  0
+xdut.qb9.t0                           0.418871
+xdut.y                                     1.8
+xdut.x                                     1.8
+qb9                                   0.418871
+q                                      1.79918
+xdut.d.n0                                    0
+xdut.gnd.n1                        3.05888e-07
+xdut.gnd.n2                        8.43864e-08
+xdut.gnd.n0                        8.45682e-08
+xdut.vdd.n1                                1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n0                                1.8
+xdut.y.n0                                  1.8
+xdut.clk.n0                                  0
+xdut.qb9.n0                           0.418871
+xdut.qb9.n1                           0.418871
+ql                                 7.25129e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09059e-11
+vdd#branch                        -5.27424e-07
+
+ Reference value :  0.00000e+00 Reference value :  1.00000e-14 Reference value :  2.00000e-14 Reference value :  4.00000e-14 Reference value :  8.00000e-14 Reference value :  5.52280e-10 Reference value :  5.53280e-10 Reference value :  5.54280e-10 Reference value :  5.55280e-10 Reference value :  8.44280e-10 Reference value :  1.04528e-09 Reference value :  1.42428e-09 Reference value :  1.93228e-09 Reference value :  2.60550e-09 Reference value :  3.34350e-09 Reference value :  4.05250e-09 Reference value :  4.72250e-09 Reference value :  5.17050e-09 Reference value :  5.66250e-09 Reference value :  6.18350e-09 Reference value :  6.85950e-09 Reference value :  7.50350e-09 Reference value :  8.06850e-09 Reference value :  8.67150e-09 Reference value :  9.43050e-09
+No. of Data Rows : 9938
+qend                =  1.576287e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  7.806848e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.915281e-02 at=  6.034500e-09
+qmax                =  1.802318e+00 at=  8.016500e-09
+yhi                 =  7.806183e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  5.810383e-01 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.1E-11 qend=1.57629 qb9end=0.780685 tcq=-1 fcap=0 pass=0 qmin=-0.0991528 qmax=1.80232 yhi=0.780618 qb9hi=0.581038
+Note: Simulation executed from .control section 
+ngspice exit code: 0

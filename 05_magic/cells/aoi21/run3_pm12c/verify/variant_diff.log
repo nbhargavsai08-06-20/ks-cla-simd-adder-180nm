@@ -1,0 +1,17 @@
+PASS | accepted cell has polycontact on both old a/c boxes
+PASS | variant polycontact = accepted minus the a/c boxes (b contact untouched)
+PASS | variant pm12c = exactly the two new 5x5 boxes (50 px, expected 50)
+PASS | accepted cell has no pm12c
+PASS | poly-like layers = accepted + new boxes (nothing removed, nothing else added)
+PASS | metal1-like layers identical (pads already cover the contacts)
+PASS | metal2-like layers = exactly the two new boxes
+PASS | layer ndiffusion identical (196 px)
+PASS | layer nwell identical (2394 px)
+PASS | layer pdiffusion identical (264 px)
+PASS | layer pwell identical (1554 px)
+PASS | labels and ports identical, label layer metal1/contact treated alike (12 entries)
+CIF boxes per layer (accepted -> variant): {'CAA': (5, 5), 'CCA': (37, 37), 'CCP': (3, 3), 'CM1': (17, 17), 'CM2': (0, 2), 'CPG': (9, 9), 'CSN': (3, 3), 'CSP': (2, 2), 'CV1': (0, 2), 'CWN': (1, 1), 'CWP': (1, 1)}
+PASS | CIF cut layer CCA count unchanged (37 -> 37)
+PASS | CIF cut layer CCP count unchanged (3 -> 3)
+PASS | CIF via1 cuts added for the two pm12c (0 -> 2)
+RESULT: PASS, 0 failed check(s); variant differs from the accepted cell only by the approved edit

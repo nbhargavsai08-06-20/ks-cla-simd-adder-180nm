@@ -1,0 +1,41 @@
+=== Option C pm12c variant of oai21 ===
+OK   | version | 
+OK   | tech name | scmos
+OK   | tech filename | ../../../../../SCN6M_DEEP.09.tech27
+OK   | tech lambda | 1 1
+OK   | drc style | 
+OK   | extract style | 
+OK   | drc on | 
+--- DRC self-test 1: 1-lambda poly line must be flagged ---
+OK   | load oai21_drc_selftest | 
+DRC  | oai21_drc_selftest | box = 0 0 1 10 | errors = 1
+SELFTEST1 | PASS | 1 error(s)
+--- DRC self-test 2: two pm12c 3 lambda apart must be flagged (metal2 spacing 4, Mosis #9.2) ---
+OK   | load oai21_drc_selftest2 | 
+DRC  | oai21_drc_selftest2 | box = 0 0 13 5 | errors = 2
+SELFTEST2 | PASS | 2 error(s)
+--- load the copy of the accepted oai21 and DRC it before the edit ---
+OK   | load oai21 | 
+DRC  | oai21 | box = 0 0 42 94 | errors = 0
+BEFORE | accepted copy DRC errors = 0 (must be 0)
+OK   | erase pc | 
+OK   | paint pm12c | 
+EDIT | pin a | erased pc 18,35,22,39 | painted pm12c 18,35,23,40
+OK   | erase pc | 
+OK   | paint pm12c | 
+EDIT | pin c | erased pc 27,35,31,39 | painted pm12c 27,35,32,40
+OK   | save oai21 | 
+BBOX | oai21 | 0 0 42 94
+DRC  | oai21 | box = 0 0 42 94 | errors = 0
+--- extraction ---
+OK   | extract warn all | 
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice -o oai21_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice -o oai21_pex.spice | 
+OK   | cif write oai21 | 
+OK   | gds write oai21 | 
+=== end: oai21 variant DRC errors = 0 ===

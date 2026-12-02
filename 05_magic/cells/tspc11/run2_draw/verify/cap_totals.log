@@ -1,0 +1,79 @@
+Capacitance from tspc11_flat.ext [Meas, Magic extraction, style TSMC0.18um(tsmc18)from:t11b]; internal names mapped {'a_13_43#': 's1', 'a_21_11#': 's2', 'a_29_11#': 'y', 'a_47_11#': 's3', 'a_6_11#': 'x'}
+
+Coupling capacitors (.ext aF):
+   gnd        - clk       :   788.722 aF
+   y          - vdd       :   645.072 aF
+   y          - qb9       :   592.680 aF
+   vdd        - qb9       :   576.437 aF
+   gnd        - x         :   387.964 aF
+   clk        - vdd       :   336.968 aF
+   clk        - y         :   317.105 aF
+   gnd        - qb9       :   315.886 aF
+   vdd        - q         :   249.844 aF
+   gnd        - q         :   224.389 aF
+   gnd        - y         :   195.489 aF
+   gnd        - d         :   165.047 aF
+   x          - vdd       :   138.095 aF
+   clk        - x         :   123.891 aF
+   vdd        - d         :   120.694 aF
+   y          - x         :   113.404 aF
+   x          - d         :    92.915 aF
+   q          - qb9       :    82.476 aF
+   clk        - d         :    71.008 aF
+   clk        - qb9       :    63.459 aF
+   s2         - x         :    30.845 aF
+
+Per net: coupling total (.ext aF), netlist total (fF), substrate (.ext node field, aF):
+   s3              0.000 aF     0.000 fF  substrate          0 aF
+   s2             30.845 aF     0.030 fF  substrate          0 aF
+   q             556.709 aF     0.550 fF  substrate  2.842e-14 aF
+   qb9          1630.938 aF     1.630 fF  substrate  1.421e-14 aF
+   x             887.113 aF     0.880 fF  substrate -1.315e-13 aF
+   s1              0.000 aF     0.000 fF  substrate          0 aF
+   y            1863.750 aF     1.870 fF  substrate -6.573e-14 aF
+   clk          1701.153 aF     1.700 fF  substrate -4.885e-13 aF
+   d             449.663 aF     0.450 fF  substrate  1.865e-14 aF
+   gnd          2077.497 aF     2.090 fF  substrate      106.2 aF
+   vdd          2067.110 aF     2.080 fF  substrate       5259 aF
+
+Resistors in tspc11_rc.spice: 38
+   R0       d.n0             d.t1                 96.250 ohm
+   R1       d.n0             d.t0                 77.000 ohm
+   R2       d                d.n0                  5.440 ohm
+   R3       a_6_11.n0        a_6_11.t2            59.300 ohm
+   R4       a_6_11.n0        a_6_11.t0             8.712 ohm
+   R5       a_6_11.t1        a_6_11.n0             7.326 ohm
+   R6       gnd.n1           gnd.t0                8.330 ohm
+   R7       gnd.n1           gnd.t3                7.265 ohm
+   R8       gnd.n2           gnd.n0                6.160 ohm
+   R9       gnd.n0           gnd.t2                2.010 ohm
+   R10      gnd.n0           gnd.t1                1.005 ohm
+   R11      gnd.n2           gnd.n1                0.420 ohm
+   R12      gnd              gnd.n2                0.160 ohm
+   R13      vdd.n1           vdd.t0                8.275 ohm
+   R14      vdd.n2           vdd.t2                7.272 ohm
+   R15      vdd.n1           vdd.n0                6.510 ohm
+   R16      vdd.n0           vdd.t3                1.125 ohm
+   R17      vdd.n0           vdd.t1                1.125 ohm
+   R18      vdd.n2           vdd.n1                0.420 ohm
+   R19      vdd              vdd.n2                0.080 ohm
+   R20      a_29_11.n0       a_29_11.t3          100.100 ohm
+   R21      a_29_11.n0       a_29_11.t2           92.400 ohm
+   R22      a_29_11.t1       a_29_11.n1            8.088 ohm
+   R23      a_29_11.n1       a_29_11.t0            7.591 ohm
+   R24      a_29_11.n1       a_29_11.n0            5.893 ohm
+   R25      clk.t3           clk.t0              223.300 ohm
+   R26      clk.t0           clk.t2              161.700 ohm
+   R27      clk.n0           clk.t3              123.200 ohm
+   R28      clk.n0           clk.t1               69.300 ohm
+   R29      clk              clk.n0                5.448 ohm
+   R30      qb9.n0           qb9.t2               72.600 ohm
+   R31      qb9.n0           qb9.t3               53.350 ohm
+   R32      qb9              qb9.t1                7.955 ohm
+   R33      qb9.n1           qb9.t0                7.765 ohm
+   R34      qb9.n1           qb9.n0                5.705 ohm
+   R35      qb9              qb9.n1                0.240 ohm
+   R36      q                q.t1                  8.250 ohm
+   R37      q                q.t0                  7.875 ohm
+clk-net resistors: 5, total of their values 582.95 ohm
+RESULT: OK, s3 0.000 fF, s2 0.031 fF, q 0.557 fF, qb9 1.631 fF, x 0.887 fF, s1 0.000 fF, y 1.864 fF, clk 1.701 fF, d 0.450 fF

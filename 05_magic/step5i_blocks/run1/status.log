@@ -1,0 +1,33 @@
+=== Step 5I blocks run1 build Mon Nov 23 10:44:08 UTC 2026 ===
+gen: RESULT: OK
+pg: magic ERR lines 0; BBOX | pg_top | 74 188 676 282; drc list count total = 0
+pg: M lines 42, X lines 0, C lines 137
+pg: netgen: Netlists match uniquely. Circuits match uniquely. 
+pg: model map: RESULT: OK, 42 device line(s) changed, only field 6 (model name) differs
+carry: magic ERR lines 0; BBOX | carry_top | 21 94 652 282; drc list count total = 0
+carry: M lines 64, X lines 0, C lines 236
+carry: netgen: Netlists match uniquely. Circuits match uniquely. 
+carry: model map: RESULT: OK, 64 device line(s) changed, only field 6 (model name) differs
+sum: magic ERR lines 0; BBOX | sum_top | 74 94 610 247; drc list count total = 0
+sum: M lines 40, X lines 0, C lines 110
+sum: netgen: Netlists match uniquely. Circuits match uniquely. 
+sum: model map: RESULT: OK, 40 device line(s) changed, only field 6 (model name) differs
+=== build end Mon Nov 23 10:44:11 UTC 2026 ===
+=== Step 5I sims Mon Nov 23 10:44:34 UTC 2026 ===
+tbs: RESULT: OK, 6 testbenches
+carry_post_tb.log: ngspice exit code: 134
+carry_pre_tb.log: ngspice exit code: 134
+pg_post_tb.log: ngspice exit code: 134
+pg_pre_tb.log: ngspice exit code: 134
+sum_post_tb.log: ngspice exit code: 134
+sum_pre_tb.log: ngspice exit code: 134
+analysis: RESULT: FAIL (6)
+=== Step 5I sims Mon Nov 23 10:47:15 UTC 2026 ===
+tbs: RESULT: OK, 6 testbenches
+carry_post_tb.log: ngspice exit code: 0
+carry_pre_tb.log: ngspice exit code: 0
+pg_post_tb.log: ngspice exit code: 0
+pg_pre_tb.log: ngspice exit code: 0
+sum_post_tb.log: ngspice exit code: 0
+sum_pre_tb.log: ngspice exit code: 0
+analysis: RESULT: PASS

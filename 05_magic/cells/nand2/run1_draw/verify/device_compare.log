@@ -1,0 +1,91 @@
+Step 5D NAND2 device-list comparison (independent of Netgen)
+reference     : .subckt nand2 a b y vdd gnd | 4 MOSFETs | nodes ['a', 'b', 'gnd', 'n1', 'vdd', 'y'] | .global []
+extracted lvs : .subckt nand2 a b y vdd gnd | 4 MOSFETs | nodes ['a', 'a_13_11#', 'b', 'gnd', 'vdd', 'y'] | .global ['Vdd', 'Gnd']
+extracted pex : .subckt nand2 a b y vdd gnd | 4 MOSFETs | nodes ['a', 'a_13_11#', 'b', 'gnd', 'vdd', 'y'] | .global ['Vdd', 'Gnd']
+PASS | reference port order is ['a', 'b', 'y', 'vdd', 'gnd'] (cells_4f.sp)
+reference internal nets: ['n1']
+PASS | lvs: extracted subckt name is nand2
+PASS | lvs: extracted port order ['a', 'b', 'y', 'vdd', 'gnd'] == ['a', 'b', 'y', 'vdd', 'gnd'] (E0-3)
+PASS | lvs: exactly one internal net (found ['a_13_11#']; reference ['n1'])
+lvs: internal-net mapping extracted -> reference: {'a_13_11#': 'n1'}
+PASS | pex: extracted subckt name is nand2
+PASS | pex: extracted port order ['a', 'b', 'y', 'vdd', 'gnd'] == ['a', 'b', 'y', 'vdd', 'gnd'] (E0-3)
+PASS | pex: exactly one internal net (found ['a_13_11#']; reference ['n1'])
+pex: internal-net mapping extracted -> reference: {'a_13_11#': 'n1'}
+PASS | lvs: device count 4 == reference 4
+PASS | lvs: M1000 nfet d=a_13_11# g=b s=gnd b=gnd w=1.8e-06 l=1.8e-07 matches reference MNB (type, gate, source/drain pair, bulk)
+PASS | lvs: M1000 w = 1.8000 um, reference 1.8000 um
+PASS | lvs: M1000 l = 0.1800 um, reference 0.1800 um
+PASS | lvs: M1001 pfet d=y g=b s=vdd b=vdd w=1.8e-06 l=1.8e-07 matches reference MPB (type, gate, source/drain pair, bulk)
+PASS | lvs: M1001 w = 1.8000 um, reference 1.8000 um
+PASS | lvs: M1001 l = 0.1800 um, reference 0.1800 um
+PASS | lvs: M1002 nfet d=y g=a s=a_13_11# b=gnd w=1.8e-06 l=1.8e-07 matches reference MNA (type, gate, source/drain pair, bulk)
+PASS | lvs: M1002 w = 1.8000 um, reference 1.8000 um
+PASS | lvs: M1002 l = 0.1800 um, reference 0.1800 um
+PASS | lvs: M1003 pfet d=vdd g=a s=y b=vdd w=1.8e-06 l=1.8e-07 matches reference MPA (type, gate, source/drain pair, bulk)
+PASS | lvs: M1003 w = 1.8000 um, reference 1.8000 um
+PASS | lvs: M1003 l = 0.1800 um, reference 0.1800 um
+PASS | pex: device count 4 == reference 4
+PASS | pex: M1000 nfet d=a_13_11# g=b s=gnd b=gnd w=1.8e-06 l=1.8e-07 matches reference MNB (type, gate, source/drain pair, bulk)
+PASS | pex: M1000 w = 1.8000 um, reference 1.8000 um
+PASS | pex: M1000 l = 0.1800 um, reference 0.1800 um
+PASS | pex: M1001 pfet d=y g=b s=vdd b=vdd w=1.8e-06 l=1.8e-07 matches reference MPB (type, gate, source/drain pair, bulk)
+PASS | pex: M1001 w = 1.8000 um, reference 1.8000 um
+PASS | pex: M1001 l = 0.1800 um, reference 0.1800 um
+PASS | pex: M1002 nfet d=y g=a s=a_13_11# b=gnd w=1.8e-06 l=1.8e-07 matches reference MNA (type, gate, source/drain pair, bulk)
+PASS | pex: M1002 w = 1.8000 um, reference 1.8000 um
+PASS | pex: M1002 l = 0.1800 um, reference 0.1800 um
+PASS | pex: M1003 pfet d=vdd g=a s=y b=vdd w=1.8e-06 l=1.8e-07 matches reference MPA (type, gate, source/drain pair, bulk)
+PASS | pex: M1003 w = 1.8000 um, reference 1.8000 um
+PASS | pex: M1003 l = 0.1800 um, reference 0.1800 um
+
+Bulk connections (explicit):
+PASS | lvs: M1000 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | lvs: M1001 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+PASS | lvs: M1002 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | lvs: M1003 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+PASS | pex: M1000 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | pex: M1001 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+PASS | pex: M1002 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | pex: M1003 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+
+Inner-input assignment (series stack = nfet, rail = gnd; required: a next to y, b next to gnd):
+INNER | PASS | lvs: device touching y = M1002 gate a; device touching gnd = M1000 gate b (A nearest Y)
+INNER | PASS | pex: device touching y = M1002 gate a; device touching gnd = M1000 gate b (A nearest Y)
+
+Junction geometry, extracted (pex netlist) [Meas] vs plan node area/perimeter [Derived]; plan internal net ['n1']
+dev     type  term node       area um2  perim um
+M1000   nfet  d    n1           0.9720     4.680
+M1000   nfet  s    gnd          0.8100     4.500
+M1001   pfet  d    y            0.9720     4.680
+M1001   pfet  s    vdd          1.6200     9.000
+M1002   nfet  d    y            0.8100     4.500
+M1002   nfet  s    n1           0.0000     0.000
+M1003   pfet  d    vdd          0.0000     0.000
+M1003   pfet  s    y            0.0000     0.000
+
+node      type extr. sum A um2 plan A um2 extr. sum P um plan P um  (plan lambda units)
+gnd       n             0.8100     0.8100          4.500     4.500  (100 lambda^2, 50 lambda, gate edge 20 lambda)
+PASS | junction gnd (n): sum of the device terminals = plan node (1 terminal(s), 1 carrying area) [node counted once]
+n1        n             0.9720     0.9720          4.680     4.680  (120 lambda^2, 52 lambda, gate edge 40 lambda)
+PASS | junction n1 (n): sum of the device terminals = plan node (2 terminal(s), 1 carrying area) [node counted once]
+vdd       p             1.6200     1.6200          9.000     9.000  (200 lambda^2, 100 lambda, gate edge 40 lambda)
+PASS | junction vdd (p): sum of the device terminals = plan node (2 terminal(s), 1 carrying area) [node counted once]
+y         n             0.8100     0.8100          4.500     4.500  (100 lambda^2, 50 lambda, gate edge 20 lambda)
+PASS | junction y (n): sum of the device terminals = plan node (1 terminal(s), 1 carrying area) [node counted once]
+y         p             0.9720     0.9720          4.680     4.680  (120 lambda^2, 52 lambda, gate edge 40 lambda)
+PASS | junction y (p): sum of the device terminals = plan node (2 terminal(s), 1 carrying area) [node counted once]
+
+Raw device lines in the .ext (Magic internal units: lambda, lambda^2):
+    fet nfet 19 11 20 12 40 44 "gnd" "a" 4 0 "a_13_11#" 20 0 "y" 20 0
+    fet nfet 11 11 12 12 40 44 "gnd" "b" 4 0 "gnd" 20 0 "a_13_11#" 20 0
+    fet pfet 19 43 20 44 40 44 "vdd" "a" 4 0 "y" 20 0 "vdd" 20 0
+    fet pfet 11 43 12 44 40 44 "vdd" "b" 4 0 "vdd" 20 0 "y" 20 0
+Raw node lines in the .ext (R, C in aF, x, y, type, then area/perimeter per resistance class, lambda units):
+    node "a_13_11#" 22 0 13 11 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    node "y" 53 3.55271e-15 14 34 m1 100 50 120 52 0 0 0 0 0 0 0 0 0 0 240 128 0 0 0 0 0 0 0 0 0 0
+    node "a" 207 3.24185e-14 21 34 m1 0 0 0 0 0 0 0 0 0 0 146 130 0 0 42 26 0 0 0 0 0 0 0 0 0 0
+    node "b" 207 7.14984e-14 4 34 m1 0 0 0 0 0 0 0 0 0 0 146 130 0 0 42 26 0 0 0 0 0 0 0 0 0 0
+    node "gnd" 35 48.096 0 0 m1 100 50 16 16 0 0 0 0 1184 138 0 0 0 0 348 126 0 0 0 0 0 0 0 0 0 0
+    node "vdd" 1741 1880.12 0 86 m1 16 16 200 100 1824 178 0 0 0 0 0 0 0 0 600 252 0 0 0 0 0 0 0 0 0 0
+RESULT: PASS, 0 failed check(s); inner input A nearest Y: PASS

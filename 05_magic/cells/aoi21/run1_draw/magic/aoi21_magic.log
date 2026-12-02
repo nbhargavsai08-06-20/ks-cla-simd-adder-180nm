@@ -1,0 +1,84 @@
+=== Step 5E aoi21, mode = draw ===
+OK   | version | 
+OK   | tech name | scmos
+OK   | tech filename | ../../../../../SCN6M_DEEP.09.tech27
+OK   | tech version | 2001a {SCMOS: Submit as technology.lambda: SCN6M_DEEP.09 [to process: TSMC18]}
+OK   | tech lambda | 1 1
+OK   | cif ostyle | 
+OK   | extract style | 
+OK   | drc style | 
+OK   | drc on | 
+--- DRC self-test: a 1-lambda-wide poly line must be flagged (Poly width < 2, L12911) ---
+OK   | load aoi21_drc_selftest | 
+DRC  | aoi21_drc_selftest | box checked = 0 0 1 10
+DRC  | aoi21_drc_selftest | errors = 1
+SELFTEST | PASS | DRC engine flagged 1 error(s) on the deliberate violation
+--- draw aoi21 from the approved plan table ---
+OK   | load aoi21 | 
+PAINT| #1 | pwell | 0 0 42 37 | p-well
+PAINT| #2 | nwell | 0 37 42 94 | n-well
+PAINT| #3 | ndiff | 6 11 26 31 | nMOS diffusion, W 20 part: gnd | B | n1 | A | y
+PAINT| #4 | ndiff | 21 11 34 21 | nMOS diffusion, W 10 part: y | C | gnd (stepped, clear of gate C above y 21)
+PAINT| #5 | pdiff | 6 43 34 83 | pMOS diffusion, one rectangle: p1 | B | vdd | A | p1 | C | y
+PAINT| #6 | ndc | 6 11 10 29 | nMOS source contact (gnd), B side
+PAINT| #7 | ndc | 22 11 26 29 | nMOS shared drain contact (y), A and C
+PAINT| #8 | ndc | 30 11 34 21 | nMOS source contact (gnd), C side
+PAINT| #9 | pdc | 6 43 10 83 | pMOS p1 contact, left end
+PAINT| #10 | pdc | 14 49 18 83 | pMOS shared source contact (vdd), starts at y 49 to clear the p1 strap
+PAINT| #11 | pdc | 22 43 26 83 | pMOS p1 contact, between A and C
+PAINT| #12 | pdc | 30 43 34 83 | pMOS drain contact (y), next to gate C
+PAINT| #13 | psc | 6 3 10 7 | p-substrate tie
+PAINT| #14 | nsc | 6 87 10 91 | n-well tie
+PAINT| #15 | poly | 11 8 13 86 | gate B (nMOS outer, next to gnd)
+PAINT| #16 | poly | 19 8 21 86 | gate A (nMOS inner, next to y)
+PAINT| #17 | poly | 27 8 29 86 | gate C
+PAINT| #18 | pc | 10 35 14 39 | B poly contact, centred on the gate
+PAINT| #19 | pc | 18 35 22 39 | A poly contact, centred on the gate
+PAINT| #20 | pc | 27 35 31 39 | C poly contact, flush left with the gate, 2 lambda poly pad to the right
+PAINT| #21 | m1 | 0 0 42 8 | GND rail
+PAINT| #22 | m1 | 0 86 42 94 | VDD rail
+PAINT| #23 | m1 | 6 8 10 11 | nMOS source (B side) to GND
+PAINT| #24 | m1 | 30 8 34 11 | nMOS source (C side) to GND
+PAINT| #25 | m1 | 14 83 18 86 | pMOS source to VDD
+PAINT| #26 | m1 | 6 43 26 46 | p1 strap along the bottom of the pMOS (joins #9 and #11)
+PAINT| #27 | m1 | 9 34 14 40 | B pin pad 5 x 6 (room for a 5 x 5 m2c)
+PAINT| #28 | m1 | 18 34 23 40 | A pin pad 5 x 6
+PAINT| #29 | m1 | 27 34 32 40 | C pin pad 5 x 6
+PAINT| #30 | m1 | 22 24 38 28 | output: from the nMOS drain contact #7, over gate C, above the W 10 nMOS
+PAINT| #31 | m1 | 35 24 38 47 | output: vertical, 3 lambda right of the C pin pad
+PAINT| #32 | m1 | 33 43 38 47 | output: joins the vertical to the pMOS drain contact #12
+OK   | label a center m1 | 
+OK   | port make | 
+PORT | expected index 1 | a | 18 34 23 40
+OK   | label b center m1 | 
+OK   | port make | 
+PORT | expected index 2 | b | 9 34 14 40
+OK   | label c center m1 | 
+OK   | port make | 
+PORT | expected index 3 | c | 27 34 32 40
+OK   | label y center m1 | 
+OK   | port make | 
+PORT | expected index 4 | y | 35 30 38 36
+OK   | label vdd center m1 | 
+OK   | port make | 
+PORT | expected index 5 | vdd | 0 86 42 94
+OK   | label gnd center m1 | 
+OK   | port make | 
+PORT | expected index 6 | gnd | 0 0 42 8
+OK   | save aoi21 | 
+BBOX | aoi21 | 0 0 42 94
+--- DRC on aoi21 ---
+DRC  | aoi21 | box checked = 0 0 42 94
+DRC  | aoi21 | errors = 0
+--- extraction ---
+OK   | extract warn all | 
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice -o aoi21_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice -o aoi21_pex.spice | 
+OK   | cif write aoi21 | 
+OK   | gds write aoi21 | 
+=== end: aoi21 DRC errors = 0 ===

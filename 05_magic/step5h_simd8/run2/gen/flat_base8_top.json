@@ -1,0 +1,18119 @@
+{
+"W": 1640,
+"H": 470,
+"leaves": [
+{
+"name": "XC0/XG1",
+"type": "nand2",
+"x": 1382,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/qa0",
+"b": "XC0/qb0",
+"y": "XC0/gb1"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG10",
+"type": "oai21",
+"x": 1456,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/pb1",
+"b": "cinb0",
+"c": "XC0/gb1",
+"y": "XC0/g10"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG2",
+"type": "nand2",
+"x": 1232,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/qa1",
+"b": "XC0/qb1",
+"y": "XC0/gb2"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG20",
+"type": "aoi21",
+"x": 1306,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/p21",
+"b": "qcin0",
+"c": "XC0/g21",
+"y": "XC0/c2b"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG21",
+"type": "oai21",
+"x": 1306,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/pb2",
+"b": "XC0/gb1",
+"c": "XC0/gb2",
+"y": "XC0/g21"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG3",
+"type": "nand2",
+"x": 1082,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/qa2",
+"b": "XC0/qb2",
+"y": "XC0/gb3"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG30",
+"type": "aoi21",
+"x": 1156,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/g10",
+"b": "XC0/p32",
+"c": "XC0/g32",
+"y": "XC0/c3b"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG32",
+"type": "oai21",
+"x": 1156,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/pb3",
+"b": "XC0/gb2",
+"c": "XC0/gb3",
+"y": "XC0/g32"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG4",
+"type": "nand2",
+"x": 932,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/qa3",
+"b": "XC0/qb3",
+"y": "XC0/gb4"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG40",
+"type": "oai21",
+"x": 887,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/p41b",
+"b": "cinb0",
+"c": "XC0/g41b",
+"y": "cout0c"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG41",
+"type": "aoi21",
+"x": 1006,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/g21",
+"b": "XC0/p43",
+"c": "XC0/g43",
+"y": "XC0/g41b"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XG43",
+"type": "oai21",
+"x": 1006,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/pb4",
+"b": "XC0/gb3",
+"c": "XC0/gb4",
+"y": "XC0/g43"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XLCO",
+"type": "inv",
+"x": 992,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "cout0",
+"out": "XC0/lo_LCO"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC0/XLS0",
+"type": "inv",
+"x": 1592,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "s0",
+"out": "XC0/lo_LS0"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC0/XLS1",
+"type": "inv",
+"x": 1442,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "s1",
+"out": "XC0/lo_LS1"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC0/XLS2",
+"type": "inv",
+"x": 1292,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "s2",
+"out": "XC0/lo_LS2"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC0/XLS3",
+"type": "inv",
+"x": 1142,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "s3",
+"out": "XC0/lo_LS3"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC0/XP1",
+"type": "oai21",
+"x": 1414,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/qa0",
+"b": "XC0/qb0",
+"c": "XC0/gb1",
+"y": "XC0/pb1"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XP2",
+"type": "oai21",
+"x": 1264,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/qa1",
+"b": "XC0/qb1",
+"c": "XC0/gb2",
+"y": "XC0/pb2"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XP21",
+"type": "nor2",
+"x": 1348,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/pb2",
+"b": "XC0/pb1",
+"y": "XC0/p21"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XP3",
+"type": "oai21",
+"x": 1114,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/qa2",
+"b": "XC0/qb2",
+"c": "XC0/gb3",
+"y": "XC0/pb3"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XP32",
+"type": "nor2",
+"x": 1198,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/pb3",
+"b": "XC0/pb2",
+"y": "XC0/p32"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XP4",
+"type": "oai21",
+"x": 964,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/qa3",
+"b": "XC0/qb3",
+"c": "XC0/gb4",
+"y": "XC0/pb4"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XP41",
+"type": "nand2",
+"x": 1048,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/p43",
+"b": "XC0/p21",
+"y": "XC0/p41b"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XP43",
+"type": "nor2",
+"x": 1048,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC0/pb4",
+"b": "XC0/pb3",
+"y": "XC0/p43"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XRA0",
+"type": "tspc11",
+"x": 1347,
+"y": 376,
+"flip": true,
+"conn": {
+"d": "a0",
+"clk": "clk",
+"q": "XC0/qa0"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC0/XRA1",
+"type": "tspc11",
+"x": 1197,
+"y": 376,
+"flip": true,
+"conn": {
+"d": "a1",
+"clk": "clk",
+"q": "XC0/qa1"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC0/XRA2",
+"type": "tspc11",
+"x": 1047,
+"y": 376,
+"flip": true,
+"conn": {
+"d": "a2",
+"clk": "clk",
+"q": "XC0/qa2"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC0/XRA3",
+"type": "tspc11",
+"x": 897,
+"y": 376,
+"flip": true,
+"conn": {
+"d": "a3",
+"clk": "clk",
+"q": "XC0/qa3"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC0/XRB0",
+"type": "tspc11",
+"x": 1338,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "b0",
+"clk": "clk",
+"q": "XC0/qb0"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC0/XRB1",
+"type": "tspc11",
+"x": 1188,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "b1",
+"clk": "clk",
+"q": "XC0/qb1"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC0/XRB2",
+"type": "tspc11",
+"x": 1038,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "b2",
+"clk": "clk",
+"q": "XC0/qb2"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC0/XRB3",
+"type": "tspc11",
+"x": 888,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "b3",
+"clk": "clk",
+"q": "XC0/qb3"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC0/XRCO",
+"type": "tspc11",
+"x": 884,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "cout0c",
+"clk": "clk",
+"q": "cout0"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC0/XRS0",
+"type": "tspc11",
+"x": 1484,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "XC0/s0",
+"clk": "clk",
+"q": "s0"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC0/XRS1",
+"type": "tspc11",
+"x": 1334,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "XC0/s1",
+"clk": "clk",
+"q": "s1"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC0/XRS2",
+"type": "tspc11",
+"x": 1184,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "XC0/s2",
+"clk": "clk",
+"q": "s2"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC0/XRS3",
+"type": "tspc11",
+"x": 1034,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "XC0/s3",
+"clk": "clk",
+"q": "s3"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC0/XS0n",
+"type": "nand2",
+"x": 1382,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "qcin0",
+"b": "XC0/pb1",
+"y": "XC0/x0"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XS0o",
+"type": "oai21",
+"x": 1414,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "qcin0",
+"b": "XC0/pb1",
+"c": "XC0/x0",
+"y": "XC0/s0"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XS1n",
+"type": "nand2",
+"x": 1232,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/g10",
+"b": "XC0/pb2",
+"y": "XC0/x1"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XS1o",
+"type": "oai21",
+"x": 1264,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/g10",
+"b": "XC0/pb2",
+"c": "XC0/x1",
+"y": "XC0/s1"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XS2n",
+"type": "nor2",
+"x": 1082,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/c2b",
+"b": "XC0/pb3",
+"y": "XC0/z2"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XS2o",
+"type": "aoi21",
+"x": 1114,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/c2b",
+"b": "XC0/pb3",
+"c": "XC0/z2",
+"y": "XC0/s2"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XS3n",
+"type": "nor2",
+"x": 932,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/c3b",
+"b": "XC0/pb4",
+"y": "XC0/z3"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC0/XS3o",
+"type": "aoi21",
+"x": 964,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC0/c3b",
+"b": "XC0/pb4",
+"c": "XC0/z3",
+"y": "XC0/s3"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG1",
+"type": "nand2",
+"x": 530,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/qa0",
+"b": "XC1/qb0",
+"y": "XC1/gb1"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG10",
+"type": "oai21",
+"x": 604,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/pb1",
+"b": "cin1b",
+"c": "XC1/gb1",
+"y": "XC1/g10"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG2",
+"type": "nand2",
+"x": 380,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/qa1",
+"b": "XC1/qb1",
+"y": "XC1/gb2"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG20",
+"type": "aoi21",
+"x": 454,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/p21",
+"b": "cout0c",
+"c": "XC1/g21",
+"y": "XC1/c2b"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG21",
+"type": "oai21",
+"x": 454,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/pb2",
+"b": "XC1/gb1",
+"c": "XC1/gb2",
+"y": "XC1/g21"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG3",
+"type": "nand2",
+"x": 230,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/qa2",
+"b": "XC1/qb2",
+"y": "XC1/gb3"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG30",
+"type": "aoi21",
+"x": 304,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/g10",
+"b": "XC1/p32",
+"c": "XC1/g32",
+"y": "XC1/c3b"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG32",
+"type": "oai21",
+"x": 304,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/pb3",
+"b": "XC1/gb2",
+"c": "XC1/gb3",
+"y": "XC1/g32"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG4",
+"type": "nand2",
+"x": 80,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/qa3",
+"b": "XC1/qb3",
+"y": "XC1/gb4"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG40",
+"type": "oai21",
+"x": 35,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/p41b",
+"b": "cin1b",
+"c": "XC1/g41b",
+"y": "coutc"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG41",
+"type": "aoi21",
+"x": 154,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/g21",
+"b": "XC1/p43",
+"c": "XC1/g43",
+"y": "XC1/g41b"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XG43",
+"type": "oai21",
+"x": 154,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/pb4",
+"b": "XC1/gb3",
+"c": "XC1/gb4",
+"y": "XC1/g43"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XLCO",
+"type": "inv",
+"x": 140,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "cout",
+"out": "XC1/lo_LCO"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC1/XLS0",
+"type": "inv",
+"x": 740,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "s4",
+"out": "XC1/lo_LS0"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC1/XLS1",
+"type": "inv",
+"x": 590,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "s5",
+"out": "XC1/lo_LS1"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC1/XLS2",
+"type": "inv",
+"x": 440,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "s6",
+"out": "XC1/lo_LS2"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC1/XLS3",
+"type": "inv",
+"x": 290,
+"y": 0,
+"flip": true,
+"conn": {
+"in": "s7",
+"out": "XC1/lo_LS3"
+},
+"vdd": "vddl"
+},
+{
+"name": "XC1/XP1",
+"type": "oai21",
+"x": 562,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/qa0",
+"b": "XC1/qb0",
+"c": "XC1/gb1",
+"y": "XC1/pb1"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XP2",
+"type": "oai21",
+"x": 412,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/qa1",
+"b": "XC1/qb1",
+"c": "XC1/gb2",
+"y": "XC1/pb2"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XP21",
+"type": "nor2",
+"x": 496,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/pb2",
+"b": "XC1/pb1",
+"y": "XC1/p21"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XP3",
+"type": "oai21",
+"x": 262,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/qa2",
+"b": "XC1/qb2",
+"c": "XC1/gb3",
+"y": "XC1/pb3"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XP32",
+"type": "nor2",
+"x": 346,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/pb3",
+"b": "XC1/pb2",
+"y": "XC1/p32"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XP4",
+"type": "oai21",
+"x": 112,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/qa3",
+"b": "XC1/qb3",
+"c": "XC1/gb4",
+"y": "XC1/pb4"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XP41",
+"type": "nand2",
+"x": 196,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/p43",
+"b": "XC1/p21",
+"y": "XC1/p41b"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XP43",
+"type": "nor2",
+"x": 196,
+"y": 188,
+"flip": true,
+"conn": {
+"a": "XC1/pb4",
+"b": "XC1/pb3",
+"y": "XC1/p43"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XRA0",
+"type": "tspc11",
+"x": 495,
+"y": 376,
+"flip": true,
+"conn": {
+"d": "a4",
+"clk": "clk",
+"q": "XC1/qa0"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC1/XRA1",
+"type": "tspc11",
+"x": 345,
+"y": 376,
+"flip": true,
+"conn": {
+"d": "a5",
+"clk": "clk",
+"q": "XC1/qa1"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC1/XRA2",
+"type": "tspc11",
+"x": 195,
+"y": 376,
+"flip": true,
+"conn": {
+"d": "a6",
+"clk": "clk",
+"q": "XC1/qa2"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC1/XRA3",
+"type": "tspc11",
+"x": 45,
+"y": 376,
+"flip": true,
+"conn": {
+"d": "a7",
+"clk": "clk",
+"q": "XC1/qa3"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC1/XRB0",
+"type": "tspc11",
+"x": 486,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "b4",
+"clk": "clk",
+"q": "XC1/qb0"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC1/XRB1",
+"type": "tspc11",
+"x": 336,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "b5",
+"clk": "clk",
+"q": "XC1/qb1"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC1/XRB2",
+"type": "tspc11",
+"x": 186,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "b6",
+"clk": "clk",
+"q": "XC1/qb2"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC1/XRB3",
+"type": "tspc11",
+"x": 36,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "b7",
+"clk": "clk",
+"q": "XC1/qb3"
+},
+"vdd": "vddi"
+},
+{
+"name": "XC1/XRCO",
+"type": "tspc11",
+"x": 32,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "coutc",
+"clk": "clk",
+"q": "cout"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC1/XRS0",
+"type": "tspc11",
+"x": 632,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "XC1/s0",
+"clk": "clk",
+"q": "s4"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC1/XRS1",
+"type": "tspc11",
+"x": 482,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "XC1/s1",
+"clk": "clk",
+"q": "s5"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC1/XRS2",
+"type": "tspc11",
+"x": 332,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "XC1/s2",
+"clk": "clk",
+"q": "s6"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC1/XRS3",
+"type": "tspc11",
+"x": 182,
+"y": 0,
+"flip": true,
+"conn": {
+"d": "XC1/s3",
+"clk": "clk",
+"q": "s7"
+},
+"vdd": "vddo"
+},
+{
+"name": "XC1/XS0n",
+"type": "nand2",
+"x": 530,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "cout0c",
+"b": "XC1/pb1",
+"y": "XC1/x0"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XS0o",
+"type": "oai21",
+"x": 562,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "cout0c",
+"b": "XC1/pb1",
+"c": "XC1/x0",
+"y": "XC1/s0"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XS1n",
+"type": "nand2",
+"x": 380,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/g10",
+"b": "XC1/pb2",
+"y": "XC1/x1"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XS1o",
+"type": "oai21",
+"x": 412,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/g10",
+"b": "XC1/pb2",
+"c": "XC1/x1",
+"y": "XC1/s1"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XS2n",
+"type": "nor2",
+"x": 230,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/c2b",
+"b": "XC1/pb3",
+"y": "XC1/z2"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XS2o",
+"type": "aoi21",
+"x": 262,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/c2b",
+"b": "XC1/pb3",
+"c": "XC1/z2",
+"y": "XC1/s2"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XS3n",
+"type": "nor2",
+"x": 80,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/c3b",
+"b": "XC1/pb4",
+"y": "XC1/z3"
+},
+"vdd": "vddc"
+},
+{
+"name": "XC1/XS3o",
+"type": "aoi21",
+"x": 112,
+"y": 94,
+"flip": false,
+"conn": {
+"a": "XC1/c3b",
+"b": "XC1/pb4",
+"c": "XC1/z3",
+"y": "XC1/s3"
+},
+"vdd": "vddc"
+},
+{
+"name": "XRCI0",
+"type": "tspc11",
+"x": 1448,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "cin",
+"clk": "clk",
+"q": "qcin0"
+},
+"vdd": "vddi"
+},
+{
+"name": "XCI0",
+"type": "inv",
+"x": 1498,
+"y": 188,
+"flip": true,
+"conn": {
+"in": "qcin0",
+"out": "cinb0"
+},
+"vdd": "vddc"
+},
+{
+"name": "XCI1",
+"type": "inv",
+"x": 646,
+"y": 188,
+"flip": true,
+"conn": {
+"in": "cout0c",
+"out": "cin1b"
+},
+"vdd": "vddc"
+}
+],
+"shapes": [
+[
+"pwell",
+[
+852,
+57,
+884,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+852,
+86,
+884,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+974,
+57,
+992,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+974,
+86,
+992,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+1016,
+57,
+1034,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+1016,
+86,
+1034,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+1124,
+57,
+1142,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+1124,
+86,
+1142,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+1166,
+57,
+1184,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+1166,
+86,
+1184,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+1274,
+57,
+1292,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+1274,
+86,
+1292,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+1316,
+57,
+1334,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+1316,
+86,
+1334,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+1424,
+57,
+1442,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+1424,
+86,
+1442,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+1466,
+57,
+1484,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+1466,
+86,
+1484,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+1574,
+57,
+1592,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+1574,
+86,
+1592,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+1616,
+57,
+1640,
+94
+],
+null,
+"XC0: fill R5"
+],
+[
+"metal1",
+[
+1616,
+86,
+1640,
+94
+],
+"gnd",
+"XC0: gnd rail fill R5"
+],
+[
+"pwell",
+[
+852,
+94,
+887,
+131
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+852,
+94,
+887,
+102
+],
+"gnd",
+"XC0: gnd rail fill R4"
+],
+[
+"nwell",
+[
+852,
+131,
+887,
+188
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+852,
+180,
+887,
+188
+],
+"vddc",
+"XC0: vdd rail fill R4"
+],
+[
+"pwell",
+[
+929,
+94,
+932,
+131
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+929,
+94,
+932,
+102
+],
+"gnd",
+"XC0: gnd rail fill R4"
+],
+[
+"nwell",
+[
+929,
+131,
+932,
+188
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+929,
+180,
+932,
+188
+],
+"vddc",
+"XC0: vdd rail fill R4"
+],
+[
+"pwell",
+[
+1080,
+94,
+1082,
+131
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+1080,
+94,
+1082,
+102
+],
+"gnd",
+"XC0: gnd rail fill R4"
+],
+[
+"nwell",
+[
+1080,
+131,
+1082,
+188
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+1080,
+180,
+1082,
+188
+],
+"vddc",
+"XC0: vdd rail fill R4"
+],
+[
+"pwell",
+[
+1198,
+94,
+1232,
+131
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+1198,
+94,
+1232,
+102
+],
+"gnd",
+"XC0: gnd rail fill R4"
+],
+[
+"nwell",
+[
+1198,
+131,
+1232,
+188
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+1198,
+180,
+1232,
+188
+],
+"vddc",
+"XC0: vdd rail fill R4"
+],
+[
+"pwell",
+[
+1348,
+94,
+1382,
+131
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+1348,
+94,
+1382,
+102
+],
+"gnd",
+"XC0: gnd rail fill R4"
+],
+[
+"nwell",
+[
+1348,
+131,
+1382,
+188
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+1348,
+180,
+1382,
+188
+],
+"vddc",
+"XC0: vdd rail fill R4"
+],
+[
+"pwell",
+[
+1456,
+94,
+1640,
+131
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+1456,
+94,
+1640,
+102
+],
+"gnd",
+"XC0: gnd rail fill R4"
+],
+[
+"nwell",
+[
+1456,
+131,
+1640,
+188
+],
+null,
+"XC0: fill R4"
+],
+[
+"metal1",
+[
+1456,
+180,
+1640,
+188
+],
+"vddc",
+"XC0: vdd rail fill R4"
+],
+[
+"pwell",
+[
+852,
+245,
+932,
+282
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+852,
+274,
+932,
+282
+],
+"gnd",
+"XC0: gnd rail fill R3"
+],
+[
+"nwell",
+[
+852,
+188,
+932,
+245
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+852,
+188,
+932,
+196
+],
+"vddc",
+"XC0: vdd rail fill R3"
+],
+[
+"pwell",
+[
+1080,
+245,
+1082,
+282
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+1080,
+274,
+1082,
+282
+],
+"gnd",
+"XC0: gnd rail fill R3"
+],
+[
+"nwell",
+[
+1080,
+188,
+1082,
+245
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+1080,
+188,
+1082,
+196
+],
+"vddc",
+"XC0: vdd rail fill R3"
+],
+[
+"pwell",
+[
+1230,
+245,
+1232,
+282
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+1230,
+274,
+1232,
+282
+],
+"gnd",
+"XC0: gnd rail fill R3"
+],
+[
+"nwell",
+[
+1230,
+188,
+1232,
+245
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+1230,
+188,
+1232,
+196
+],
+"vddc",
+"XC0: vdd rail fill R3"
+],
+[
+"pwell",
+[
+1380,
+245,
+1382,
+282
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+1380,
+274,
+1382,
+282
+],
+"gnd",
+"XC0: gnd rail fill R3"
+],
+[
+"nwell",
+[
+1380,
+188,
+1382,
+245
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+1380,
+188,
+1382,
+196
+],
+"vddc",
+"XC0: vdd rail fill R3"
+],
+[
+"pwell",
+[
+1522,
+245,
+1640,
+282
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+1522,
+274,
+1640,
+282
+],
+"gnd",
+"XC0: gnd rail fill R3"
+],
+[
+"nwell",
+[
+1522,
+188,
+1640,
+245
+],
+null,
+"XC0: fill R3"
+],
+[
+"metal1",
+[
+1522,
+188,
+1640,
+196
+],
+"vddc",
+"XC0: vdd rail fill R3"
+],
+[
+"pwell",
+[
+852,
+282,
+888,
+319
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+852,
+282,
+888,
+290
+],
+"gnd",
+"XC0: gnd rail fill R2"
+],
+[
+"nwell",
+[
+852,
+319,
+888,
+376
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+852,
+368,
+888,
+376
+],
+"vddi",
+"XC0: vdd rail fill R2"
+],
+[
+"pwell",
+[
+978,
+282,
+1038,
+319
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+978,
+282,
+1038,
+290
+],
+"gnd",
+"XC0: gnd rail fill R2"
+],
+[
+"nwell",
+[
+978,
+319,
+1038,
+376
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+978,
+368,
+1038,
+376
+],
+"vddi",
+"XC0: vdd rail fill R2"
+],
+[
+"pwell",
+[
+1128,
+282,
+1188,
+319
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+1128,
+282,
+1188,
+290
+],
+"gnd",
+"XC0: gnd rail fill R2"
+],
+[
+"nwell",
+[
+1128,
+319,
+1188,
+376
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+1128,
+368,
+1188,
+376
+],
+"vddi",
+"XC0: vdd rail fill R2"
+],
+[
+"pwell",
+[
+1278,
+282,
+1338,
+319
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+1278,
+282,
+1338,
+290
+],
+"gnd",
+"XC0: gnd rail fill R2"
+],
+[
+"nwell",
+[
+1278,
+319,
+1338,
+376
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+1278,
+368,
+1338,
+376
+],
+"vddi",
+"XC0: vdd rail fill R2"
+],
+[
+"pwell",
+[
+1428,
+282,
+1448,
+319
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+1428,
+282,
+1448,
+290
+],
+"gnd",
+"XC0: gnd rail fill R2"
+],
+[
+"nwell",
+[
+1428,
+319,
+1448,
+376
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+1428,
+368,
+1448,
+376
+],
+"vddi",
+"XC0: vdd rail fill R2"
+],
+[
+"pwell",
+[
+1538,
+282,
+1640,
+319
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+1538,
+282,
+1640,
+290
+],
+"gnd",
+"XC0: gnd rail fill R2"
+],
+[
+"nwell",
+[
+1538,
+319,
+1640,
+376
+],
+null,
+"XC0: fill R2"
+],
+[
+"metal1",
+[
+1538,
+368,
+1640,
+376
+],
+"vddi",
+"XC0: vdd rail fill R2"
+],
+[
+"pwell",
+[
+852,
+433,
+897,
+470
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+852,
+462,
+897,
+470
+],
+"gnd",
+"XC0: gnd rail fill R1"
+],
+[
+"nwell",
+[
+852,
+376,
+897,
+433
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+852,
+376,
+897,
+384
+],
+"vddi",
+"XC0: vdd rail fill R1"
+],
+[
+"pwell",
+[
+987,
+433,
+1047,
+470
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+987,
+462,
+1047,
+470
+],
+"gnd",
+"XC0: gnd rail fill R1"
+],
+[
+"nwell",
+[
+987,
+376,
+1047,
+433
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+987,
+376,
+1047,
+384
+],
+"vddi",
+"XC0: vdd rail fill R1"
+],
+[
+"pwell",
+[
+1137,
+433,
+1197,
+470
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+1137,
+462,
+1197,
+470
+],
+"gnd",
+"XC0: gnd rail fill R1"
+],
+[
+"nwell",
+[
+1137,
+376,
+1197,
+433
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+1137,
+376,
+1197,
+384
+],
+"vddi",
+"XC0: vdd rail fill R1"
+],
+[
+"pwell",
+[
+1287,
+433,
+1347,
+470
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+1287,
+462,
+1347,
+470
+],
+"gnd",
+"XC0: gnd rail fill R1"
+],
+[
+"nwell",
+[
+1287,
+376,
+1347,
+433
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+1287,
+376,
+1347,
+384
+],
+"vddi",
+"XC0: vdd rail fill R1"
+],
+[
+"pwell",
+[
+1437,
+433,
+1640,
+470
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+1437,
+462,
+1640,
+470
+],
+"gnd",
+"XC0: gnd rail fill R1"
+],
+[
+"nwell",
+[
+1437,
+376,
+1640,
+433
+],
+null,
+"XC0: fill R1"
+],
+[
+"metal1",
+[
+1437,
+376,
+1640,
+384
+],
+"vddi",
+"XC0: vdd rail fill R1"
+],
+[
+"m2c",
+[
+1310,
+129,
+1315,
+134
+],
+"qcin0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1315,
+129,
+1316,
+134
+],
+"qcin0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1310,
+134,
+1315,
+139
+],
+"qcin0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1310,
+129,
+1315,
+139
+],
+"qcin0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1520,
+134,
+1525,
+139
+],
+"qcin0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1520,
+134,
+1525,
+311
+],
+"qcin0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1408,
+129,
+1413,
+134
+],
+"qcin0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1408,
+134,
+1413,
+139
+],
+"qcin0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1408,
+129,
+1413,
+139
+],
+"qcin0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1432,
+129,
+1437,
+134
+],
+"qcin0",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1432,
+134,
+1437,
+139
+],
+"qcin0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1432,
+129,
+1437,
+139
+],
+"qcin0",
+"XC0: route"
+],
+[
+"metal3",
+[
+1310,
+135,
+1525,
+138
+],
+"qcin0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1511,
+206,
+1516,
+211
+],
+"cinb0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1511,
+199,
+1516,
+211
+],
+"cinb0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1460,
+242,
+1465,
+247
+],
+"cinb0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1465,
+242,
+1466,
+247
+],
+"cinb0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1460,
+206,
+1465,
+211
+],
+"cinb0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1460,
+206,
+1465,
+247
+],
+"cinb0",
+"XC0: route"
+],
+[
+"m2c",
+[
+891,
+129,
+896,
+134
+],
+"cinb0",
+"XC0: route"
+],
+[
+"metal1",
+[
+896,
+129,
+897,
+134
+],
+"cinb0",
+"XC0: route"
+],
+[
+"m3c",
+[
+891,
+206,
+896,
+211
+],
+"cinb0",
+"XC0: route"
+],
+[
+"metal2",
+[
+891,
+129,
+896,
+211
+],
+"cinb0",
+"XC0: route"
+],
+[
+"metal3",
+[
+891,
+207,
+1516,
+210
+],
+"cinb0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1409,
+243,
+1414,
+248
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1409,
+260,
+1414,
+265
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1409,
+243,
+1414,
+265
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1432,
+242,
+1437,
+247
+],
+"XC0/qa0",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1432,
+260,
+1437,
+265
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1432,
+242,
+1437,
+265
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1427,
+387,
+1432,
+392
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1427,
+392,
+1432,
+408
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1427,
+260,
+1432,
+265
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1427,
+260,
+1432,
+392
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"metal3",
+[
+1409,
+261,
+1437,
+264
+],
+"XC0/qa0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1383,
+243,
+1388,
+248
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1383,
+269,
+1388,
+274
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1383,
+243,
+1388,
+274
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1418,
+243,
+1423,
+248
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1423,
+243,
+1424,
+248
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1418,
+269,
+1423,
+274
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1418,
+243,
+1423,
+274
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1418,
+304,
+1423,
+309
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1418,
+269,
+1423,
+274
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1418,
+269,
+1423,
+309
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"metal3",
+[
+1383,
+270,
+1423,
+273
+],
+"XC0/qb0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1395,
+266,
+1400,
+271
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1400,
+266,
+1405,
+271
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1395,
+251,
+1400,
+256
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1395,
+251,
+1400,
+271
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1483,
+242,
+1488,
+247
+],
+"XC0/gb1",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1483,
+251,
+1488,
+256
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1483,
+242,
+1488,
+256
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1310,
+243,
+1315,
+248
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1315,
+243,
+1316,
+248
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1310,
+251,
+1315,
+256
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1310,
+243,
+1315,
+256
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1441,
+242,
+1446,
+247
+],
+"XC0/gb1",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1441,
+251,
+1446,
+256
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1441,
+242,
+1446,
+256
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal3",
+[
+1310,
+252,
+1488,
+255
+],
+"XC0/gb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1474,
+242,
+1479,
+247
+],
+"XC0/pb1",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1474,
+215,
+1479,
+220
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1474,
+215,
+1479,
+247
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1449,
+222,
+1454,
+227
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1449,
+215,
+1454,
+220
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1449,
+215,
+1454,
+227
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1349,
+242,
+1354,
+247
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1349,
+215,
+1354,
+220
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1349,
+215,
+1354,
+247
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1383,
+129,
+1388,
+134
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1383,
+215,
+1388,
+220
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1383,
+129,
+1388,
+220
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1418,
+129,
+1423,
+134
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1423,
+129,
+1424,
+134
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1418,
+215,
+1423,
+220
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1418,
+129,
+1423,
+220
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"metal3",
+[
+1349,
+216,
+1479,
+219
+],
+"XC0/pb1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1469,
+199,
+1474,
+204
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"metal1",
+[
+1474,
+199,
+1479,
+204
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"m3c",
+[
+1469,
+152,
+1474,
+157
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"metal2",
+[
+1469,
+152,
+1474,
+204
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"metal2",
+[
+1174,
+129,
+1179,
+134
+],
+"XC0/g10",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1174,
+152,
+1179,
+157
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"metal2",
+[
+1174,
+129,
+1179,
+157
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"m2c",
+[
+1258,
+129,
+1263,
+134
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"m3c",
+[
+1258,
+152,
+1263,
+157
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"metal2",
+[
+1258,
+129,
+1263,
+157
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"metal2",
+[
+1282,
+129,
+1287,
+134
+],
+"XC0/g10",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1282,
+152,
+1287,
+157
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"metal2",
+[
+1282,
+129,
+1287,
+157
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"metal3",
+[
+1174,
+153,
+1474,
+156
+],
+"XC0/g10",
+"XC0: route"
+],
+[
+"m2c",
+[
+1259,
+243,
+1264,
+248
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1259,
+251,
+1264,
+256
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1259,
+243,
+1264,
+256
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1282,
+242,
+1287,
+247
+],
+"XC0/qa1",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1282,
+251,
+1287,
+256
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1282,
+242,
+1287,
+256
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1277,
+387,
+1282,
+392
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1277,
+392,
+1282,
+408
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1277,
+251,
+1282,
+256
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1277,
+251,
+1282,
+392
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"metal3",
+[
+1259,
+252,
+1287,
+255
+],
+"XC0/qa1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1233,
+243,
+1238,
+248
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1233,
+269,
+1238,
+274
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1233,
+243,
+1238,
+274
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1268,
+243,
+1273,
+248
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1273,
+243,
+1274,
+248
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1268,
+269,
+1273,
+274
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1268,
+243,
+1273,
+274
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1268,
+304,
+1273,
+309
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1268,
+269,
+1273,
+274
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1268,
+269,
+1273,
+309
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"metal3",
+[
+1233,
+270,
+1273,
+273
+],
+"XC0/qb1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1247,
+255,
+1252,
+260
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1252,
+255,
+1255,
+260
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1247,
+260,
+1252,
+265
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1247,
+255,
+1252,
+265
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1333,
+242,
+1338,
+247
+],
+"XC0/gb2",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1333,
+260,
+1338,
+265
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1333,
+242,
+1338,
+265
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1160,
+243,
+1165,
+248
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1165,
+243,
+1166,
+248
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1160,
+260,
+1165,
+265
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1160,
+243,
+1165,
+265
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1291,
+242,
+1296,
+247
+],
+"XC0/gb2",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1291,
+260,
+1296,
+265
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1291,
+242,
+1296,
+265
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal3",
+[
+1160,
+261,
+1338,
+264
+],
+"XC0/gb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1324,
+129,
+1329,
+134
+],
+"XC0/p21",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1324,
+107,
+1329,
+112
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"metal2",
+[
+1324,
+107,
+1329,
+134
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"m2c",
+[
+1361,
+199,
+1366,
+204
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"metal1",
+[
+1366,
+199,
+1371,
+204
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"m3c",
+[
+1361,
+107,
+1366,
+112
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"metal2",
+[
+1361,
+107,
+1366,
+204
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"m2c",
+[
+1049,
+128,
+1054,
+133
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"m3c",
+[
+1049,
+107,
+1054,
+112
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"metal2",
+[
+1049,
+107,
+1054,
+133
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"metal3",
+[
+1049,
+108,
+1366,
+111
+],
+"XC0/p21",
+"XC0: route"
+],
+[
+"metal2",
+[
+1333,
+129,
+1338,
+134
+],
+"XC0/g21",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1333,
+161,
+1338,
+166
+],
+"XC0/g21",
+"XC0: route"
+],
+[
+"metal2",
+[
+1333,
+129,
+1338,
+166
+],
+"XC0/g21",
+"XC0: route"
+],
+[
+"m2c",
+[
+1322,
+199,
+1327,
+204
+],
+"XC0/g21",
+"XC0: route"
+],
+[
+"metal1",
+[
+1327,
+199,
+1329,
+204
+],
+"XC0/g21",
+"XC0: route"
+],
+[
+"m3c",
+[
+1322,
+161,
+1327,
+166
+],
+"XC0/g21",
+"XC0: route"
+],
+[
+"metal2",
+[
+1322,
+161,
+1327,
+204
+],
+"XC0/g21",
+"XC0: route"
+],
+[
+"metal2",
+[
+1024,
+129,
+1029,
+134
+],
+"XC0/g21",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1024,
+161,
+1029,
+166
+],
+"XC0/g21",
+"XC0: route"
+],
+[
+"metal2",
+[
+1024,
+129,
+1029,
+166
+],
+"XC0/g21",
+"XC0: route"
+],
+[
+"metal3",
+[
+1024,
+162,
+1338,
+165
+],
+"XC0/g21",
+"XC0: route"
+],
+[
+"m2c",
+[
+1342,
+124,
+1347,
+129
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"m3c",
+[
+1342,
+116,
+1347,
+121
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"metal2",
+[
+1342,
+116,
+1347,
+129
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"m2c",
+[
+1107,
+123,
+1112,
+128
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"metal1",
+[
+1107,
+128,
+1112,
+129
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"m3c",
+[
+1107,
+116,
+1112,
+121
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"metal2",
+[
+1107,
+116,
+1112,
+128
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"metal2",
+[
+1132,
+129,
+1137,
+134
+],
+"XC0/c2b",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1132,
+116,
+1137,
+121
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"metal2",
+[
+1132,
+116,
+1137,
+134
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"metal3",
+[
+1107,
+117,
+1347,
+120
+],
+"XC0/c2b",
+"XC0: route"
+],
+[
+"metal2",
+[
+1324,
+242,
+1329,
+247
+],
+"XC0/pb2",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1324,
+233,
+1329,
+238
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1324,
+233,
+1329,
+247
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1293,
+226,
+1298,
+231
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1298,
+226,
+1300,
+231
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1293,
+233,
+1298,
+238
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1293,
+226,
+1298,
+238
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1374,
+242,
+1379,
+247
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1374,
+233,
+1379,
+238
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1374,
+233,
+1379,
+247
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1199,
+242,
+1204,
+247
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1199,
+233,
+1204,
+238
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1199,
+233,
+1204,
+247
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1233,
+129,
+1238,
+134
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1233,
+233,
+1238,
+238
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1233,
+129,
+1238,
+238
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1268,
+129,
+1273,
+134
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1273,
+129,
+1274,
+134
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1268,
+233,
+1273,
+238
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1268,
+129,
+1273,
+238
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"metal3",
+[
+1199,
+234,
+1379,
+237
+],
+"XC0/pb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1109,
+243,
+1114,
+248
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1109,
+260,
+1114,
+265
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1109,
+243,
+1114,
+265
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1132,
+242,
+1137,
+247
+],
+"XC0/qa2",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1132,
+260,
+1137,
+265
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1132,
+242,
+1137,
+265
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1127,
+387,
+1132,
+392
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1127,
+392,
+1132,
+408
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1127,
+260,
+1132,
+265
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1127,
+260,
+1132,
+392
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"metal3",
+[
+1109,
+261,
+1137,
+264
+],
+"XC0/qa2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1083,
+243,
+1088,
+248
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1083,
+269,
+1088,
+274
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1083,
+243,
+1088,
+274
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1118,
+243,
+1123,
+248
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1123,
+243,
+1124,
+248
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1118,
+269,
+1123,
+274
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1118,
+243,
+1123,
+274
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1118,
+304,
+1123,
+309
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1118,
+269,
+1123,
+274
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1118,
+269,
+1123,
+309
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"metal3",
+[
+1083,
+270,
+1123,
+273
+],
+"XC0/qb2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1095,
+266,
+1100,
+271
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"metal1",
+[
+1100,
+266,
+1105,
+271
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+1095,
+251,
+1100,
+256
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1095,
+251,
+1100,
+271
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1183,
+242,
+1188,
+247
+],
+"XC0/gb3",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1183,
+251,
+1188,
+256
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1183,
+242,
+1188,
+256
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1010,
+243,
+1015,
+248
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"metal1",
+[
+1015,
+243,
+1016,
+248
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+1010,
+251,
+1015,
+256
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1010,
+243,
+1015,
+256
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1141,
+242,
+1146,
+247
+],
+"XC0/gb3",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1141,
+251,
+1146,
+256
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1141,
+242,
+1146,
+256
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"metal3",
+[
+1010,
+252,
+1188,
+255
+],
+"XC0/gb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1160,
+129,
+1165,
+134
+],
+"XC0/p32",
+"XC0: route"
+],
+[
+"metal1",
+[
+1165,
+129,
+1166,
+134
+],
+"XC0/p32",
+"XC0: route"
+],
+[
+"m3c",
+[
+1160,
+143,
+1165,
+148
+],
+"XC0/p32",
+"XC0: route"
+],
+[
+"metal2",
+[
+1160,
+129,
+1165,
+148
+],
+"XC0/p32",
+"XC0: route"
+],
+[
+"m2c",
+[
+1211,
+199,
+1216,
+204
+],
+"XC0/p32",
+"XC0: route"
+],
+[
+"metal1",
+[
+1216,
+199,
+1221,
+204
+],
+"XC0/p32",
+"XC0: route"
+],
+[
+"m3c",
+[
+1211,
+143,
+1216,
+148
+],
+"XC0/p32",
+"XC0: route"
+],
+[
+"metal2",
+[
+1211,
+143,
+1216,
+204
+],
+"XC0/p32",
+"XC0: route"
+],
+[
+"metal3",
+[
+1160,
+144,
+1216,
+147
+],
+"XC0/p32",
+"XC0: route"
+],
+[
+"metal2",
+[
+1183,
+129,
+1188,
+134
+],
+"XC0/g32",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1183,
+134,
+1188,
+139
+],
+"XC0/g32",
+"XC0: route"
+],
+[
+"metal2",
+[
+1183,
+129,
+1188,
+139
+],
+"XC0/g32",
+"XC0: route"
+],
+[
+"m2c",
+[
+1193,
+199,
+1198,
+204
+],
+"XC0/g32",
+"XC0: route"
+],
+[
+"metal1",
+[
+1193,
+204,
+1198,
+223
+],
+"XC0/g32",
+"XC0: route"
+],
+[
+"m3c",
+[
+1193,
+134,
+1198,
+139
+],
+"XC0/g32",
+"XC0: route"
+],
+[
+"metal2",
+[
+1193,
+134,
+1198,
+204
+],
+"XC0/g32",
+"XC0: route"
+],
+[
+"metal3",
+[
+1183,
+135,
+1198,
+138
+],
+"XC0/g32",
+"XC0: route"
+],
+[
+"m2c",
+[
+1169,
+105,
+1174,
+110
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"metal1",
+[
+1174,
+105,
+1179,
+110
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"m3c",
+[
+1169,
+98,
+1174,
+103
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"metal2",
+[
+1169,
+98,
+1174,
+110
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"m2c",
+[
+959,
+118,
+964,
+123
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"metal1",
+[
+959,
+123,
+964,
+129
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"m3c",
+[
+959,
+98,
+964,
+103
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"metal2",
+[
+959,
+98,
+964,
+123
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"metal2",
+[
+982,
+129,
+987,
+134
+],
+"XC0/c3b",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+982,
+98,
+987,
+103
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"metal2",
+[
+982,
+98,
+987,
+134
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"metal3",
+[
+959,
+99,
+1174,
+102
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"metal2",
+[
+1174,
+242,
+1179,
+247
+],
+"XC0/pb3",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1174,
+224,
+1179,
+229
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1174,
+224,
+1179,
+247
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1150,
+237,
+1155,
+242
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+1150,
+224,
+1155,
+229
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1150,
+224,
+1155,
+242
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1224,
+242,
+1229,
+247
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+1224,
+224,
+1229,
+229
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1224,
+224,
+1229,
+247
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1049,
+242,
+1054,
+247
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+1049,
+224,
+1054,
+229
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1049,
+224,
+1054,
+247
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1083,
+129,
+1088,
+134
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+1083,
+224,
+1088,
+229
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1083,
+129,
+1088,
+229
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1118,
+129,
+1123,
+134
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"metal1",
+[
+1123,
+129,
+1124,
+134
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+1118,
+224,
+1123,
+229
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1118,
+129,
+1123,
+229
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"metal3",
+[
+1049,
+225,
+1229,
+228
+],
+"XC0/pb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+959,
+243,
+964,
+248
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"m3c",
+[
+959,
+251,
+964,
+256
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"metal2",
+[
+959,
+243,
+964,
+256
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"metal2",
+[
+982,
+242,
+987,
+247
+],
+"XC0/qa3",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+982,
+251,
+987,
+256
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"metal2",
+[
+982,
+242,
+987,
+256
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"m2c",
+[
+977,
+387,
+982,
+392
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"metal1",
+[
+977,
+392,
+982,
+408
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"m3c",
+[
+977,
+251,
+982,
+256
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"metal2",
+[
+977,
+251,
+982,
+392
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"metal3",
+[
+959,
+252,
+987,
+255
+],
+"XC0/qa3",
+"XC0: route"
+],
+[
+"m2c",
+[
+933,
+243,
+938,
+248
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+933,
+260,
+938,
+265
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+933,
+243,
+938,
+265
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+968,
+243,
+973,
+248
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"metal1",
+[
+973,
+243,
+974,
+248
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+968,
+260,
+973,
+265
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+968,
+243,
+973,
+265
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+968,
+304,
+973,
+309
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"m3c",
+[
+968,
+260,
+973,
+265
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"metal2",
+[
+968,
+260,
+973,
+309
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"metal3",
+[
+933,
+261,
+973,
+264
+],
+"XC0/qb3",
+"XC0: route"
+],
+[
+"m2c",
+[
+946,
+251,
+951,
+256
+],
+"XC0/gb4",
+"XC0: route"
+],
+[
+"m3c",
+[
+946,
+233,
+951,
+238
+],
+"XC0/gb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+946,
+233,
+951,
+256
+],
+"XC0/gb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+1033,
+242,
+1038,
+247
+],
+"XC0/gb4",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1033,
+233,
+1038,
+238
+],
+"XC0/gb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+1033,
+233,
+1038,
+247
+],
+"XC0/gb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+991,
+242,
+996,
+247
+],
+"XC0/gb4",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+991,
+233,
+996,
+238
+],
+"XC0/gb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+991,
+233,
+996,
+247
+],
+"XC0/gb4",
+"XC0: route"
+],
+[
+"metal3",
+[
+946,
+234,
+1038,
+237
+],
+"XC0/gb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+905,
+129,
+910,
+134
+],
+"XC0/p41b",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+905,
+116,
+910,
+121
+],
+"XC0/p41b",
+"XC0: route"
+],
+[
+"metal2",
+[
+905,
+116,
+910,
+134
+],
+"XC0/p41b",
+"XC0: route"
+],
+[
+"m2c",
+[
+1061,
+105,
+1066,
+110
+],
+"XC0/p41b",
+"XC0: route"
+],
+[
+"metal1",
+[
+1066,
+105,
+1071,
+110
+],
+"XC0/p41b",
+"XC0: route"
+],
+[
+"m3c",
+[
+1061,
+116,
+1066,
+121
+],
+"XC0/p41b",
+"XC0: route"
+],
+[
+"metal2",
+[
+1061,
+105,
+1066,
+121
+],
+"XC0/p41b",
+"XC0: route"
+],
+[
+"metal3",
+[
+905,
+117,
+1066,
+120
+],
+"XC0/p41b",
+"XC0: route"
+],
+[
+"metal2",
+[
+914,
+129,
+919,
+134
+],
+"XC0/g41b",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+914,
+107,
+919,
+112
+],
+"XC0/g41b",
+"XC0: route"
+],
+[
+"metal2",
+[
+914,
+107,
+919,
+134
+],
+"XC0/g41b",
+"XC0: route"
+],
+[
+"m2c",
+[
+1019,
+120,
+1024,
+125
+],
+"XC0/g41b",
+"XC0: route"
+],
+[
+"metal1",
+[
+1024,
+120,
+1029,
+125
+],
+"XC0/g41b",
+"XC0: route"
+],
+[
+"m3c",
+[
+1019,
+107,
+1024,
+112
+],
+"XC0/g41b",
+"XC0: route"
+],
+[
+"metal2",
+[
+1019,
+107,
+1024,
+125
+],
+"XC0/g41b",
+"XC0: route"
+],
+[
+"metal3",
+[
+914,
+108,
+1024,
+111
+],
+"XC0/g41b",
+"XC0: route"
+],
+[
+"m2c",
+[
+923,
+105,
+928,
+110
+],
+"cout0c",
+"XC0: route"
+],
+[
+"metal1",
+[
+920,
+105,
+923,
+110
+],
+"cout0c",
+"XC0: route"
+],
+[
+"m3c",
+[
+923,
+71,
+928,
+76
+],
+"cout0c",
+"XC0: route"
+],
+[
+"metal2",
+[
+923,
+71,
+928,
+110
+],
+"cout0c",
+"XC0: route"
+],
+[
+"m2c",
+[
+888,
+59,
+893,
+64
+],
+"cout0c",
+"XC0: route"
+],
+[
+"metal1",
+[
+893,
+59,
+894,
+64
+],
+"cout0c",
+"XC0: route"
+],
+[
+"m3c",
+[
+888,
+71,
+893,
+76
+],
+"cout0c",
+"XC0: route"
+],
+[
+"metal2",
+[
+888,
+59,
+893,
+76
+],
+"cout0c",
+"XC0: route"
+],
+[
+"metal3",
+[
+888,
+72,
+928,
+75
+],
+"cout0c",
+"XC0: route"
+],
+[
+"m2c",
+[
+1010,
+129,
+1015,
+134
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"metal1",
+[
+1015,
+129,
+1016,
+134
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"m3c",
+[
+1010,
+134,
+1015,
+139
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"metal2",
+[
+1010,
+129,
+1015,
+139
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"m2c",
+[
+1074,
+129,
+1079,
+134
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"m3c",
+[
+1074,
+134,
+1079,
+139
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"metal2",
+[
+1074,
+129,
+1079,
+139
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"m2c",
+[
+1061,
+199,
+1066,
+204
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"metal1",
+[
+1066,
+199,
+1071,
+204
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"m3c",
+[
+1061,
+134,
+1066,
+139
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"metal2",
+[
+1061,
+134,
+1066,
+204
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"metal3",
+[
+1010,
+135,
+1079,
+138
+],
+"XC0/p43",
+"XC0: route"
+],
+[
+"metal2",
+[
+1033,
+129,
+1038,
+134
+],
+"XC0/g43",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1033,
+152,
+1038,
+157
+],
+"XC0/g43",
+"XC0: route"
+],
+[
+"metal2",
+[
+1033,
+129,
+1038,
+157
+],
+"XC0/g43",
+"XC0: route"
+],
+[
+"m2c",
+[
+1043,
+199,
+1048,
+204
+],
+"XC0/g43",
+"XC0: route"
+],
+[
+"metal1",
+[
+1043,
+204,
+1048,
+223
+],
+"XC0/g43",
+"XC0: route"
+],
+[
+"m3c",
+[
+1043,
+152,
+1048,
+157
+],
+"XC0/g43",
+"XC0: route"
+],
+[
+"metal2",
+[
+1043,
+152,
+1048,
+204
+],
+"XC0/g43",
+"XC0: route"
+],
+[
+"metal3",
+[
+1033,
+153,
+1048,
+156
+],
+"XC0/g43",
+"XC0: route"
+],
+[
+"metal2",
+[
+1024,
+242,
+1029,
+247
+],
+"XC0/pb4",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1024,
+215,
+1029,
+220
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+1024,
+215,
+1029,
+247
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"m2c",
+[
+999,
+222,
+1004,
+227
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"m3c",
+[
+999,
+215,
+1004,
+220
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+999,
+215,
+1004,
+227
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"m2c",
+[
+1074,
+242,
+1079,
+247
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"m3c",
+[
+1074,
+215,
+1079,
+220
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+1074,
+215,
+1079,
+247
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"m2c",
+[
+933,
+129,
+938,
+134
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"m3c",
+[
+933,
+215,
+938,
+220
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+933,
+129,
+938,
+220
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"m2c",
+[
+968,
+129,
+973,
+134
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"metal1",
+[
+973,
+129,
+974,
+134
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"m3c",
+[
+968,
+215,
+973,
+220
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"metal2",
+[
+968,
+129,
+973,
+220
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"metal3",
+[
+933,
+216,
+1079,
+219
+],
+"XC0/pb4",
+"XC0: route"
+],
+[
+"m2c",
+[
+1351,
+435,
+1356,
+440
+],
+"a0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1356,
+435,
+1357,
+440
+],
+"a0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1351,
+435,
+1356,
+470
+],
+"a0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1201,
+435,
+1206,
+440
+],
+"a1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1206,
+435,
+1207,
+440
+],
+"a1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1201,
+435,
+1206,
+470
+],
+"a1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1051,
+435,
+1056,
+440
+],
+"a2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1056,
+435,
+1057,
+440
+],
+"a2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1051,
+435,
+1056,
+470
+],
+"a2",
+"XC0: route"
+],
+[
+"m2c",
+[
+901,
+435,
+906,
+440
+],
+"a3",
+"XC0: route"
+],
+[
+"metal1",
+[
+906,
+435,
+907,
+440
+],
+"a3",
+"XC0: route"
+],
+[
+"metal2",
+[
+901,
+435,
+906,
+470
+],
+"a3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1342,
+317,
+1347,
+322
+],
+"b0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1347,
+317,
+1348,
+322
+],
+"b0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1342,
+317,
+1347,
+470
+],
+"b0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1192,
+317,
+1197,
+322
+],
+"b1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1197,
+317,
+1198,
+322
+],
+"b1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1192,
+317,
+1197,
+470
+],
+"b1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1042,
+317,
+1047,
+322
+],
+"b2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1047,
+317,
+1048,
+322
+],
+"b2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1042,
+317,
+1047,
+470
+],
+"b2",
+"XC0: route"
+],
+[
+"m2c",
+[
+892,
+317,
+897,
+322
+],
+"b3",
+"XC0: route"
+],
+[
+"metal1",
+[
+897,
+317,
+898,
+322
+],
+"b3",
+"XC0: route"
+],
+[
+"metal2",
+[
+892,
+317,
+897,
+470
+],
+"b3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1461,
+351,
+1466,
+356
+],
+"cin",
+"XC0: route"
+],
+[
+"metal1",
+[
+1461,
+321,
+1466,
+351
+],
+"cin",
+"XC0: route"
+],
+[
+"metal2",
+[
+1461,
+351,
+1466,
+470
+],
+"cin",
+"XC0: route"
+],
+[
+"m2c",
+[
+964,
+11,
+969,
+16
+],
+"cout0",
+"XC0: route"
+],
+[
+"metal1",
+[
+964,
+16,
+969,
+32
+],
+"cout0",
+"XC0: route"
+],
+[
+"metal2",
+[
+964,
+0,
+969,
+16
+],
+"cout0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1484,
+59,
+1489,
+64
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1489,
+59,
+1494,
+64
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1484,
+71,
+1489,
+76
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1484,
+59,
+1489,
+76
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1451,
+105,
+1456,
+110
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1447,
+105,
+1451,
+110
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1451,
+71,
+1456,
+76
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1451,
+71,
+1456,
+110
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"metal3",
+[
+1451,
+72,
+1489,
+75
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1564,
+11,
+1569,
+16
+],
+"s0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1564,
+16,
+1569,
+32
+],
+"s0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1564,
+0,
+1569,
+16
+],
+"s0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1334,
+59,
+1339,
+64
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1339,
+59,
+1344,
+64
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1334,
+71,
+1339,
+76
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1334,
+59,
+1339,
+76
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1301,
+105,
+1306,
+110
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1297,
+105,
+1301,
+110
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1301,
+71,
+1306,
+76
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1301,
+71,
+1306,
+110
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"metal3",
+[
+1301,
+72,
+1339,
+75
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1414,
+11,
+1419,
+16
+],
+"s1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1414,
+16,
+1419,
+32
+],
+"s1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1414,
+0,
+1419,
+16
+],
+"s1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1184,
+59,
+1189,
+64
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1189,
+59,
+1194,
+64
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1184,
+71,
+1189,
+76
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1184,
+59,
+1189,
+76
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1151,
+105,
+1156,
+110
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1151,
+110,
+1156,
+119
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1151,
+71,
+1156,
+76
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1151,
+71,
+1156,
+110
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"metal3",
+[
+1151,
+72,
+1189,
+75
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1264,
+11,
+1269,
+16
+],
+"s2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1264,
+16,
+1269,
+32
+],
+"s2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1264,
+0,
+1269,
+16
+],
+"s2",
+"XC0: route"
+],
+[
+"m2c",
+[
+1034,
+59,
+1039,
+64
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"metal1",
+[
+1039,
+59,
+1044,
+64
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"m3c",
+[
+1034,
+71,
+1039,
+76
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1034,
+59,
+1039,
+76
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1001,
+105,
+1006,
+110
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"metal1",
+[
+1001,
+110,
+1006,
+119
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"m3c",
+[
+1001,
+71,
+1006,
+76
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1001,
+71,
+1006,
+110
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"metal3",
+[
+1001,
+72,
+1039,
+75
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1114,
+11,
+1119,
+16
+],
+"s3",
+"XC0: route"
+],
+[
+"metal1",
+[
+1114,
+16,
+1119,
+32
+],
+"s3",
+"XC0: route"
+],
+[
+"metal2",
+[
+1114,
+0,
+1119,
+16
+],
+"s3",
+"XC0: route"
+],
+[
+"m2c",
+[
+1409,
+105,
+1414,
+110
+],
+"XC0/x0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1407,
+105,
+1409,
+110
+],
+"XC0/x0",
+"XC0: route"
+],
+[
+"m3c",
+[
+1409,
+116,
+1414,
+121
+],
+"XC0/x0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1409,
+105,
+1414,
+121
+],
+"XC0/x0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1441,
+129,
+1446,
+134
+],
+"XC0/x0",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1441,
+116,
+1446,
+121
+],
+"XC0/x0",
+"XC0: route"
+],
+[
+"metal2",
+[
+1441,
+116,
+1446,
+134
+],
+"XC0/x0",
+"XC0: route"
+],
+[
+"metal3",
+[
+1409,
+117,
+1446,
+120
+],
+"XC0/x0",
+"XC0: route"
+],
+[
+"m2c",
+[
+1246,
+120,
+1251,
+125
+],
+"XC0/x1",
+"XC0: route"
+],
+[
+"m3c",
+[
+1246,
+134,
+1251,
+139
+],
+"XC0/x1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1246,
+120,
+1251,
+139
+],
+"XC0/x1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1291,
+129,
+1296,
+134
+],
+"XC0/x1",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1291,
+134,
+1296,
+139
+],
+"XC0/x1",
+"XC0: route"
+],
+[
+"metal2",
+[
+1291,
+129,
+1296,
+139
+],
+"XC0/x1",
+"XC0: route"
+],
+[
+"metal3",
+[
+1246,
+135,
+1296,
+138
+],
+"XC0/x1",
+"XC0: route"
+],
+[
+"m2c",
+[
+1098,
+119,
+1103,
+124
+],
+"XC0/z2",
+"XC0: route"
+],
+[
+"m3c",
+[
+1098,
+134,
+1103,
+139
+],
+"XC0/z2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1098,
+119,
+1103,
+139
+],
+"XC0/z2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1141,
+129,
+1146,
+134
+],
+"XC0/z2",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+1141,
+134,
+1146,
+139
+],
+"XC0/z2",
+"XC0: route"
+],
+[
+"metal2",
+[
+1141,
+129,
+1146,
+139
+],
+"XC0/z2",
+"XC0: route"
+],
+[
+"metal3",
+[
+1098,
+135,
+1146,
+138
+],
+"XC0/z2",
+"XC0: route"
+],
+[
+"m2c",
+[
+950,
+120,
+955,
+125
+],
+"XC0/z3",
+"XC0: route"
+],
+[
+"metal1",
+[
+949,
+120,
+950,
+125
+],
+"XC0/z3",
+"XC0: route"
+],
+[
+"m3c",
+[
+950,
+134,
+955,
+139
+],
+"XC0/z3",
+"XC0: route"
+],
+[
+"metal2",
+[
+950,
+120,
+955,
+139
+],
+"XC0/z3",
+"XC0: route"
+],
+[
+"metal2",
+[
+991,
+129,
+996,
+134
+],
+"XC0/z3",
+"XC0: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+991,
+134,
+996,
+139
+],
+"XC0/z3",
+"XC0: route"
+],
+[
+"metal2",
+[
+991,
+129,
+996,
+139
+],
+"XC0/z3",
+"XC0: route"
+],
+[
+"metal3",
+[
+950,
+135,
+996,
+138
+],
+"XC0/z3",
+"XC0: route"
+],
+[
+"metal2",
+[
+856,
+86,
+864,
+470
+],
+"gnd",
+"XC0: route"
+],
+[
+"m2c",
+[
+857,
+89,
+862,
+94
+],
+"gnd",
+"XC0: route"
+],
+[
+"m2c",
+[
+857,
+279,
+862,
+284
+],
+"gnd",
+"XC0: route"
+],
+[
+"m2c",
+[
+857,
+464,
+862,
+469
+],
+"gnd",
+"XC0: route"
+],
+[
+"metal2",
+[
+1620,
+86,
+1628,
+470
+],
+"gnd",
+"XC0: route"
+],
+[
+"m2c",
+[
+1621,
+89,
+1626,
+94
+],
+"gnd",
+"XC0: route"
+],
+[
+"m2c",
+[
+1621,
+279,
+1626,
+284
+],
+"gnd",
+"XC0: route"
+],
+[
+"m2c",
+[
+1621,
+464,
+1626,
+469
+],
+"gnd",
+"XC0: route"
+],
+[
+"metal2",
+[
+1632,
+180,
+1638,
+196
+],
+"vddc",
+"XC0: route"
+],
+[
+"m2c",
+[
+1633,
+185,
+1638,
+190
+],
+"vddc",
+"XC0: route"
+],
+[
+"metal2",
+[
+1632,
+368,
+1638,
+384
+],
+"vddi",
+"XC0: route"
+],
+[
+"m2c",
+[
+1633,
+373,
+1638,
+378
+],
+"vddi",
+"XC0: route"
+],
+[
+"metal3",
+[
+852,
+0,
+1616,
+8
+],
+"vddo",
+"XC0: route"
+],
+[
+"metal3",
+[
+852,
+12,
+1616,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m2c",
+[
+1006,
+1,
+1011,
+6
+],
+"vddl",
+"XC0: route"
+],
+[
+"metal2",
+[
+1007,
+1,
+1010,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m3c",
+[
+1006,
+12,
+1011,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m2c",
+[
+1606,
+1,
+1611,
+6
+],
+"vddl",
+"XC0: route"
+],
+[
+"metal2",
+[
+1607,
+1,
+1610,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m3c",
+[
+1606,
+12,
+1611,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m2c",
+[
+1456,
+1,
+1461,
+6
+],
+"vddl",
+"XC0: route"
+],
+[
+"metal2",
+[
+1457,
+1,
+1460,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m3c",
+[
+1456,
+12,
+1461,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m2c",
+[
+1306,
+1,
+1311,
+6
+],
+"vddl",
+"XC0: route"
+],
+[
+"metal2",
+[
+1307,
+1,
+1310,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m3c",
+[
+1306,
+12,
+1311,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m2c",
+[
+1156,
+1,
+1161,
+6
+],
+"vddl",
+"XC0: route"
+],
+[
+"metal2",
+[
+1157,
+1,
+1160,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m3c",
+[
+1156,
+12,
+1161,
+17
+],
+"vddl",
+"XC0: route"
+],
+[
+"m2c",
+[
+914,
+1,
+919,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"metal2",
+[
+914,
+1,
+927,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"m3c",
+[
+922,
+1,
+927,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"m2c",
+[
+1514,
+1,
+1519,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"metal2",
+[
+1514,
+1,
+1527,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"m3c",
+[
+1522,
+1,
+1527,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"m2c",
+[
+1364,
+1,
+1369,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"metal2",
+[
+1364,
+1,
+1377,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"m3c",
+[
+1372,
+1,
+1377,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"m2c",
+[
+1214,
+1,
+1219,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"metal2",
+[
+1214,
+1,
+1227,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"m3c",
+[
+1222,
+1,
+1227,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"m2c",
+[
+1064,
+1,
+1069,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"metal2",
+[
+1064,
+1,
+1077,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"m3c",
+[
+1072,
+1,
+1077,
+6
+],
+"vddo",
+"XC0: route"
+],
+[
+"metal2",
+[
+870,
+28,
+876,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"metal3",
+[
+870,
+422,
+1401,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+870,
+423,
+875,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1396,
+414,
+1401,
+419
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1395,
+414,
+1396,
+419
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1396,
+423,
+1401,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1397,
+414,
+1400,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1246,
+414,
+1251,
+419
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1245,
+414,
+1246,
+419
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1246,
+423,
+1251,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1247,
+414,
+1250,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1096,
+414,
+1101,
+419
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1095,
+414,
+1096,
+419
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1096,
+423,
+1101,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1097,
+414,
+1100,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+946,
+414,
+951,
+419
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+945,
+414,
+946,
+419
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+946,
+423,
+951,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+947,
+414,
+950,
+428
+],
+"clk",
+"XC0: route"
+],
+[
+"metal3",
+[
+852,
+342,
+1502,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+870,
+343,
+875,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1387,
+333,
+1392,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1386,
+333,
+1387,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1387,
+343,
+1392,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1388,
+333,
+1391,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1237,
+333,
+1242,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1236,
+333,
+1237,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1237,
+343,
+1242,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1238,
+333,
+1241,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1087,
+333,
+1092,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1086,
+333,
+1087,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1087,
+343,
+1092,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1088,
+333,
+1091,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+937,
+333,
+942,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+936,
+333,
+937,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+937,
+343,
+942,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+938,
+333,
+941,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1497,
+333,
+1502,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1496,
+333,
+1497,
+338
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1497,
+343,
+1502,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1498,
+333,
+1501,
+348
+],
+"clk",
+"XC0: route"
+],
+[
+"metal3",
+[
+870,
+28,
+1538,
+34
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+870,
+29,
+875,
+34
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+933,
+38,
+938,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+932,
+38,
+933,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+933,
+29,
+938,
+34
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+934,
+29,
+937,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1533,
+38,
+1538,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1532,
+38,
+1533,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1533,
+29,
+1538,
+34
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1534,
+29,
+1537,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1383,
+38,
+1388,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1382,
+38,
+1383,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1383,
+29,
+1388,
+34
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1384,
+29,
+1387,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1233,
+38,
+1238,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1232,
+38,
+1233,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1233,
+29,
+1238,
+34
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1234,
+29,
+1237,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"m2c",
+[
+1083,
+38,
+1088,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1082,
+38,
+1083,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"m3c",
+[
+1083,
+29,
+1088,
+34
+],
+"clk",
+"XC0: route"
+],
+[
+"metal2",
+[
+1084,
+29,
+1087,
+43
+],
+"clk",
+"XC0: route"
+],
+[
+"metal1",
+[
+1044,
+223,
+1047,
+226
+],
+"XC0/g43",
+"XC0: route"
+],
+[
+"metal1",
+[
+1194,
+223,
+1197,
+226
+],
+"XC0/g32",
+"XC0: route"
+],
+[
+"metal1",
+[
+960,
+129,
+963,
+132
+],
+"XC0/c3b",
+"XC0: route"
+],
+[
+"metal1",
+[
+1002,
+119,
+1005,
+122
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"metal1",
+[
+1152,
+119,
+1155,
+122
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"metal1",
+[
+894,
+60,
+897,
+63
+],
+"cout0c",
+"XC0: route"
+],
+[
+"metal1",
+[
+1044,
+60,
+1047,
+63
+],
+"XC0/s3",
+"XC0: route"
+],
+[
+"metal1",
+[
+1194,
+60,
+1197,
+63
+],
+"XC0/s2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1344,
+60,
+1347,
+63
+],
+"XC0/s1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1494,
+60,
+1497,
+63
+],
+"XC0/s0",
+"XC0: route"
+],
+[
+"metal1",
+[
+907,
+436,
+910,
+439
+],
+"a3",
+"XC0: route"
+],
+[
+"metal1",
+[
+1057,
+436,
+1060,
+439
+],
+"a2",
+"XC0: route"
+],
+[
+"metal1",
+[
+1207,
+436,
+1210,
+439
+],
+"a1",
+"XC0: route"
+],
+[
+"metal1",
+[
+1357,
+436,
+1360,
+439
+],
+"a0",
+"XC0: route"
+],
+[
+"metal1",
+[
+1461,
+319,
+1464,
+322
+],
+"cin",
+"XC0: route"
+],
+[
+"metal1",
+[
+968,
+54,
+996,
+60
+],
+"cout0",
+"XC0: R5 jumper"
+],
+[
+"metal1",
+[
+1118,
+54,
+1146,
+60
+],
+"s3",
+"XC0: R5 jumper"
+],
+[
+"metal1",
+[
+1268,
+54,
+1296,
+60
+],
+"s2",
+"XC0: R5 jumper"
+],
+[
+"metal1",
+[
+1418,
+54,
+1446,
+60
+],
+"s1",
+"XC0: R5 jumper"
+],
+[
+"metal1",
+[
+1568,
+54,
+1596,
+60
+],
+"s0",
+"XC0: R5 jumper"
+],
+[
+"pwell",
+[
+0,
+57,
+32,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+0,
+86,
+32,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+122,
+57,
+140,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+122,
+86,
+140,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+164,
+57,
+182,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+164,
+86,
+182,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+272,
+57,
+290,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+272,
+86,
+290,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+314,
+57,
+332,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+314,
+86,
+332,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+422,
+57,
+440,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+422,
+86,
+440,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+464,
+57,
+482,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+464,
+86,
+482,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+572,
+57,
+590,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+572,
+86,
+590,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+614,
+57,
+632,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+614,
+86,
+632,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+722,
+57,
+740,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+722,
+86,
+740,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+764,
+57,
+788,
+94
+],
+null,
+"XC1: fill R5"
+],
+[
+"metal1",
+[
+764,
+86,
+788,
+94
+],
+"gnd",
+"XC1: gnd rail fill R5"
+],
+[
+"pwell",
+[
+0,
+94,
+35,
+131
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+0,
+94,
+35,
+102
+],
+"gnd",
+"XC1: gnd rail fill R4"
+],
+[
+"nwell",
+[
+0,
+131,
+35,
+188
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+0,
+180,
+35,
+188
+],
+"vddc",
+"XC1: vdd rail fill R4"
+],
+[
+"pwell",
+[
+77,
+94,
+80,
+131
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+77,
+94,
+80,
+102
+],
+"gnd",
+"XC1: gnd rail fill R4"
+],
+[
+"nwell",
+[
+77,
+131,
+80,
+188
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+77,
+180,
+80,
+188
+],
+"vddc",
+"XC1: vdd rail fill R4"
+],
+[
+"pwell",
+[
+228,
+94,
+230,
+131
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+228,
+94,
+230,
+102
+],
+"gnd",
+"XC1: gnd rail fill R4"
+],
+[
+"nwell",
+[
+228,
+131,
+230,
+188
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+228,
+180,
+230,
+188
+],
+"vddc",
+"XC1: vdd rail fill R4"
+],
+[
+"pwell",
+[
+346,
+94,
+380,
+131
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+346,
+94,
+380,
+102
+],
+"gnd",
+"XC1: gnd rail fill R4"
+],
+[
+"nwell",
+[
+346,
+131,
+380,
+188
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+346,
+180,
+380,
+188
+],
+"vddc",
+"XC1: vdd rail fill R4"
+],
+[
+"pwell",
+[
+496,
+94,
+530,
+131
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+496,
+94,
+530,
+102
+],
+"gnd",
+"XC1: gnd rail fill R4"
+],
+[
+"nwell",
+[
+496,
+131,
+530,
+188
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+496,
+180,
+530,
+188
+],
+"vddc",
+"XC1: vdd rail fill R4"
+],
+[
+"pwell",
+[
+604,
+94,
+788,
+131
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+604,
+94,
+788,
+102
+],
+"gnd",
+"XC1: gnd rail fill R4"
+],
+[
+"nwell",
+[
+604,
+131,
+788,
+188
+],
+null,
+"XC1: fill R4"
+],
+[
+"metal1",
+[
+604,
+180,
+788,
+188
+],
+"vddc",
+"XC1: vdd rail fill R4"
+],
+[
+"pwell",
+[
+0,
+245,
+80,
+282
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+0,
+274,
+80,
+282
+],
+"gnd",
+"XC1: gnd rail fill R3"
+],
+[
+"nwell",
+[
+0,
+188,
+80,
+245
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+0,
+188,
+80,
+196
+],
+"vddc",
+"XC1: vdd rail fill R3"
+],
+[
+"pwell",
+[
+228,
+245,
+230,
+282
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+228,
+274,
+230,
+282
+],
+"gnd",
+"XC1: gnd rail fill R3"
+],
+[
+"nwell",
+[
+228,
+188,
+230,
+245
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+228,
+188,
+230,
+196
+],
+"vddc",
+"XC1: vdd rail fill R3"
+],
+[
+"pwell",
+[
+378,
+245,
+380,
+282
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+378,
+274,
+380,
+282
+],
+"gnd",
+"XC1: gnd rail fill R3"
+],
+[
+"nwell",
+[
+378,
+188,
+380,
+245
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+378,
+188,
+380,
+196
+],
+"vddc",
+"XC1: vdd rail fill R3"
+],
+[
+"pwell",
+[
+528,
+245,
+530,
+282
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+528,
+274,
+530,
+282
+],
+"gnd",
+"XC1: gnd rail fill R3"
+],
+[
+"nwell",
+[
+528,
+188,
+530,
+245
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+528,
+188,
+530,
+196
+],
+"vddc",
+"XC1: vdd rail fill R3"
+],
+[
+"pwell",
+[
+670,
+245,
+788,
+282
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+670,
+274,
+788,
+282
+],
+"gnd",
+"XC1: gnd rail fill R3"
+],
+[
+"nwell",
+[
+670,
+188,
+788,
+245
+],
+null,
+"XC1: fill R3"
+],
+[
+"metal1",
+[
+670,
+188,
+788,
+196
+],
+"vddc",
+"XC1: vdd rail fill R3"
+],
+[
+"pwell",
+[
+0,
+282,
+36,
+319
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+0,
+282,
+36,
+290
+],
+"gnd",
+"XC1: gnd rail fill R2"
+],
+[
+"nwell",
+[
+0,
+319,
+36,
+376
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+0,
+368,
+36,
+376
+],
+"vddi",
+"XC1: vdd rail fill R2"
+],
+[
+"pwell",
+[
+126,
+282,
+186,
+319
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+126,
+282,
+186,
+290
+],
+"gnd",
+"XC1: gnd rail fill R2"
+],
+[
+"nwell",
+[
+126,
+319,
+186,
+376
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+126,
+368,
+186,
+376
+],
+"vddi",
+"XC1: vdd rail fill R2"
+],
+[
+"pwell",
+[
+276,
+282,
+336,
+319
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+276,
+282,
+336,
+290
+],
+"gnd",
+"XC1: gnd rail fill R2"
+],
+[
+"nwell",
+[
+276,
+319,
+336,
+376
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+276,
+368,
+336,
+376
+],
+"vddi",
+"XC1: vdd rail fill R2"
+],
+[
+"pwell",
+[
+426,
+282,
+486,
+319
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+426,
+282,
+486,
+290
+],
+"gnd",
+"XC1: gnd rail fill R2"
+],
+[
+"nwell",
+[
+426,
+319,
+486,
+376
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+426,
+368,
+486,
+376
+],
+"vddi",
+"XC1: vdd rail fill R2"
+],
+[
+"pwell",
+[
+576,
+282,
+596,
+319
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+576,
+282,
+596,
+290
+],
+"gnd",
+"XC1: gnd rail fill R2"
+],
+[
+"nwell",
+[
+576,
+319,
+596,
+376
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+576,
+368,
+596,
+376
+],
+"vddi",
+"XC1: vdd rail fill R2"
+],
+[
+"pwell",
+[
+686,
+282,
+788,
+319
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+686,
+282,
+788,
+290
+],
+"gnd",
+"XC1: gnd rail fill R2"
+],
+[
+"nwell",
+[
+686,
+319,
+788,
+376
+],
+null,
+"XC1: fill R2"
+],
+[
+"metal1",
+[
+686,
+368,
+788,
+376
+],
+"vddi",
+"XC1: vdd rail fill R2"
+],
+[
+"pwell",
+[
+0,
+433,
+45,
+470
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+0,
+462,
+45,
+470
+],
+"gnd",
+"XC1: gnd rail fill R1"
+],
+[
+"nwell",
+[
+0,
+376,
+45,
+433
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+0,
+376,
+45,
+384
+],
+"vddi",
+"XC1: vdd rail fill R1"
+],
+[
+"pwell",
+[
+135,
+433,
+195,
+470
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+135,
+462,
+195,
+470
+],
+"gnd",
+"XC1: gnd rail fill R1"
+],
+[
+"nwell",
+[
+135,
+376,
+195,
+433
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+135,
+376,
+195,
+384
+],
+"vddi",
+"XC1: vdd rail fill R1"
+],
+[
+"pwell",
+[
+285,
+433,
+345,
+470
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+285,
+462,
+345,
+470
+],
+"gnd",
+"XC1: gnd rail fill R1"
+],
+[
+"nwell",
+[
+285,
+376,
+345,
+433
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+285,
+376,
+345,
+384
+],
+"vddi",
+"XC1: vdd rail fill R1"
+],
+[
+"pwell",
+[
+435,
+433,
+495,
+470
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+435,
+462,
+495,
+470
+],
+"gnd",
+"XC1: gnd rail fill R1"
+],
+[
+"nwell",
+[
+435,
+376,
+495,
+433
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+435,
+376,
+495,
+384
+],
+"vddi",
+"XC1: vdd rail fill R1"
+],
+[
+"pwell",
+[
+585,
+433,
+788,
+470
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+585,
+462,
+788,
+470
+],
+"gnd",
+"XC1: gnd rail fill R1"
+],
+[
+"nwell",
+[
+585,
+376,
+788,
+433
+],
+null,
+"XC1: fill R1"
+],
+[
+"metal1",
+[
+585,
+376,
+788,
+384
+],
+"vddi",
+"XC1: vdd rail fill R1"
+],
+[
+"m2c",
+[
+458,
+129,
+463,
+134
+],
+"cout0c",
+"XC1: route"
+],
+[
+"metal1",
+[
+463,
+129,
+464,
+134
+],
+"cout0c",
+"XC1: route"
+],
+[
+"m3c",
+[
+458,
+134,
+463,
+139
+],
+"cout0c",
+"XC1: route"
+],
+[
+"metal2",
+[
+458,
+129,
+463,
+139
+],
+"cout0c",
+"XC1: route"
+],
+[
+"m3c",
+[
+668,
+134,
+673,
+139
+],
+"cout0c",
+"XC1: route"
+],
+[
+"metal2",
+[
+668,
+134,
+673,
+311
+],
+"cout0c",
+"XC1: route"
+],
+[
+"m2c",
+[
+556,
+129,
+561,
+134
+],
+"cout0c",
+"XC1: route"
+],
+[
+"m3c",
+[
+556,
+134,
+561,
+139
+],
+"cout0c",
+"XC1: route"
+],
+[
+"metal2",
+[
+556,
+129,
+561,
+139
+],
+"cout0c",
+"XC1: route"
+],
+[
+"metal2",
+[
+580,
+129,
+585,
+134
+],
+"cout0c",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+580,
+134,
+585,
+139
+],
+"cout0c",
+"XC1: route"
+],
+[
+"metal2",
+[
+580,
+129,
+585,
+139
+],
+"cout0c",
+"XC1: route"
+],
+[
+"metal3",
+[
+458,
+135,
+673,
+138
+],
+"cout0c",
+"XC1: route"
+],
+[
+"m3c",
+[
+659,
+206,
+664,
+211
+],
+"cin1b",
+"XC1: route"
+],
+[
+"metal2",
+[
+659,
+199,
+664,
+211
+],
+"cin1b",
+"XC1: route"
+],
+[
+"m2c",
+[
+608,
+242,
+613,
+247
+],
+"cin1b",
+"XC1: route"
+],
+[
+"metal1",
+[
+613,
+242,
+614,
+247
+],
+"cin1b",
+"XC1: route"
+],
+[
+"m3c",
+[
+608,
+206,
+613,
+211
+],
+"cin1b",
+"XC1: route"
+],
+[
+"metal2",
+[
+608,
+206,
+613,
+247
+],
+"cin1b",
+"XC1: route"
+],
+[
+"m2c",
+[
+39,
+129,
+44,
+134
+],
+"cin1b",
+"XC1: route"
+],
+[
+"metal1",
+[
+44,
+129,
+45,
+134
+],
+"cin1b",
+"XC1: route"
+],
+[
+"m3c",
+[
+39,
+206,
+44,
+211
+],
+"cin1b",
+"XC1: route"
+],
+[
+"metal2",
+[
+39,
+129,
+44,
+211
+],
+"cin1b",
+"XC1: route"
+],
+[
+"metal3",
+[
+39,
+207,
+664,
+210
+],
+"cin1b",
+"XC1: route"
+],
+[
+"m2c",
+[
+557,
+243,
+562,
+248
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"m3c",
+[
+557,
+260,
+562,
+265
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"metal2",
+[
+557,
+243,
+562,
+265
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"metal2",
+[
+580,
+242,
+585,
+247
+],
+"XC1/qa0",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+580,
+260,
+585,
+265
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"metal2",
+[
+580,
+242,
+585,
+265
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"m2c",
+[
+575,
+387,
+580,
+392
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"metal1",
+[
+575,
+392,
+580,
+408
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"m3c",
+[
+575,
+260,
+580,
+265
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"metal2",
+[
+575,
+260,
+580,
+392
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"metal3",
+[
+557,
+261,
+585,
+264
+],
+"XC1/qa0",
+"XC1: route"
+],
+[
+"m2c",
+[
+531,
+243,
+536,
+248
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"m3c",
+[
+531,
+269,
+536,
+274
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"metal2",
+[
+531,
+243,
+536,
+274
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"m2c",
+[
+566,
+243,
+571,
+248
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"metal1",
+[
+571,
+243,
+572,
+248
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"m3c",
+[
+566,
+269,
+571,
+274
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"metal2",
+[
+566,
+243,
+571,
+274
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"m2c",
+[
+566,
+304,
+571,
+309
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"m3c",
+[
+566,
+269,
+571,
+274
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"metal2",
+[
+566,
+269,
+571,
+309
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"metal3",
+[
+531,
+270,
+571,
+273
+],
+"XC1/qb0",
+"XC1: route"
+],
+[
+"m2c",
+[
+543,
+266,
+548,
+271
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal1",
+[
+548,
+266,
+553,
+271
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"m3c",
+[
+543,
+251,
+548,
+256
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+543,
+251,
+548,
+271
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+631,
+242,
+636,
+247
+],
+"XC1/gb1",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+631,
+251,
+636,
+256
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+631,
+242,
+636,
+256
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"m2c",
+[
+458,
+243,
+463,
+248
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal1",
+[
+463,
+243,
+464,
+248
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"m3c",
+[
+458,
+251,
+463,
+256
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+458,
+243,
+463,
+256
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+589,
+242,
+594,
+247
+],
+"XC1/gb1",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+589,
+251,
+594,
+256
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+589,
+242,
+594,
+256
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal3",
+[
+458,
+252,
+636,
+255
+],
+"XC1/gb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+622,
+242,
+627,
+247
+],
+"XC1/pb1",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+622,
+215,
+627,
+220
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+622,
+215,
+627,
+247
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"m2c",
+[
+597,
+222,
+602,
+227
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"m3c",
+[
+597,
+215,
+602,
+220
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+597,
+215,
+602,
+227
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"m2c",
+[
+497,
+242,
+502,
+247
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"m3c",
+[
+497,
+215,
+502,
+220
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+497,
+215,
+502,
+247
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"m2c",
+[
+531,
+129,
+536,
+134
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"m3c",
+[
+531,
+215,
+536,
+220
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+531,
+129,
+536,
+220
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"m2c",
+[
+566,
+129,
+571,
+134
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"metal1",
+[
+571,
+129,
+572,
+134
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"m3c",
+[
+566,
+215,
+571,
+220
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+566,
+129,
+571,
+220
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"metal3",
+[
+497,
+216,
+627,
+219
+],
+"XC1/pb1",
+"XC1: route"
+],
+[
+"m2c",
+[
+617,
+199,
+622,
+204
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"metal1",
+[
+622,
+199,
+627,
+204
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"m3c",
+[
+617,
+152,
+622,
+157
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"metal2",
+[
+617,
+152,
+622,
+204
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"metal2",
+[
+322,
+129,
+327,
+134
+],
+"XC1/g10",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+322,
+152,
+327,
+157
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"metal2",
+[
+322,
+129,
+327,
+157
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"m2c",
+[
+406,
+129,
+411,
+134
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"m3c",
+[
+406,
+152,
+411,
+157
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"metal2",
+[
+406,
+129,
+411,
+157
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"metal2",
+[
+430,
+129,
+435,
+134
+],
+"XC1/g10",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+430,
+152,
+435,
+157
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"metal2",
+[
+430,
+129,
+435,
+157
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"metal3",
+[
+322,
+153,
+622,
+156
+],
+"XC1/g10",
+"XC1: route"
+],
+[
+"m2c",
+[
+407,
+243,
+412,
+248
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"m3c",
+[
+407,
+251,
+412,
+256
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"metal2",
+[
+407,
+243,
+412,
+256
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"metal2",
+[
+430,
+242,
+435,
+247
+],
+"XC1/qa1",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+430,
+251,
+435,
+256
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"metal2",
+[
+430,
+242,
+435,
+256
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"m2c",
+[
+425,
+387,
+430,
+392
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"metal1",
+[
+425,
+392,
+430,
+408
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"m3c",
+[
+425,
+251,
+430,
+256
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"metal2",
+[
+425,
+251,
+430,
+392
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"metal3",
+[
+407,
+252,
+435,
+255
+],
+"XC1/qa1",
+"XC1: route"
+],
+[
+"m2c",
+[
+381,
+243,
+386,
+248
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"m3c",
+[
+381,
+269,
+386,
+274
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+381,
+243,
+386,
+274
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"m2c",
+[
+416,
+243,
+421,
+248
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"metal1",
+[
+421,
+243,
+422,
+248
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"m3c",
+[
+416,
+269,
+421,
+274
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+416,
+243,
+421,
+274
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"m2c",
+[
+416,
+304,
+421,
+309
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"m3c",
+[
+416,
+269,
+421,
+274
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"metal2",
+[
+416,
+269,
+421,
+309
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"metal3",
+[
+381,
+270,
+421,
+273
+],
+"XC1/qb1",
+"XC1: route"
+],
+[
+"m2c",
+[
+395,
+255,
+400,
+260
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal1",
+[
+400,
+255,
+403,
+260
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+395,
+260,
+400,
+265
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+395,
+255,
+400,
+265
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+481,
+242,
+486,
+247
+],
+"XC1/gb2",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+481,
+260,
+486,
+265
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+481,
+242,
+486,
+265
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+308,
+243,
+313,
+248
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal1",
+[
+313,
+243,
+314,
+248
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+308,
+260,
+313,
+265
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+308,
+243,
+313,
+265
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+439,
+242,
+444,
+247
+],
+"XC1/gb2",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+439,
+260,
+444,
+265
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+439,
+242,
+444,
+265
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal3",
+[
+308,
+261,
+486,
+264
+],
+"XC1/gb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+472,
+129,
+477,
+134
+],
+"XC1/p21",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+472,
+107,
+477,
+112
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"metal2",
+[
+472,
+107,
+477,
+134
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"m2c",
+[
+509,
+199,
+514,
+204
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"metal1",
+[
+514,
+199,
+519,
+204
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"m3c",
+[
+509,
+107,
+514,
+112
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"metal2",
+[
+509,
+107,
+514,
+204
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"m2c",
+[
+197,
+128,
+202,
+133
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"m3c",
+[
+197,
+107,
+202,
+112
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"metal2",
+[
+197,
+107,
+202,
+133
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"metal3",
+[
+197,
+108,
+514,
+111
+],
+"XC1/p21",
+"XC1: route"
+],
+[
+"metal2",
+[
+481,
+129,
+486,
+134
+],
+"XC1/g21",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+481,
+161,
+486,
+166
+],
+"XC1/g21",
+"XC1: route"
+],
+[
+"metal2",
+[
+481,
+129,
+486,
+166
+],
+"XC1/g21",
+"XC1: route"
+],
+[
+"m2c",
+[
+470,
+199,
+475,
+204
+],
+"XC1/g21",
+"XC1: route"
+],
+[
+"metal1",
+[
+475,
+199,
+477,
+204
+],
+"XC1/g21",
+"XC1: route"
+],
+[
+"m3c",
+[
+470,
+161,
+475,
+166
+],
+"XC1/g21",
+"XC1: route"
+],
+[
+"metal2",
+[
+470,
+161,
+475,
+204
+],
+"XC1/g21",
+"XC1: route"
+],
+[
+"metal2",
+[
+172,
+129,
+177,
+134
+],
+"XC1/g21",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+172,
+161,
+177,
+166
+],
+"XC1/g21",
+"XC1: route"
+],
+[
+"metal2",
+[
+172,
+129,
+177,
+166
+],
+"XC1/g21",
+"XC1: route"
+],
+[
+"metal3",
+[
+172,
+162,
+486,
+165
+],
+"XC1/g21",
+"XC1: route"
+],
+[
+"m2c",
+[
+490,
+124,
+495,
+129
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"m3c",
+[
+490,
+116,
+495,
+121
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"metal2",
+[
+490,
+116,
+495,
+129
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"m2c",
+[
+255,
+123,
+260,
+128
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"metal1",
+[
+255,
+128,
+260,
+129
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"m3c",
+[
+255,
+116,
+260,
+121
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"metal2",
+[
+255,
+116,
+260,
+128
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"metal2",
+[
+280,
+129,
+285,
+134
+],
+"XC1/c2b",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+280,
+116,
+285,
+121
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"metal2",
+[
+280,
+116,
+285,
+134
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"metal3",
+[
+255,
+117,
+495,
+120
+],
+"XC1/c2b",
+"XC1: route"
+],
+[
+"metal2",
+[
+472,
+242,
+477,
+247
+],
+"XC1/pb2",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+472,
+233,
+477,
+238
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+472,
+233,
+477,
+247
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+441,
+226,
+446,
+231
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"metal1",
+[
+446,
+226,
+448,
+231
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+441,
+233,
+446,
+238
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+441,
+226,
+446,
+238
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+522,
+242,
+527,
+247
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+522,
+233,
+527,
+238
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+522,
+233,
+527,
+247
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+347,
+242,
+352,
+247
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+347,
+233,
+352,
+238
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+347,
+233,
+352,
+247
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+381,
+129,
+386,
+134
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+381,
+233,
+386,
+238
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+381,
+129,
+386,
+238
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+416,
+129,
+421,
+134
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"metal1",
+[
+421,
+129,
+422,
+134
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+416,
+233,
+421,
+238
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+416,
+129,
+421,
+238
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"metal3",
+[
+347,
+234,
+527,
+237
+],
+"XC1/pb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+257,
+243,
+262,
+248
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"m3c",
+[
+257,
+260,
+262,
+265
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"metal2",
+[
+257,
+243,
+262,
+265
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"metal2",
+[
+280,
+242,
+285,
+247
+],
+"XC1/qa2",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+280,
+260,
+285,
+265
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"metal2",
+[
+280,
+242,
+285,
+265
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"m2c",
+[
+275,
+387,
+280,
+392
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"metal1",
+[
+275,
+392,
+280,
+408
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"m3c",
+[
+275,
+260,
+280,
+265
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"metal2",
+[
+275,
+260,
+280,
+392
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"metal3",
+[
+257,
+261,
+285,
+264
+],
+"XC1/qa2",
+"XC1: route"
+],
+[
+"m2c",
+[
+231,
+243,
+236,
+248
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+231,
+269,
+236,
+274
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+231,
+243,
+236,
+274
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+266,
+243,
+271,
+248
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"metal1",
+[
+271,
+243,
+272,
+248
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+266,
+269,
+271,
+274
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+266,
+243,
+271,
+274
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+266,
+304,
+271,
+309
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"m3c",
+[
+266,
+269,
+271,
+274
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"metal2",
+[
+266,
+269,
+271,
+309
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"metal3",
+[
+231,
+270,
+271,
+273
+],
+"XC1/qb2",
+"XC1: route"
+],
+[
+"m2c",
+[
+243,
+266,
+248,
+271
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"metal1",
+[
+248,
+266,
+253,
+271
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+243,
+251,
+248,
+256
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+243,
+251,
+248,
+271
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+331,
+242,
+336,
+247
+],
+"XC1/gb3",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+331,
+251,
+336,
+256
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+331,
+242,
+336,
+256
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+158,
+243,
+163,
+248
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"metal1",
+[
+163,
+243,
+164,
+248
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+158,
+251,
+163,
+256
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+158,
+243,
+163,
+256
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+289,
+242,
+294,
+247
+],
+"XC1/gb3",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+289,
+251,
+294,
+256
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+289,
+242,
+294,
+256
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"metal3",
+[
+158,
+252,
+336,
+255
+],
+"XC1/gb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+308,
+129,
+313,
+134
+],
+"XC1/p32",
+"XC1: route"
+],
+[
+"metal1",
+[
+313,
+129,
+314,
+134
+],
+"XC1/p32",
+"XC1: route"
+],
+[
+"m3c",
+[
+308,
+143,
+313,
+148
+],
+"XC1/p32",
+"XC1: route"
+],
+[
+"metal2",
+[
+308,
+129,
+313,
+148
+],
+"XC1/p32",
+"XC1: route"
+],
+[
+"m2c",
+[
+359,
+199,
+364,
+204
+],
+"XC1/p32",
+"XC1: route"
+],
+[
+"metal1",
+[
+364,
+199,
+369,
+204
+],
+"XC1/p32",
+"XC1: route"
+],
+[
+"m3c",
+[
+359,
+143,
+364,
+148
+],
+"XC1/p32",
+"XC1: route"
+],
+[
+"metal2",
+[
+359,
+143,
+364,
+204
+],
+"XC1/p32",
+"XC1: route"
+],
+[
+"metal3",
+[
+308,
+144,
+364,
+147
+],
+"XC1/p32",
+"XC1: route"
+],
+[
+"metal2",
+[
+331,
+129,
+336,
+134
+],
+"XC1/g32",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+331,
+134,
+336,
+139
+],
+"XC1/g32",
+"XC1: route"
+],
+[
+"metal2",
+[
+331,
+129,
+336,
+139
+],
+"XC1/g32",
+"XC1: route"
+],
+[
+"m2c",
+[
+341,
+199,
+346,
+204
+],
+"XC1/g32",
+"XC1: route"
+],
+[
+"metal1",
+[
+341,
+204,
+346,
+223
+],
+"XC1/g32",
+"XC1: route"
+],
+[
+"m3c",
+[
+341,
+134,
+346,
+139
+],
+"XC1/g32",
+"XC1: route"
+],
+[
+"metal2",
+[
+341,
+134,
+346,
+204
+],
+"XC1/g32",
+"XC1: route"
+],
+[
+"metal3",
+[
+331,
+135,
+346,
+138
+],
+"XC1/g32",
+"XC1: route"
+],
+[
+"m2c",
+[
+317,
+105,
+322,
+110
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"metal1",
+[
+322,
+105,
+327,
+110
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"m3c",
+[
+317,
+98,
+322,
+103
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"metal2",
+[
+317,
+98,
+322,
+110
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"m2c",
+[
+107,
+118,
+112,
+123
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"metal1",
+[
+107,
+123,
+112,
+129
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"m3c",
+[
+107,
+98,
+112,
+103
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"metal2",
+[
+107,
+98,
+112,
+123
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"metal2",
+[
+130,
+129,
+135,
+134
+],
+"XC1/c3b",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+130,
+98,
+135,
+103
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"metal2",
+[
+130,
+98,
+135,
+134
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"metal3",
+[
+107,
+99,
+322,
+102
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"metal2",
+[
+322,
+242,
+327,
+247
+],
+"XC1/pb3",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+322,
+224,
+327,
+229
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+322,
+224,
+327,
+247
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+298,
+237,
+303,
+242
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+298,
+224,
+303,
+229
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+298,
+224,
+303,
+242
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+372,
+242,
+377,
+247
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+372,
+224,
+377,
+229
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+372,
+224,
+377,
+247
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+197,
+242,
+202,
+247
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+197,
+224,
+202,
+229
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+197,
+224,
+202,
+247
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+231,
+129,
+236,
+134
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+231,
+224,
+236,
+229
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+231,
+129,
+236,
+229
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+266,
+129,
+271,
+134
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"metal1",
+[
+271,
+129,
+272,
+134
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+266,
+224,
+271,
+229
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+266,
+129,
+271,
+229
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"metal3",
+[
+197,
+225,
+377,
+228
+],
+"XC1/pb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+107,
+243,
+112,
+248
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"m3c",
+[
+107,
+251,
+112,
+256
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"metal2",
+[
+107,
+243,
+112,
+256
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"metal2",
+[
+130,
+242,
+135,
+247
+],
+"XC1/qa3",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+130,
+251,
+135,
+256
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"metal2",
+[
+130,
+242,
+135,
+256
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"m2c",
+[
+125,
+387,
+130,
+392
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"metal1",
+[
+125,
+392,
+130,
+408
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"m3c",
+[
+125,
+251,
+130,
+256
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"metal2",
+[
+125,
+251,
+130,
+392
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"metal3",
+[
+107,
+252,
+135,
+255
+],
+"XC1/qa3",
+"XC1: route"
+],
+[
+"m2c",
+[
+81,
+243,
+86,
+248
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+81,
+260,
+86,
+265
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+81,
+243,
+86,
+265
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+116,
+243,
+121,
+248
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"metal1",
+[
+121,
+243,
+122,
+248
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+116,
+260,
+121,
+265
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+116,
+243,
+121,
+265
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+116,
+304,
+121,
+309
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"m3c",
+[
+116,
+260,
+121,
+265
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"metal2",
+[
+116,
+260,
+121,
+309
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"metal3",
+[
+81,
+261,
+121,
+264
+],
+"XC1/qb3",
+"XC1: route"
+],
+[
+"m2c",
+[
+94,
+251,
+99,
+256
+],
+"XC1/gb4",
+"XC1: route"
+],
+[
+"m3c",
+[
+94,
+233,
+99,
+238
+],
+"XC1/gb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+94,
+233,
+99,
+256
+],
+"XC1/gb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+181,
+242,
+186,
+247
+],
+"XC1/gb4",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+181,
+233,
+186,
+238
+],
+"XC1/gb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+181,
+233,
+186,
+247
+],
+"XC1/gb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+139,
+242,
+144,
+247
+],
+"XC1/gb4",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+139,
+233,
+144,
+238
+],
+"XC1/gb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+139,
+233,
+144,
+247
+],
+"XC1/gb4",
+"XC1: route"
+],
+[
+"metal3",
+[
+94,
+234,
+186,
+237
+],
+"XC1/gb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+53,
+129,
+58,
+134
+],
+"XC1/p41b",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+53,
+116,
+58,
+121
+],
+"XC1/p41b",
+"XC1: route"
+],
+[
+"metal2",
+[
+53,
+116,
+58,
+134
+],
+"XC1/p41b",
+"XC1: route"
+],
+[
+"m2c",
+[
+209,
+105,
+214,
+110
+],
+"XC1/p41b",
+"XC1: route"
+],
+[
+"metal1",
+[
+214,
+105,
+219,
+110
+],
+"XC1/p41b",
+"XC1: route"
+],
+[
+"m3c",
+[
+209,
+116,
+214,
+121
+],
+"XC1/p41b",
+"XC1: route"
+],
+[
+"metal2",
+[
+209,
+105,
+214,
+121
+],
+"XC1/p41b",
+"XC1: route"
+],
+[
+"metal3",
+[
+53,
+117,
+214,
+120
+],
+"XC1/p41b",
+"XC1: route"
+],
+[
+"metal2",
+[
+62,
+129,
+67,
+134
+],
+"XC1/g41b",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+62,
+107,
+67,
+112
+],
+"XC1/g41b",
+"XC1: route"
+],
+[
+"metal2",
+[
+62,
+107,
+67,
+134
+],
+"XC1/g41b",
+"XC1: route"
+],
+[
+"m2c",
+[
+167,
+120,
+172,
+125
+],
+"XC1/g41b",
+"XC1: route"
+],
+[
+"metal1",
+[
+172,
+120,
+177,
+125
+],
+"XC1/g41b",
+"XC1: route"
+],
+[
+"m3c",
+[
+167,
+107,
+172,
+112
+],
+"XC1/g41b",
+"XC1: route"
+],
+[
+"metal2",
+[
+167,
+107,
+172,
+125
+],
+"XC1/g41b",
+"XC1: route"
+],
+[
+"metal3",
+[
+62,
+108,
+172,
+111
+],
+"XC1/g41b",
+"XC1: route"
+],
+[
+"m2c",
+[
+71,
+105,
+76,
+110
+],
+"coutc",
+"XC1: route"
+],
+[
+"metal1",
+[
+68,
+105,
+71,
+110
+],
+"coutc",
+"XC1: route"
+],
+[
+"m3c",
+[
+71,
+71,
+76,
+76
+],
+"coutc",
+"XC1: route"
+],
+[
+"metal2",
+[
+71,
+71,
+76,
+110
+],
+"coutc",
+"XC1: route"
+],
+[
+"m2c",
+[
+36,
+59,
+41,
+64
+],
+"coutc",
+"XC1: route"
+],
+[
+"metal1",
+[
+41,
+59,
+42,
+64
+],
+"coutc",
+"XC1: route"
+],
+[
+"m3c",
+[
+36,
+71,
+41,
+76
+],
+"coutc",
+"XC1: route"
+],
+[
+"metal2",
+[
+36,
+59,
+41,
+76
+],
+"coutc",
+"XC1: route"
+],
+[
+"metal3",
+[
+36,
+72,
+76,
+75
+],
+"coutc",
+"XC1: route"
+],
+[
+"m2c",
+[
+158,
+129,
+163,
+134
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"metal1",
+[
+163,
+129,
+164,
+134
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"m3c",
+[
+158,
+134,
+163,
+139
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"metal2",
+[
+158,
+129,
+163,
+139
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"m2c",
+[
+222,
+129,
+227,
+134
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"m3c",
+[
+222,
+134,
+227,
+139
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"metal2",
+[
+222,
+129,
+227,
+139
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"m2c",
+[
+209,
+199,
+214,
+204
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"metal1",
+[
+214,
+199,
+219,
+204
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"m3c",
+[
+209,
+134,
+214,
+139
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"metal2",
+[
+209,
+134,
+214,
+204
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"metal3",
+[
+158,
+135,
+227,
+138
+],
+"XC1/p43",
+"XC1: route"
+],
+[
+"metal2",
+[
+181,
+129,
+186,
+134
+],
+"XC1/g43",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+181,
+152,
+186,
+157
+],
+"XC1/g43",
+"XC1: route"
+],
+[
+"metal2",
+[
+181,
+129,
+186,
+157
+],
+"XC1/g43",
+"XC1: route"
+],
+[
+"m2c",
+[
+191,
+199,
+196,
+204
+],
+"XC1/g43",
+"XC1: route"
+],
+[
+"metal1",
+[
+191,
+204,
+196,
+223
+],
+"XC1/g43",
+"XC1: route"
+],
+[
+"m3c",
+[
+191,
+152,
+196,
+157
+],
+"XC1/g43",
+"XC1: route"
+],
+[
+"metal2",
+[
+191,
+152,
+196,
+204
+],
+"XC1/g43",
+"XC1: route"
+],
+[
+"metal3",
+[
+181,
+153,
+196,
+156
+],
+"XC1/g43",
+"XC1: route"
+],
+[
+"metal2",
+[
+172,
+242,
+177,
+247
+],
+"XC1/pb4",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+172,
+215,
+177,
+220
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+172,
+215,
+177,
+247
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"m2c",
+[
+147,
+222,
+152,
+227
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"m3c",
+[
+147,
+215,
+152,
+220
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+147,
+215,
+152,
+227
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"m2c",
+[
+222,
+242,
+227,
+247
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"m3c",
+[
+222,
+215,
+227,
+220
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+222,
+215,
+227,
+247
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"m2c",
+[
+81,
+129,
+86,
+134
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"m3c",
+[
+81,
+215,
+86,
+220
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+81,
+129,
+86,
+220
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"m2c",
+[
+116,
+129,
+121,
+134
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"metal1",
+[
+121,
+129,
+122,
+134
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"m3c",
+[
+116,
+215,
+121,
+220
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"metal2",
+[
+116,
+129,
+121,
+220
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"metal3",
+[
+81,
+216,
+227,
+219
+],
+"XC1/pb4",
+"XC1: route"
+],
+[
+"m2c",
+[
+499,
+435,
+504,
+440
+],
+"a4",
+"XC1: route"
+],
+[
+"metal1",
+[
+504,
+435,
+505,
+440
+],
+"a4",
+"XC1: route"
+],
+[
+"metal2",
+[
+499,
+435,
+504,
+470
+],
+"a4",
+"XC1: route"
+],
+[
+"m2c",
+[
+349,
+435,
+354,
+440
+],
+"a5",
+"XC1: route"
+],
+[
+"metal1",
+[
+354,
+435,
+355,
+440
+],
+"a5",
+"XC1: route"
+],
+[
+"metal2",
+[
+349,
+435,
+354,
+470
+],
+"a5",
+"XC1: route"
+],
+[
+"m2c",
+[
+199,
+435,
+204,
+440
+],
+"a6",
+"XC1: route"
+],
+[
+"metal1",
+[
+204,
+435,
+205,
+440
+],
+"a6",
+"XC1: route"
+],
+[
+"metal2",
+[
+199,
+435,
+204,
+470
+],
+"a6",
+"XC1: route"
+],
+[
+"m2c",
+[
+49,
+435,
+54,
+440
+],
+"a7",
+"XC1: route"
+],
+[
+"metal1",
+[
+54,
+435,
+55,
+440
+],
+"a7",
+"XC1: route"
+],
+[
+"metal2",
+[
+49,
+435,
+54,
+470
+],
+"a7",
+"XC1: route"
+],
+[
+"m2c",
+[
+490,
+317,
+495,
+322
+],
+"b4",
+"XC1: route"
+],
+[
+"metal1",
+[
+495,
+317,
+496,
+322
+],
+"b4",
+"XC1: route"
+],
+[
+"metal2",
+[
+490,
+317,
+495,
+470
+],
+"b4",
+"XC1: route"
+],
+[
+"m2c",
+[
+340,
+317,
+345,
+322
+],
+"b5",
+"XC1: route"
+],
+[
+"metal1",
+[
+345,
+317,
+346,
+322
+],
+"b5",
+"XC1: route"
+],
+[
+"metal2",
+[
+340,
+317,
+345,
+470
+],
+"b5",
+"XC1: route"
+],
+[
+"m2c",
+[
+190,
+317,
+195,
+322
+],
+"b6",
+"XC1: route"
+],
+[
+"metal1",
+[
+195,
+317,
+196,
+322
+],
+"b6",
+"XC1: route"
+],
+[
+"metal2",
+[
+190,
+317,
+195,
+470
+],
+"b6",
+"XC1: route"
+],
+[
+"m2c",
+[
+40,
+317,
+45,
+322
+],
+"b7",
+"XC1: route"
+],
+[
+"metal1",
+[
+45,
+317,
+46,
+322
+],
+"b7",
+"XC1: route"
+],
+[
+"metal2",
+[
+40,
+317,
+45,
+470
+],
+"b7",
+"XC1: route"
+],
+[
+"m2c",
+[
+609,
+351,
+614,
+356
+],
+"XC1_cin_unused",
+"XC1: route"
+],
+[
+"metal1",
+[
+609,
+321,
+614,
+351
+],
+"XC1_cin_unused",
+"XC1: route"
+],
+[
+"metal2",
+[
+609,
+351,
+614,
+470
+],
+"XC1_cin_unused",
+"XC1: route"
+],
+[
+"m2c",
+[
+112,
+11,
+117,
+16
+],
+"cout",
+"XC1: route"
+],
+[
+"metal1",
+[
+112,
+16,
+117,
+32
+],
+"cout",
+"XC1: route"
+],
+[
+"metal2",
+[
+112,
+0,
+117,
+16
+],
+"cout",
+"XC1: route"
+],
+[
+"m2c",
+[
+632,
+59,
+637,
+64
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"metal1",
+[
+637,
+59,
+642,
+64
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"m3c",
+[
+632,
+71,
+637,
+76
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"metal2",
+[
+632,
+59,
+637,
+76
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"m2c",
+[
+599,
+105,
+604,
+110
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"metal1",
+[
+595,
+105,
+599,
+110
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"m3c",
+[
+599,
+71,
+604,
+76
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"metal2",
+[
+599,
+71,
+604,
+110
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"metal3",
+[
+599,
+72,
+637,
+75
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"m2c",
+[
+712,
+11,
+717,
+16
+],
+"s4",
+"XC1: route"
+],
+[
+"metal1",
+[
+712,
+16,
+717,
+32
+],
+"s4",
+"XC1: route"
+],
+[
+"metal2",
+[
+712,
+0,
+717,
+16
+],
+"s4",
+"XC1: route"
+],
+[
+"m2c",
+[
+482,
+59,
+487,
+64
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"metal1",
+[
+487,
+59,
+492,
+64
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"m3c",
+[
+482,
+71,
+487,
+76
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"metal2",
+[
+482,
+59,
+487,
+76
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"m2c",
+[
+449,
+105,
+454,
+110
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"metal1",
+[
+445,
+105,
+449,
+110
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"m3c",
+[
+449,
+71,
+454,
+76
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"metal2",
+[
+449,
+71,
+454,
+110
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"metal3",
+[
+449,
+72,
+487,
+75
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"m2c",
+[
+562,
+11,
+567,
+16
+],
+"s5",
+"XC1: route"
+],
+[
+"metal1",
+[
+562,
+16,
+567,
+32
+],
+"s5",
+"XC1: route"
+],
+[
+"metal2",
+[
+562,
+0,
+567,
+16
+],
+"s5",
+"XC1: route"
+],
+[
+"m2c",
+[
+332,
+59,
+337,
+64
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"metal1",
+[
+337,
+59,
+342,
+64
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"m3c",
+[
+332,
+71,
+337,
+76
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"metal2",
+[
+332,
+59,
+337,
+76
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"m2c",
+[
+299,
+105,
+304,
+110
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"metal1",
+[
+299,
+110,
+304,
+119
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"m3c",
+[
+299,
+71,
+304,
+76
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"metal2",
+[
+299,
+71,
+304,
+110
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"metal3",
+[
+299,
+72,
+337,
+75
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"m2c",
+[
+412,
+11,
+417,
+16
+],
+"s6",
+"XC1: route"
+],
+[
+"metal1",
+[
+412,
+16,
+417,
+32
+],
+"s6",
+"XC1: route"
+],
+[
+"metal2",
+[
+412,
+0,
+417,
+16
+],
+"s6",
+"XC1: route"
+],
+[
+"m2c",
+[
+182,
+59,
+187,
+64
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"metal1",
+[
+187,
+59,
+192,
+64
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"m3c",
+[
+182,
+71,
+187,
+76
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"metal2",
+[
+182,
+59,
+187,
+76
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"m2c",
+[
+149,
+105,
+154,
+110
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"metal1",
+[
+149,
+110,
+154,
+119
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"m3c",
+[
+149,
+71,
+154,
+76
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"metal2",
+[
+149,
+71,
+154,
+110
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"metal3",
+[
+149,
+72,
+187,
+75
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"m2c",
+[
+262,
+11,
+267,
+16
+],
+"s7",
+"XC1: route"
+],
+[
+"metal1",
+[
+262,
+16,
+267,
+32
+],
+"s7",
+"XC1: route"
+],
+[
+"metal2",
+[
+262,
+0,
+267,
+16
+],
+"s7",
+"XC1: route"
+],
+[
+"m2c",
+[
+557,
+105,
+562,
+110
+],
+"XC1/x0",
+"XC1: route"
+],
+[
+"metal1",
+[
+555,
+105,
+557,
+110
+],
+"XC1/x0",
+"XC1: route"
+],
+[
+"m3c",
+[
+557,
+116,
+562,
+121
+],
+"XC1/x0",
+"XC1: route"
+],
+[
+"metal2",
+[
+557,
+105,
+562,
+121
+],
+"XC1/x0",
+"XC1: route"
+],
+[
+"metal2",
+[
+589,
+129,
+594,
+134
+],
+"XC1/x0",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+589,
+116,
+594,
+121
+],
+"XC1/x0",
+"XC1: route"
+],
+[
+"metal2",
+[
+589,
+116,
+594,
+134
+],
+"XC1/x0",
+"XC1: route"
+],
+[
+"metal3",
+[
+557,
+117,
+594,
+120
+],
+"XC1/x0",
+"XC1: route"
+],
+[
+"m2c",
+[
+394,
+120,
+399,
+125
+],
+"XC1/x1",
+"XC1: route"
+],
+[
+"m3c",
+[
+394,
+134,
+399,
+139
+],
+"XC1/x1",
+"XC1: route"
+],
+[
+"metal2",
+[
+394,
+120,
+399,
+139
+],
+"XC1/x1",
+"XC1: route"
+],
+[
+"metal2",
+[
+439,
+129,
+444,
+134
+],
+"XC1/x1",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+439,
+134,
+444,
+139
+],
+"XC1/x1",
+"XC1: route"
+],
+[
+"metal2",
+[
+439,
+129,
+444,
+139
+],
+"XC1/x1",
+"XC1: route"
+],
+[
+"metal3",
+[
+394,
+135,
+444,
+138
+],
+"XC1/x1",
+"XC1: route"
+],
+[
+"m2c",
+[
+246,
+119,
+251,
+124
+],
+"XC1/z2",
+"XC1: route"
+],
+[
+"m3c",
+[
+246,
+134,
+251,
+139
+],
+"XC1/z2",
+"XC1: route"
+],
+[
+"metal2",
+[
+246,
+119,
+251,
+139
+],
+"XC1/z2",
+"XC1: route"
+],
+[
+"metal2",
+[
+289,
+129,
+294,
+134
+],
+"XC1/z2",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+289,
+134,
+294,
+139
+],
+"XC1/z2",
+"XC1: route"
+],
+[
+"metal2",
+[
+289,
+129,
+294,
+139
+],
+"XC1/z2",
+"XC1: route"
+],
+[
+"metal3",
+[
+246,
+135,
+294,
+138
+],
+"XC1/z2",
+"XC1: route"
+],
+[
+"m2c",
+[
+98,
+120,
+103,
+125
+],
+"XC1/z3",
+"XC1: route"
+],
+[
+"metal1",
+[
+97,
+120,
+98,
+125
+],
+"XC1/z3",
+"XC1: route"
+],
+[
+"m3c",
+[
+98,
+134,
+103,
+139
+],
+"XC1/z3",
+"XC1: route"
+],
+[
+"metal2",
+[
+98,
+120,
+103,
+139
+],
+"XC1/z3",
+"XC1: route"
+],
+[
+"metal2",
+[
+139,
+129,
+144,
+134
+],
+"XC1/z3",
+"XC1: Option C landing on cell pm12c"
+],
+[
+"m3c",
+[
+139,
+134,
+144,
+139
+],
+"XC1/z3",
+"XC1: route"
+],
+[
+"metal2",
+[
+139,
+129,
+144,
+139
+],
+"XC1/z3",
+"XC1: route"
+],
+[
+"metal3",
+[
+98,
+135,
+144,
+138
+],
+"XC1/z3",
+"XC1: route"
+],
+[
+"metal2",
+[
+4,
+86,
+12,
+470
+],
+"gnd",
+"XC1: route"
+],
+[
+"m2c",
+[
+5,
+89,
+10,
+94
+],
+"gnd",
+"XC1: route"
+],
+[
+"m2c",
+[
+5,
+279,
+10,
+284
+],
+"gnd",
+"XC1: route"
+],
+[
+"m2c",
+[
+5,
+464,
+10,
+469
+],
+"gnd",
+"XC1: route"
+],
+[
+"metal2",
+[
+768,
+86,
+776,
+470
+],
+"gnd",
+"XC1: route"
+],
+[
+"m2c",
+[
+769,
+89,
+774,
+94
+],
+"gnd",
+"XC1: route"
+],
+[
+"m2c",
+[
+769,
+279,
+774,
+284
+],
+"gnd",
+"XC1: route"
+],
+[
+"m2c",
+[
+769,
+464,
+774,
+469
+],
+"gnd",
+"XC1: route"
+],
+[
+"metal2",
+[
+780,
+180,
+786,
+196
+],
+"vddc",
+"XC1: route"
+],
+[
+"m2c",
+[
+781,
+185,
+786,
+190
+],
+"vddc",
+"XC1: route"
+],
+[
+"metal2",
+[
+780,
+368,
+786,
+384
+],
+"vddi",
+"XC1: route"
+],
+[
+"m2c",
+[
+781,
+373,
+786,
+378
+],
+"vddi",
+"XC1: route"
+],
+[
+"metal3",
+[
+0,
+0,
+764,
+8
+],
+"vddo",
+"XC1: route"
+],
+[
+"metal3",
+[
+0,
+12,
+764,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m2c",
+[
+154,
+1,
+159,
+6
+],
+"vddl",
+"XC1: route"
+],
+[
+"metal2",
+[
+155,
+1,
+158,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m3c",
+[
+154,
+12,
+159,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m2c",
+[
+754,
+1,
+759,
+6
+],
+"vddl",
+"XC1: route"
+],
+[
+"metal2",
+[
+755,
+1,
+758,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m3c",
+[
+754,
+12,
+759,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m2c",
+[
+604,
+1,
+609,
+6
+],
+"vddl",
+"XC1: route"
+],
+[
+"metal2",
+[
+605,
+1,
+608,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m3c",
+[
+604,
+12,
+609,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m2c",
+[
+454,
+1,
+459,
+6
+],
+"vddl",
+"XC1: route"
+],
+[
+"metal2",
+[
+455,
+1,
+458,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m3c",
+[
+454,
+12,
+459,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m2c",
+[
+304,
+1,
+309,
+6
+],
+"vddl",
+"XC1: route"
+],
+[
+"metal2",
+[
+305,
+1,
+308,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m3c",
+[
+304,
+12,
+309,
+17
+],
+"vddl",
+"XC1: route"
+],
+[
+"m2c",
+[
+62,
+1,
+67,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"metal2",
+[
+62,
+1,
+75,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"m3c",
+[
+70,
+1,
+75,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"m2c",
+[
+662,
+1,
+667,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"metal2",
+[
+662,
+1,
+675,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"m3c",
+[
+670,
+1,
+675,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"m2c",
+[
+512,
+1,
+517,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"metal2",
+[
+512,
+1,
+525,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"m3c",
+[
+520,
+1,
+525,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"m2c",
+[
+362,
+1,
+367,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"metal2",
+[
+362,
+1,
+375,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"m3c",
+[
+370,
+1,
+375,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"m2c",
+[
+212,
+1,
+217,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"metal2",
+[
+212,
+1,
+225,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"m3c",
+[
+220,
+1,
+225,
+6
+],
+"vddo",
+"XC1: route"
+],
+[
+"metal2",
+[
+18,
+28,
+24,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"metal3",
+[
+18,
+422,
+549,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+18,
+423,
+23,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+544,
+414,
+549,
+419
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+543,
+414,
+544,
+419
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+544,
+423,
+549,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+545,
+414,
+548,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+394,
+414,
+399,
+419
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+393,
+414,
+394,
+419
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+394,
+423,
+399,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+395,
+414,
+398,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+244,
+414,
+249,
+419
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+243,
+414,
+244,
+419
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+244,
+423,
+249,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+245,
+414,
+248,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+94,
+414,
+99,
+419
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+93,
+414,
+94,
+419
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+94,
+423,
+99,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+95,
+414,
+98,
+428
+],
+"clk",
+"XC1: route"
+],
+[
+"metal3",
+[
+0,
+342,
+650,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+18,
+343,
+23,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+535,
+333,
+540,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+534,
+333,
+535,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+535,
+343,
+540,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+536,
+333,
+539,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+385,
+333,
+390,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+384,
+333,
+385,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+385,
+343,
+390,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+386,
+333,
+389,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+235,
+333,
+240,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+234,
+333,
+235,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+235,
+343,
+240,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+236,
+333,
+239,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+85,
+333,
+90,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+84,
+333,
+85,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+85,
+343,
+90,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+86,
+333,
+89,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+645,
+333,
+650,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+644,
+333,
+645,
+338
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+645,
+343,
+650,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+646,
+333,
+649,
+348
+],
+"clk",
+"XC1: route"
+],
+[
+"metal3",
+[
+18,
+28,
+686,
+34
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+18,
+29,
+23,
+34
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+81,
+38,
+86,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+80,
+38,
+81,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+81,
+29,
+86,
+34
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+82,
+29,
+85,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+681,
+38,
+686,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+680,
+38,
+681,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+681,
+29,
+686,
+34
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+682,
+29,
+685,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+531,
+38,
+536,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+530,
+38,
+531,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+531,
+29,
+536,
+34
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+532,
+29,
+535,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+381,
+38,
+386,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+380,
+38,
+381,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+381,
+29,
+386,
+34
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+382,
+29,
+385,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"m2c",
+[
+231,
+38,
+236,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+230,
+38,
+231,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"m3c",
+[
+231,
+29,
+236,
+34
+],
+"clk",
+"XC1: route"
+],
+[
+"metal2",
+[
+232,
+29,
+235,
+43
+],
+"clk",
+"XC1: route"
+],
+[
+"metal1",
+[
+192,
+223,
+195,
+226
+],
+"XC1/g43",
+"XC1: route"
+],
+[
+"metal1",
+[
+342,
+223,
+345,
+226
+],
+"XC1/g32",
+"XC1: route"
+],
+[
+"metal1",
+[
+108,
+129,
+111,
+132
+],
+"XC1/c3b",
+"XC1: route"
+],
+[
+"metal1",
+[
+150,
+119,
+153,
+122
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"metal1",
+[
+300,
+119,
+303,
+122
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"metal1",
+[
+42,
+60,
+45,
+63
+],
+"coutc",
+"XC1: route"
+],
+[
+"metal1",
+[
+192,
+60,
+195,
+63
+],
+"XC1/s3",
+"XC1: route"
+],
+[
+"metal1",
+[
+342,
+60,
+345,
+63
+],
+"XC1/s2",
+"XC1: route"
+],
+[
+"metal1",
+[
+492,
+60,
+495,
+63
+],
+"XC1/s1",
+"XC1: route"
+],
+[
+"metal1",
+[
+642,
+60,
+645,
+63
+],
+"XC1/s0",
+"XC1: route"
+],
+[
+"metal1",
+[
+55,
+436,
+58,
+439
+],
+"a7",
+"XC1: route"
+],
+[
+"metal1",
+[
+205,
+436,
+208,
+439
+],
+"a6",
+"XC1: route"
+],
+[
+"metal1",
+[
+355,
+436,
+358,
+439
+],
+"a5",
+"XC1: route"
+],
+[
+"metal1",
+[
+505,
+436,
+508,
+439
+],
+"a4",
+"XC1: route"
+],
+[
+"metal1",
+[
+609,
+319,
+612,
+322
+],
+"XC1_cin_unused",
+"XC1: route"
+],
+[
+"metal1",
+[
+116,
+54,
+144,
+60
+],
+"cout",
+"XC1: R5 jumper"
+],
+[
+"metal1",
+[
+266,
+54,
+294,
+60
+],
+"s7",
+"XC1: R5 jumper"
+],
+[
+"metal1",
+[
+416,
+54,
+444,
+60
+],
+"s6",
+"XC1: R5 jumper"
+],
+[
+"metal1",
+[
+566,
+54,
+594,
+60
+],
+"s5",
+"XC1: R5 jumper"
+],
+[
+"metal1",
+[
+716,
+54,
+744,
+60
+],
+"s4",
+"XC1: R5 jumper"
+],
+[
+"m2c",
+[
+1499,
+242,
+1504,
+247
+],
+"qcin0",
+"5G stub restored (XC0)"
+],
+[
+"m3c",
+[
+1499,
+134,
+1504,
+139
+],
+"qcin0",
+"5G stub restored (XC0)"
+],
+[
+"metal2",
+[
+1499,
+134,
+1504,
+247
+],
+"qcin0",
+"5G stub restored (XC0)"
+],
+[
+"m2c",
+[
+1520,
+306,
+1525,
+311
+],
+"qcin0",
+"5G stub restored (XC0)"
+],
+[
+"metal1",
+[
+1525,
+306,
+1529,
+311
+],
+"qcin0",
+"5G stub restored (XC0)"
+],
+[
+"m2c",
+[
+1511,
+199,
+1516,
+204
+],
+"cinb0",
+"5G stub restored (XC0)"
+],
+[
+"metal1",
+[
+1511,
+204,
+1516,
+220
+],
+"cinb0",
+"5G stub restored (XC0)"
+],
+[
+"m2c",
+[
+647,
+242,
+652,
+247
+],
+"cout0c",
+"5G XCI stub (XC1)"
+],
+[
+"m3c",
+[
+647,
+134,
+652,
+139
+],
+"cout0c",
+"5G XCI stub (XC1)"
+],
+[
+"metal2",
+[
+647,
+134,
+652,
+247
+],
+"cout0c",
+"5G XCI stub (XC1)"
+],
+[
+"m2c",
+[
+659,
+199,
+664,
+204
+],
+"cin1b",
+"5G XCI stub (XC1)"
+],
+[
+"metal1",
+[
+659,
+204,
+664,
+220
+],
+"cin1b",
+"5G XCI stub (XC1)"
+],
+[
+"metal3",
+[
+838,
+72,
+892,
+75
+],
+"cout0c",
+"c4 bar west"
+],
+[
+"m3c",
+[
+838,
+71,
+843,
+76
+],
+"cout0c",
+""
+],
+[
+"metal2",
+[
+838,
+71,
+843,
+139
+],
+"cout0c",
+"channel rise"
+],
+[
+"m3c",
+[
+838,
+134,
+843,
+139
+],
+"cout0c",
+""
+],
+[
+"metal3",
+[
+669,
+135,
+843,
+138
+],
+"cout0c",
+"qcin bus east"
+],
+[
+"pwell",
+[
+596,
+282,
+686,
+319
+],
+null,
+"fill R2"
+],
+[
+"metal1",
+[
+596,
+282,
+686,
+290
+],
+"gnd",
+"gnd rail fill R2"
+],
+[
+"nwell",
+[
+596,
+319,
+686,
+376
+],
+null,
+"fill R2"
+],
+[
+"metal1",
+[
+596,
+368,
+686,
+376
+],
+"vddi",
+"vdd rail fill R2"
+],
+[
+"pwell",
+[
+788,
+57,
+852,
+94
+],
+null,
+"fill R5"
+],
+[
+"metal1",
+[
+788,
+86,
+852,
+94
+],
+"gnd",
+"gnd rail fill R5"
+],
+[
+"pwell",
+[
+788,
+94,
+852,
+131
+],
+null,
+"fill R4"
+],
+[
+"metal1",
+[
+788,
+94,
+852,
+102
+],
+"gnd",
+"gnd rail fill R4"
+],
+[
+"nwell",
+[
+788,
+131,
+852,
+188
+],
+null,
+"fill R4"
+],
+[
+"metal1",
+[
+788,
+180,
+852,
+188
+],
+"vddc",
+"vdd rail fill R4"
+],
+[
+"pwell",
+[
+788,
+245,
+852,
+282
+],
+null,
+"fill R3"
+],
+[
+"metal1",
+[
+788,
+274,
+852,
+282
+],
+"gnd",
+"gnd rail fill R3"
+],
+[
+"nwell",
+[
+788,
+188,
+852,
+245
+],
+null,
+"fill R3"
+],
+[
+"metal1",
+[
+788,
+188,
+852,
+196
+],
+"vddc",
+"vdd rail fill R3"
+],
+[
+"pwell",
+[
+788,
+282,
+852,
+319
+],
+null,
+"fill R2"
+],
+[
+"metal1",
+[
+788,
+282,
+852,
+290
+],
+"gnd",
+"gnd rail fill R2"
+],
+[
+"nwell",
+[
+788,
+319,
+852,
+376
+],
+null,
+"fill R2"
+],
+[
+"metal1",
+[
+788,
+368,
+852,
+376
+],
+"vddi",
+"vdd rail fill R2"
+],
+[
+"pwell",
+[
+788,
+433,
+852,
+470
+],
+null,
+"fill R1"
+],
+[
+"metal1",
+[
+788,
+462,
+852,
+470
+],
+"gnd",
+"gnd rail fill R1"
+],
+[
+"nwell",
+[
+788,
+376,
+852,
+433
+],
+null,
+"fill R1"
+],
+[
+"metal1",
+[
+788,
+376,
+852,
+384
+],
+"vddi",
+"vdd rail fill R1"
+],
+[
+"metal3",
+[
+686,
+28,
+876,
+34
+],
+"clk",
+"clk bridge XC1 -> XC0"
+],
+[
+"metal3",
+[
+764,
+0,
+858,
+8
+],
+"vddo",
+"vddo bridge"
+],
+[
+"metal3",
+[
+764,
+12,
+858,
+17
+],
+"vddl",
+"vddl bridge"
+]
+],
+"ports": [
+"a0",
+"a1",
+"a2",
+"a3",
+"a4",
+"a5",
+"a6",
+"a7",
+"b0",
+"b1",
+"b2",
+"b3",
+"b4",
+"b5",
+"b6",
+"b7",
+"cin",
+"clk",
+"s0",
+"s1",
+"s2",
+"s3",
+"s4",
+"s5",
+"s6",
+"s7",
+"cout0",
+"cout",
+"vddi",
+"vddc",
+"vddo",
+"vddl",
+"gnd"
+],
+"port_boxes": {
+"a0": [
+"metal2",
+[
+1351,
+465,
+1356,
+470
+]
+],
+"a4": [
+"metal2",
+[
+499,
+465,
+504,
+470
+]
+],
+"a1": [
+"metal2",
+[
+1201,
+465,
+1206,
+470
+]
+],
+"a5": [
+"metal2",
+[
+349,
+465,
+354,
+470
+]
+],
+"a2": [
+"metal2",
+[
+1051,
+465,
+1056,
+470
+]
+],
+"a6": [
+"metal2",
+[
+199,
+465,
+204,
+470
+]
+],
+"a3": [
+"metal2",
+[
+901,
+465,
+906,
+470
+]
+],
+"a7": [
+"metal2",
+[
+49,
+465,
+54,
+470
+]
+],
+"b0": [
+"metal2",
+[
+1342,
+465,
+1347,
+470
+]
+],
+"b4": [
+"metal2",
+[
+490,
+465,
+495,
+470
+]
+],
+"b1": [
+"metal2",
+[
+1192,
+465,
+1197,
+470
+]
+],
+"b5": [
+"metal2",
+[
+340,
+465,
+345,
+470
+]
+],
+"b2": [
+"metal2",
+[
+1042,
+465,
+1047,
+470
+]
+],
+"b6": [
+"metal2",
+[
+190,
+465,
+195,
+470
+]
+],
+"b3": [
+"metal2",
+[
+892,
+465,
+897,
+470
+]
+],
+"b7": [
+"metal2",
+[
+40,
+465,
+45,
+470
+]
+],
+"cin": [
+"metal2",
+[
+1461,
+465,
+1466,
+470
+]
+],
+"clk": [
+"metal3",
+[
+0,
+342,
+6,
+348
+]
+],
+"s0": [
+"metal1",
+[
+1568,
+54,
+1596,
+60
+]
+],
+"s4": [
+"metal1",
+[
+716,
+54,
+744,
+60
+]
+],
+"s1": [
+"metal1",
+[
+1418,
+54,
+1446,
+60
+]
+],
+"s5": [
+"metal1",
+[
+566,
+54,
+594,
+60
+]
+],
+"s2": [
+"metal1",
+[
+1268,
+54,
+1296,
+60
+]
+],
+"s6": [
+"metal1",
+[
+416,
+54,
+444,
+60
+]
+],
+"s3": [
+"metal1",
+[
+1118,
+54,
+1146,
+60
+]
+],
+"s7": [
+"metal1",
+[
+266,
+54,
+294,
+60
+]
+],
+"cout0": [
+"metal1",
+[
+968,
+54,
+996,
+60
+]
+],
+"cout": [
+"metal1",
+[
+116,
+54,
+144,
+60
+]
+],
+"vddi": [
+"metal2",
+[
+1632,
+368,
+1638,
+384
+]
+],
+"vddc": [
+"metal2",
+[
+1632,
+180,
+1638,
+196
+]
+],
+"vddo": [
+"metal3",
+[
+0,
+0,
+6,
+8
+]
+],
+"vddl": [
+"metal3",
+[
+0,
+12,
+6,
+17
+]
+],
+"gnd": [
+"metal2",
+[
+4,
+465,
+12,
+470
+]
+]
+},
+"probes": {
+"qa0": [
+"metal2",
+[
+1409,
+243,
+1414,
+265
+]
+],
+"qb0": [
+"metal2",
+[
+1383,
+243,
+1388,
+274
+]
+],
+"gb1_0": [
+"metal2",
+[
+1395,
+251,
+1400,
+271
+]
+],
+"pb1_0": [
+"metal2",
+[
+1474,
+242,
+1479,
+247
+]
+],
+"g10_0": [
+"metal2",
+[
+1469,
+152,
+1474,
+204
+]
+],
+"qa1": [
+"metal2",
+[
+1259,
+243,
+1264,
+256
+]
+],
+"qb1": [
+"metal2",
+[
+1233,
+243,
+1238,
+274
+]
+],
+"c2b_0": [
+"metal2",
+[
+1342,
+116,
+1347,
+129
+]
+],
+"qa2": [
+"metal2",
+[
+1109,
+243,
+1114,
+265
+]
+],
+"qb2": [
+"metal2",
+[
+1083,
+243,
+1088,
+274
+]
+],
+"c3b_0": [
+"metal2",
+[
+1169,
+98,
+1174,
+110
+]
+],
+"pb3_0": [
+"metal2",
+[
+1174,
+242,
+1179,
+247
+]
+],
+"qa3": [
+"metal2",
+[
+959,
+243,
+964,
+256
+]
+],
+"qb3": [
+"metal2",
+[
+933,
+243,
+938,
+265
+]
+],
+"pb4_0": [
+"metal2",
+[
+1024,
+242,
+1029,
+247
+]
+],
+"sc0": [
+"metal2",
+[
+1484,
+59,
+1489,
+76
+]
+],
+"sc1": [
+"metal2",
+[
+1334,
+59,
+1339,
+76
+]
+],
+"sc2": [
+"metal2",
+[
+1184,
+59,
+1189,
+76
+]
+],
+"sc3": [
+"metal2",
+[
+1034,
+59,
+1039,
+76
+]
+],
+"qa4": [
+"metal2",
+[
+557,
+243,
+562,
+265
+]
+],
+"qb4": [
+"metal2",
+[
+531,
+243,
+536,
+274
+]
+],
+"gb1_1": [
+"metal2",
+[
+543,
+251,
+548,
+271
+]
+],
+"pb1_1": [
+"metal2",
+[
+622,
+242,
+627,
+247
+]
+],
+"g10_1": [
+"metal2",
+[
+617,
+152,
+622,
+204
+]
+],
+"qa5": [
+"metal2",
+[
+407,
+243,
+412,
+256
+]
+],
+"qb5": [
+"metal2",
+[
+381,
+243,
+386,
+274
+]
+],
+"c2b_1": [
+"metal2",
+[
+490,
+116,
+495,
+129
+]
+],
+"qa6": [
+"metal2",
+[
+257,
+243,
+262,
+265
+]
+],
+"qb6": [
+"metal2",
+[
+231,
+243,
+236,
+274
+]
+],
+"c3b_1": [
+"metal2",
+[
+317,
+98,
+322,
+110
+]
+],
+"pb3_1": [
+"metal2",
+[
+322,
+242,
+327,
+247
+]
+],
+"qa7": [
+"metal2",
+[
+107,
+243,
+112,
+256
+]
+],
+"qb7": [
+"metal2",
+[
+81,
+243,
+86,
+265
+]
+],
+"pb4_1": [
+"metal2",
+[
+172,
+242,
+177,
+247
+]
+],
+"sc4": [
+"metal2",
+[
+632,
+59,
+637,
+76
+]
+],
+"sc5": [
+"metal2",
+[
+482,
+59,
+487,
+76
+]
+],
+"sc6": [
+"metal2",
+[
+332,
+59,
+337,
+76
+]
+],
+"sc7": [
+"metal2",
+[
+182,
+59,
+187,
+76
+]
+],
+"cout0c": [
+"metal2",
+[
+923,
+71,
+928,
+110
+]
+],
+"coutc": [
+"metal2",
+[
+71,
+71,
+76,
+110
+]
+],
+"qcin0": [
+"metal2",
+[
+1520,
+134,
+1525,
+311
+]
+],
+"cinb0": [
+"metal2",
+[
+1511,
+199,
+1516,
+211
+]
+],
+"cin1b": [
+"metal2",
+[
+659,
+199,
+664,
+211
+]
+]
+},
+"inst": {
+"XC1": {
+"type": "cla4_blk",
+"x": 0,
+"y": 0,
+"flip": false,
+"conn": {
+"a0": "a4",
+"a1": "a5",
+"a2": "a6",
+"a3": "a7",
+"b0": "b4",
+"b1": "b5",
+"b2": "b6",
+"b3": "b7",
+"cin": "XC1_cin_unused",
+"q0": "s4",
+"q1": "s5",
+"q2": "s6",
+"q3": "s7",
+"qc": "cout",
+"qcin": "cout0c",
+"cinb": "cin1b",
+"c4": "coutc",
+"clk": "clk",
+"vddi": "vddi",
+"vddc": "vddc",
+"vddo": "vddo",
+"vddl": "vddl",
+"gnd": "gnd"
+}
+},
+"XC0": {
+"type": "cla4_blk",
+"x": 852,
+"y": 0,
+"flip": false,
+"conn": {
+"a0": "a0",
+"a1": "a1",
+"a2": "a2",
+"a3": "a3",
+"b0": "b0",
+"b1": "b1",
+"b2": "b2",
+"b3": "b3",
+"cin": "cin",
+"q0": "s0",
+"q1": "s1",
+"q2": "s2",
+"q3": "s3",
+"qc": "cout0",
+"qcin": "qcin0",
+"cinb": "cinb0",
+"c4": "cout0c",
+"clk": "clk",
+"vddi": "vddi",
+"vddc": "vddc",
+"vddo": "vddo",
+"vddl": "vddl",
+"gnd": "gnd"
+}
+},
+"XRCI0": {
+"type": "tspc11",
+"x": 1448,
+"y": 282,
+"flip": false,
+"conn": {
+"d": "cin",
+"clk": "clk",
+"q": "qcin0"
+}
+},
+"XCI0": {
+"type": "inv",
+"x": 1498,
+"y": 188,
+"flip": true,
+"conn": {
+"in": "qcin0",
+"out": "cinb0"
+}
+},
+"XCI1": {
+"type": "inv",
+"x": 646,
+"y": 188,
+"flip": true,
+"conn": {
+"in": "cout0c",
+"out": "cin1b"
+}
+}
+}
+}

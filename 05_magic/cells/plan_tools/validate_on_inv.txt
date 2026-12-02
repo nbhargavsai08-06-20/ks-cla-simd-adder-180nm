@@ -1,0 +1,30 @@
+accepted INV rev 1 geometry: 48 rule checks, failures = 0 (expected 0)
+cuts predicted: 13 (Magic generated 13 [Meas, run1_draw/verify/cif_cuts.log])
+device nfet g=in s/d=['gnd', 'out'] b=['gnd'] W=10 L=2
+device pfet g=in s/d=['out', 'vdd'] b=['vdd'] W=20 L=2
+node gnd (n): area 50 l2 = 0.4050 um2, perim 30 l = 2.700 um
+node out (n): area 50 l2 = 0.4050 um2, perim 30 l = 2.700 um
+node out (p): area 100 l2 = 0.8100 um2, perim 50 l = 4.500 um
+node vdd (p): area 100 l2 = 0.8100 um2, perim 50 l = 4.500 um
+Magic [Meas]: nfet AS=AD 0.405 um2 PS=PD 2.70 um; pfet AS=AD 0.81 um2 PS=PD 4.50 um
+internal-net mapping plan->reference: none needed
+OK   | XP: pfet g=in s/d=['out', 'vdd'] b=vdd W=20 L=2 | plan device at (11, 43, 13, 63)
+OK   | XN: nfet g=in s/d=['gnd', 'out'] b=gnd W=10 L=2 | plan device at (11, 11, 13, 21)
+negative test 'm1 input pad moved 1 right (2 from output strap)': 1 failure(s); expected rule L13408 flagged: YES
+   FAIL | spacing m1/ndc/nsc/pc/pdc/psc to m1/ndc/nsc/pc/pdc/psc >= 3 (touching_ok) | 2 | 3 | Metal1 spacing < 3 (L13408-13409) | (14, 33)->(11, 36)
+negative test 'gate end-cap shortened to 2 below the nMOS': 1 failure(s); expected rule L13171 flagged: YES
+   FAIL | nfet at x 11..13, y 11..21: poly overhang below | 2 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+negative test 'poly contact moved down to touch the poly pad edge near ndiff': 7 failure(s); expected rule L1340 flagged: YES
+   FAIL | spacing pc to ndc/nsc/pdc/psc >= 2 (touching_illegal) | 1 | 2 | Poly contact spacing to diffusion contacts < 2 (L13405-13406) | (9, 22)->(8, 20)
+   FAIL | spacing m1/ndc/nsc/pc/pdc/psc to m1/ndc/nsc/pc/pdc/psc >= 3 (touching_ok) | 1 | 3 | Metal1 spacing < 3 (L13408-13409) | (10, 22)->(9, 20)
+negative test 'pMOS diffusion moved 1 closer to the n-well edge': 1 failure(s); expected rule L131 flagged: YES
+   FAIL | nwell overlap of pdc/pdiff/pfet >= 6 | 5 | 6 | N-well overlap of P-Diffusion < 6 (L13120-13121) | 
+negative test 'p-tie moved 1 closer to the nMOS': 3 failure(s); expected rule L131 flagged: YES
+   FAIL | spacing ndc/ndiff/nfet to psc >= 4 (touching_ok) | 3 | 4 | N-Diffusion spacing to P-Ohmic < 4 (L13153-13154) | (6, 11)->(7, 7)
+   FAIL | spacing nfet to psc >= 4 (touching_illegal) | 3 | 4 | N-Transistor space to P-Ohmic < 4 (L13186-13187) | (11, 11)->(7, 7)
+   FAIL | spacing ndc/ndiff/nfet/nsc/pdc/pdiff/pfet/psc to ndc/nsc/pdc/psc >= 4 (touching_ok) | 3 | 4 | Diffusion spacing to Diffusion contact < 4 (L13402-13403) | (7, 7)->(6, 11)
+negative test 'VDD strap narrowed to 2': 1 failure(s); expected rule L12979 flagged: YES
+   FAIL | width m1/ndc/nsc/pc/pdc/psc >= 3 | 46 cells | 3 | Metal1 width < 3 (L12979-12980) | [(6, 63), (6, 64), (6, 65)]
+pin-swap test on the NAND2 plan (labels a and b exchanged): mismatch reported = YES (4 failed device matches)
+pin-swap test on the NOR2 plan (labels a and b exchanged): mismatch reported = YES (4 failed device matches)
+RESULT: PASS: accepted INV clean = True, all 6 broken copies caught = True, A/B swaps caught = True

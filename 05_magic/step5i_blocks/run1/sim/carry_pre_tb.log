@@ -1,0 +1,98 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * carry_pre_tb.sp - step 5i carry block, pre-layout, 512 operating points, t = 1 ns (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddc                                       1.8
+vddl                                       1.8
+cinb                                       1.8
+gb1                                        1.8
+gb2                                        1.8
+gb3                                        1.8
+gb4                                          0
+pb1                                          0
+pb2                                        1.8
+pb3                                          0
+pb4                                        1.8
+qcin                                         0
+g10                                1.93332e-08
+xdut.xg10.n1                        9.6666e-09
+xdut.xg10.p1                          0.429502
+xdut.g21                           8.23058e-09
+xdut.xg21.n1                       2.74353e-09
+xdut.xg21.p1                            1.7563
+xdut.xp21.p1                               1.8
+xdut.p21                           1.26606e-08
+xdut.g32                           1.93332e-08
+xdut.xg32.n1                        9.6666e-09
+xdut.xg32.p1                          0.429502
+xdut.xp32.p1                          0.429502
+xdut.p32                           1.17623e-08
+xdut.g43                                   1.8
+xdut.xg43.n1                       3.33383e-09
+xdut.xg43.p1                               1.8
+xdut.xp43.p1                               1.8
+xdut.p43                           1.26606e-08
+c2b                                        1.8
+xdut.xg20.n1                          0.037844
+xdut.xg20.p1                               1.8
+c3b                                        1.8
+xdut.xg30.n1                          0.037844
+xdut.xg30.p1                               1.8
+xdut.g41b                          1.26606e-08
+xdut.xg41.n1                        6.2907e-09
+xdut.xg41.p1                               1.8
+xdut.p41b                                  1.8
+xdut.xp41.n1                          0.037844
+c4                                         1.8
+xdut.xg40.n1                       3.33384e-09
+xdut.xg40.p1                               1.8
+lo_c2b                             7.12264e-09
+lo_c3b                             7.12264e-09
+lo_c4                              7.12264e-09
+lo_g10                                     1.8
+v_qcin#branch                                0
+v_pb4#branch                                 0
+v_pb3#branch                                 0
+v_pb2#branch                                 0
+v_pb1#branch                                 0
+v_gb4#branch                                 0
+v_gb3#branch                                 0
+v_gb2#branch                                 0
+v_gb1#branch                                 0
+v_cinb#branch                                0
+vddl#branch                       -4.53244e-11
+vddc#branch                       -2.20227e-10
+
+ Reference value :  2.92750e-08 Reference value :  5.91350e-08 Reference value :  8.85440e-08 Reference value :  1.17115e-07 Reference value :  1.44535e-07 Reference value :  1.71285e-07 Reference value :  2.00295e-07 Reference value :  2.23535e-07 Reference value :  2.50493e-07 Reference value :  2.78150e-07 Reference value :  3.06384e-07 Reference value :  3.34515e-07 Reference value :  3.62335e-07 Reference value :  3.90874e-07 Reference value :  4.19415e-07 Reference value :  4.47325e-07 Reference value :  4.76055e-07 Reference value :  5.04275e-07
+No. of Data Rows : 54283
+iavg                =  -1.109726e-04 from=  1.000000e-10 to=  5.120050e-07
+pavg = 1.997507e-04
+Note: Simulation executed from .control section 
+ngspice exit code: 0

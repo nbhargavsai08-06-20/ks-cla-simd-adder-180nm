@@ -1,0 +1,16 @@
+VCD info: dumpfile sim/tb_behav_vs_struct.vcd opened for output.
+Directed vectors (inputs applied at a falling edge, result valid after the 2nd rising edge)
+  vec 0  CLA4 0+0+0 -> beh 0_0 str 0_0  |  SIMD8 m0 00+00+0 -> beh Cout 0 cout0 0 S 00, str 0 0 00
+  vec 1  CLA4 f+0+0 -> beh 0_f str 0_f  |  SIMD8 m0 ff+00+0 -> beh Cout 0 cout0 0 S ff, str 0 0 ff
+  vec 2  CLA4 f+0+1 -> beh 1_0 str 1_0  |  SIMD8 m0 ff+00+1 -> beh Cout 1 cout0 1 S 00, str 1 1 00
+  vec 3  CLA4 d+1+1 -> beh 0_f str 0_f  |  SIMD8 m1 ff+00+1 -> beh Cout 0 cout0 1 S f0, str 0 1 f0
+  vec 4  CLA4 9+6+1 -> beh 1_0 str 1_0  |  SIMD8 m0 ff+01+0 -> beh Cout 1 cout0 1 S 00, str 1 1 00
+  vec 5  CLA4 f+f+1 -> beh 1_f str 1_f  |  SIMD8 m1 ff+01+0 -> beh Cout 0 cout0 1 S f0, str 0 1 f0
+  vec 6  CLA4 a+5+0 -> beh 0_f str 0_f  |  SIMD8 m0 0f+01+0 -> beh Cout 0 cout0 1 S 10, str 0 1 10
+  vec 7  CLA4 8+8+0 -> beh 1_0 str 1_0  |  SIMD8 m1 0f+01+0 -> beh Cout 0 cout0 1 S 00, str 0 1 00
+  vec 8  CLA4 7+1+0 -> beh 0_8 str 0_8  |  SIMD8 m0 ff+ff+1 -> beh Cout 1 cout0 1 S ff, str 1 1 ff
+  vec 9  CLA4 0+0+1 -> beh 0_1 str 0_1  |  SIMD8 m1 ff+ff+1 -> beh Cout 1 cout0 1 S ef, str 1 1 ef
+CLA4 : 262158 cycle checks (all 512 inputs covered), 0 errors
+SIMD8: 262158 cycle checks (all 262144 inputs covered), 0 errors
+RESULT: PASS (behavioural == structural == golden)
+tb/tb_behav_vs_struct.v:121: $finish called at 2621610000 (1ps)

@@ -1,0 +1,13 @@
+nfet     1 device lines vs gates/nand2/nand2_tb.sp: 0 differences
+pfet     1 device lines vs gates/nand2/nand2_tb.sp: 0 differences
+inv      2 device lines vs gates/nand2/nand2_tb.sp: 0 differences
+nand2    4 device lines vs gates/nand2/nand2_tb.sp: 0 differences
+nor2     4 device lines vs gates/nor2/nor2_tb.sp: 0 differences
+aoi21    6 device lines vs gates/aoi21/aoi21_tb.sp: 0 differences
+oai21    6 device lines vs gates/oai21/oai21_tb.sp: 0 differences
+xnor2c  10 device lines vs gates/xnor2/xnor2_tb.sp: 0 differences
+xor2c   10 device lines vs gates/xor2/xor2_tb.sp: 0 differences
+tspc11  11 device lines vs flipflop/tspc/tspc_func_tb.sp: 0 differences
+note: tspc_func_tb nfet wrapper: MN d g s b CMOSN W={W} L={lch}
+      library nfet wrapper     : MN d g s b CMOSN W={W} L={lch} AD={W*ldiff} AS={W*ldiff} PD={(ldiff>0)*2*(W+ldiff)} PS={(ldiff>0)*2*(W+ldiff)}  (identical when ldiff = 0; proven by regress/)
+TEXT_CHECK PASS

@@ -1,0 +1,111 @@
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * nand2_tb.sp  --  step 4b: static cmos nand2 characterisation
+
+==== RUN 1: ldiff = 0 (no diffusion capacitance, primary) ====
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+a                                            0
+b                                            0
+y                                          1.8
+xg.n1                                 0.037844
+yl                                 7.12264e-09
+vb#branch                                    0
+va#branch                                    0
+vddl#branch                       -1.07155e-11
+vdd#branch                        -6.50319e-12
+
+ Reference value :  3.79650e-09 Reference value :  8.11450e-09 Reference value :  1.19725e-08 Reference value :  1.53055e-08 Reference value :  1.93545e-08 Reference value :  2.33115e-08
+No. of Data Rows : 25152
+---- truth table: AVG v(y) in the middle of each input state (cycle 2) ----
+vy_10               =  1.799820e+00 from=  9.400000e-09 to=  9.900500e-09
+vy_11               =  4.449783e-07 from=  1.040000e-08 to=  1.090050e-08
+vy_00               =  1.800000e+00 from=  1.240000e-08 to=  1.290050e-08
+vy_01               =  1.800000e+00 from=  1.340000e-08 to=  1.390050e-08
+AB=10: expected Y=1  PASS
+AB=11: expected Y=0  PASS
+AB=00: expected Y=1  PASS
+AB=01: expected Y=1  PASS
+TRUTH TABLE NAND2: PASS (4/4)
+---- output levels ----
+voh                 =  1.799820e+00 from=  9.400000e-09 to=  9.900500e-09
+vol                 =  4.449783e-07 from=  1.040000e-08 to=  1.090050e-08
+---- delays (50 %-50 %) and transition times (10-90 %), cycle 2 ----
+tp_b_r_yf           =  3.010249e-11 targ=  1.005510e-08 trig=  1.002500e-08
+tt_b_r_yf           =  3.946783e-11 targ=  1.008224e-08 trig=  1.004277e-08
+tp_b_f_yr           =  4.721427e-11 targ=  1.107221e-08 trig=  1.102500e-08
+tt_b_f_yr           =  6.043252e-11 targ=  1.110859e-08 trig=  1.104816e-08
+tp_a_r_yf           =  2.829630e-11 targ=  1.405330e-08 trig=  1.402500e-08
+tt_a_r_yf           =  4.104585e-11 targ=  1.408043e-08 trig=  1.403938e-08
+tp_a_f_yr           =  3.763256e-11 targ=  1.506263e-08 trig=  1.502500e-08
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+tt_a_f_yr           =  5.061583e-11 targ=  1.509686e-08 trig=  1.504625e-08
+---- glitch check: y extreme during input edges that must NOT change y ----
+g_a_r_10            =  1.796098e+00 at=  9.087500e-09
+g_a_f_00            =  1.698779e+00 at=  1.202750e-08
+g_b_r_01            =  1.800000e+00 at=  1.323450e-08
+g_b_f_00            =  1.741933e+00 at=  1.602950e-08
+---- average power of the gate (VDD only), 9-25 ns = 2 whole 8 ns patterns ----
+idd_avg             =  -6.699032e-06 from=  9.000000e-09 to=  2.500000e-08
+pavg = 1.205826e-05
+binary raw file "nand2_tb.raw"
+==== RUN 2: ldiff = 5 lambda = 0.45u (W&H diffusion ESTIMATE, sensitivity only) ====
+Reset re-loads circuit * nand2_tb.sp  --  step 4b: static cmos nand2 characterisation
+
+Circuit: * nand2_tb.sp  --  step 4b: static cmos nand2 characterisation
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+a                                            0
+b                                            0
+y                                          1.8
+xg.n1                                0.0379132
+yl                                 7.11605e-09
+vb#branch                                    0
+va#branch                                    0
+vddl#branch                       -1.07057e-11
+vdd#branch                        -6.48154e-12
+
+ Reference value :  0.00000e+00 Reference value :  4.25850e-09 Reference value :  8.53950e-09 Reference value :  1.24495e-08 Reference value :  1.65545e-08 Reference value :  2.08405e-08
+No. of Data Rows : 25152
+tpd_b_r_yf          =  4.252418e-11 targ=  1.006752e-08 trig=  1.002500e-08
+tpd_b_f_yr          =  6.441783e-11 targ=  1.108942e-08 trig=  1.102500e-08
+tpd_a_r_yf          =  3.669056e-11 targ=  1.406169e-08 trig=  1.402500e-08
+tpd_a_f_yr          =  4.883135e-11 targ=  1.507383e-08 trig=  1.502500e-08
+Note: Simulation executed from .control section 
+ngspice exit code: 0

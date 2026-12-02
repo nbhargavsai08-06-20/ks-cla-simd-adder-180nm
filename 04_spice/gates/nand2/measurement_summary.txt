@@ -1,0 +1,35 @@
+Step 4B NAND2 measurement summary  (Bhargav Sai N, 2025102032)
+[Sim] ngspice-42 batch run, 6 Nov 2026, TEMP = TNOM = 27 C, ../../../TSMC_180nm.txt (CMOSN/CMOSP,
+BSIM3v3.2 LEVEL 8), VDD = 1.8 V. NMOS 2 in series, W = 20 lambda = 1.80 um; PMOS 2 in parallel,
+W = 20 lambda = 1.80 um; L = 0.18 um. A drives the NMOS next to Y, B the NMOS next to GND.
+Load: one reference inverter (FO1). Inputs: ideal PWL, 50 ps edges, one input at a time.
+Source: logs/nand2_tb.log (.meas output). Window: cycle 2 (9-17 ns).
+
+Truth table (AVG v(y), mid-state)          result
+  AB=00  1.800000 V   expect 1             PASS
+  AB=01  1.800000 V   expect 1             PASS
+  AB=10  1.799820 V   expect 1             PASS
+  AB=11  4.45e-07 V   expect 0             PASS
+  TRUTH TABLE NAND2: PASS (4/4)
+VOH 1.79982 V (AB=10)   VOL 4.45e-07 V (AB=11)
+
+Output edge            cause (other input)     tp 50-50   transition 10-90
+  Y fall @10 ns        B rise  (A = 1)          30.10 ps   fall 39.47 ps
+  Y rise @11 ns        B fall  (A = 1)          47.21 ps   rise 60.43 ps
+  Y fall @14 ns        A rise  (B = 1)          28.30 ps   fall 41.05 ps
+  Y rise @15 ns        A fall  (B = 1)          37.63 ps   rise 50.62 ps
+
+Glitch check (y extreme on input edges that must not change y; expected y = 1.8 V)
+  A rise, 00->10 @9 ns    min 1.796 V
+  A fall, 10->00 @12 ns   min 1.699 V   (0.10 V dip, Miller coupling)
+  B rise, 00->01 @13 ns   min 1.800 V
+  B fall, 01->00 @16 ns   min 1.742 V
+
+Power: avg i(VDD) = -6.699 uA over 9-25 ns (two 8 ns patterns) -> Pavg = 12.06 uW
+  (NAND2 supply only; load inverter on VDDL; each input toggles 4x and Y toggles 4x per 8 ns)
+
+Run 2, ESTIMATED diffusion (AS=AD=W*5 lambda, PS=PD=2W+10 lambda), delays only:
+  B rise -> Y fall 42.52 ps | B fall -> Y rise 64.42 ps | A rise -> Y fall 36.69 ps | A fall -> Y rise 48.83 ps
+
+Warnings: "Pd = 0 is less than W", "Ps = 0 is less than W" (no AD/AS/PD/PS in Run 1);
+          "plot not available during batch simulation". Errors: none.

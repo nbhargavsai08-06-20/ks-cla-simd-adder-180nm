@@ -1,0 +1,36 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Wed Dec  2 03:43:27 2026
+| Host         : Bhargav08 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file {C:/Sem 3/vlsi_pro/09_part3_fpga/build_v5/fpga_cla4_hdmi_top/utilization_hier.rpt}
+| Design       : fpga_cla4_hdmi_top
+| Device       : xc7s50csga324-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+---------------+------------+------------+---------+------+-----+--------+--------+------------+
+|        Instance        |     Module    | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------------+---------------+------------+------------+---------+------+-----+--------+--------+------------+
+| fpga_cla4_hdmi_top     |         (top) |        787 |        749 |      38 |    0 | 423 |      0 |      0 |          0 |
+|   (fpga_cla4_hdmi_top) |         (top) |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   u_dvi                |     p3_dvi_tx |        366 |        366 |       0 |    0 |  75 |      0 |      0 |          0 |
+|     (u_dvi)            |     p3_dvi_tx |        356 |        356 |       0 |    0 |  30 |      0 |      0 |          0 |
+|   u_scope              | p5_roll_scope |        323 |        285 |      38 |    0 | 121 |      0 |      0 |          0 |
+|   u_sys                |   p5_cla4_sys |         99 |         99 |       0 |    0 | 227 |      0 |      0 |          0 |
+|     (u_sys)            |   p5_cla4_sys |         37 |         37 |       0 |    0 |  72 |      0 |      0 |          0 |
+|     u_ctrl             |       p5_ctrl |         41 |         41 |       0 |    0 | 100 |      0 |      0 |          0 |
++------------------------+---------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

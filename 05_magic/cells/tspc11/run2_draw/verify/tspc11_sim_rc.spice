@@ -1,0 +1,90 @@
+* NGSPICE file created from tspc11_flat.ext - technology: scmos
+
+
+.subckt tspc11 d clk q qb9 vdd gnd
+M1000 gnd.t2 d.t0 a_6_11.t0 Gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1001 s1 d.t1 vdd.t2 Vdd CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1002 gnd.t3 a_29_11.t2 s3 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1003 s2 clk.t0 gnd.t1 Gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1004 vdd.t1 clk.t1 a_29_11.t1 Vdd CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 q.t1 qb9.t2 gnd.t0 Gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 a_6_11.t1 clk.t2 s1 Vdd CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 q.t0 qb9.t3 vdd.t0 Vdd CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1008 a_29_11.t0 a_6_11.t2 s2 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 qb9.t1 a_29_11.t3 vdd.t3 Vdd CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 s3 clk.t3 qb9.t0 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+R0 d.n0 d.t1 96.25
+R1 d.n0 d.t0 77
+R2 d d.n0 5.44
+R3 a_6_11.n0 a_6_11.t2 59.3
+R4 a_6_11.n0 a_6_11.t0 8.712
+R5 a_6_11.t1 a_6_11.n0 7.326
+R6 gnd.n1 gnd.t0 8.33
+R7 gnd.n1 gnd.t3 7.265
+R8 gnd.n2 gnd.n0 6.16
+R9 gnd.n0 gnd.t2 2.01
+R10 gnd.n0 gnd.t1 1.005
+R11 gnd.n2 gnd.n1 0.42
+R12 gnd gnd.n2 0.16
+R13 vdd.n1 vdd.t0 8.275
+R14 vdd.n2 vdd.t2 7.272
+R15 vdd.n1 vdd.n0 6.51
+R16 vdd.n0 vdd.t3 1.125
+R17 vdd.n0 vdd.t1 1.125
+R18 vdd.n2 vdd.n1 0.42
+R19 vdd vdd.n2 0.08
+R20 a_29_11.n0 a_29_11.t3 100.1
+R21 a_29_11.n0 a_29_11.t2 92.4
+R22 a_29_11.t1 a_29_11.n1 8.088
+R23 a_29_11.n1 a_29_11.t0 7.591
+R24 a_29_11.n1 a_29_11.n0 5.893
+R25 clk.t3 clk.t0 223.3
+R26 clk.t0 clk.t2 161.7
+R27 clk.n0 clk.t3 123.2
+R28 clk.n0 clk.t1 69.3
+R29 clk clk.n0 5.448
+R30 qb9.n0 qb9.t2 72.6
+R31 qb9.n0 qb9.t3 53.35
+R32 qb9 qb9.t1 7.955
+R33 qb9.n1 qb9.t0 7.765
+R34 qb9.n1 qb9.n0 5.705
+R35 qb9 qb9.n1 0.24
+R36 q q.t1 8.25
+R37 q q.t0 7.875
+C0 qb9 gnd 0.32fF
+C1 q gnd 0.22fF
+C2 d gnd 0.17fF
+C3 clk gnd 0.79fF
+C4 qb9 vdd 0.58fF
+C5 q vdd 0.25fF
+C6 d vdd 0.12fF
+C7 q qb9 0.08fF
+C8 clk vdd 0.34fF
+C9 clk qb9 0.06fF
+C10 clk d 0.07fF
+C11 vdd.t2 Gnd 0.67fF
+C12 vdd.t3 Gnd 0.10fF
+C13 vdd.t1 Gnd 0.10fF
+C14 vdd.n0 Gnd 0.21fF $ **FLOATING
+C15 vdd.t0 Gnd 0.37fF
+C16 vdd.n1 Gnd 2.46fF $ **FLOATING
+C17 vdd.n2 Gnd 1.22fF $ **FLOATING
+C18 q Gnd 0.00fF
+C19 qb9 Gnd 0.00fF
+C20 clk Gnd -0.00fF
+C21 d Gnd 0.00fF
+C22 gnd Gnd 0.11fF
+C23 vdd Gnd 5.37fF
+.ends
+

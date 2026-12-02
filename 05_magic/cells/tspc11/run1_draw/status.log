@@ -1,0 +1,54 @@
+=== Step 5F-T TSPC11 run1_draw layout ===
+INV copy in the run folder: ee2d7da176a5fc067a2bf66c89c11ea9 (accepted ee2d7da176a5fc067a2bf66c89c11ea9)
+plan tables: RESULT: OK, tspc9 49 rectangles / 5 ports (d clk qb9 vdd gnd), 66 x 94; tspc11 2 instances + 1 parent rectangle(s) / 6 ports (d clk q qb9 vdd gnd), 90 x 94
+magic exit code: 0
+SELFTEST | PASS | DRC engine flagged 1 error(s) on the deliberate violation
+DRC tspc9: drc list count total = 0
+DRC tspc11: drc list count total = 1
+DRC tspc11_flat: drc list count total = 1
+magic log ERR lines: 0 
+made: magic/tspc9.mag
+made: magic/tspc11.mag
+made: magic/tspc11_flat.mag
+made: magic/tspc9.ext
+made: magic/tspc11_flat.ext
+made: magic/tspc9_lvs.spice
+made: magic/tspc9_pex.spice
+made: magic/tspc11_flat_lvs.spice
+made: magic/tspc11_flat_pex.spice
+made: magic/tspc9.cif
+made: magic/tspc11_flat.cif
+made: magic/tspc11.gds
+INV copy after Magic: ee2d7da176a5fc067a2bf66c89c11ea9 (must equal ee2d7da176a5fc067a2bf66c89c11ea9)
+magic (RC) exit code: 0 | ERR lines: 0 
+made: magic_rc/tspc11_rc.spice, 0 resistor line(s), 0 on clk
+mag vs plan, tspc9: RESULT: PASS, tspc9 equals the approved plan
+mag vs plan, tspc11 parent: RESULT: FAIL, 6 difference(s)
+mag vs plan, tspc11_flat: RESULT: PASS, tspc11_flat equals the approved plan
+cuts tspc9: RESULT: PASS, cuts equal the plan (38 active, 4 poly)
+cuts tspc11_flat: RESULT: PASS, cuts equal the plan (50 active, 5 poly)
+reference netlists: RESULT: OK, tspc11 11 devices (ports d clk q qb9 vdd gnd), tspc9 9 devices
+device/port/bulk/stack/junction checks tspc9: RESULT: PASS, 0 failed check(s); stack order: PASS
+device/port/bulk/stack/junction checks tspc11: RESULT: PASS, 0 failed check(s); stack order: PASS
+  STACK | PASS | pex: MP1A pfet gate d terminals ['s1', 'vdd']: found M1001 (stage 1: d gate at VDD)
+  STACK | PASS | pex: MP1B pfet gate clk terminals ['s1', 'x']: found M1006 (stage 1: clk gate next to x)
+  STACK | PASS | pex: MN1 nfet gate d terminals ['gnd', 'x']: found M1000 (stage 1 nMOS)
+  STACK | PASS | pex: MP2 pfet gate clk terminals ['vdd', 'y']: found M1004 (stage 2 precharge)
+  STACK | PASS | pex: MN2A nfet gate x terminals ['s2', 'y']: found M1008 (stage 2: x gate next to y)
+  STACK | PASS | pex: MN2B nfet gate clk terminals ['gnd', 's2']: found M1003 (stage 2: clk gate at GND)
+  STACK | PASS | pex: MP3 pfet gate y terminals ['qb9', 'vdd']: found M1009 (stage 3 pMOS)
+  STACK | PASS | pex: MN3A nfet gate clk terminals ['qb9', 's3']: found M1010 (stage 3: clk gate next to qb9)
+  STACK | PASS | pex: MN3B nfet gate y terminals ['gnd', 's3']: found M1002 (stage 3: y gate at GND)
+  STACK | PASS | pex: MPO pfet gate qb9 terminals ['q', 'vdd']: found M1007 (output INV pMOS (accepted cell))
+  STACK | PASS | pex: MNO nfet gate qb9 terminals ['gnd', 'q']: found M1005 (output INV nMOS (accepted cell))
+sim netlist (lvs): RESULT: OK, 11 model names, 13 net names, 1 subckt name, 1 .global line(s) removed; no other change
+sim netlist (pex): RESULT: OK, 11 model names, 25 net names, 1 subckt name, 1 .global line(s) removed; no other change
+sim netlist (rc): RESULT: OK, 11 model names, 25 net names, 1 subckt name, 1 .global line(s) removed; no other change
+hand clk R: RESULT: OK, 7 resistors; clk pin -> MP1B gate 530.6 ohm, -> MN2B gate 368.9 ohm
+cap totals: RESULT: OK, s3 0.000 fF, s2 0.031 fF, q 0.557 fF, qb9 1.629 fF, x 0.887 fF, s1 0.000 fF, y 1.864 fF, clk 1.701 fF, d 0.450 fF
+  RC: clk-net resistors: 0, total of their values 0.00 ohm
+netgen tspc9 exit code: 0
+netgen tspc9: Circuits match uniquely. Netlists match uniquely. Result: Circuits match uniquely. 
+netgen tspc11 exit code: 0
+netgen tspc11: Circuits match uniquely. Netlists match uniquely. Result: Circuits match uniquely. 
+existing files: ALL 1029 UNCHANGED

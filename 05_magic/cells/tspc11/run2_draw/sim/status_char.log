@@ -1,0 +1,44 @@
+=== Step 5F-T TSPC11 run2_draw char, Sun Nov  8 23:41:36 UTC 2026, ngspice: ** ngspice-45.2 : Circuit level simulation program ===
+testbenches a_pre_4e: RESULT: OK, 18 testbenches written for case a_pre_4e
+testbenches c_post_devices: RESULT: OK, 2 testbenches written for case c_post_devices
+testbenches d_post_pex: RESULT: OK, 10 testbenches written for case d_post_pex
+testbenches e_pex_cw_p20: RESULT: OK, 5 testbenches written for case e_pex_cw_p20
+testbenches e_pex_cw_m20: RESULT: OK, 5 testbenches written for case e_pex_cw_m20
+f_post_rc DUT (C extraction + Magic extresist R): RESULT: OK, 11 devices + 38 R + all C of the C extraction, 0 failed check(s)
+  clk pin -> gate R [Meas, Magic extresist]: M1003 (clk.t0) 351.9 ohm, M1004 (clk.t1) 74.7 ohm, M1006 (clk.t2) 513.6 ohm, M1010 (clk.t3) 128.6 ohm
+testbenches f_post_rc: RESULT: OK, 10 testbenches written for case f_post_rc
+testbenches f_hand_clkR: RESULT: OK, 10 testbenches written for case f_hand_clkR
+sim a_pre_4e: func 32/32 PASS | ngspice runs: 18, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim c_post_devices: func 32/32 PASS | ngspice runs: 2, non-zero exits: 0
+sim d_post_pex: func 32/32 PASS | ngspice runs: 18, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim e_pex_cw_m20: func n/a or FAIL | ngspice runs: 13, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim e_pex_cw_p20: func n/a or FAIL | ngspice runs: 13, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim f_hand_clkR: func 32/32 PASS | ngspice runs: 18, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim f_post_rc: func 32/32 PASS | ngspice runs: 18, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+summary: RESULT: summary of 7 case(s): a_pre_4e func PASS, c_post_devices func PASS, d_post_pex func PASS, e_pex_cw_p20 func n/a, e_pex_cw_m20 func n/a, f_post_rc func PASS, f_hand_clkR func PASS
+case a vs Step 4E logs: 14 of 16 test logs identical (every .meas value, RES/NOMINAL and PASS/FAIL line)
+existing files (char): ALL 1114 UNCHANGED

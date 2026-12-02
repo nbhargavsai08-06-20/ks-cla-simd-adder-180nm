@@ -1,0 +1,80 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * carry_post_tb.sp - step 5i carry block, post-layout, 512 operating points, t = 1 ns (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddc                                       1.8
+vddl                                       1.8
+cinb                                       1.8
+gb1                                        1.8
+gb2                                        1.8
+gb3                                        1.8
+gb4                                          0
+pb1                                          0
+pb2                                        1.8
+pb3                                          0
+pb4                                        1.8
+qcin                                         0
+xdut.xg41/y                        1.26536e-08
+c4                                         1.8
+xdut.xp41/y                                1.8
+xdut.xp32/y                        1.10227e-08
+c3b                                        1.8
+g10                                1.93191e-08
+xdut.xg32/y                        1.93191e-08
+xdut.xp43/y                         1.1872e-08
+xdut.xg41/a                         8.2217e-09
+xdut.xg43/y                                1.8
+c2b                                        1.8
+xdut.xp41/b                         1.1872e-08
+lo_c2b                             7.12264e-09
+lo_c3b                             7.12264e-09
+lo_c4                              7.12264e-09
+lo_g10                                     1.8
+v_qcin#branch                                0
+v_pb4#branch                                 0
+v_pb3#branch                                 0
+v_pb2#branch                                 0
+v_pb1#branch                                 0
+v_gb4#branch                                 0
+v_gb3#branch                                 0
+v_gb2#branch                                 0
+v_gb1#branch                                 0
+v_cinb#branch                                0
+vddl#branch                       -4.53244e-11
+vddc#branch                       -2.20053e-10
+
+ Reference value :  2.31850e-08 Reference value :  4.46550e-08 Reference value :  6.88111e-08 Reference value :  9.17950e-08 Reference value :  1.13945e-07 Reference value :  1.31665e-07 Reference value :  1.55151e-07 Reference value :  1.77985e-07 Reference value :  2.00119e-07 Reference value :  2.21275e-07 Reference value :  2.43705e-07 Reference value :  2.66615e-07 Reference value :  2.89301e-07 Reference value :  3.12485e-07 Reference value :  3.36103e-07 Reference value :  3.59157e-07 Reference value :  3.82405e-07 Reference value :  4.06045e-07 Reference value :  4.29525e-07 Reference value :  4.53504e-07 Reference value :  4.77370e-07 Reference value :  5.01145e-07
+No. of Data Rows : 54321
+iavg                =  -1.700529e-04 from=  1.000000e-10 to=  5.120038e-07
+pavg = 3.060952e-04
+Note: Simulation executed from .control section 
+ngspice exit code: 0

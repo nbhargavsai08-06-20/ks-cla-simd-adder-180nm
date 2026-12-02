@@ -1,0 +1,1 @@
+CHECK_RESULT simd8_pre_sweep_m1_T650 checks=740 failures=0

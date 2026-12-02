@@ -1,0 +1,58 @@
+Step 5F-T rev 1: validation of check_corners_tspc.py on every cell plan (Bhargav Sai N, 2025102032), run from 05_magic/cells/
+Expected: 0 corners on all Magic-clean plans; the run1 tspc11 plan flagged at the corner Magic reported ({62 40 65 41}); plan_rev1 clean.
+== inv/scripts/inv_rev1_table.py
+OK   | Metal1 width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+== nand2/plan/make_nand2_plan.py
+OK   | Metal1 width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+== nor2/plan/make_nor2_plan.py
+OK   | Metal1 width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+== aoi21/plan/make_aoi21_plan.py
+OK   | Metal1 width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+== oai21/plan/make_oai21_plan.py
+OK   | Metal1 width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+== oai21/plan_rev1/make_oai21_plan.py
+OK   | Metal1 width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+== tspc11/plan/make_tspc9_plan.py
+OK   | Metal1 width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+== tspc11/plan/make_tspc11_plan.py
+FAIL | Metal1 width < 3 (concave-corner extension, d = 3) | 2 corner(s) [(62, 38), (62, 40)]
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+== tspc11/plan_rev1/make_tspc11_plan.py
+OK   | Metal1 width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+RESULT: 2 corner error(s) in 1 file(s)
+Note: oai21/plan (run1) had a 1-lambda metal1 NOTCH (a spacing-type error, found by gate3_scripts_rev1/check_plan_notches.py), not a width error, so this width check correctly does not flag it.

@@ -1,0 +1,51 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * regression copy of inverter/inverter_tb.sp for step 4f (bhargav 2025102032).
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+in                                           0
+out                                        1.8
+out2                               7.12264e-09
+vin#branch                                   0
+vddl#branch                       -1.07155e-11
+vdd#branch                        -1.31774e-11
+
+
+No. of Data Rows : 21068
+==== inverter_tb measurements (3rd input period, 9 ns - 13 ns) ====
+vol                 =  1.138190e-08 from=  1.000000e-08 to=  1.090050e-08
+voh                 =  1.800000e+00 from=  1.200000e-08 to=  1.290050e-08
+trise               =  4.575345e-11 targ=  1.108687e-08 trig=  1.104112e-08
+tfall               =  3.719997e-11 targ=  9.075844e-09 trig=  9.038644e-09
+tphl                =  2.736369e-11 targ=  9.052364e-09 trig=  9.025000e-09
+tplh                =  3.130659e-11 targ=  1.105631e-08 trig=  1.102500e-08
+tpd = 2.933514e-11
+idd_avg             =  -4.710656e-06 from=  5.000000e-09 to=  2.100000e-08
+pavg = 8.479181e-06
+tin_r               =  4.000000e-11 targ=  9.045000e-09 trig=  9.005000e-09
+binary raw file "inverter_tb_lib.raw"
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+Note: Simulation executed from .control section 

@@ -1,0 +1,2886 @@
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Reset re-loads circuit * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Circuit: * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+cin                                          0
+xdut.xra0.s1                          0.429502
+xdut.xra0.x                        1.17623e-08
+xdut.xra0.y                                1.8
+xdut.xra0.s2                          0.037844
+xdut.nqa0                             0.372201
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                          0.429502
+xdut.xra2.x                        1.17623e-08
+xdut.xra2.y                                1.8
+xdut.xra2.s2                          0.037844
+xdut.nqa2                             0.372201
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.p2t                     7.06225e-09
+xdut.xcore.g2t                             1.8
+xdut.xcore.p4t                     7.06225e-09
+xdut.xcore.g4t                             1.8
+xdut.xcore.c1                              1.8
+xdut.xcore.xc1.n1                  6.66767e-09
+xdut.xcore.xc1.p1                          1.8
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xc2.n1                  1.26606e-08
+xdut.xcore.xc2.p1                          1.8
+xdut.xcore.c3                              1.8
+xdut.xcore.xc3.n1                  6.66767e-09
+xdut.xcore.xc3.p1                          1.8
+xdut.xcore.c4b                     1.26606e-08
+xdut.xcore.xc4.n1                  1.26606e-08
+xdut.xcore.xc4.p1                          1.8
+xdut.c4                                    1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                          1.8
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.x                   1.45062e-08
+xdut.xcore.xs3.n0                   7.2531e-09
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  3.33384e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10595e-06
+vddc#branch                       -4.67631e-10
+vddi#branch                       -1.30141e-06
+
+ Reference value :  4.51500e-10 Reference value :  1.01550e-09 Reference value :  1.49570e-09 Reference value :  2.04150e-09 Reference value :  2.59050e-09 Reference value :  3.11750e-09 Reference value :  3.64550e-09 Reference value :  4.16550e-09 Reference value :  4.67150e-09 Reference value :  5.17150e-09 Reference value :  5.66950e-09 Reference value :  6.10510e-09 Reference value :  6.63750e-09 Reference value :  7.17950e-09 Reference value :  7.64150e-09 Reference value :  8.16450e-09 Reference value :  8.72850e-09 Reference value :  9.26150e-09 Reference value :  9.82950e-09 Reference value :  1.03735e-08 Reference value :  1.09335e-08 Reference value :  1.14475e-08 Reference value :  1.19355e-08 Reference value :  1.24655e-08 Reference value :  1.29950e-08 Reference value :  1.35315e-08 Reference value :  1.40705e-08 Reference value :  1.45650e-08 Reference value :  1.51055e-08 Reference value :  1.56475e-08 Reference value :  1.61535e-08 Reference value :  1.66505e-08 Reference value :  1.71125e-08 Reference value :  1.76395e-08 Reference value :  1.81775e-08 Reference value :  1.86845e-08 Reference value :  1.91835e-08 Reference value :  1.97255e-08 Reference value :  2.02395e-08 Reference value :  2.07435e-08 Reference value :  2.12685e-08 Reference value :  2.17855e-08 Reference value :  2.23115e-08 Reference value :  2.28115e-08 Reference value :  2.33675e-08 Reference value :  2.39205e-08 Reference value :  2.44345e-08 Reference value :  2.49715e-08 Reference value :  2.55135e-08 Reference value :  2.60315e-08 Reference value :  2.65735e-08 Reference value :  2.71055e-08 Reference value :  2.76525e-08 Reference value :  2.81315e-08 Reference value :  2.86265e-08 Reference value :  2.89615e-08 Reference value :  2.93655e-08 Reference value :  2.97605e-08 Reference value :  3.01765e-08 Reference value :  3.06495e-08 Reference value :  3.11350e-08 Reference value :  3.16805e-08
+No. of Data Rows : 32651
+m                   =  -1.784512e-07 from=  3.192000e-09 to=  3.382500e-09
+m                   =  3.086015e-07 from=  3.192000e-09 to=  3.382500e-09
+m                   =  6.259209e-06 from=  3.192000e-09 to=  3.382500e-09
+m                   =  1.299164e-07 from=  3.192000e-09 to=  3.382500e-09
+m                   =  1.799996e+00 from=  3.192000e-09 to=  3.382500e-09
+m                   =  1.800005e+00 from=  3.952000e-09 to=  4.142500e-09
+m                   =  1.800005e+00 from=  3.952000e-09 to=  4.142500e-09
+m                   =  1.799962e+00 from=  3.952000e-09 to=  4.142500e-09
+m                   =  1.800002e+00 from=  3.952000e-09 to=  4.142500e-09
+m                   =  -1.678549e-08 from=  3.952000e-09 to=  4.142500e-09
+m                   =  4.345200e-07 from=  4.712000e-09 to=  4.902500e-09
+m                   =  3.337489e-07 from=  4.712000e-09 to=  4.902500e-09
+m                   =  5.630423e-06 from=  4.712000e-09 to=  4.902500e-09
+m                   =  1.114180e-07 from=  4.712000e-09 to=  4.902500e-09
+m                   =  1.799996e+00 from=  4.712000e-09 to=  4.902500e-09
+m                   =  1.800005e+00 from=  5.472000e-09 to=  5.662500e-09
+m                   =  1.800005e+00 from=  5.472000e-09 to=  5.662500e-09
+m                   =  1.800003e+00 from=  5.472000e-09 to=  5.662500e-09
+m                   =  1.800003e+00 from=  5.472000e-09 to=  5.662500e-09
+m                   =  1.735565e-06 from=  5.472000e-09 to=  5.662500e-09
+m                   =  1.763876e-06 from=  6.232000e-09 to=  6.422500e-09
+m                   =  1.763509e-06 from=  6.232000e-09 to=  6.422500e-09
+m                   =  1.800007e+00 from=  6.232000e-09 to=  6.422500e-09
+m                   =  1.800007e+00 from=  6.232000e-09 to=  6.422500e-09
+m                   =  3.412218e-06 from=  6.232000e-09 to=  6.422500e-09
+m                   =  1.766921e-06 from=  6.992000e-09 to=  7.182500e-09
+m                   =  1.766970e-06 from=  6.992000e-09 to=  7.182500e-09
+m                   =  4.015743e-07 from=  6.992000e-09 to=  7.182500e-09
+m                   =  1.458319e-05 from=  6.992000e-09 to=  7.182500e-09
+m                   =  1.800001e+00 from=  6.992000e-09 to=  7.182500e-09
+m                   =  8.267428e-07 from=  7.752000e-09 to=  7.942500e-09
+m                   =  1.766440e-06 from=  7.752000e-09 to=  7.942500e-09
+m                   =  1.800005e+00 from=  7.752000e-09 to=  7.942500e-09
+m                   =  1.800003e+00 from=  7.752000e-09 to=  7.942500e-09
+m                   =  1.728973e-06 from=  7.752000e-09 to=  7.942500e-09
+m                   =  1.767075e-06 from=  8.512000e-09 to=  8.702500e-09
+m                   =  1.767202e-06 from=  8.512000e-09 to=  8.702500e-09
+m                   =  1.766813e-06 from=  8.512000e-09 to=  8.702500e-09
+m                   =  1.800007e+00 from=  8.512000e-09 to=  8.702500e-09
+m                   =  -2.138910e-07 from=  8.512000e-09 to=  8.702500e-09
+m                   =  1.766866e-06 from=  9.272000e-09 to=  9.462500e-09
+m                   =  1.767169e-06 from=  9.272000e-09 to=  9.462500e-09
+m                   =  1.770137e-06 from=  9.272000e-09 to=  9.462500e-09
+m                   =  -1.856480e-07 from=  9.272000e-09 to=  9.462500e-09
+m                   =  1.800007e+00 from=  9.272000e-09 to=  9.462500e-09
+m                   =  -1.050499e-07 from=  1.003200e-08 to=  1.022250e-08
+m                   =  1.183748e-05 from=  1.003200e-08 to=  1.022250e-08
+m                   =  -2.309690e-07 from=  1.003200e-08 to=  1.022250e-08
+m                   =  1.799925e+00 from=  1.003200e-08 to=  1.022250e-08
+m                   =  1.958862e-05 from=  1.003200e-08 to=  1.022250e-08
+m                   =  1.800005e+00 from=  1.079200e-08 to=  1.098250e-08
+m                   =  1.800005e+00 from=  1.079200e-08 to=  1.098250e-08
+m                   =  1.800005e+00 from=  1.079200e-08 to=  1.098250e-08
+m                   =  1.799999e+00 from=  1.079200e-08 to=  1.098250e-08
+m                   =  -4.517797e-05 from=  1.079200e-08 to=  1.098250e-08
+m                   =  -1.115025e-07 from=  1.155200e-08 to=  1.174250e-08
+m                   =  1.137054e-05 from=  1.155200e-08 to=  1.174250e-08
+m                   =  -3.413314e-07 from=  1.155200e-08 to=  1.174250e-08
+m                   =  -4.470259e-05 from=  1.155200e-08 to=  1.174250e-08
+m                   =  1.800058e+00 from=  1.155200e-08 to=  1.174250e-08
+m                   =  1.800005e+00 from=  1.231200e-08 to=  1.250250e-08
+m                   =  1.800005e+00 from=  1.231200e-08 to=  1.250250e-08
+m                   =  1.800002e+00 from=  1.231200e-08 to=  1.250250e-08
+m                   =  1.799996e+00 from=  1.231200e-08 to=  1.250250e-08
+m                   =  -6.410355e-05 from=  1.231200e-08 to=  1.250250e-08
+m                   =  1.764488e-07 from=  1.307200e-08 to=  1.326250e-08
+m                   =  2.405132e-05 from=  1.307200e-08 to=  1.326250e-08
+m                   =  -2.634275e-06 from=  1.307200e-08 to=  1.326250e-08
+m                   =  -6.227557e-05 from=  1.307200e-08 to=  1.326250e-08
+m                   =  1.800109e+00 from=  1.307200e-08 to=  1.326250e-08
+m                   =  1.800005e+00 from=  1.383200e-08 to=  1.402250e-08
+m                   =  1.800005e+00 from=  1.383200e-08 to=  1.402250e-08
+m                   =  1.800002e+00 from=  1.383200e-08 to=  1.402250e-08
+m                   =  1.799996e+00 from=  1.383200e-08 to=  1.402250e-08
+m                   =  -6.433715e-05 from=  1.383200e-08 to=  1.402250e-08
+m                   =  1.763462e-06 from=  1.459200e-08 to=  1.478250e-08
+m                   =  1.763821e-06 from=  1.459200e-08 to=  1.478250e-08
+m                   =  1.771054e-06 from=  1.459200e-08 to=  1.478250e-08
+m                   =  -1.879668e-07 from=  1.459200e-08 to=  1.478250e-08
+m                   =  1.800003e+00 from=  1.459200e-08 to=  1.478250e-08
+m                   =  -1.073877e-07 from=  1.535200e-08 to=  1.554250e-08
+m                   =  1.159275e-05 from=  1.535200e-08 to=  1.554250e-08
+m                   =  -4.693542e-07 from=  1.535200e-08 to=  1.554250e-08
+m                   =  1.800069e+00 from=  1.535200e-08 to=  1.554250e-08
+m                   =  1.800007e+00 from=  1.535200e-08 to=  1.554250e-08
+m                   =  1.800005e+00 from=  1.611200e-08 to=  1.630250e-08
+m                   =  1.800005e+00 from=  1.611200e-08 to=  1.630250e-08
+m                   =  1.800005e+00 from=  1.611200e-08 to=  1.630250e-08
+m                   =  -1.333743e-05 from=  1.611200e-08 to=  1.630250e-08
+m                   =  -1.820443e-07 from=  1.611200e-08 to=  1.630250e-08
+m                   =  -1.115269e-07 from=  1.687200e-08 to=  1.706250e-08
+m                   =  1.135147e-05 from=  1.687200e-08 to=  1.706250e-08
+m                   =  -3.915990e-07 from=  1.687200e-08 to=  1.706250e-08
+m                   =  1.800064e+00 from=  1.687200e-08 to=  1.706250e-08
+m                   =  1.800005e+00 from=  1.687200e-08 to=  1.706250e-08
+m                   =  1.800005e+00 from=  1.763200e-08 to=  1.782250e-08
+m                   =  1.800005e+00 from=  1.763200e-08 to=  1.782250e-08
+m                   =  1.800002e+00 from=  1.763200e-08 to=  1.782250e-08
+m                   =  -3.926774e-06 from=  1.763200e-08 to=  1.782250e-08
+m                   =  -6.433780e-05 from=  1.763200e-08 to=  1.782250e-08
+m                   =  1.765181e-07 from=  1.839200e-08 to=  1.858250e-08
+m                   =  2.409196e-05 from=  1.839200e-08 to=  1.858250e-08
+m                   =  -2.798895e-06 from=  1.839200e-08 to=  1.858250e-08
+m                   =  6.294502e-05 from=  1.839200e-08 to=  1.858250e-08
+m                   =  1.800008e+00 from=  1.839200e-08 to=  1.858250e-08
+m                   =  1.800002e+00 from=  1.915200e-08 to=  1.934250e-08
+m                   =  1.800005e+00 from=  1.915200e-08 to=  1.934250e-08
+m                   =  1.800005e+00 from=  1.915200e-08 to=  1.934250e-08
+m                   =  1.781109e-06 from=  1.915200e-08 to=  1.934250e-08
+m                   =  -1.710353e-07 from=  1.915200e-08 to=  1.934250e-08
+m                   =  1.800007e+00 from=  1.991200e-08 to=  2.010250e-08
+m                   =  1.079943e-06 from=  1.991200e-08 to=  2.010250e-08
+m                   =  -8.612575e-07 from=  1.991200e-08 to=  2.010250e-08
+m                   =  -1.389209e-05 from=  1.991200e-08 to=  2.010250e-08
+m                   =  1.800003e+00 from=  1.991200e-08 to=  2.010250e-08
+m                   =  1.906962e-07 from=  2.067200e-08 to=  2.086250e-08
+m                   =  6.108411e-07 from=  2.067200e-08 to=  2.086250e-08
+m                   =  -2.435213e-05 from=  2.067200e-08 to=  2.086250e-08
+m                   =  1.800006e+00 from=  2.067200e-08 to=  2.086250e-08
+m                   =  1.800005e+00 from=  2.067200e-08 to=  2.086250e-08
+m                   =  1.800005e+00 from=  2.143200e-08 to=  2.162250e-08
+m                   =  1.057861e-06 from=  2.143200e-08 to=  2.162250e-08
+m                   =  -8.772489e-06 from=  2.143200e-08 to=  2.162250e-08
+m                   =  -1.268911e-05 from=  2.143200e-08 to=  2.162250e-08
+m                   =  1.800005e+00 from=  2.143200e-08 to=  2.162250e-08
+m                   =  1.763533e-06 from=  2.219200e-08 to=  2.238250e-08
+m                   =  -1.320136e-07 from=  2.219200e-08 to=  2.238250e-08
+m                   =  -7.296563e-07 from=  2.219200e-08 to=  2.238250e-08
+m                   =  1.799998e+00 from=  2.219200e-08 to=  2.238250e-08
+m                   =  1.800005e+00 from=  2.219200e-08 to=  2.238250e-08
+m                   =  1.766799e-06 from=  2.295200e-08 to=  2.314250e-08
+m                   =  1.800005e+00 from=  2.295200e-08 to=  2.314250e-08
+m                   =  1.800008e+00 from=  2.295200e-08 to=  2.314250e-08
+m                   =  -7.154832e-07 from=  2.295200e-08 to=  2.314250e-08
+m                   =  1.800005e+00 from=  2.295200e-08 to=  2.314250e-08
+m                   =  -1.844881e-07 from=  2.371200e-08 to=  2.390250e-08
+m                   =  -1.335806e-07 from=  2.371200e-08 to=  2.390250e-08
+m                   =  -6.432350e-07 from=  2.371200e-08 to=  2.390250e-08
+m                   =  1.800000e+00 from=  2.371200e-08 to=  2.390250e-08
+m                   =  1.799999e+00 from=  2.371200e-08 to=  2.390250e-08
+m                   =  1.800007e+00 from=  2.447200e-08 to=  2.466250e-08
+m                   =  1.800005e+00 from=  2.447200e-08 to=  2.466250e-08
+m                   =  1.799896e+00 from=  2.447200e-08 to=  2.466250e-08
+m                   =  1.800003e+00 from=  2.447200e-08 to=  2.466250e-08
+m                   =  -5.871489e-06 from=  2.447200e-08 to=  2.466250e-08
+m                   =  -1.487973e-07 from=  2.523200e-08 to=  2.542250e-08
+m                   =  -1.336784e-07 from=  2.523200e-08 to=  2.542250e-08
+m                   =  -6.859712e-07 from=  2.523200e-08 to=  2.542250e-08
+m                   =  -2.467786e-06 from=  2.523200e-08 to=  2.542250e-08
+m                   =  1.799996e+00 from=  2.523200e-08 to=  2.542250e-08
+m                   =  1.800007e+00 from=  2.599200e-08 to=  2.618250e-08
+m                   =  1.800005e+00 from=  2.599200e-08 to=  2.618250e-08
+m                   =  1.799896e+00 from=  2.599200e-08 to=  2.618250e-08
+m                   =  1.800002e+00 from=  2.599200e-08 to=  2.618250e-08
+m                   =  -2.062754e-07 from=  2.599200e-08 to=  2.618250e-08
+m                   =  1.764016e-06 from=  2.675200e-08 to=  2.694250e-08
+m                   =  -1.322174e-07 from=  2.675200e-08 to=  2.694250e-08
+m                   =  -6.503203e-07 from=  2.675200e-08 to=  2.694250e-08
+m                   =  1.800003e+00 from=  2.675200e-08 to=  2.694250e-08
+m                   =  1.799997e+00 from=  2.675200e-08 to=  2.694250e-08
+m                   =  1.769070e-06 from=  2.751200e-08 to=  2.770250e-08
+m                   =  1.800005e+00 from=  2.751200e-08 to=  2.770250e-08
+m                   =  1.800008e+00 from=  2.751200e-08 to=  2.770250e-08
+m                   =  1.800002e+00 from=  2.751200e-08 to=  2.770250e-08
+m                   =  -2.078393e-07 from=  2.751200e-08 to=  2.770250e-08
+m      
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+             =  -1.785768e-07 from=  2.827200e-08 to=  2.846250e-08
+m                   =  3.042226e-07 from=  2.827200e-08 to=  2.846250e-08
+m                   =  -1.015969e-05 from=  2.827200e-08 to=  2.846250e-08
+m                   =  1.800005e+00 from=  2.827200e-08 to=  2.846250e-08
+m                   =  1.800005e+00 from=  2.827200e-08 to=  2.846250e-08
+m                   =  1.800005e+00 from=  2.903200e-08 to=  2.922250e-08
+m                   =  1.800005e+00 from=  2.903200e-08 to=  2.922250e-08
+m                   =  -5.403148e-05 from=  2.903200e-08 to=  2.922250e-08
+m                   =  1.800003e+00 from=  2.903200e-08 to=  2.922250e-08
+m                   =  -4.212727e-06 from=  2.903200e-08 to=  2.922250e-08
+m                   =  -1.473124e-07 from=  2.979200e-08 to=  2.998250e-08
+m                   =  4.669870e-07 from=  2.979200e-08 to=  2.998250e-08
+m                   =  -6.314715e-07 from=  2.979200e-08 to=  2.998250e-08
+m                   =  3.541739e-05 from=  2.979200e-08 to=  2.998250e-08
+m                   =  1.799976e+00 from=  2.979200e-08 to=  2.998250e-08
+m                   =  1.800002e+00 from=  3.055200e-08 to=  3.074250e-08
+m                   =  1.800002e+00 from=  3.055200e-08 to=  3.074250e-08
+m                   =  1.781005e-06 from=  3.055200e-08 to=  3.074250e-08
+m                   =  1.800003e+00 from=  3.055200e-08 to=  3.074250e-08
+m                   =  1.818093e-06 from=  3.055200e-08 to=  3.074250e-08
+m                   =  1.800005e+00 from=  3.131200e-08 to=  3.150250e-08
+m                   =  1.800005e+00 from=  3.131200e-08 to=  3.150250e-08
+m                   =  1.777326e-06 from=  3.131200e-08 to=  3.150250e-08
+m                   =  1.800005e+00 from=  3.131200e-08 to=  3.150250e-08
+m                   =  1.819901e-06 from=  3.131200e-08 to=  3.150250e-08
+SWEEP per_ps=760.0 failures=0
+Reset re-loads circuit * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Circuit: * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+cin                                          0
+xdut.xra0.s1                          0.429502
+xdut.xra0.x                        1.17623e-08
+xdut.xra0.y                                1.8
+xdut.xra0.s2                          0.037844
+xdut.nqa0                             0.372201
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                          0.429502
+xdut.xra2.x                        1.17623e-08
+xdut.xra2.y                                1.8
+xdut.xra2.s2                          0.037844
+xdut.nqa2                             0.372201
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.p2t                     7.06225e-09
+xdut.xcore.g2t                             1.8
+xdut.xcore.p4t                     7.06225e-09
+xdut.xcore.g4t                             1.8
+xdut.xcore.c1                              1.8
+xdut.xcore.xc1.n1                  6.66767e-09
+xdut.xcore.xc1.p1                          1.8
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xc2.n1                  1.26606e-08
+xdut.xcore.xc2.p1                          1.8
+xdut.xcore.c3                              1.8
+xdut.xcore.xc3.n1                  6.66767e-09
+xdut.xcore.xc3.p1                          1.8
+xdut.xcore.c4b                     1.26606e-08
+xdut.xcore.xc4.n1                  1.26606e-08
+xdut.xcore.xc4.p1                          1.8
+xdut.c4                                    1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                          1.8
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.x                   1.45062e-08
+xdut.xcore.xs3.n0                   7.2531e-09
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  3.33384e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10595e-06
+vddc#branch                       -4.67631e-10
+vddi#branch                       -1.30141e-06
+
+ Reference value :  0.00000e+00 Reference value :  4.81500e-10 Reference value :  1.06250e-09 Reference value :  1.47570e-09 Reference value :  1.96850e-09 Reference value :  2.46050e-09 Reference value :  2.90550e-09 Reference value :  3.39450e-09 Reference value :  3.83550e-09 Reference value :  4.34650e-09 Reference value :  4.82550e-09 Reference value :  5.26150e-09 Reference value :  5.73950e-09 Reference value :  6.28850e-09 Reference value :  6.70750e-09 Reference value :  7.18150e-09 Reference value :  7.68250e-09 Reference value :  8.24650e-09 Reference value :  8.82750e-09 Reference value :  9.39750e-09 Reference value :  9.93850e-09 Reference value :  1.04695e-08 Reference value :  1.10245e-08 Reference value :  1.15445e-08 Reference value :  1.20565e-08 Reference value :  1.26295e-08 Reference value :  1.32025e-08 Reference value :  1.37445e-08 Reference value :  1.42775e-08 Reference value :  1.48455e-08 Reference value :  1.54235e-08 Reference value :  1.59295e-08 Reference value :  1.64115e-08 Reference value :  1.69475e-08 Reference value :  1.74495e-08 Reference value :  1.79455e-08 Reference value :  1.85285e-08 Reference value :  1.91115e-08 Reference value :  1.96755e-08 Reference value :  2.02165e-08 Reference value :  2.07555e-08 Reference value :  2.13125e-08 Reference value :  2.18405e-08 Reference value :  2.23825e-08 Reference value :  2.29485e-08 Reference value :  2.34855e-08 Reference value :  2.40295e-08 Reference value :  2.46135e-08 Reference value :  2.51875e-08 Reference value :  2.57165e-08 Reference value :  2.63075e-08 Reference value :  2.68435e-08 Reference value :  2.74215e-08 Reference value :  2.78895e-08 Reference value :  2.84575e-08 Reference value :  2.89665e-08 Reference value :  2.95775e-08 Reference value :  3.01095e-08 Reference value :  3.06665e-08 Reference value :  3.12385e-08
+No. of Data Rows : 32231
+m                   =  -4.353735e-08 from=  3.150000e-09 to=  3.338500e-09
+m                   =  6.136419e-07 from=  3.150000e-09 to=  3.338500e-09
+m                   =  3.019594e-06 from=  3.150000e-09 to=  3.338500e-09
+m                   =  1.083837e-07 from=  3.150000e-09 to=  3.338500e-09
+m                   =  1.799995e+00 from=  3.150000e-09 to=  3.338500e-09
+m                   =  1.800005e+00 from=  3.900000e-09 to=  4.087500e-09
+m                   =  1.800005e+00 from=  3.900000e-09 to=  4.087500e-09
+m                   =  1.799937e+00 from=  3.900000e-09 to=  4.087500e-09
+m                   =  1.800002e+00 from=  3.900000e-09 to=  4.087500e-09
+m                   =  -1.571413e-06 from=  3.900000e-09 to=  4.087500e-09
+m                   =  4.679937e-07 from=  4.650000e-09 to=  4.837500e-09
+m                   =  6.431069e-07 from=  4.650000e-09 to=  4.837500e-09
+m                   =  2.523462e-06 from=  4.650000e-09 to=  4.837500e-09
+m                   =  -8.378677e-09 from=  4.650000e-09 to=  4.837500e-09
+m                   =  1.799995e+00 from=  4.650000e-09 to=  4.837500e-09
+m                   =  1.800005e+00 from=  5.400000e-09 to=  5.587500e-09
+m                   =  1.800005e+00 from=  5.400000e-09 to=  5.587500e-09
+m                   =  1.800003e+00 from=  5.400000e-09 to=  5.587500e-09
+m                   =  1.800003e+00 from=  5.400000e-09 to=  5.587500e-09
+m                   =  2.001386e-06 from=  5.400000e-09 to=  5.587500e-09
+m                   =  2.027148e-06 from=  6.150000e-09 to=  6.337500e-09
+m                   =  2.026837e-06 from=  6.150000e-09 to=  6.337500e-09
+m                   =  1.800007e+00 from=  6.150000e-09 to=  6.337500e-09
+m                   =  1.800008e+00 from=  6.150000e-09 to=  6.337500e-09
+m                   =  5.618787e-06 from=  6.150000e-09 to=  6.337500e-09
+m                   =  2.030838e-06 from=  6.900000e-09 to=  7.087500e-09
+m                   =  2.030807e-06 from=  6.900000e-09 to=  7.087500e-09
+m                   =  8.838900e-07 from=  6.900000e-09 to=  7.087500e-09
+m                   =  2.284715e-05 from=  6.900000e-09 to=  7.087500e-09
+m                   =  1.799993e+00 from=  6.900000e-09 to=  7.087500e-09
+m                   =  1.010652e-06 from=  7.650000e-09 to=  7.838500e-09
+m                   =  2.017535e-06 from=  7.650000e-09 to=  7.838500e-09
+m                   =  1.800005e+00 from=  7.650000e-09 to=  7.838500e-09
+m                   =  1.800004e+00 from=  7.650000e-09 to=  7.838500e-09
+m                   =  1.981682e-06 from=  7.650000e-09 to=  7.838500e-09
+m                   =  2.018069e-06 from=  8.400000e-09 to=  8.588500e-09
+m                   =  2.018195e-06 from=  8.400000e-09 to=  8.588500e-09
+m                   =  2.017554e-06 from=  8.400000e-09 to=  8.588500e-09
+m                   =  1.800007e+00 from=  8.400000e-09 to=  8.588500e-09
+m                   =  -7.324611e-08 from=  8.400000e-09 to=  8.588500e-09
+m                   =  2.017901e-06 from=  9.150000e-09 to=  9.338500e-09
+m                   =  2.018199e-06 from=  9.150000e-09 to=  9.338500e-09
+m                   =  2.021319e-06 from=  9.150000e-09 to=  9.338500e-09
+m                   =  -3.637665e-08 from=  9.150000e-09 to=  9.338500e-09
+m                   =  1.800008e+00 from=  9.150000e-09 to=  9.338500e-09
+m                   =  1.198423e-07 from=  9.900000e-09 to=  1.008850e-08
+m                   =  1.872682e-05 from=  9.900000e-09 to=  1.008850e-08
+m                   =  -1.353440e-06 from=  9.900000e-09 to=  1.008850e-08
+m                   =  1.799901e+00 from=  9.900000e-09 to=  1.008850e-08
+m                   =  4.065649e-05 from=  9.900000e-09 to=  1.008850e-08
+m                   =  1.800005e+00 from=  1.065000e-08 to=  1.083850e-08
+m                   =  1.800005e+00 from=  1.065000e-08 to=  1.083850e-08
+m                   =  1.800003e+00 from=  1.065000e-08 to=  1.083850e-08
+m                   =  1.799998e+00 from=  1.065000e-08 to=  1.083850e-08
+m                   =  -6.214337e-05 from=  1.065000e-08 to=  1.083850e-08
+m                   =  1.094509e-07 from=  1.140000e-08 to=  1.158850e-08
+m                   =  1.804320e-05 from=  1.140000e-08 to=  1.158850e-08
+m                   =  -1.546893e-06 from=  1.140000e-08 to=  1.158850e-08
+m                   =  -6.056565e-05 from=  1.140000e-08 to=  1.158850e-08
+m                   =  1.800097e+00 from=  1.140000e-08 to=  1.158850e-08
+m                   =  1.800005e+00 from=  1.215000e-08 to=  1.233850e-08
+m                   =  1.800006e+00 from=  1.215000e-08 to=  1.233850e-08
+m                   =  1.800002e+00 from=  1.215000e-08 to=  1.233850e-08
+m                   =  1.799996e+00 from=  1.215000e-08 to=  1.233850e-08
+m                   =  -5.137294e-05 from=  1.215000e-08 to=  1.233850e-08
+m                   =  4.902420e-07 from=  1.290000e-08 to=  1.308850e-08
+m                   =  3.571401e-05 from=  1.290000e-08 to=  1.308850e-08
+m                   =  -6.221007e-06 from=  1.290000e-08 to=  1.308850e-08
+m                   =  -5.327626e-05 from=  1.290000e-08 to=  1.308850e-08
+m                   =  1.800113e+00 from=  1.290000e-08 to=  1.308850e-08
+m                   =  1.800005e+00 from=  1.365000e-08 to=  1.383850e-08
+m                   =  1.800005e+00 from=  1.365000e-08 to=  1.383850e-08
+m                   =  1.800002e+00 from=  1.365000e-08 to=  1.383850e-08
+m                   =  1.799995e+00 from=  1.365000e-08 to=  1.383850e-08
+m                   =  -5.424169e-05 from=  1.365000e-08 to=  1.383850e-08
+m                   =  2.014060e-06 from=  1.440000e-08 to=  1.458850e-08
+m                   =  2.014444e-06 from=  1.440000e-08 to=  1.458850e-08
+m                   =  2.022872e-06 from=  1.440000e-08 to=  1.458850e-08
+m                   =  -4.208597e-08 from=  1.440000e-08 to=  1.458850e-08
+m                   =  1.800003e+00 from=  1.440000e-08 to=  1.458850e-08
+m                   =  1.221639e-07 from=  1.515000e-08 to=  1.533750e-08
+m                   =  1.847036e-05 from=  1.515000e-08 to=  1.533750e-08
+m                   =  -2.127453e-06 from=  1.515000e-08 to=  1.533750e-08
+m                   =  1.800109e+00 from=  1.515000e-08 to=  1.533750e-08
+m                   =  1.800007e+00 from=  1.515000e-08 to=  1.533750e-08
+m                   =  1.800005e+00 from=  1.590000e-08 to=  1.608750e-08
+m                   =  1.800005e+00 from=  1.590000e-08 to=  1.608750e-08
+m                   =  1.800003e+00 from=  1.590000e-08 to=  1.608750e-08
+m                   =  -2.701246e-05 from=  1.590000e-08 to=  1.608750e-08
+m                   =  -5.861097e-08 from=  1.590000e-08 to=  1.608750e-08
+m                   =  1.158025e-07 from=  1.665000e-08 to=  1.683750e-08
+m                   =  1.811579e-05 from=  1.665000e-08 to=  1.683750e-08
+m                   =  -1.930067e-06 from=  1.665000e-08 to=  1.683750e-08
+m                   =  1.800105e+00 from=  1.665000e-08 to=  1.683750e-08
+m                   =  1.800005e+00 from=  1.665000e-08 to=  1.683750e-08
+m                   =  1.800005e+00 from=  1.740000e-08 to=  1.758750e-08
+m                   =  1.800006e+00 from=  1.740000e-08 to=  1.758750e-08
+m                   =  1.800002e+00 from=  1.740000e-08 to=  1.758750e-08
+m                   =  -4.225261e-06 from=  1.740000e-08 to=  1.758750e-08
+m                   =  -5.290604e-05 from=  1.740000e-08 to=  1.758750e-08
+m                   =  4.977167e-07 from=  1.815000e-08 to=  1.833750e-08
+m                   =  3.596440e-05 from=  1.815000e-08 to=  1.833750e-08
+m                   =  -7.170513e-06 from=  1.815000e-08 to=  1.833750e-08
+m                   =  5.562478e-05 from=  1.815000e-08 to=  1.833750e-08
+m                   =  1.800008e+00 from=  1.815000e-08 to=  1.833750e-08
+m                   =  1.800003e+00 from=  1.890000e-08 to=  1.908750e-08
+m                   =  1.800005e+00 from=  1.890000e-08 to=  1.908750e-08
+m                   =  1.800005e+00 from=  1.890000e-08 to=  1.908750e-08
+m                   =  2.038469e-06 from=  1.890000e-08 to=  1.908750e-08
+m                   =  2.948257e-08 from=  1.890000e-08 to=  1.908750e-08
+m                   =  1.800007e+00 from=  1.965000e-08 to=  1.983750e-08
+m                   =  1.266631e-06 from=  1.965000e-08 to=  1.983750e-08
+m                   =  2.736467e-06 from=  1.965000e-08 to=  1.983750e-08
+m                   =  -2.797067e-05 from=  1.965000e-08 to=  1.983750e-08
+m                   =  1.800003e+00 from=  1.965000e-08 to=  1.983750e-08
+m                   =  5.127708e-07 from=  2.040000e-08 to=  2.058750e-08
+m                   =  -2.637823e-06 from=  2.040000e-08 to=  2.058750e-08
+m                   =  -4.062287e-05 from=  2.040000e-08 to=  2.058750e-08
+m                   =  1.800007e+00 from=  2.040000e-08 to=  2.058750e-08
+m                   =  1.800006e+00 from=  2.040000e-08 to=  2.058750e-08
+m                   =  1.800005e+00 from=  2.115000e-08 to=  2.133750e-08
+m                   =  1.245194e-06 from=  2.115000e-08 to=  2.133750e-08
+m                   =  2.643445e-06 from=  2.115000e-08 to=  2.133750e-08
+m                   =  -2.586476e-05 from=  2.115000e-08 to=  2.133750e-08
+m                   =  1.800005e+00 from=  2.115000e-08 to=  2.133750e-08
+m                   =  2.026914e-06 from=  2.190000e-08 to=  2.208750e-08
+m                   =  7.762759e-08 from=  2.190000e-08 to=  2.208750e-08
+m                   =  -2.496951e-07 from=  2.190000e-08 to=  2.208750e-08
+m                   =  1.800004e+00 from=  2.190000e-08 to=  2.208750e-08
+m                   =  1.800005e+00 from=  2.190000e-08 to=  2.208750e-08
+m                   =  2.030618e-06 from=  2.265000e-08 to=  2.283750e-08
+m                   =  1.800005e+00 from=  2.265000e-08 to=  2.283750e-08
+m                   =  1.800007e+00 from=  2.265000e-08 to=  2.283750e-08
+m                   =  -1.649489e-06 from=  2.265000e-08 to=  2.283750e-08
+m                   =  1.800005e+00 from=  2.265000e-08 to=  2.283750e-08
+m                   =  -2.863050e-08 from=  2.340000e-08 to=  2.358750e-08
+m                   =  7.609762e-08 from=  2.340000e-08 to=  2.358750e-08
+m                   =  -1.500330e-07 from=  2.340000e-08 to=  2.358750e-08
+m                   =  1.799995e+00 from=  2.340000e-08 to=  2.358750e-08
+m                   =  1.800005e+00 from=  2.340000e-08 to=  2.358750e-08
+m                   =  1.800008e+00 from=  2.415000e-08 to=  2.433750e-08
+m                   =  1.800005e+00 from=  2.415000e-08 to=  2.433750e-08
+m                   =  1.799915e+00 from=  2.415000e-08 to=  2.433750e-08
+m                   =  1.800002e+00 from=  2.415000e-08 to=  2.433750e-08
+m                   =  -1.310604e-05 from=  2.415000e-08 to=  2.433750e-08
+m                   =  4.686873e-08 from=  2.490000e-08 to=  2.508750e-08
+m                   =  7.577241e-08 from=  2.490000e-08 to=  2.508750e-08
+m                   =  -2.029778e-07 from=  2.490000e-08 to=  2.508750e-08
+m                   =  -5.930934e-06 from=  2.490000e-08 to=  2.508750e-08
+m                   =  1.799999e+00 from=  2.490000e-08 to=  2.508750e-08
+m                   =  1.800008e+00 from=  2.565000e-08 to=  2.583750e-08
+m                   =  1.800005e+00 from=  2.565000e-08 to=  2.583750e-08
+m                   =  1.799912e+00 from=  2.565000e-08 to=  2.583750e-08
+m                   =  1.799998e+00 from=  2.565000e-08 to=  2.583750e-08
+m                   =  -5.938441e-08 from=  2.565000e-08 to=  2.583750e-08
+m                   =  2.027542e-06 from=  2.640000e-08 to=  2.658750e-08
+m                   =  7.851923e-08 from=  2.640000e-08 to=  2.658750e-08
+m                   =  -1.586882e-07 from=  2.640000e-08 to=  2.658750e-08
+m                   =  1.799997e+00 from=  2.640000e-08 to=  2.658750e-08
+m                   =  1.800003e+00 from=  2.640000e-08 to=  2.658750e-08
+m                   =  2.033631e-06 from=  2.715000e-08 to=  2.733750e-08
+m                   =  1.800005e+00 from=  2.715000e-08 to=  2.733750e-08
+m                   =  1.800007e+00 from=  2.715000e-08 to=  2.733750e-08
+m                   =  1.800003e+00 from=  2.715000e-08 to=  2.733750e-08
+m                   =  -6.309533e-08 from=  2.715000e-08 to=  2.733750e-08
+m                
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+   =  -3.758610e-08 from=  2.790000e-08 to=  2.808750e-08
+m                   =  6.182262e-07 from=  2.790000e-08 to=  2.808750e-08
+m                   =  -2.031457e-05 from=  2.790000e-08 to=  2.808750e-08
+m                   =  1.800005e+00 from=  2.790000e-08 to=  2.808750e-08
+m                   =  1.800005e+00 from=  2.790000e-08 to=  2.808750e-08
+m                   =  1.800005e+00 from=  2.865000e-08 to=  2.883750e-08
+m                   =  1.800005e+00 from=  2.865000e-08 to=  2.883750e-08
+m                   =  -6.484321e-05 from=  2.865000e-08 to=  2.883750e-08
+m                   =  1.800002e+00 from=  2.865000e-08 to=  2.883750e-08
+m                   =  -9.900903e-06 from=  2.865000e-08 to=  2.883750e-08
+m                   =  -6.066821e-09 from=  2.940000e-08 to=  2.958750e-08
+m                   =  6.936399e-07 from=  2.940000e-08 to=  2.958750e-08
+m                   =  -3.113784e-06 from=  2.940000e-08 to=  2.958750e-08
+m                   =  4.967485e-05 from=  2.940000e-08 to=  2.958750e-08
+m                   =  1.799955e+00 from=  2.940000e-08 to=  2.958750e-08
+m                   =  1.800003e+00 from=  3.015000e-08 to=  3.033750e-08
+m                   =  1.800003e+00 from=  3.015000e-08 to=  3.033750e-08
+m                   =  2.045265e-06 from=  3.015000e-08 to=  3.033750e-08
+m                   =  1.800003e+00 from=  3.015000e-08 to=  3.033750e-08
+m                   =  2.081034e-06 from=  3.015000e-08 to=  3.033750e-08
+m                   =  1.800005e+00 from=  3.090000e-08 to=  3.108750e-08
+m                   =  1.800005e+00 from=  3.090000e-08 to=  3.108750e-08
+m                   =  2.041173e-06 from=  3.090000e-08 to=  3.108750e-08
+m                   =  1.800005e+00 from=  3.090000e-08 to=  3.108750e-08
+m                   =  2.082643e-06 from=  3.090000e-08 to=  3.108750e-08
+SWEEP per_ps=750.0 failures=0
+Reset re-loads circuit * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Circuit: * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+cin                                          0
+xdut.xra0.s1                          0.429502
+xdut.xra0.x                        1.17623e-08
+xdut.xra0.y                                1.8
+xdut.xra0.s2                          0.037844
+xdut.nqa0                             0.372201
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                          0.429502
+xdut.xra2.x                        1.17623e-08
+xdut.xra2.y                                1.8
+xdut.xra2.s2                          0.037844
+xdut.nqa2                             0.372201
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.p2t                     7.06225e-09
+xdut.xcore.g2t                             1.8
+xdut.xcore.p4t                     7.06225e-09
+xdut.xcore.g4t                             1.8
+xdut.xcore.c1                              1.8
+xdut.xcore.xc1.n1                  6.66767e-09
+xdut.xcore.xc1.p1                          1.8
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xc2.n1                  1.26606e-08
+xdut.xcore.xc2.p1                          1.8
+xdut.xcore.c3                              1.8
+xdut.xcore.xc3.n1                  6.66767e-09
+xdut.xcore.xc3.p1                          1.8
+xdut.xcore.c4b                     1.26606e-08
+xdut.xcore.xc4.n1                  1.26606e-08
+xdut.xcore.xc4.p1                          1.8
+xdut.c4                                    1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                          1.8
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.x                   1.45062e-08
+xdut.xcore.xs3.n0                   7.2531e-09
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  3.33384e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10595e-06
+vddc#branch                       -4.67631e-10
+vddi#branch                       -1.30141e-06
+
+ Reference value :  1.71280e-10 Reference value :  7.81500e-10 Reference value :  1.32950e-09 Reference value :  1.85950e-09 Reference value :  2.43450e-09 Reference value :  2.96650e-09 Reference value :  3.52150e-09 Reference value :  4.08750e-09 Reference value :  4.64150e-09 Reference value :  5.19950e-09 Reference value :  5.80350e-09 Reference value :  6.38310e-09 Reference value :  6.97250e-09 Reference value :  7.51350e-09 Reference value :  8.07950e-09 Reference value :  8.68550e-09 Reference value :  9.29150e-09 Reference value :  9.84350e-09 Reference value :  1.04105e-08 Reference value :  1.09855e-08 Reference value :  1.15865e-08 Reference value :  1.20975e-08 Reference value :  1.26775e-08 Reference value :  1.32695e-08 Reference value :  1.37985e-08 Reference value :  1.43775e-08 Reference value :  1.49435e-08 Reference value :  1.55105e-08 Reference value :  1.60705e-08 Reference value :  1.65817e-08 Reference value :  1.71065e-08 Reference value :  1.76895e-08 Reference value :  1.82865e-08 Reference value :  1.88295e-08 Reference value :  1.93795e-08 Reference value :  1.99375e-08 Reference value :  2.05457e-08 Reference value :  2.11015e-08 Reference value :  2.16835e-08 Reference value :  2.22755e-08 Reference value :  2.28515e-08 Reference value :  2.33795e-08 Reference value :  2.39485e-08 Reference value :  2.44945e-08 Reference value :  2.50615e-08 Reference value :  2.55865e-08 Reference value :  2.61065e-08 Reference value :  2.67095e-08 Reference value :  2.72995e-08 Reference value :  2.78575e-08 Reference value :  2.83991e-08 Reference value :  2.89935e-08 Reference value :  2.95525e-08 Reference value :  3.00845e-08 Reference value :  3.06025e-08 Reference value :  3.11755e-08
+No. of Data Rows : 32147
+m                   =  -3.782507e-08 from=  3.141600e-09 to=  3.329500e-09
+m                   =  6.474801e-07 from=  3.141600e-09 to=  3.329500e-09
+m                   =  2.593735e-06 from=  3.141600e-09 to=  3.329500e-09
+m                   =  2.320119e-10 from=  3.141600e-09 to=  3.329500e-09
+m                   =  1.799995e+00 from=  3.141600e-09 to=  3.329500e-09
+m                   =  1.800005e+00 from=  3.889600e-09 to=  4.077500e-09
+m                   =  1.800005e+00 from=  3.889600e-09 to=  4.077500e-09
+m                   =  1.799933e+00 from=  3.889600e-09 to=  4.077500e-09
+m                   =  1.800002e+00 from=  3.889600e-09 to=  4.077500e-09
+m                   =  -1.827429e-06 from=  3.889600e-09 to=  4.077500e-09
+m                   =  4.732958e-07 from=  4.637600e-09 to=  4.825500e-09
+m                   =  6.668509e-07 from=  4.637600e-09 to=  4.825500e-09
+m                   =  2.104183e-06 from=  4.637600e-09 to=  4.825500e-09
+m                   =  -5.657373e-08 from=  4.637600e-09 to=  4.825500e-09
+m                   =  1.799995e+00 from=  4.637600e-09 to=  4.825500e-09
+m                   =  1.800005e+00 from=  5.385600e-09 to=  5.573500e-09
+m                   =  1.800005e+00 from=  5.385600e-09 to=  5.573500e-09
+m                   =  1.800003e+00 from=  5.385600e-09 to=  5.573500e-09
+m                   =  1.800003e+00 from=  5.385600e-09 to=  5.573500e-09
+m                   =  2.001533e-06 from=  5.385600e-09 to=  5.573500e-09
+m                   =  2.027097e-06 from=  6.133600e-09 to=  6.321500e-09
+m                   =  2.026785e-06 from=  6.133600e-09 to=  6.321500e-09
+m                   =  1.800007e+00 from=  6.133600e-09 to=  6.321500e-09
+m                   =  1.800008e+00 from=  6.133600e-09 to=  6.321500e-09
+m                   =  5.974927e-06 from=  6.133600e-09 to=  6.321500e-09
+m                   =  2.030775e-06 from=  6.881600e-09 to=  7.069500e-09
+m                   =  2.030747e-06 from=  6.881600e-09 to=  7.069500e-09
+m                   =  9.397152e-07 from=  6.881600e-09 to=  7.069500e-09
+m                   =  2.417377e-05 from=  6.881600e-09 to=  7.069500e-09
+m                   =  1.799992e+00 from=  6.881600e-09 to=  7.069500e-09
+m                   =  1.021508e-06 from=  7.629600e-09 to=  7.817500e-09
+m                   =  2.030326e-06 from=  7.629600e-09 to=  7.817500e-09
+m                   =  1.800005e+00 from=  7.629600e-09 to=  7.817500e-09
+m                   =  1.800004e+00 from=  7.629600e-09 to=  7.817500e-09
+m                   =  1.994570e-06 from=  7.629600e-09 to=  7.817500e-09
+m                   =  2.030829e-06 from=  8.377600e-09 to=  8.565500e-09
+m                   =  2.030956e-06 from=  8.377600e-09 to=  8.565500e-09
+m                   =  2.030308e-06 from=  8.377600e-09 to=  8.565500e-09
+m                   =  1.800007e+00 from=  8.377600e-09 to=  8.565500e-09
+m                   =  -6.716716e-08 from=  8.377600e-09 to=  8.565500e-09
+m                   =  2.030667e-06 from=  9.125600e-09 to=  9.313500e-09
+m                   =  2.030966e-06 from=  9.125600e-09 to=  9.313500e-09
+m                   =  2.034098e-06 from=  9.125600e-09 to=  9.313500e-09
+m                   =  -2.703146e-08 from=  9.125600e-09 to=  9.313500e-09
+m                   =  1.800008e+00 from=  9.125600e-09 to=  9.313500e-09
+m                   =  1.495612e-07 from=  9.873600e-09 to=  1.006150e-08
+m                   =  1.997140e-05 from=  9.873600e-09 to=  1.006150e-08
+m                   =  -1.842064e-06 from=  9.873600e-09 to=  1.006150e-08
+m                   =  1.799898e+00 from=  9.873600e-09 to=  1.006150e-08
+m                   =  4.642119e-05 from=  9.873600e-09 to=  1.006150e-08
+m                   =  1.800005e+00 from=  1.062160e-08 to=  1.080950e-08
+m                   =  1.800005e+00 from=  1.062160e-08 to=  1.080950e-08
+m                   =  1.800003e+00 from=  1.062160e-08 to=  1.080950e-08
+m                   =  1.799998e+00 from=  1.062160e-08 to=  1.080950e-08
+m                   =  -6.435460e-05 from=  1.062160e-08 to=  1.080950e-08
+m                   =  1.381730e-07 from=  1.136960e-08 to=  1.155750e-08
+m                   =  1.925100e-05 from=  1.136960e-08 to=  1.155750e-08
+m                   =  -2.059218e-06 from=  1.136960e-08 to=  1.155750e-08
+m                   =  -6.251742e-05 from=  1.136960e-08 to=  1.155750e-08
+m                   =  1.800105e+00 from=  1.136960e-08 to=  1.155750e-08
+m                   =  1.800005e+00 from=  1.211760e-08 to=  1.230550e-08
+m                   =  1.800006e+00 from=  1.211760e-08 to=  1.230550e-08
+m                   =  1.800002e+00 from=  1.211760e-08 to=  1.230550e-08
+m                   =  1.799996e+00 from=  1.211760e-08 to=  1.230550e-08
+m                   =  -4.799352e-05 from=  1.211760e-08 to=  1.230550e-08
+m                   =  5.312214e-07 from=  1.286560e-08 to=  1.305350e-08
+m                   =  3.769488e-05 from=  1.286560e-08 to=  1.305350e-08
+m                   =  -7.465694e-06 from=  1.286560e-08 to=  1.305350e-08
+m                   =  -4.979461e-05 from=  1.286560e-08 to=  1.305350e-08
+m                   =  1.800104e+00 from=  1.286560e-08 to=  1.305350e-08
+m                   =  1.800005e+00 from=  1.361360e-08 to=  1.380150e-08
+m                   =  1.800006e+00 from=  1.361360e-08 to=  1.380150e-08
+m                   =  1.800002e+00 from=  1.361360e-08 to=  1.380150e-08
+m                   =  1.799995e+00 from=  1.361360e-08 to=  1.380150e-08
+m                   =  -5.070427e-05 from=  1.361360e-08 to=  1.380150e-08
+m                   =  2.026797e-06 from=  1.436160e-08 to=  1.454950e-08
+m                   =  2.027188e-06 from=  1.436160e-08 to=  1.454950e-08
+m                   =  2.035742e-06 from=  1.436160e-08 to=  1.454950e-08
+m                   =  -3.369255e-08 from=  1.436160e-08 to=  1.454950e-08
+m                   =  1.800003e+00 from=  1.436160e-08 to=  1.454950e-08
+m                   =  1.450052e-07 from=  1.510960e-08 to=  1.529750e-08
+m                   =  1.959332e-05 from=  1.510960e-08 to=  1.529750e-08
+m                   =  -2.407425e-06 from=  1.510960e-08 to=  1.529750e-08
+m                   =  1.800111e+00 from=  1.510960e-08 to=  1.529750e-08
+m                   =  1.800007e+00 from=  1.510960e-08 to=  1.529750e-08
+m                   =  1.800005e+00 from=  1.585760e-08 to=  1.604550e-08
+m                   =  1.800005e+00 from=  1.585760e-08 to=  1.604550e-08
+m                   =  1.800003e+00 from=  1.585760e-08 to=  1.604550e-08
+m                   =  -2.879995e-05 from=  1.585760e-08 to=  1.604550e-08
+m                   =  -6.103721e-08 from=  1.585760e-08 to=  1.604550e-08
+m                   =  1.381790e-07 from=  1.660560e-08 to=  1.679350e-08
+m                   =  1.922164e-05 from=  1.660560e-08 to=  1.679350e-08
+m                   =  -2.193017e-06 from=  1.660560e-08 to=  1.679350e-08
+m                   =  1.800108e+00 from=  1.660560e-08 to=  1.679350e-08
+m                   =  1.800005e+00 from=  1.660560e-08 to=  1.679350e-08
+m                   =  1.800005e+00 from=  1.735360e-08 to=  1.754150e-08
+m                   =  1.800006e+00 from=  1.735360e-08 to=  1.754150e-08
+m                   =  1.800002e+00 from=  1.735360e-08 to=  1.754150e-08
+m                   =  -4.246013e-06 from=  1.735360e-08 to=  1.754150e-08
+m                   =  -5.099839e-05 from=  1.735360e-08 to=  1.754150e-08
+m                   =  5.312661e-07 from=  1.810160e-08 to=  1.828950e-08
+m                   =  3.775116e-05 from=  1.810160e-08 to=  1.828950e-08
+m                   =  -7.814252e-06 from=  1.810160e-08 to=  1.828950e-08
+m                   =  5.199478e-05 from=  1.810160e-08 to=  1.828950e-08
+m                   =  1.800009e+00 from=  1.810160e-08 to=  1.828950e-08
+m                   =  1.800003e+00 from=  1.884960e-08 to=  1.903750e-08
+m                   =  1.800005e+00 from=  1.884960e-08 to=  1.903750e-08
+m                   =  1.800005e+00 from=  1.884960e-08 to=  1.903750e-08
+m                   =  2.035088e-06 from=  1.884960e-08 to=  1.903750e-08
+m                   =  4.493097e-08 from=  1.884960e-08 to=  1.903750e-08
+m                   =  1.800007e+00 from=  1.959760e-08 to=  1.978550e-08
+m                   =  1.266331e-06 from=  1.959760e-08 to=  1.978550e-08
+m                   =  2.267327e-06 from=  1.959760e-08 to=  1.978550e-08
+m                   =  -2.979730e-05 from=  1.959760e-08 to=  1.978550e-08
+m                   =  1.800003e+00 from=  1.959760e-08 to=  1.978550e-08
+m                   =  5.458425e-07 from=  2.034560e-08 to=  2.053350e-08
+m                   =  -3.291739e-06 from=  2.034560e-08 to=  2.053350e-08
+m                   =  -4.327168e-05 from=  2.034560e-08 to=  2.053350e-08
+m                   =  1.800007e+00 from=  2.034560e-08 to=  2.053350e-08
+m                   =  1.800006e+00 from=  2.034560e-08 to=  2.053350e-08
+m                   =  1.800005e+00 from=  2.109360e-08 to=  2.128150e-08
+m                   =  1.244942e-06 from=  2.109360e-08 to=  2.128150e-08
+m                   =  2.971672e-06 from=  2.109360e-08 to=  2.128150e-08
+m                   =  -2.759559e-05 from=  2.109360e-08 to=  2.128150e-08
+m                   =  1.800005e+00 from=  2.109360e-08 to=  2.128150e-08
+m                   =  2.026861e-06 from=  2.184160e-08 to=  2.202950e-08
+m                   =  9.586351e-08 from=  2.184160e-08 to=  2.202950e-08
+m                   =  -2.047801e-07 from=  2.184160e-08 to=  2.202950e-08
+m                   =  1.800005e+00 from=  2.184160e-08 to=  2.202950e-08
+m                   =  1.800005e+00 from=  2.184160e-08 to=  2.202950e-08
+m                   =  2.030541e-06 from=  2.258960e-08 to=  2.277750e-08
+m                   =  1.800005e+00 from=  2.258960e-08 to=  2.277750e-08
+m                   =  1.800006e+00 from=  2.258960e-08 to=  2.277750e-08
+m                   =  -1.643927e-06 from=  2.258960e-08 to=  2.277750e-08
+m                   =  1.800005e+00 from=  2.258960e-08 to=  2.277750e-08
+m                   =  -2.523541e-08 from=  2.333760e-08 to=  2.352550e-08
+m                   =  9.436081e-08 from=  2.333760e-08 to=  2.352550e-08
+m                   =  -1.050327e-07 from=  2.333760e-08 to=  2.352550e-08
+m                   =  1.799994e+00 from=  2.333760e-08 to=  2.352550e-08
+m                   =  1.800007e+00 from=  2.333760e-08 to=  2.352550e-08
+m                   =  1.800008e+00 from=  2.408560e-08 to=  2.427350e-08
+m                   =  1.800005e+00 from=  2.408560e-08 to=  2.427350e-08
+m                   =  1.799920e+00 from=  2.408560e-08 to=  2.427350e-08
+m                   =  1.800002e+00 from=  2.408560e-08 to=  2.427350e-08
+m                   =  -1.412622e-05 from=  2.408560e-08 to=  2.427350e-08
+m                   =  6.149452e-08 from=  2.483360e-08 to=  2.502150e-08
+m                   =  9.398153e-08 from=  2.483360e-08 to=  2.502150e-08
+m                   =  -1.586211e-07 from=  2.483360e-08 to=  2.502150e-08
+m                   =  -6.446611e-06 from=  2.483360e-08 to=  2.502150e-08
+m                   =  1.800000e+00 from=  2.483360e-08 to=  2.502150e-08
+m                   =  1.800008e+00 from=  2.558160e-08 to=  2.576950e-08
+m                   =  1.800005e+00 from=  2.558160e-08 to=  2.576950e-08
+m                   =  1.799917e+00 from=  2.558160e-08 to=  2.576950e-08
+m                   =  1.799997e+00 from=  2.558160e-08 to=  2.576950e-08
+m                   =  -5.938518e-08 from=  2.558160e-08 to=  2.576950e-08
+m                   =  2.027517e-06 from=  2.632960e-08 to=  2.651750e-08
+m                   =  9.707394e-08 from=  2.632960e-08 to=  2.651750e-08
+m                   =  -1.137667e-07 from=  2.632960e-08 to=  2.651750e-08
+m                   =  1.799997e+00 from=  2.632960e-08 to=  2.651750e-08
+m                   =  1.800004e+00 from=  2.632960e-08 to=  2.651750e-08
+m                   =  2.033574e-06 from=  2.707760e-08 to=  2.726550e-08
+m                   =  1.800005e+00 from=  2.707760e-08 to=  2.726550e-08
+m                   =  1.800006e+00 from=  2.707760e-08 to=  2.726550e-08
+m                   =  1.800003e+00 from=  2.707760e-08 to=  2.726550e-08
+m                   =  -6.329698e-08 from=  2.707760e-08 to=  2.726550e-08
+m                
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+   =  -3.765802e-08 from=  2.782560e-08 to=  2.801350e-08
+m                   =  6.444313e-07 from=  2.782560e-08 to=  2.801350e-08
+m                   =  -2.190804e-05 from=  2.782560e-08 to=  2.801350e-08
+m                   =  1.800005e+00 from=  2.782560e-08 to=  2.801350e-08
+m                   =  1.800005e+00 from=  2.782560e-08 to=  2.801350e-08
+m                   =  1.800005e+00 from=  2.857360e-08 to=  2.876150e-08
+m                   =  1.800005e+00 from=  2.857360e-08 to=  2.876150e-08
+m                   =  -6.413007e-05 from=  2.857360e-08 to=  2.876150e-08
+m                   =  1.800002e+00 from=  2.857360e-08 to=  2.876150e-08
+m                   =  -1.072079e-05 from=  2.857360e-08 to=  2.876150e-08
+m                   =  -6.167927e-09 from=  2.932160e-08 to=  2.950950e-08
+m                   =  7.065796e-07 from=  2.932160e-08 to=  2.950950e-08
+m                   =  -3.609151e-06 from=  2.932160e-08 to=  2.950950e-08
+m                   =  5.157005e-05 from=  2.932160e-08 to=  2.950950e-08
+m                   =  1.799951e+00 from=  2.932160e-08 to=  2.950950e-08
+m                   =  1.800003e+00 from=  3.006960e-08 to=  3.025750e-08
+m                   =  1.800003e+00 from=  3.006960e-08 to=  3.025750e-08
+m                   =  2.045258e-06 from=  3.006960e-08 to=  3.025750e-08
+m                   =  1.800003e+00 from=  3.006960e-08 to=  3.025750e-08
+m                   =  2.081001e-06 from=  3.006960e-08 to=  3.025750e-08
+m                   =  1.800005e+00 from=  3.081760e-08 to=  3.100550e-08
+m                   =  1.800005e+00 from=  3.081760e-08 to=  3.100550e-08
+m                   =  2.041135e-06 from=  3.081760e-08 to=  3.100550e-08
+m                   =  1.800005e+00 from=  3.081760e-08 to=  3.100550e-08
+m                   =  2.082640e-06 from=  3.081760e-08 to=  3.100550e-08
+SWEEP per_ps=748.0 failures=0
+Reset re-loads circuit * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Circuit: * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+cin                                          0
+xdut.xra0.s1                          0.429502
+xdut.xra0.x                        1.17623e-08
+xdut.xra0.y                                1.8
+xdut.xra0.s2                          0.037844
+xdut.nqa0                             0.372201
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                          0.429502
+xdut.xra2.x                        1.17623e-08
+xdut.xra2.y                                1.8
+xdut.xra2.s2                          0.037844
+xdut.nqa2                             0.372201
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.p2t                     7.06225e-09
+xdut.xcore.g2t                             1.8
+xdut.xcore.p4t                     7.06225e-09
+xdut.xcore.g4t                             1.8
+xdut.xcore.c1                              1.8
+xdut.xcore.xc1.n1                  6.66767e-09
+xdut.xcore.xc1.p1                          1.8
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xc2.n1                  1.26606e-08
+xdut.xcore.xc2.p1                          1.8
+xdut.xcore.c3                              1.8
+xdut.xcore.xc3.n1                  6.66767e-09
+xdut.xcore.xc3.p1                          1.8
+xdut.xcore.c4b                     1.26606e-08
+xdut.xcore.xc4.n1                  1.26606e-08
+xdut.xcore.xc4.p1                          1.8
+xdut.c4                                    1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                          1.8
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.x                   1.45062e-08
+xdut.xcore.xs3.n0                   7.2531e-09
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  3.33384e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10595e-06
+vddc#branch                       -4.67631e-10
+vddi#branch                       -1.30141e-06
+
+ Reference value :  1.57280e-10 Reference value :  7.74500e-10 Reference value :  1.35650e-09 Reference value :  1.91450e-09 Reference value :  2.44350e-09 Reference value :  2.95550e-09 Reference value :  3.52250e-09 Reference value :  4.04650e-09 Reference value :  4.52850e-09 Reference value :  5.06750e-09 Reference value :  5.60350e-09 Reference value :  6.11950e-09 Reference value :  6.66650e-09 Reference value :  7.19050e-09 Reference value :  7.70850e-09 Reference value :  8.27950e-09 Reference value :  8.85550e-09 Reference value :  9.44050e-09 Reference value :  9.92650e-09 Reference value :  1.04445e-08 Reference value :  1.09925e-08 Reference value :  1.15815e-08 Reference value :  1.21405e-08 Reference value :  1.26825e-08 Reference value :  1.32475e-08 Reference value :  1.37315e-08 Reference value :  1.42945e-08 Reference value :  1.47725e-08 Reference value :  1.53395e-08 Reference value :  1.58625e-08 Reference value :  1.63815e-08 Reference value :  1.69525e-08 Reference value :  1.74345e-08 Reference value :  1.80065e-08 Reference value :  1.85795e-08 Reference value :  1.91425e-08 Reference value :  1.97495e-08 Reference value :  2.02715e-08 Reference value :  2.08405e-08 Reference value :  2.13855e-08 Reference value :  2.19515e-08 Reference value :  2.24435e-08 Reference value :  2.29905e-08 Reference value :  2.35405e-08 Reference value :  2.40135e-08 Reference value :  2.45415e-08 Reference value :  2.50855e-08 Reference value :  2.56265e-08 Reference value :  2.61685e-08 Reference value :  2.66845e-08 Reference value :  2.71535e-08 Reference value :  2.75805e-08 Reference value :  2.80000e-08 Reference value :  2.82835e-08 Reference value :  2.85815e-08 Reference value :  2.88765e-08 Reference value :  2.92475e-08 Reference value :  2.96865e-08 Reference value :  3.01325e-08 Reference value :  3.04835e-08 Reference value :  3.09405e-08 Reference value :  3.13265e-08
+No. of Data Rows : 32063
+m                   =  3.220995e-08 from=  3.133200e-09 to=  3.320500e-09
+m                   =  7.549021e-07 from=  3.133200e-09 to=  3.320500e-09
+m                   =  1.897053e-06 from=  3.133200e-09 to=  3.320500e-09
+m                   =  2.911259e-08 from=  3.133200e-09 to=  3.320500e-09
+m                   =  1.799995e+00 from=  3.133200e-09 to=  3.320500e-09
+m                   =  1.800005e+00 from=  3.879200e-09 to=  4.066500e-09
+m                   =  1.800005e+00 from=  3.879200e-09 to=  4.066500e-09
+m                   =  1.799925e+00 from=  3.879200e-09 to=  4.066500e-09
+m                   =  1.800001e+00 from=  3.879200e-09 to=  4.066500e-09
+m                   =  -2.268082e-06 from=  3.879200e-09 to=  4.066500e-09
+m                   =  6.003245e-07 from=  4.625200e-09 to=  4.812500e-09
+m                   =  7.733680e-07 from=  4.625200e-09 to=  4.812500e-09
+m                   =  1.461967e-06 from=  4.625200e-09 to=  4.812500e-09
+m                   =  -4.124490e-08 from=  4.625200e-09 to=  4.812500e-09
+m                   =  1.799995e+00 from=  4.625200e-09 to=  4.812500e-09
+m                   =  1.800005e+00 from=  5.371200e-09 to=  5.558500e-09
+m                   =  1.800005e+00 from=  5.371200e-09 to=  5.558500e-09
+m                   =  1.800003e+00 from=  5.371200e-09 to=  5.558500e-09
+m                   =  1.800003e+00 from=  5.371200e-09 to=  5.558500e-09
+m                   =  2.128422e-06 from=  5.371200e-09 to=  5.558500e-09
+m                   =  2.152871e-06 from=  6.117200e-09 to=  6.304500e-09
+m                   =  2.152597e-06 from=  6.117200e-09 to=  6.304500e-09
+m                   =  1.800007e+00 from=  6.117200e-09 to=  6.304500e-09
+m                   =  1.800008e+00 from=  6.117200e-09 to=  6.304500e-09
+m                   =  6.851926e-06 from=  6.117200e-09 to=  6.304500e-09
+m                   =  2.156876e-06 from=  6.863200e-09 to=  7.050500e-09
+m                   =  2.156842e-06 from=  6.863200e-09 to=  7.050500e-09
+m                   =  1.127443e-06 from=  6.863200e-09 to=  7.050500e-09
+m                   =  2.722564e-05 from=  6.863200e-09 to=  7.050500e-09
+m                   =  1.799988e+00 from=  6.863200e-09 to=  7.050500e-09
+m                   =  1.111264e-06 from=  7.609200e-09 to=  7.796500e-09
+m                   =  2.156414e-06 from=  7.609200e-09 to=  7.796500e-09
+m                   =  1.800005e+00 from=  7.609200e-09 to=  7.796500e-09
+m                   =  1.800004e+00 from=  7.609200e-09 to=  7.796500e-09
+m                   =  2.120806e-06 from=  7.609200e-09 to=  7.796500e-09
+m                   =  2.156870e-06 from=  8.355200e-09 to=  8.542500e-09
+m                   =  2.156995e-06 from=  8.355200e-09 to=  8.542500e-09
+m                   =  2.156203e-06 from=  8.355200e-09 to=  8.542500e-09
+m                   =  1.800007e+00 from=  8.355200e-09 to=  8.542500e-09
+m                   =  5.914783e-09 from=  8.355200e-09 to=  8.542500e-09
+m                   =  2.156738e-06 from=  9.101200e-09 to=  9.288500e-09
+m                   =  2.157032e-06 from=  9.101200e-09 to=  9.288500e-09
+m                   =  2.160229e-06 from=  9.101200e-09 to=  9.288500e-09
+m                   =  4.897762e-08 from=  9.101200e-09 to=  9.288500e-09
+m                   =  1.800008e+00 from=  9.101200e-09 to=  9.288500e-09
+m                   =  2.467872e-07 from=  9.847200e-09 to=  1.003450e-08
+m                   =  2.260626e-05 from=  9.847200e-09 to=  1.003450e-08
+m                   =  -2.261681e-06 from=  9.847200e-09 to=  1.003450e-08
+m                   =  1.799898e+00 from=  9.847200e-09 to=  1.003450e-08
+m                   =  5.210961e-05 from=  9.847200e-09 to=  1.003450e-08
+m                   =  1.800005e+00 from=  1.059320e-08 to=  1.078050e-08
+m                   =  1.800005e+00 from=  1.059320e-08 to=  1.078050e-08
+m                   =  1.800003e+00 from=  1.059320e-08 to=  1.078050e-08
+m                   =  1.799998e+00 from=  1.059320e-08 to=  1.078050e-08
+m                   =  -6.499258e-05 from=  1.059320e-08 to=  1.078050e-08
+m                   =  2.345501e-07 from=  1.133920e-08 to=  1.152650e-08
+m                   =  2.181033e-05 from=  1.133920e-08 to=  1.152650e-08
+m                   =  -2.504701e-06 from=  1.133920e-08 to=  1.152650e-08
+m                   =  -6.295451e-05 from=  1.133920e-08 to=  1.152650e-08
+m                   =  1.800112e+00 from=  1.133920e-08 to=  1.152650e-08
+m                   =  1.800005e+00 from=  1.208520e-08 to=  1.227250e-08
+m                   =  1.800006e+00 from=  1.208520e-08 to=  1.227250e-08
+m                   =  1.800002e+00 from=  1.208520e-08 to=  1.227250e-08
+m                   =  1.799996e+00 from=  1.208520e-08 to=  1.227250e-08
+m                   =  -4.454267e-05 from=  1.208520e-08 to=  1.227250e-08
+m                   =  6.437388e-07 from=  1.283120e-08 to=  1.301850e-08
+m                   =  4.168826e-05 from=  1.283120e-08 to=  1.301850e-08
+m                   =  -8.714517e-06 from=  1.283120e-08 to=  1.301850e-08
+m                   =  -4.607776e-05 from=  1.283120e-08 to=  1.301850e-08
+m                   =  1.800092e+00 from=  1.283120e-08 to=  1.301850e-08
+m                   =  1.800005e+00 from=  1.357720e-08 to=  1.376450e-08
+m                   =  1.800006e+00 from=  1.357720e-08 to=  1.376450e-08
+m                   =  1.800002e+00 from=  1.357720e-08 to=  1.376450e-08
+m                   =  1.799996e+00 from=  1.357720e-08 to=  1.376450e-08
+m                   =  -4.700899e-05 from=  1.357720e-08 to=  1.376450e-08
+m                   =  2.152633e-06 from=  1.432320e-08 to=  1.451050e-08
+m                   =  2.153033e-06 from=  1.432320e-08 to=  1.451050e-08
+m                   =  2.162111e-06 from=  1.432320e-08 to=  1.451050e-08
+m                   =  4.129453e-08 from=  1.432320e-08 to=  1.451050e-08
+m                   =  1.800003e+00 from=  1.432320e-08 to=  1.451050e-08
+m                   =  2.418523e-07 from=  1.506920e-08 to=  1.525650e-08
+m                   =  2.218871e-05 from=  1.506920e-08 to=  1.525650e-08
+m                   =  -2.912338e-06 from=  1.506920e-08 to=  1.525650e-08
+m                   =  1.800115e+00 from=  1.506920e-08 to=  1.525650e-08
+m                   =  1.800007e+00 from=  1.506920e-08 to=  1.525650e-08
+m                   =  1.800005e+00 from=  1.581520e-08 to=  1.600250e-08
+m                   =  1.800005e+00 from=  1.581520e-08 to=  1.600250e-08
+m                   =  1.800003e+00 from=  1.581520e-08 to=  1.600250e-08
+m                   =  -3.247197e-05 from=  1.581520e-08 to=  1.600250e-08
+m                   =  8.367115e-09 from=  1.581520e-08 to=  1.600250e-08
+m                   =  2.345099e-07 from=  1.656120e-08 to=  1.674850e-08
+m                   =  2.177803e-05 from=  1.656120e-08 to=  1.674850e-08
+m                   =  -2.661014e-06 from=  1.656120e-08 to=  1.674850e-08
+m                   =  1.800113e+00 from=  1.656120e-08 to=  1.674850e-08
+m                   =  1.800005e+00 from=  1.656120e-08 to=  1.674850e-08
+m                   =  1.800005e+00 from=  1.730720e-08 to=  1.749450e-08
+m                   =  1.800006e+00 from=  1.730720e-08 to=  1.749450e-08
+m                   =  1.800002e+00 from=  1.730720e-08 to=  1.749450e-08
+m                   =  -4.201794e-06 from=  1.730720e-08 to=  1.749450e-08
+m                   =  -4.726792e-05 from=  1.730720e-08 to=  1.749450e-08
+m                   =  6.437736e-07 from=  1.805320e-08 to=  1.824050e-08
+m                   =  4.174676e-05 from=  1.805320e-08 to=  1.824050e-08
+m                   =  -9.110013e-06 from=  1.805320e-08 to=  1.824050e-08
+m                   =  4.398339e-05 from=  1.805320e-08 to=  1.824050e-08
+m                   =  1.800009e+00 from=  1.805320e-08 to=  1.824050e-08
+m                   =  1.800003e+00 from=  1.879920e-08 to=  1.898650e-08
+m                   =  1.800005e+00 from=  1.879920e-08 to=  1.898650e-08
+m                   =  1.800005e+00 from=  1.879920e-08 to=  1.898650e-08
+m                   =  2.157078e-06 from=  1.879920e-08 to=  1.898650e-08
+m                   =  1.347542e-07 from=  1.879920e-08 to=  1.898650e-08
+m                   =  1.800007e+00 from=  1.954520e-08 to=  1.973250e-08
+m                   =  1.353211e-06 from=  1.954520e-08 to=  1.973250e-08
+m                   =  1.369029e-06 from=  1.954520e-08 to=  1.973250e-08
+m                   =  -3.354481e-05 from=  1.954520e-08 to=  1.973250e-08
+m                   =  1.800003e+00 from=  1.954520e-08 to=  1.973250e-08
+m                   =  6.582500e-07 from=  2.029120e-08 to=  2.047850e-08
+m                   =  -4.701361e-06 from=  2.029120e-08 to=  2.047850e-08
+m                   =  -4.828244e-05 from=  2.029120e-08 to=  2.047850e-08
+m                   =  1.800007e+00 from=  2.029120e-08 to=  2.047850e-08
+m                   =  1.800006e+00 from=  2.029120e-08 to=  2.047850e-08
+m                   =  1.800005e+00 from=  2.103720e-08 to=  2.122450e-08
+m                   =  1.331947e-06 from=  2.103720e-08 to=  2.122450e-08
+m                   =  3.033732e-06 from=  2.103720e-08 to=  2.122450e-08
+m                   =  -3.116286e-05 from=  2.103720e-08 to=  2.122450e-08
+m                   =  1.800005e+00 from=  2.103720e-08 to=  2.122450e-08
+m                   =  2.152751e-06 from=  2.178320e-08 to=  2.197050e-08
+m                   =  1.876841e-07 from=  2.178320e-08 to=  2.197050e-08
+m                   =  1.778265e-08 from=  2.178320e-08 to=  2.197050e-08
+m                   =  1.800007e+00 from=  2.178320e-08 to=  2.197050e-08
+m                   =  1.800005e+00 from=  2.178320e-08 to=  2.197050e-08
+m                   =  2.156598e-06 from=  2.252920e-08 to=  2.271650e-08
+m                   =  1.800005e+00 from=  2.252920e-08 to=  2.271650e-08
+m                   =  1.800005e+00 from=  2.252920e-08 to=  2.271650e-08
+m                   =  -1.428015e-06 from=  2.252920e-08 to=  2.271650e-08
+m                   =  1.800005e+00 from=  2.252920e-08 to=  2.271650e-08
+m                   =  5.090140e-08 from=  2.327520e-08 to=  2.346250e-08
+m                   =  1.861059e-07 from=  2.327520e-08 to=  2.346250e-08
+m                   =  1.150602e-07 from=  2.327520e-08 to=  2.346250e-08
+m                   =  1.799992e+00 from=  2.327520e-08 to=  2.346250e-08
+m                   =  1.800009e+00 from=  2.327520e-08 to=  2.346250e-08
+m                   =  1.800008e+00 from=  2.402120e-08 to=  2.420850e-08
+m                   =  1.800005e+00 from=  2.402120e-08 to=  2.420850e-08
+m                   =  1.799933e+00 from=  2.402120e-08 to=  2.420850e-08
+m                   =  1.800001e+00 from=  2.402120e-08 to=  2.420850e-08
+m                   =  -1.623512e-05 from=  2.402120e-08 to=  2.420850e-08
+m                   =  1.493699e-07 from=  2.476720e-08 to=  2.495450e-08
+m                   =  1.856714e-07 from=  2.476720e-08 to=  2.495450e-08
+m                   =  6.187510e-08 from=  2.476720e-08 to=  2.495450e-08
+m                   =  -7.460359e-06 from=  2.476720e-08 to=  2.495450e-08
+m                   =  1.800001e+00 from=  2.476720e-08 to=  2.495450e-08
+m                   =  1.800008e+00 from=  2.551320e-08 to=  2.570050e-08
+m                   =  1.800005e+00 from=  2.551320e-08 to=  2.570050e-08
+m                   =  1.799930e+00 from=  2.551320e-08 to=  2.570050e-08
+m                   =  1.799996e+00 from=  2.551320e-08 to=  2.570050e-08
+m                   =  1.372589e-08 from=  2.551320e-08 to=  2.570050e-08
+m                   =  2.153410e-06 from=  2.625920e-08 to=  2.644650e-08
+m                   =  1.891889e-07 from=  2.625920e-08 to=  2.644650e-08
+m                   =  1.065705e-07 from=  2.625920e-08 to=  2.644650e-08
+m                   =  1.799995e+00 from=  2.625920e-08 to=  2.644650e-08
+m                   =  1.800007e+00 from=  2.625920e-08 to=  2.644650e-08
+m                   =  2.159960e-06 from=  2.700520e-08 to=  2.719250e-08
+m                   =  1.800005e+00 from=  2.700520e-08 to=  2.719250e-08
+m                   =  1.800006e+00 from=  2.700520e-08 to=  2.719250e-08
+m                   =  1.800003e+00 from=  2.700520e-08 to=  2.719250e-08
+m                   =  9.472816e-09 from=  2.700520e-08 to=  2.719250e-08
+m                   =  3.2510
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+71e-08 from=  2.775120e-08 to=  2.793850e-08
+m                   =  7.522625e-07 from=  2.775120e-08 to=  2.793850e-08
+m                   =  -2.508536e-05 from=  2.775120e-08 to=  2.793850e-08
+m                   =  1.800005e+00 from=  2.775120e-08 to=  2.793850e-08
+m                   =  1.800006e+00 from=  2.775120e-08 to=  2.793850e-08
+m                   =  1.800005e+00 from=  2.849720e-08 to=  2.868450e-08
+m                   =  1.800005e+00 from=  2.849720e-08 to=  2.868450e-08
+m                   =  -6.086962e-05 from=  2.849720e-08 to=  2.868450e-08
+m                   =  1.800002e+00 from=  2.849720e-08 to=  2.868450e-08
+m                   =  -1.239765e-05 from=  2.849720e-08 to=  2.868450e-08
+m                   =  6.389985e-08 from=  2.924320e-08 to=  2.943050e-08
+m                   =  8.016049e-07 from=  2.924320e-08 to=  2.943050e-08
+m                   =  -4.437360e-06 from=  2.924320e-08 to=  2.943050e-08
+m                   =  5.552485e-05 from=  2.924320e-08 to=  2.943050e-08
+m                   =  1.799943e+00 from=  2.924320e-08 to=  2.943050e-08
+m                   =  1.800003e+00 from=  2.998920e-08 to=  3.017650e-08
+m                   =  1.800003e+00 from=  2.998920e-08 to=  3.017650e-08
+m                   =  2.171391e-06 from=  2.998920e-08 to=  3.017650e-08
+m                   =  1.800003e+00 from=  2.998920e-08 to=  3.017650e-08
+m                   =  2.206658e-06 from=  2.998920e-08 to=  3.017650e-08
+m                   =  1.800005e+00 from=  3.073520e-08 to=  3.092250e-08
+m                   =  1.800005e+00 from=  3.073520e-08 to=  3.092250e-08
+m                   =  2.167108e-06 from=  3.073520e-08 to=  3.092250e-08
+m                   =  1.800005e+00 from=  3.073520e-08 to=  3.092250e-08
+m                   =  2.208197e-06 from=  3.073520e-08 to=  3.092250e-08
+SWEEP per_ps=746.0 failures=0
+Reset re-loads circuit * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Circuit: * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+cin                                          0
+xdut.xra0.s1                          0.429502
+xdut.xra0.x                        1.17623e-08
+xdut.xra0.y                                1.8
+xdut.xra0.s2                          0.037844
+xdut.nqa0                             0.372201
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                          0.429502
+xdut.xra2.x                        1.17623e-08
+xdut.xra2.y                                1.8
+xdut.xra2.s2                          0.037844
+xdut.nqa2                             0.372201
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.p2t                     7.06225e-09
+xdut.xcore.g2t                             1.8
+xdut.xcore.p4t                     7.06225e-09
+xdut.xcore.g4t                             1.8
+xdut.xcore.c1                              1.8
+xdut.xcore.xc1.n1                  6.66767e-09
+xdut.xcore.xc1.p1                          1.8
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xc2.n1                  1.26606e-08
+xdut.xcore.xc2.p1                          1.8
+xdut.xcore.c3                              1.8
+xdut.xcore.xc3.n1                  6.66767e-09
+xdut.xcore.xc3.p1                          1.8
+xdut.xcore.c4b                     1.26606e-08
+xdut.xcore.xc4.n1                  1.26606e-08
+xdut.xcore.xc4.p1                          1.8
+xdut.c4                                    1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                          1.8
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.x                   1.45062e-08
+xdut.xcore.xs3.n0                   7.2531e-09
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  3.33384e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10595e-06
+vddc#branch                       -4.67631e-10
+vddi#branch                       -1.30141e-06
+
+ Reference value :  2.72280e-10 Reference value :  7.36500e-10 Reference value :  1.18500e-09 Reference value :  1.60950e-09 Reference value :  2.06600e-09 Reference value :  2.50550e-09 Reference value :  2.95530e-09 Reference value :  3.46100e-09 Reference value :  3.97950e-09 Reference value :  4.41700e-09 Reference value :  4.96000e-09 Reference value :  5.51950e-09 Reference value :  6.08510e-09 Reference value :  6.62300e-09 Reference value :  7.16800e-09 Reference value :  7.65750e-09 Reference value :  8.16600e-09doAnalyses: TRAN:  Timestep too small; time = 8.17e-09, timestep = 1.25e-24: trouble with node "vb3#branch"
+
+
+tran simulation(s) aborted
+m                   =  3.841724e-08 from=  3.129000e-09 to=  3.315500e-09
+m                   =  7.751090e-07 from=  3.129000e-09 to=  3.315500e-09
+m                   =  1.714534e-06 from=  3.129000e-09 to=  3.315500e-09
+m                   =  -9.069308e-08 from=  3.129000e-09 to=  3.315500e-09
+m                   =  1.799995e+00 from=  3.129000e-09 to=  3.315500e-09
+m                   =  1.800005e+00 from=  3.874000e-09 to=  4.060500e-09
+m                   =  1.800005e+00 from=  3.874000e-09 to=  4.060500e-09
+m                   =  1.799923e+00 from=  3.874000e-09 to=  4.060500e-09
+m                   =  1.800001e+00 from=  3.874000e-09 to=  4.060500e-09
+m                   =  -2.759126e-06 from=  3.874000e-09 to=  4.060500e-09
+m                   =  6.259660e-07 from=  4.619000e-09 to=  4.805500e-09
+m                   =  7.925140e-07 from=  4.619000e-09 to=  4.805500e-09
+m                   =  1.292074e-06 from=  4.619000e-09 to=  4.805500e-09
+m                   =  -1.732509e-07 from=  4.619000e-09 to=  4.805500e-09
+m                   =  1.799995e+00 from=  4.619000e-09 to=  4.805500e-09
+m                   =  1.800005e+00 from=  5.364000e-09 to=  5.550500e-09
+m                   =  1.800005e+00 from=  5.364000e-09 to=  5.550500e-09
+m                   =  1.800003e+00 from=  5.364000e-09 to=  5.550500e-09
+m                   =  1.800003e+00 from=  5.364000e-09 to=  5.550500e-09
+m                   =  2.142117e-06 from=  5.364000e-09 to=  5.550500e-09
+m                   =  2.166439e-06 from=  6.109000e-09 to=  6.295500e-09
+m                   =  2.166163e-06 from=  6.109000e-09 to=  6.295500e-09
+m                   =  1.800007e+00 from=  6.109000e-09 to=  6.295500e-09
+m                   =  1.800008e+00 from=  6.109000e-09 to=  6.295500e-09
+m                   =  7.102571e-06 from=  6.109000e-09 to=  6.295500e-09
+m                   =  2.170453e-06 from=  6.854000e-09 to=  7.040500e-09
+m                   =  2.170420e-06 from=  6.854000e-09 to=  7.040500e-09
+m                   =  1.169317e-06 from=  6.854000e-09 to=  7.040500e-09
+m                   =  2.812795e-05 from=  6.854000e-09 to=  7.040500e-09
+m                   =  1.799987e+00 from=  6.854000e-09 to=  7.040500e-09
+m                   =  1.122692e-06 from=  7.599000e-09 to=  7.785500e-09
+m                   =  2.170001e-06 from=  7.599000e-09 to=  7.785500e-09
+m                   =  1.800005e+00 from=  7.599000e-09 to=  7.785500e-09
+m                   =  1.800004e+00 from=  7.599000e-09 to=  7.785500e-09
+m                   =  2.134353e-06 from=  7.599000e-09 to=  7.785500e-09
+m                   =  0.000000e+00 from=  8.344000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  8.344000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  8.344000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  8.344000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  8.344000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.089000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.089000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.089000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.089000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.089000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.834000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.834000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.834000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.834000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  9.834000e-09 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.057900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.057900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.057900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.057900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.057900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.132400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.132400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.132400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.132400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.132400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.206900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.206900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.206900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.206900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.206900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.281400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.281400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.281400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.281400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.281400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.355900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.355900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.355900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.355900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.355900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.430400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.430400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.430400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.430400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.430400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.504900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.504900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.504900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.504900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.504900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.579400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.579400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.579400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.579400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.579400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.653900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.653900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.653900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.653900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.653900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.728400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.728400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.728400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.728400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.728400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.802900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.802900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.802900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.802900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.802900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.877400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.877400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.877400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.877400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.877400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.951900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.951900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.951900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.951900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  1.951900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.026400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.026400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.026400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.026400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.026400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.100900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.100900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.100900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.100900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.100900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.175400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.175400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.175400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.175400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.175400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.249900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.249900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.249900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.249900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.249900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.324400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.324400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.324400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.324400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.324400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.398900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.398900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.398900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.398900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.398900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.473400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.473400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.473400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.473400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.473400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.547900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.547900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.547900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.547900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.547900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.622400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.622400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.622400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.622400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.622400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.696900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.696900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.696900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.696900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.696900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.771400e-08 to=  8.170000e-09
+m
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+                   =  0.000000e+00 from=  2.771400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.771400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.771400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.771400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.845900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.845900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.845900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.845900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.845900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.920400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.920400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.920400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.920400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.920400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.994900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.994900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.994900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.994900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  2.994900e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  3.069400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  3.069400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  3.069400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  3.069400e-08 to=  8.170000e-09
+m                   =  0.000000e+00 from=  3.069400e-08 to=  8.170000e-09
+SWEEP per_ps=745.0 failures=71
+Reset re-loads circuit * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Circuit: * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+cin                                          0
+xdut.xra0.s1                          0.429502
+xdut.xra0.x                        1.17623e-08
+xdut.xra0.y                                1.8
+xdut.xra0.s2                          0.037844
+xdut.nqa0                             0.372201
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                          0.429502
+xdut.xra2.x                        1.17623e-08
+xdut.xra2.y                                1.8
+xdut.xra2.s2                          0.037844
+xdut.nqa2                             0.372201
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.p2t                     7.06225e-09
+xdut.xcore.g2t                             1.8
+xdut.xcore.p4t                     7.06225e-09
+xdut.xcore.g4t                             1.8
+xdut.xcore.c1                              1.8
+xdut.xcore.xc1.n1                  6.66767e-09
+xdut.xcore.xc1.p1                          1.8
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xc2.n1                  1.26606e-08
+xdut.xcore.xc2.p1                          1.8
+xdut.xcore.c3                              1.8
+xdut.xcore.xc3.n1                  6.66767e-09
+xdut.xcore.xc3.p1                          1.8
+xdut.xcore.c4b                     1.26606e-08
+xdut.xcore.xc4.n1                  1.26606e-08
+xdut.xcore.xc4.p1                          1.8
+xdut.c4                                    1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                          1.8
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.x                   1.45062e-08
+xdut.xcore.xs3.n0                   7.2531e-09
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  3.33384e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10595e-06
+vddc#branch                       -4.67631e-10
+vddi#branch                       -1.30141e-06
+
+ Reference value :  1.89280e-10 Reference value :  7.59500e-10 Reference value :  1.32050e-09 Reference value :  1.87650e-09 Reference value :  2.40350e-09 Reference value :  2.94550e-09 Reference value :  3.45650e-09 Reference value :  3.92950e-09 Reference value :  4.38550e-09 Reference value :  4.89650e-09 Reference value :  5.35050e-09 Reference value :  5.83950e-09 Reference value :  6.30950e-09 Reference value :  6.73150e-09 Reference value :  7.20850e-09 Reference value :  7.68350e-09 Reference value :  8.22150e-09 Reference value :  8.75450e-09 Reference value :  9.31350e-09 Reference value :  9.79550e-09 Reference value :  1.02815e-08 Reference value :  1.07835e-08 Reference value :  1.12645e-08 Reference value :  1.17255e-08 Reference value :  1.21705e-08 Reference value :  1.26233e-08 Reference value :  1.31335e-08 Reference value :  1.35945e-08 Reference value :  1.40985e-08 Reference value :  1.46265e-08 Reference value :  1.51695e-08 Reference value :  1.56585e-08 Reference value :  1.62105e-08 Reference value :  1.67615e-08 Reference value :  1.72985e-08 Reference value :  1.78265e-08 Reference value :  1.83665e-08 Reference value :  1.89225e-08 Reference value :  1.94725e-08 Reference value :  2.00265e-08 Reference value :  2.05645e-08 Reference value :  2.11285e-08 Reference value :  2.16455e-08 Reference value :  2.21895e-08 Reference value :  2.26875e-08 Reference value :  2.31315e-08 Reference value :  2.36245e-08 Reference value :  2.41425e-08 Reference value :  2.45685e-08 Reference value :  2.50875e-08 Reference value :  2.56145e-08 Reference value :  2.61515e-08 Reference value :  2.66735e-08 Reference value :  2.72285e-08 Reference value :  2.78085e-08 Reference value :  2.82973e-08 Reference value :  2.88585e-08 Reference value :  2.93975e-08 Reference value :  2.99235e-08 Reference value :  3.04555e-08 Reference value :  3.09985e-08
+No. of Data Rows : 31979
+m                   =  3.839947e-08 from=  3.124800e-09 to=  3.311500e-09
+m                   =  7.858147e-07 from=  3.124800e-09 to=  3.311500e-09
+m                   =  1.528665e-06 from=  3.124800e-09 to=  3.311500e-09
+m                   =  -1.242523e-07 from=  3.124800e-09 to=  3.311500e-09
+m                   =  1.799995e+00 from=  3.124800e-09 to=  3.311500e-09
+m                   =  1.800005e+00 from=  3.868800e-09 to=  4.055500e-09
+m                   =  1.800005e+00 from=  3.868800e-09 to=  4.055500e-09
+m                   =  1.799921e+00 from=  3.868800e-09 to=  4.055500e-09
+m                   =  1.800001e+00 from=  3.868800e-09 to=  4.055500e-09
+m                   =  -2.930835e-06 from=  3.868800e-09 to=  4.055500e-09
+m                   =  6.460584e-07 from=  4.612800e-09 to=  4.799500e-09
+m                   =  8.019637e-07 from=  4.612800e-09 to=  4.799500e-09
+m                   =  1.122403e-06 from=  4.612800e-09 to=  4.799500e-09
+m                   =  -2.114616e-07 from=  4.612800e-09 to=  4.799500e-09
+m                   =  1.799995e+00 from=  4.612800e-09 to=  4.799500e-09
+m                   =  1.800005e+00 from=  5.356800e-09 to=  5.543500e-09
+m                   =  1.800005e+00 from=  5.356800e-09 to=  5.543500e-09
+m                   =  1.800003e+00 from=  5.356800e-09 to=  5.543500e-09
+m                   =  1.800003e+00 from=  5.356800e-09 to=  5.543500e-09
+m                   =  2.142208e-06 from=  5.356800e-09 to=  5.543500e-09
+m                   =  2.166400e-06 from=  6.100800e-09 to=  6.287500e-09
+m                   =  2.166124e-06 from=  6.100800e-09 to=  6.287500e-09
+m                   =  1.800007e+00 from=  6.100800e-09 to=  6.287500e-09
+m                   =  1.800008e+00 from=  6.100800e-09 to=  6.287500e-09
+m                   =  7.318122e-06 from=  6.100800e-09 to=  6.287500e-09
+m                   =  2.170433e-06 from=  6.844800e-09 to=  7.031500e-09
+m                   =  2.170400e-06 from=  6.844800e-09 to=  7.031500e-09
+m                   =  1.201812e-06 from=  6.844800e-09 to=  7.031500e-09
+m                   =  2.889368e-05 from=  6.844800e-09 to=  7.031500e-09
+m                   =  1.799986e+00 from=  6.844800e-09 to=  7.031500e-09
+m                   =  1.122840e-06 from=  7.588800e-09 to=  7.775500e-09
+m                   =  2.169983e-06 from=  7.588800e-09 to=  7.775500e-09
+m                   =  1.800005e+00 from=  7.588800e-09 to=  7.775500e-09
+m                   =  1.800004e+00 from=  7.588800e-09 to=  7.775500e-09
+m                   =  2.134323e-06 from=  7.588800e-09 to=  7.775500e-09
+m                   =  2.170437e-06 from=  8.332800e-09 to=  8.519500e-09
+m                   =  2.170563e-06 from=  8.332800e-09 to=  8.519500e-09
+m                   =  2.169761e-06 from=  8.332800e-09 to=  8.519500e-09
+m                   =  1.800007e+00 from=  8.332800e-09 to=  8.519500e-09
+m                   =  1.261503e-08 from=  8.332800e-09 to=  8.519500e-09
+m                   =  2.170282e-06 from=  9.076800e-09 to=  9.263500e-09
+m                   =  2.170578e-06 from=  9.076800e-09 to=  9.263500e-09
+m                   =  2.173788e-06 from=  9.076800e-09 to=  9.263500e-09
+m                   =  5.989232e-08 from=  9.076800e-09 to=  9.263500e-09
+m                   =  1.800008e+00 from=  9.076800e-09 to=  9.263500e-09
+m                   =  2.813872e-07 from=  9.820800e-09 to=  1.000750e-08
+m                   =  2.405384e-05 from=  9.820800e-09 to=  1.000750e-08
+m                   =  -2.926620e-06 from=  9.820800e-09 to=  1.000750e-08
+m                   =  1.799900e+00 from=  9.820800e-09 to=  1.000750e-08
+m                   =  5.783857e-05 from=  9.820800e-09 to=  1.000750e-08
+m                   =  1.800005e+00 from=  1.056480e-08 to=  1.075150e-08
+m                   =  1.800005e+00 from=  1.056480e-08 to=  1.075150e-08
+m                   =  1.800002e+00 from=  1.056480e-08 to=  1.075150e-08
+m                   =  1.799998e+00 from=  1.056480e-08 to=  1.075150e-08
+m                   =  -6.489164e-05 from=  1.056480e-08 to=  1.075150e-08
+m                   =  2.681936e-07 from=  1.130880e-08 to=  1.149550e-08
+m                   =  2.321768e-05 from=  1.130880e-08 to=  1.149550e-08
+m                   =  -3.198653e-06 from=  1.130880e-08 to=  1.149550e-08
+m                   =  -6.270027e-05 from=  1.130880e-08 to=  1.149550e-08
+m                   =  1.800118e+00 from=  1.130880e-08 to=  1.149550e-08
+m                   =  1.800005e+00 from=  1.205280e-08 to=  1.223950e-08
+m                   =  1.800006e+00 from=  1.205280e-08 to=  1.223950e-08
+m                   =  1.800002e+00 from=  1.205280e-08 to=  1.223950e-08
+m                   =  1.799996e+00 from=  1.205280e-08 to=  1.223950e-08
+m                   =  -4.175732e-05 from=  1.205280e-08 to=  1.223950e-08
+m                   =  6.842967e-07 from=  1.279680e-08 to=  1.298350e-08
+m                   =  4.381625e-05 from=  1.279680e-08 to=  1.298350e-08
+m                   =  -1.033933e-05 from=  1.279680e-08 to=  1.298350e-08
+m                   =  -4.304282e-05 from=  1.279680e-08 to=  1.298350e-08
+m                   =  1.800079e+00 from=  1.279680e-08 to=  1.298350e-08
+m                   =  1.800005e+00 from=  1.354080e-08 to=  1.372750e-08
+m                   =  1.800006e+00 from=  1.354080e-08 to=  1.372750e-08
+m                   =  1.800002e+00 from=  1.354080e-08 to=  1.372750e-08
+m                   =  1.799996e+00 from=  1.354080e-08 to=  1.372750e-08
+m                   =  -4.400800e-05 from=  1.354080e-08 to=  1.372750e-08
+m                   =  2.166160e-06 from=  1.428480e-08 to=  1.447150e-08
+m                   =  2.166568e-06 from=  1.428480e-08 to=  1.447150e-08
+m                   =  2.175785e-06 from=  1.428480e-08 to=  1.447150e-08
+m                   =  5.104541e-08 from=  1.428480e-08 to=  1.447150e-08
+m                   =  1.800003e+00 from=  1.428480e-08 to=  1.447150e-08
+m                   =  2.760765e-07 from=  1.502880e-08 to=  1.521550e-08
+m                   =  2.361548e-05 from=  1.502880e-08 to=  1.521550e-08
+m                   =  -3.672919e-06 from=  1.502880e-08 to=  1.521550e-08
+m                   =  1.800116e+00 from=  1.502880e-08 to=  1.521550e-08
+m                   =  1.800008e+00 from=  1.502880e-08 to=  1.521550e-08
+m                   =  1.800005e+00 from=  1.577280e-08 to=  1.595950e-08
+m                   =  1.800005e+00 from=  1.577280e-08 to=  1.595950e-08
+m                   =  1.800002e+00 from=  1.577280e-08 to=  1.595950e-08
+m                   =  -3.674354e-05 from=  1.577280e-08 to=  1.595950e-08
+m                   =  1.357027e-08 from=  1.577280e-08 to=  1.595950e-08
+m                   =  2.682162e-07 from=  1.651680e-08 to=  1.670350e-08
+m                   =  2.318481e-05 from=  1.651680e-08 to=  1.670350e-08
+m                   =  -3.380382e-06 from=  1.651680e-08 to=  1.670350e-08
+m                   =  1.800116e+00 from=  1.651680e-08 to=  1.670350e-08
+m                   =  1.800005e+00 from=  1.651680e-08 to=  1.670350e-08
+m                   =  1.800005e+00 from=  1.726080e-08 to=  1.744750e-08
+m                   =  1.800006e+00 from=  1.726080e-08 to=  1.744750e-08
+m                   =  1.800002e+00 from=  1.726080e-08 to=  1.744750e-08
+m                   =  -4.220900e-06 from=  1.726080e-08 to=  1.744750e-08
+m                   =  -4.423211e-05 from=  1.726080e-08 to=  1.744750e-08
+m                   =  6.843320e-07 from=  1.800480e-08 to=  1.819150e-08
+m                   =  4.387556e-05 from=  1.800480e-08 to=  1.819150e-08
+m                   =  -1.078902e-05 from=  1.800480e-08 to=  1.819150e-08
+m                   =  3.546050e-05 from=  1.800480e-08 to=  1.819150e-08
+m                   =  1.800009e+00 from=  1.800480e-08 to=  1.819150e-08
+m                   =  1.800003e+00 from=  1.874880e-08 to=  1.893550e-08
+m                   =  1.800005e+00 from=  1.874880e-08 to=  1.893550e-08
+m                   =  1.800005e+00 from=  1.874880e-08 to=  1.893550e-08
+m                   =  2.165180e-06 from=  1.874880e-08 to=  1.893550e-08
+m                   =  1.611467e-07 from=  1.874880e-08 to=  1.893550e-08
+m                   =  1.800007e+00 from=  1.949280e-08 to=  1.967950e-08
+m                   =  1.363906e-06 from=  1.949280e-08 to=  1.967950e-08
+m                   =  9.941004e-07 from=  1.949280e-08 to=  1.967950e-08
+m                   =  -3.788319e-05 from=  1.949280e-08 to=  1.967950e-08
+m                   =  1.800003e+00 from=  1.949280e-08 to=  1.967950e-08
+m                   =  6.979253e-07 from=  2.023680e-08 to=  2.042350e-08
+m                   =  -5.547891e-06 from=  2.023680e-08 to=  2.042350e-08
+m                   =  -5.122711e-05 from=  2.023680e-08 to=  2.042350e-08
+m                   =  1.800007e+00 from=  2.023680e-08 to=  2.042350e-08
+m                   =  1.800007e+00 from=  2.023680e-08 to=  2.042350e-08
+m                   =  1.800005e+00 from=  2.098080e-08 to=  2.116750e-08
+m                   =  1.342601e-06 from=  2.098080e-08 to=  2.116750e-08
+m                   =  2.749379e-06 from=  2.098080e-08 to=  2.116750e-08
+m                   =  -3.533192e-05 from=  2.098080e-08 to=  2.116750e-08
+m                   =  1.800005e+00 from=  2.098080e-08 to=  2.116750e-08
+m                   =  2.166281e-06 from=  2.172480e-08 to=  2.191150e-08
+m                   =  2.169748e-07 from=  2.172480e-08 to=  2.191150e-08
+m                   =  4.592164e-08 from=  2.172480e-08 to=  2.191150e-08
+m                   =  1.800009e+00 from=  2.172480e-08 to=  2.191150e-08
+m                   =  1.800005e+00 from=  2.172480e-08 to=  2.191150e-08
+m                   =  2.170137e-06 from=  2.246880e-08 to=  2.265550e-08
+m                   =  1.800005e+00 from=  2.246880e-08 to=  2.265550e-08
+m                   =  1.800005e+00 from=  2.246880e-08 to=  2.265550e-08
+m                   =  -1.383369e-06 from=  2.246880e-08 to=  2.265550e-08
+m                   =  1.800005e+00 from=  2.246880e-08 to=  2.265550e-08
+m                   =  6.195931e-08 from=  2.321280e-08 to=  2.339950e-08
+m                   =  2.154034e-07 from=  2.321280e-08 to=  2.339950e-08
+m                   =  1.371113e-07 from=  2.321280e-08 to=  2.339950e-08
+m                   =  1.799990e+00 from=  2.321280e-08 to=  2.339950e-08
+m                   =  1.800012e+00 from=  2.321280e-08 to=  2.339950e-08
+m                   =  1.800008e+00 from=  2.395680e-08 to=  2.414350e-08
+m                   =  1.800005e+00 from=  2.395680e-08 to=  2.414350e-08
+m                   =  1.799939e+00 from=  2.395680e-08 to=  2.414350e-08
+m                   =  1.800001e+00 from=  2.395680e-08 to=  2.414350e-08
+m                   =  -1.883996e-05 from=  2.395680e-08 to=  2.414350e-08
+m                   =  1.745733e-07 from=  2.470080e-08 to=  2.488750e-08
+m                   =  2.149232e-07 from=  2.470080e-08 to=  2.488750e-08
+m                   =  8.661246e-08 from=  2.470080e-08 to=  2.488750e-08
+m                   =  -8.819961e-06 from=  2.470080e-08 to=  2.488750e-08
+m                   =  1.800003e+00 from=  2.470080e-08 to=  2.488750e-08
+m                   =  1.800008e+00 from=  2.544480e-08 to=  2.563150e-08
+m                   =  1.800005e+00 from=  2.544480e-08 to=  2.563150e-08
+m                   =  1.799936e+00 from=  2.544480e-08 to=  2.563150e-08
+m                   =  1.799995e+00 from=  2.544480e-08 to=  2.563150e-08
+m                   =  2.023374e-08 from=  2.544480e-08 to=  2.563150e-08
+m                   =  2.166947e-06 from=  2.618880e-08 to=  2.637550e-08
+m                   =  2.187097e-07 from=  2.618880e-08 to=  2.637550e-08
+m                   =  1.291108e-07 from=  2.618880e-08 to=  2.637550e-08
+m                   =  1.799993e+00 from=  2.618880e-08 to=  2.637550e-08
+m                   =  1.800010e+00 from=  2.618880e-08 to=  2.637550e-08
+m                   =  2.173532e-06 from=  2.693280e-08 to=  2.711950e-08
+m                   =  1.800005e+00 from=  2.693280e-08 to=  2.711950e-08
+m                   =  1.800005e+00 from=  2.693280e-08 to=  2.711950e-08
+m                   =  1.800004e+00 from=  2.693280e-08 to=  2.711950e-08
+m                   =  1.581408e-08 from=  2.693280e-08 to=  2.711950e-08
+m                   =  3.865
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+467e-08 from=  2.767680e-08 to=  2.786350e-08
+m                   =  7.835060e-07 from=  2.767680e-08 to=  2.786350e-08
+m                   =  -2.683841e-05 from=  2.767680e-08 to=  2.786350e-08
+m                   =  1.800005e+00 from=  2.767680e-08 to=  2.786350e-08
+m                   =  1.800006e+00 from=  2.767680e-08 to=  2.786350e-08
+m                   =  1.800005e+00 from=  2.842080e-08 to=  2.860750e-08
+m                   =  1.800005e+00 from=  2.842080e-08 to=  2.860750e-08
+m                   =  -5.885768e-05 from=  2.842080e-08 to=  2.860750e-08
+m                   =  1.800002e+00 from=  2.842080e-08 to=  2.860750e-08
+m                   =  -1.450917e-05 from=  2.842080e-08 to=  2.860750e-08
+m                   =  7.027095e-08 from=  2.916480e-08 to=  2.935150e-08
+m                   =  9.076952e-07 from=  2.916480e-08 to=  2.935150e-08
+m                   =  -5.015718e-06 from=  2.916480e-08 to=  2.935150e-08
+m                   =  5.756561e-05 from=  2.916480e-08 to=  2.935150e-08
+m                   =  1.799939e+00 from=  2.916480e-08 to=  2.935150e-08
+m                   =  1.800003e+00 from=  2.990880e-08 to=  3.009550e-08
+m                   =  1.800003e+00 from=  2.990880e-08 to=  3.009550e-08
+m                   =  2.185063e-06 from=  2.990880e-08 to=  3.009550e-08
+m                   =  1.800003e+00 from=  2.990880e-08 to=  3.009550e-08
+m                   =  2.220102e-06 from=  2.990880e-08 to=  3.009550e-08
+m                   =  1.800005e+00 from=  3.065280e-08 to=  3.083950e-08
+m                   =  1.800005e+00 from=  3.065280e-08 to=  3.083950e-08
+m                   =  2.180724e-06 from=  3.065280e-08 to=  3.083950e-08
+m                   =  1.800005e+00 from=  3.065280e-08 to=  3.083950e-08
+m                   =  2.221673e-06 from=  3.065280e-08 to=  3.083950e-08
+SWEEP per_ps=744.0 failures=0
+Reset re-loads circuit * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Circuit: * rca4_sweep_check_tb.sp - rca baseline operational period sweep, 7 periods, 760-742 ps (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+cin                                          0
+xdut.xra0.s1                          0.429502
+xdut.xra0.x                        1.17623e-08
+xdut.xra0.y                                1.8
+xdut.xra0.s2                          0.037844
+xdut.nqa0                             0.372201
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                          0.429502
+xdut.xra2.x                        1.17623e-08
+xdut.xra2.y                                1.8
+xdut.xra2.s2                          0.037844
+xdut.nqa2                             0.372201
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.p2t                     7.06225e-09
+xdut.xcore.g2t                             1.8
+xdut.xcore.p4t                     7.06225e-09
+xdut.xcore.g4t                             1.8
+xdut.xcore.c1                              1.8
+xdut.xcore.xc1.n1                  6.66767e-09
+xdut.xcore.xc1.p1                          1.8
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xc2.n1                  1.26606e-08
+xdut.xcore.xc2.p1                          1.8
+xdut.xcore.c3                              1.8
+xdut.xcore.xc3.n1                  6.66767e-09
+xdut.xcore.xc3.p1                          1.8
+xdut.xcore.c4b                     1.26606e-08
+xdut.xcore.xc4.n1                  1.26606e-08
+xdut.xcore.xc4.p1                          1.8
+xdut.c4                                    1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                          1.8
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.x                   1.45062e-08
+xdut.xcore.xs3.n0                   7.2531e-09
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  3.33384e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10595e-06
+vddc#branch                       -4.67631e-10
+vddi#branch                       -1.30141e-06
+
+ Reference value :  8.00000e-14 Reference value :  5.64500e-10 Reference value :  1.13810e-09 Reference value :  1.62750e-09 Reference value :  2.12350e-09 Reference value :  2.64550e-09 Reference value :  3.12450e-09 Reference value :  3.60150e-09 Reference value :  4.10450e-09 Reference value :  4.57700e-09 Reference value :  5.07350e-09 Reference value :  5.54850e-09 Reference value :  6.00050e-09 Reference value :  6.49850e-09 Reference value :  7.00750e-09 Reference value :  7.39750e-09 Reference value :  7.87950e-09 Reference value :  8.33950e-09 Reference value :  8.73250e-09 Reference value :  9.10350e-09 Reference value :  9.52750e-09 Reference value :  1.00515e-08 Reference value :  1.05555e-08 Reference value :  1.10435e-08 Reference value :  1.15505e-08 Reference value :  1.19425e-08 Reference value :  1.23625e-08 Reference value :  1.28625e-08 Reference value :  1.33435e-08 Reference value :  1.38385e-08 Reference value :  1.43845e-08 Reference value :  1.49125e-08 Reference value :  1.54175e-08 Reference value :  1.59495e-08 Reference value :  1.64145e-08 Reference value :  1.69005e-08 Reference value :  1.74035e-08 Reference value :  1.78585e-08 Reference value :  1.83415e-08 Reference value :  1.88845e-08 Reference value :  1.93735e-08 Reference value :  1.98655e-08 Reference value :  2.03425e-08 Reference value :  2.07665e-08 Reference value :  2.11925e-08 Reference value :  2.15930e-08 Reference value :  2.19735e-08 Reference value :  2.23145e-08 Reference value :  2.26935e-08 Reference value :  2.30605e-08 Reference value :  2.34985e-08 Reference value :  2.39825e-08 Reference value :  2.44525e-08 Reference value :  2.49695e-08 Reference value :  2.55025e-08 Reference value :  2.59865e-08 Reference value :  2.64385e-08 Reference value :  2.68715e-08 Reference value :  2.74085e-08 Reference value :  2.79545e-08 Reference value :  2.84795e-08 Reference value :  2.89865e-08 Reference value :  2.95245e-08 Reference value :  3.00585e-08 Reference value :  3.05585e-08 Reference value :  3.10895e-08
+No. of Data Rows : 31895
+m                   =  1.141040e-07 from=  3.116400e-09 to=  3.302500e-09
+m                   =  8.988951e-07 from=  3.116400e-09 to=  3.302500e-09
+m                   =  9.927219e-07 from=  3.116400e-09 to=  3.302500e-09
+m                   =  -1.410167e-07 from=  3.116400e-09 to=  3.302500e-09
+m                   =  1.799995e+00 from=  3.116400e-09 to=  3.302500e-09
+m                   =  1.800005e+00 from=  3.858400e-09 to=  4.044500e-09
+m                   =  1.800005e+00 from=  3.858400e-09 to=  4.044500e-09
+m                   =  1.799913e+00 from=  3.858400e-09 to=  4.044500e-09
+m                   =  1.800001e+00 from=  3.858400e-09 to=  4.044500e-09
+m                   =  -3.543481e-06 from=  3.858400e-09 to=  4.044500e-09
+m                   =  8.103645e-07 from=  4.600400e-09 to=  4.786500e-09
+m                   =  9.137172e-07 from=  4.600400e-09 to=  4.786500e-09
+m                   =  6.584317e-07 from=  4.600400e-09 to=  4.786500e-09
+m                   =  -2.491833e-07 from=  4.600400e-09 to=  4.786500e-09
+m                   =  1.799995e+00 from=  4.600400e-09 to=  4.786500e-09
+m                   =  1.800005e+00 from=  5.342400e-09 to=  5.528500e-09
+m                   =  1.800005e+00 from=  5.342400e-09 to=  5.528500e-09
+m                   =  1.800003e+00 from=  5.342400e-09 to=  5.528500e-09
+m                   =  1.800003e+00 from=  5.342400e-09 to=  5.528500e-09
+m                   =  2.278153e-06 from=  5.342400e-09 to=  5.528500e-09
+m                   =  2.301155e-06 from=  6.084400e-09 to=  6.270500e-09
+m                   =  2.300920e-06 from=  6.084400e-09 to=  6.270500e-09
+m                   =  1.800007e+00 from=  6.084400e-09 to=  6.270500e-09
+m                   =  1.800008e+00 from=  6.084400e-09 to=  6.270500e-09
+m                   =  8.367932e-06 from=  6.084400e-09 to=  6.270500e-09
+m                   =  2.305473e-06 from=  6.826400e-09 to=  7.012500e-09
+m                   =  2.305463e-06 from=  6.826400e-09 to=  7.012500e-09
+m                   =  1.418723e-06 from=  6.826400e-09 to=  7.012500e-09
+m                   =  3.236328e-05 from=  6.826400e-09 to=  7.012500e-09
+m                   =  1.799982e+00 from=  6.826400e-09 to=  7.012500e-09
+m                   =  1.218164e-06 from=  7.568400e-09 to=  7.754500e-09
+m                   =  2.305083e-06 from=  7.568400e-09 to=  7.754500e-09
+m                   =  1.800005e+00 from=  7.568400e-09 to=  7.754500e-09
+m                   =  1.800004e+00 from=  7.568400e-09 to=  7.754500e-09
+m                   =  2.269292e-06 from=  7.568400e-09 to=  7.754500e-09
+m                   =  2.305462e-06 from=  8.310400e-09 to=  8.496500e-09
+m                   =  2.305585e-06 from=  8.310400e-09 to=  8.496500e-09
+m                   =  2.304620e-06 from=  8.310400e-09 to=  8.496500e-09
+m                   =  1.800007e+00 from=  8.310400e-09 to=  8.496500e-09
+m                   =  9.172541e-08 from=  8.310400e-09 to=  8.496500e-09
+m                   =  2.305358e-06 from=  9.052400e-09 to=  9.238500e-09
+m                   =  2.305650e-06 from=  9.052400e-09 to=  9.238500e-09
+m                   =  2.308923e-06 from=  9.052400e-09 to=  9.238500e-09
+m                   =  1.428873e-07 from=  9.052400e-09 to=  9.238500e-09
+m                   =  1.800008e+00 from=  9.052400e-09 to=  9.238500e-09
+m                   =  3.889241e-07 from=  9.794400e-09 to=  9.980500e-09
+m                   =  2.710082e-05 from=  9.794400e-09 to=  9.980500e-09
+m                   =  -3.539735e-06 from=  9.794400e-09 to=  9.980500e-09
+m                   =  1.799903e+00 from=  9.794400e-09 to=  9.980500e-09
+m                   =  6.270037e-05 from=  9.794400e-09 to=  9.980500e-09
+m                   =  1.800005e+00 from=  1.053640e-08 to=  1.072250e-08
+m                   =  1.800006e+00 from=  1.053640e-08 to=  1.072250e-08
+m                   =  1.800002e+00 from=  1.053640e-08 to=  1.072250e-08
+m                   =  1.799998e+00 from=  1.053640e-08 to=  1.072250e-08
+m                   =  -6.304538e-05 from=  1.053640e-08 to=  1.072250e-08
+m                   =  3.748883e-07 from=  1.127840e-08 to=  1.146450e-08
+m                   =  2.618476e-05 from=  1.127840e-08 to=  1.146450e-08
+m                   =  -3.841281e-06 from=  1.127840e-08 to=  1.146450e-08
+m                   =  -6.078711e-05 from=  1.127840e-08 to=  1.146450e-08
+m                   =  1.800121e+00 from=  1.127840e-08 to=  1.146450e-08
+m                   =  1.800005e+00 from=  1.202040e-08 to=  1.220650e-08
+m                   =  1.800006e+00 from=  1.202040e-08 to=  1.220650e-08
+m                   =  1.800002e+00 from=  1.202040e-08 to=  1.220650e-08
+m                   =  1.799996e+00 from=  1.202040e-08 to=  1.220650e-08
+m                   =  -3.885603e-05 from=  1.202040e-08 to=  1.220650e-08
+m                   =  8.037263e-07 from=  1.276240e-08 to=  1.294850e-08
+m                   =  4.797830e-05 from=  1.276240e-08 to=  1.294850e-08
+m                   =  -1.198580e-05 from=  1.276240e-08 to=  1.294850e-08
+m                   =  -3.997167e-05 from=  1.276240e-08 to=  1.294850e-08
+m                   =  1.800063e+00 from=  1.276240e-08 to=  1.294850e-08
+m                   =  1.800005e+00 from=  1.350440e-08 to=  1.369050e-08
+m                   =  1.800006e+00 from=  1.350440e-08 to=  1.369050e-08
+m                   =  1.800002e+00 from=  1.350440e-08 to=  1.369050e-08
+m                   =  1.799996e+00 from=  1.350440e-08 to=  1.369050e-08
+m                   =  -4.092753e-05 from=  1.350440e-08 to=  1.369050e-08
+m                   =  2.300991e-06 from=  1.424640e-08 to=  1.443250e-08
+m                   =  2.301410e-06 from=  1.424640e-08 to=  1.443250e-08
+m                   =  2.311199e-06 from=  1.424640e-08 to=  1.443250e-08
+m                   =  1.328559e-07 from=  1.424640e-08 to=  1.443250e-08
+m                   =  1.800003e+00 from=  1.424640e-08 to=  1.443250e-08
+m                   =  3.832175e-07 from=  1.498840e-08 to=  1.517450e-08
+m                   =  2.662086e-05 from=  1.498840e-08 to=  1.517450e-08
+m                   =  -4.389911e-06 from=  1.498840e-08 to=  1.517450e-08
+m                   =  1.800113e+00 from=  1.498840e-08 to=  1.517450e-08
+m                   =  1.800008e+00 from=  1.498840e-08 to=  1.517450e-08
+m                   =  1.800005e+00 from=  1.573040e-08 to=  1.591650e-08
+m                   =  1.800006e+00 from=  1.573040e-08 to=  1.591650e-08
+m                   =  1.800002e+00 from=  1.573040e-08 to=  1.591650e-08
+m                   =  -4.091842e-05 from=  1.573040e-08 to=  1.591650e-08
+m                   =  9.042766e-08 from=  1.573040e-08 to=  1.591650e-08
+m                   =  3.747761e-07 from=  1.647240e-08 to=  1.665850e-08
+m                   =  2.614875e-05 from=  1.647240e-08 to=  1.665850e-08
+m                   =  -4.051239e-06 from=  1.647240e-08 to=  1.665850e-08
+m                   =  1.800115e+00 from=  1.647240e-08 to=  1.665850e-08
+m                   =  1.800005e+00 from=  1.647240e-08 to=  1.665850e-08
+m                   =  1.800005e+00 from=  1.721440e-08 to=  1.740050e-08
+m                   =  1.800006e+00 from=  1.721440e-08 to=  1.740050e-08
+m                   =  1.800002e+00 from=  1.721440e-08 to=  1.740050e-08
+m                   =  -4.119257e-06 from=  1.721440e-08 to=  1.740050e-08
+m                   =  -4.111993e-05 from=  1.721440e-08 to=  1.740050e-08
+m                   =  8.037452e-07 from=  1.795640e-08 to=  1.814250e-08
+m                   =  4.803888e-05 from=  1.795640e-08 to=  1.814250e-08
+m                   =  -1.249287e-05 from=  1.795640e-08 to=  1.814250e-08
+m                   =  2.661428e-05 from=  1.795640e-08 to=  1.814250e-08
+m                   =  1.800009e+00 from=  1.795640e-08 to=  1.814250e-08
+m                   =  1.800003e+00 from=  1.869840e-08 to=  1.888450e-08
+m                   =  1.800005e+00 from=  1.869840e-08 to=  1.888450e-08
+m                   =  1.800005e+00 from=  1.869840e-08 to=  1.888450e-08
+m                   =  2.292615e-06 from=  1.869840e-08 to=  1.888450e-08
+m                   =  2.610367e-07 from=  1.869840e-08 to=  1.888450e-08
+m                   =  1.800007e+00 from=  1.944040e-08 to=  1.962650e-08
+m                   =  1.456700e-06 from=  1.944040e-08 to=  1.962650e-08
+m                   =  8.061938e-07 from=  1.944040e-08 to=  1.962650e-08
+m                   =  -4.209655e-05 from=  1.944040e-08 to=  1.962650e-08
+m                   =  1.800003e+00 from=  1.944040e-08 to=  1.962650e-08
+m                   =  8.172370e-07 from=  2.018240e-08 to=  2.036850e-08
+m                   =  -7.347312e-06 from=  2.018240e-08 to=  2.036850e-08
+m                   =  -5.579132e-05 from=  2.018240e-08 to=  2.036850e-08
+m                   =  1.800007e+00 from=  2.018240e-08 to=  2.036850e-08
+m                   =  1.800007e+00 from=  2.018240e-08 to=  2.036850e-08
+m                   =  1.800005e+00 from=  2.092440e-08 to=  2.111050e-08
+m                   =  1.435407e-06 from=  2.092440e-08 to=  2.111050e-08
+m                   =  2.014843e-06 from=  2.092440e-08 to=  2.111050e-08
+m                   =  -3.943714e-05 from=  2.092440e-08 to=  2.111050e-08
+m                   =  1.800005e+00 from=  2.092440e-08 to=  2.111050e-08
+m                   =  2.301119e-06 from=  2.166640e-08 to=  2.185250e-08
+m                   =  3.191208e-07 from=  2.166640e-08 to=  2.185250e-08
+m                   =  2.751694e-07 from=  2.166640e-08 to=  2.185250e-08
+m                   =  1.800012e+00 from=  2.166640e-08 to=  2.185250e-08
+m                   =  1.800005e+00 from=  2.166640e-08 to=  2.185250e-08
+m                   =  2.305174e-06 from=  2.240840e-08 to=  2.259450e-08
+m                   =  1.800005e+00 from=  2.240840e-08 to=  2.259450e-08
+m                   =  1.800004e+00 from=  2.240840e-08 to=  2.259450e-08
+m                   =  -1.106918e-06 from=  2.240840e-08 to=  2.259450e-08
+m                   =  1.800005e+00 from=  2.240840e-08 to=  2.259450e-08
+m                   =  1.451078e-07 from=  2.315040e-08 to=  2.333650e-08
+m                   =  3.174156e-07 from=  2.315040e-08 to=  2.333650e-08
+m                   =  3.572734e-07 from=  2.315040e-08 to=  2.333650e-08
+m                   =  1.799988e+00 from=  2.315040e-08 to=  2.333650e-08
+m                   =  1.800016e+00 from=  2.315040e-08 to=  2.333650e-08
+m                   =  1.800008e+00 from=  2.389240e-08 to=  2.407850e-08
+m                   =  1.800005e+00 from=  2.389240e-08 to=  2.407850e-08
+m                   =  1.799953e+00 from=  2.389240e-08 to=  2.407850e-08
+m                   =  1.800001e+00 from=  2.389240e-08 to=  2.407850e-08
+m                   =  -2.151403e-05 from=  2.389240e-08 to=  2.407850e-08
+m                   =  2.722973e-07 from=  2.463440e-08 to=  2.482050e-08
+m                   =  3.168998e-07 from=  2.463440e-08 to=  2.482050e-08
+m                   =  3.105015e-07 from=  2.463440e-08 to=  2.482050e-08
+m                   =  -1.017185e-05 from=  2.463440e-08 to=  2.482050e-08
+m                   =  1.800005e+00 from=  2.463440e-08 to=  2.482050e-08
+m                   =  1.800008e+00 from=  2.537640e-08 to=  2.556250e-08
+m                   =  1.800005e+00 from=  2.537640e-08 to=  2.556250e-08
+m                   =  1.799949e+00 from=  2.537640e-08 to=  2.556250e-08
+m                   =  1.799993e+00 from=  2.537640e-08 to=  2.556250e-08
+m                   =  9.925472e-08 from=  2.537640e-08 to=  2.556250e-08
+m                   =  2.301856e-06 from=  2.611840e-08 to=  2.630450e-08
+m                   =  3.210414e-07 from=  2.611840e-08 to=  2.630450e-08
+m                   =  3.501357e-07 from=  2.611840e-08 to=  2.630450e-08
+m                   =  1.799991e+00 from=  2.611840e-08 to=  2.630450e-08
+m                   =  1.800013e+00 from=  2.611840e-08 to=  2.630450e-08
+m                   =  2.308807e-06 from=  2.686040e-08 to=  2.704650e-08
+m                   =  1.800005e+00 from=  2.686040e-08 to=  2.704650e-08
+m                   =  1.800004e+00 from=  2.686040e-08 to=  2.704650e-08
+m                   =  1.800004e+00 from=  2.686040e-08 to=  2.704650e-08
+m                   =  9.458667e-08 from=  2.686040e-08 to=  2.704650e-08
+m                   =  1.145178e-07 from=  2.760240e-08 to=  2.778850e-08
+m                   =  8.970740e-07 from=  2.760240e-08 to=  2.778850e-08
+m                   =  -3.009961e-05 from=  2.760240e-08 to=  2.778850e-08
+m                   =  1.800005e+00 from=  2.760240e-08 to=  2.778850e-08
+m                   =  1.800006e+00 from=  2.760240e-08 to=  2.778850e-08
+m                   =  1.800005e+00 from=  2.834440e-08 to=  2.853050e-08
+m                   =  1.800005e+00 from=  2.834440e-08 to=  2.853050e-08
+m                   =  -5.290317e-05 from=  2.834440e-08 to=  2.853050e-08
+m                   =  1.800001e+00 from=  2.834440e-08 to=  2.853050e-08
+m                   =  -1.667778e-05 from=  2.834440e-08 to=  2.853050e-08
+m                   =  1.377660e-07 from=  2.908640e-08 to=  2.927250e-08
+m                   =  9.240621e-07 from=  2.908640e-08 to=  2.927250e-08
+m                   =  -5.923457e-06 from=  2.908640e-08 to=  2.927250e-08
+m                   =  6.102744e-05 from=  2.908640e-08 to=  2.927250e-08
+m                   =  1.799931e+00 from=  2.908640e-08 to=  2.927250e-08
+m                   =  1.800003e+00 from=  2.982840e-08 to=  3.001450e-08
+m                   =  1.800003e+00 from=  2.982840e-08 to=  3.001450e-08
+m                   =  2.320210e-06 from=  2.982840e-08 to=  3.001450e-08
+m                   =  1.800003e+00 from=  2.982840e-08 to=  3.001450e-08
+m                   =  2.354700e-06 from=  2.982840e-08 to=  3.001450e-08
+m                   =  1.800005e+00 from=  3.057040e-08 to=  3.075650e-08
+m                   =  1.800005e+00 from=  3.057040e-08 to=  3.075650e-08
+m                   =  2.315701e-06 from=  3.057040e-08 to=  3.075650e-08
+m                   =  1.800005e+00 from=  3.057040e-08 to=  3.075650e-08
+m                   =  2.356178e-06 from=  3.057040e-08 to=  3.075650e-08
+SWEEP per_ps=742.0 failures=0
+Note: Simulation executed from .control section 

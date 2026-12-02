@@ -1,0 +1,40 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Fri Nov  6 16:48:31 2026
+[*]
+[dumpfile] "../cla4_reg/sim/tb_cla4_reg_postsynth.vcd"
+[timestart] 90000
+[size] 1600 900
+[pos] -1 -1
+*-14.783101 -1 100000 125000 135000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[markername] AGSR off
+[markername] Be13: 5+3 in
+[markername] Ce14: Sum=8
+[signals_width] 438
+@200
+---- clock (rising edges at 5,15,...,115,125 ns) ---
+@28
+tb_cla4_reg_postsynth.clk
+@420
+tb_cla4_reg_postsynth.edge_k
+@200
+---- inputs to the post-synthesis netlist ---
+@22
+tb_cla4_reg_postsynth.A[3:0]
+tb_cla4_reg_postsynth.B[3:0]
+@28
+tb_cla4_reg_postsynth.Cin
+@200
+---- netlist outputs (after the 5 output FDREs) ---
+@22
+tb_cla4_reg_postsynth.Sum[3:0]
+@28
+tb_cla4_reg_postsynth.Cout
+@200
+---- testbench reference ---
+@23
+tb_cla4_reg_postsynth.exp_prev[4:0]
+@421
+tb_cla4_reg_postsynth.errors
+[pattern_trace] 1
+[pattern_trace] 0

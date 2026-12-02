@@ -1,0 +1,10 @@
+model-name mapping ../magic/inv_pex.spice -> inv_sim_pex.spice
+--- ../magic/inv_pex.spice
++++ inv_sim_pex.spice
+@@ -6 +6 @@
+-M1000 out in gnd gnd nfet w=0.9u l=0.18u
++M1000 out in gnd gnd CMOSN w=0.9u l=0.18u
+@@ -8 +8 @@
+-M1001 out in vdd vdd pfet w=1.8u l=0.18u
++M1001 out in vdd vdd CMOSP w=1.8u l=0.18u
+RESULT: OK, 2 device line(s) changed, only field 6 (model name) differs

@@ -1,0 +1,164 @@
+Step 5F-T (plan rev 1, fix G1) TSPC11 plan checks (Bhargav Sai N, 2025102032). PLAN GEOMETRY ONLY: this is NOT a Magic DRC result.
+Cell 90 x 94 lambda = 8.10 x 8.46 um = 68.53 um2 [Derived from the plan]
+Rules transcribed from SCN6M_DEEP.09.tech27 (line numbers in each row). Distances are conservative square-corner (Chebyshev) gaps.
+
+--- paint-model notes ---
+(none: every rectangle paints as intended)
+
+--- rule checks: status | check | plan value | minimum | tech-file rule | worst location ---
+OK   | width nwell >= 12 | narrowest ok | 12 | N-well width < 12 (L12883-12884) | 
+OK   | width pwell >= 12 | narrowest ok | 12 | P-well width < 12 (L12892-12893) | 
+OK   | width ndc/ndiff/nfet/nsc/pdc/pdiff/pfet/psc >= 3 | narrowest ok | 3 | Diffusion width < 3 (L12895-12896) | 
+OK   | width nfet/pc/pfet/poly >= 2 | narrowest ok | 2 | Poly width < 2 (L12910-12911) | 
+OK   | width pc >= 4 | narrowest ok | 4 | Poly contact width < 4 (L12925-12926) | 
+OK   | width ndc >= 4 | narrowest ok | 4 | Diffusion contact width < 4 (ndc: L12946-12977) | 
+OK   | width pdc >= 4 | narrowest ok | 4 | Diffusion contact width < 4 (pdc: L12946-12977) | 
+OK   | width psc >= 4 | narrowest ok | 4 | Diffusion contact width < 4 (psc: L12946-12977) | 
+OK   | width nsc >= 4 | narrowest ok | 4 | Diffusion contact width < 4 (nsc: L12946-12977) | 
+OK   | width m1/ndc/nsc/pc/pdc/psc >= 3 | narrowest ok | 3 | Metal1 width < 3 (L12979-12980) | 
+OK   | spacing ndc/ndiff/nfet/nsc/pdc/pdiff/pfet/psc to ndc/ndiff/nfet/nsc/pdc/pdiff/pfet/psc >= 3 (touching_ok) | 4 | 3 | Diffusion spacing < 3 (L13108-13109) | 
+OK   | spacing nwell to ndc/ndiff/nfet >= 6 (touching_illegal) | 6 | 6 | N-well spacing to N-Diffusion < 6 (L13111-13112) | 
+OK   | spacing ndc/ndiff/nfet to pdc/pdiff/pfet >= 12 (touching_illegal) | 12 | 12 | N-Diffusion spacing to P-Diffusion < 12 (L13117-13118) | 
+OK   | nwell overlap of pdc/pdiff/pfet >= 6 | 6 | 6 | N-well overlap of P-Diffusion < 6 (L13120-13121) | 
+OK   | pwell overlap of ndc/ndiff/nfet >= 6 | 6 | 6 | P-well overlap of N-Diffusion < 6 (L13123-13124) | 
+OK   | nwell overlap of nsc >= 3 | 3 | 3 | N-well overlap of N-Ohmic < 3 (L13126-13127) | 
+OK   | pwell overlap of psc >= 3 | 3 | 3 | P-well overlap of P-Ohmic < 3 (L13129-13130) | 
+OK   | spacing ndc/ndiff to nsc >= 9 (touching_illegal) | 56 | 9 | N-Diffusion spacing to N-Ohmic < 9 (L13132-13133) | 
+OK   | spacing pdc/pdiff to psc >= 9 (touching_illegal) | 36 | 9 | P-Diffusion spacing to P-Ohmic < 9 (L13135-13136) | 
+OK   | spacing nwell to psc >= 3 (touching_illegal) | 30 | 3 | N-well spacing to P-Ohmic < 3 (L13138-13139) | 
+OK   | spacing pwell to nsc >= 3 (touching_illegal) | 50 | 3 | P-well spacing to N-Ohmic < 3 (L13141-13142) | 
+OK   | spacing nsc to psc >= 6 (touching_illegal) | 80 | 6 | N-Ohmic spacing to P-Ohmic < 6 (L13150-13151) | 
+OK   | spacing ndc/ndiff/nfet to psc >= 4 (touching_ok) | 4 | 4 | N-Diffusion spacing to P-Ohmic < 4 (L13153-13154) | 
+OK   | spacing pdc/pdiff/pfet to nsc >= 4 (touching_ok) | 4 | 4 | P-Diffusion spacing to N-Ohmic < 4 (L13156-13157) | 
+OK   | spacing nfet/pc/pfet/poly to nfet/pc/pfet/poly >= 3 (touching_ok) | 3 | 3 | Poly spacing < 3 (L13159-13160) | 
+OK   | spacing nfet/pfet to nfet/pfet >= 4 (touching_ok) | 6 | 4 | Transistor (gate) spacing < 4 (L13168-13169) | 
+OK   | nfet at x 11..13, y 11..21: poly overhang below | 3 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | nfet at x 11..13, y 11..21: poly overhang above | 12 | 3 | L13171-13172 | 
+OK   | nfet at x 11..13, y 11..21: diffusion overhang left | 5 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | nfet at x 11..13, y 11..21: diffusion overhang right | 12 | 4 | L13174-13175 | 
+OK   | nfet at x 19..21, y 11..31: poly overhang below | 8 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | nfet at x 19..21, y 11..31: poly overhang above | 12 | 3 | L13171-13172 | 
+OK   | nfet at x 19..21, y 11..31: diffusion overhang left | 5 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | nfet at x 19..21, y 11..31: diffusion overhang right | 12 | 4 | L13174-13175 | 
+OK   | nfet at x 27..29, y 11..31: poly overhang below | 3 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | nfet at x 27..29, y 11..31: poly overhang above | 7 | 3 | L13171-13172 | 
+OK   | nfet at x 27..29, y 11..31: diffusion overhang left | 12 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | nfet at x 27..29, y 11..31: diffusion overhang right | 5 | 4 | L13174-13175 | 
+OK   | nfet at x 45..47, y 11..31: poly overhang below | 8 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | nfet at x 45..47, y 11..31: poly overhang above | 12 | 3 | L13171-13172 | 
+OK   | nfet at x 45..47, y 11..31: diffusion overhang left | 5 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | nfet at x 45..47, y 11..31: diffusion overhang right | 12 | 4 | L13174-13175 | 
+OK   | nfet at x 53..55, y 11..31: poly overhang below | 3 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | nfet at x 53..55, y 11..31: poly overhang above | 12 | 3 | L13171-13172 | 
+OK   | nfet at x 53..55, y 11..31: diffusion overhang left | 12 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | nfet at x 53..55, y 11..31: diffusion overhang right | 5 | 4 | L13174-13175 | 
+OK   | nfet at x 77..79, y 11..21: poly overhang below | 3 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | nfet at x 77..79, y 11..21: poly overhang above | 12 | 3 | L13171-13172 | 
+OK   | nfet at x 77..79, y 11..21: diffusion overhang left | 5 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | nfet at x 77..79, y 11..21: diffusion overhang right | 5 | 4 | L13174-13175 | 
+OK   | pfet at x 11..13, y 43..83: poly overhang below | 12 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | pfet at x 11..13, y 43..83: poly overhang above | 3 | 3 | L13171-13172 | 
+OK   | pfet at x 11..13, y 43..83: diffusion overhang left | 5 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | pfet at x 11..13, y 43..83: diffusion overhang right | 12 | 4 | L13174-13175 | 
+OK   | pfet at x 19..21, y 43..83: poly overhang below | 12 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | pfet at x 19..21, y 43..83: poly overhang above | 3 | 3 | L13171-13172 | 
+OK   | pfet at x 19..21, y 43..83: diffusion overhang left | 12 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | pfet at x 19..21, y 43..83: diffusion overhang right | 5 | 4 | L13174-13175 | 
+OK   | pfet at x 45..47, y 63..83: poly overhang below | 12 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | pfet at x 45..47, y 63..83: poly overhang above | 3 | 3 | L13171-13172 | 
+OK   | pfet at x 45..47, y 63..83: diffusion overhang left | 5 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | pfet at x 45..47, y 63..83: diffusion overhang right | 12 | 4 | L13174-13175 | 
+OK   | pfet at x 53..55, y 63..83: poly overhang below | 12 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | pfet at x 53..55, y 63..83: poly overhang above | 3 | 3 | L13171-13172 | 
+OK   | pfet at x 53..55, y 63..83: diffusion overhang left | 12 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | pfet at x 53..55, y 63..83: diffusion overhang right | 5 | 4 | L13174-13175 | 
+OK   | pfet at x 77..79, y 43..63: poly overhang below | 12 | 3 | Poly overhang of Transistor >= 3 (L13171-13172) | 
+OK   | pfet at x 77..79, y 43..63: poly overhang above | 3 | 3 | L13171-13172 | 
+OK   | pfet at x 77..79, y 43..63: diffusion overhang left | 5 | 4 | Diffusion overhang of Transistor >= 4 (L13174-13175) | 
+OK   | pfet at x 77..79, y 43..63: diffusion overhang right | 5 | 4 | L13174-13175 | 
+OK   | spacing pc/poly to ndc/ndiff/nsc/pdc/pdiff/psc >= 1 (touching_illegal) | 1 | 1 | Poly spacing to Diffusion < 1 (L13177-13178; corner-to-corner contact at a gate end is allowed, as in the DRC-clean INV) | 
+OK   | spacing nfet to psc >= 4 (touching_illegal) | 4 | 4 | N-Transistor space to P-Ohmic < 4 (L13186-13187) | 
+OK   | spacing pfet to nsc >= 4 (touching_illegal) | 4 | 4 | P-Transistor space to N-Ohmic < 4 (L13189-13190) | 
+OK   | area of each nsc/psc region >= 16 | 16 | 16 | Ohmic-Diffusion area < 16 (L13252-13253) | 
+OK   | spacing pc to pc/poly >= 4 (touching_ok) | 4 | 4 | Poly spacing to Poly contact < 4 (L13318-13319) | 
+OK   | spacing pc to pc >= 2 (touching_ok) | 4 | 2 | Poly contact spacing < 2 (L13327-13328) | 
+OK   | spacing ndc/nsc/pdc/psc to ndc/nsc/pdc/psc >= 2 (touching_ok) | 4 | 2 | Diffusion contact spacing < 2 (L13330-13331) | 
+OK   | spacing nsc to pdc >= 2 (touching_illegal) | 4 | 2 | nsc spacing to pdc < 2 (L13345-13346) | 
+OK   | spacing psc to ndc >= 2 (touching_illegal) | 4 | 2 | psc spacing to ndc < 2 (L13348-13349) | 
+OK   | spacing nfet/pfet to ndc/nsc/pdc/psc >= 1 (touching_illegal) | 1 | 1 | Transistor spacing to Diffusion contact < 1 (L13393-13394) | 
+OK   | spacing ndc/ndiff/nfet/nsc/pdc/pdiff/pfet/psc to pc >= 1 (touching_illegal) | 3 | 1 | Diffusion spacing to Poly contact < 1 (L13399-13400) | 
+OK   | spacing ndc/ndiff/nfet/nsc/pdc/pdiff/pfet/psc to ndc/nsc/pdc/psc >= 4 (touching_ok) | 4 | 4 | Diffusion spacing to Diffusion contact < 4 (L13402-13403) | 
+OK   | spacing pc to ndc/nsc/pdc/psc >= 2 (touching_illegal) | 3 | 2 | Poly contact spacing to diffusion contacts < 2 (L13405-13406) | 
+OK   | spacing m1/ndc/nsc/pc/pdc/psc to m1/ndc/nsc/pc/pdc/psc >= 3 (touching_ok) | 3 | 3 | Metal1 spacing < 3 (L13408-13409) | 
+
+--- contact tiles and generated cuts (cifoutput squares 09 18 36: border 1, cut 2, separation 4) ---
+psc tile (6, 3, 10, 7): 1 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(7.0, 4.0, 9.0, 6.0)]
+ndc tile (6, 11, 10, 21): 2 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(7.0, 12.0, 9.0, 14.0), (7.0, 18.0, 9.0, 20.0)]
+pdc tile (6, 43, 10, 83): 7 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(7.0, 44.0, 9.0, 46.0), (7.0, 50.0, 9.0, 52.0), (7.0, 56.0, 9.0, 58.0), (7.0, 62.0, 9.0, 64.0), (7.0, 68.0, 9.0, 70.0), (7.0, 74.0, 9.0, 76.0), (7.0, 80.0, 9.0, 82.0)]
+nsc tile (6, 87, 10, 91): 1 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(7.0, 88.0, 9.0, 90.0)]
+pc  tile (10, 35, 14, 39): 1 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(11.0, 36.0, 13.0, 38.0)]
+ndc tile (14, 11, 18, 21): 2 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(15.0, 12.0, 17.0, 14.0), (15.0, 18.0, 17.0, 20.0)]
+pdc tile (22, 43, 26, 83): 7 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(23.0, 44.0, 25.0, 46.0), (23.0, 50.0, 25.0, 52.0), (23.0, 56.0, 25.0, 58.0), (23.0, 62.0, 25.0, 64.0), (23.0, 68.0, 25.0, 70.0), (23.0, 74.0, 25.0, 76.0), (23.0, 80.0, 25.0, 82.0)]
+pc  tile (25, 34, 29, 38): 1 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(26.0, 35.0, 28.0, 37.0)]
+ndc tile (30, 11, 34, 31): 3 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(31.0, 14.0, 33.0, 16.0), (31.0, 20.0, 33.0, 22.0), (31.0, 26.0, 33.0, 28.0)]
+ndc tile (40, 11, 44, 31): 3 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(41.0, 14.0, 43.0, 16.0), (41.0, 20.0, 43.0, 22.0), (41.0, 26.0, 43.0, 28.0)]
+pdc tile (40, 63, 44, 83): 3 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(41.0, 66.0, 43.0, 68.0), (41.0, 72.0, 43.0, 74.0), (41.0, 78.0, 43.0, 80.0)]
+pc  tile (44, 52, 48, 56): 1 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(45.0, 53.0, 47.0, 55.0)]
+pdc tile (48, 63, 52, 83): 3 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(49.0, 66.0, 51.0, 68.0), (49.0, 72.0, 51.0, 74.0), (49.0, 78.0, 51.0, 80.0)]
+pc  tile (52, 44, 56, 48): 1 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(53.0, 45.0, 55.0, 47.0)]
+ndc tile (56, 11, 60, 31): 3 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(57.0, 14.0, 59.0, 16.0), (57.0, 20.0, 59.0, 22.0), (57.0, 26.0, 59.0, 28.0)]
+pdc tile (56, 63, 60, 83): 3 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(57.0, 66.0, 59.0, 68.0), (57.0, 72.0, 59.0, 74.0), (57.0, 78.0, 59.0, 80.0)]
+psc tile (72, 3, 76, 7): 1 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(73.0, 4.0, 75.0, 6.0)]
+ndc tile (72, 11, 76, 21): 2 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(73.0, 12.0, 75.0, 14.0), (73.0, 18.0, 75.0, 20.0)]
+pdc tile (72, 43, 76, 63): 3 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(73.0, 46.0, 75.0, 48.0), (73.0, 52.0, 75.0, 54.0), (73.0, 58.0, 75.0, 60.0)]
+nsc tile (72, 87, 76, 91): 1 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(73.0, 88.0, 75.0, 90.0)]
+pc  tile (73, 35, 77, 39): 1 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(74.0, 36.0, 76.0, 38.0)]
+ndc tile (80, 11, 84, 21): 2 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(81.0, 12.0, 83.0, 14.0), (81.0, 18.0, 83.0, 20.0)]
+pdc tile (80, 43, 84, 63): 3 cut(s), enclosure by its own diffusion/poly and metal1 = 1.0 | cuts [(81.0, 46.0, 83.0, 48.0), (81.0, 52.0, 83.0, 54.0), (81.0, 58.0, 83.0, 60.0)]
+total cuts: 55
+
+--- expected connectivity from the plan geometry (mini-extractor; Magic extraction is the authority) ---
+nfet gate=d s/d=['gnd', 'n1'] bulk=['gnd'] W=10 L=2 lambda at (11, 11, 13, 21)
+nfet gate=clk s/d=['gnd', 'n2'] bulk=['gnd'] W=20 L=2 lambda at (19, 11, 21, 31)
+nfet gate=n1 s/d=['n2', 'n3'] bulk=['gnd'] W=20 L=2 lambda at (27, 11, 29, 31)
+nfet gate=clk s/d=['n4', 'qb9'] bulk=['gnd'] W=20 L=2 lambda at (45, 11, 47, 31)
+nfet gate=n3 s/d=['gnd', 'n4'] bulk=['gnd'] W=20 L=2 lambda at (53, 11, 55, 31)
+nfet gate=qb9 s/d=['gnd', 'q'] bulk=['gnd'] W=10 L=2 lambda at (77, 11, 79, 21)
+pfet gate=d s/d=['n5', 'vdd'] bulk=['vdd'] W=40 L=2 lambda at (11, 43, 13, 83)
+pfet gate=clk s/d=['n1', 'n5'] bulk=['vdd'] W=40 L=2 lambda at (19, 43, 21, 83)
+pfet gate=clk s/d=['n3', 'vdd'] bulk=['vdd'] W=20 L=2 lambda at (45, 63, 47, 83)
+pfet gate=n3 s/d=['qb9', 'vdd'] bulk=['vdd'] W=20 L=2 lambda at (53, 63, 55, 83)
+pfet gate=qb9 s/d=['q', 'vdd'] bulk=['vdd'] W=20 L=2 lambda at (77, 43, 79, 63)
+
+--- comparison with .subckt tspc11 in cells_4f.sp lines 102-114 (md5 a1c8b7830fd73ca3b059712cc538227a) ---
+reference ports: d clk q qb9 vdd gnd; plan labels in port order: d clk q qb9 vdd gnd
+internal-net mapping plan->reference: n5->s1, n2->s2, n4->s3, n1->x, n3->y
+OK   | XMP1A: pfet g=d s/d=['s1', 'vdd'] b=vdd W=40 L=2 | plan device at (11, 43, 13, 83)
+OK   | XMP1B: pfet g=clk s/d=['s1', 'x'] b=vdd W=40 L=2 | plan device at (19, 43, 21, 83)
+OK   | XMN1: nfet g=d s/d=['gnd', 'x'] b=gnd W=10 L=2 | plan device at (11, 11, 13, 21)
+OK   | XMP2: pfet g=clk s/d=['vdd', 'y'] b=vdd W=20 L=2 | plan device at (45, 63, 47, 83)
+OK   | XMN2A: nfet g=x s/d=['s2', 'y'] b=gnd W=20 L=2 | plan device at (27, 11, 29, 31)
+OK   | XMN2B: nfet g=clk s/d=['gnd', 's2'] b=gnd W=20 L=2 | plan device at (19, 11, 21, 31)
+OK   | XMP3: pfet g=y s/d=['qb9', 'vdd'] b=vdd W=20 L=2 | plan device at (53, 63, 55, 83)
+OK   | XMN3A: nfet g=clk s/d=['qb9', 's3'] b=gnd W=20 L=2 | plan device at (45, 11, 47, 31)
+OK   | XMN3B: nfet g=y s/d=['gnd', 's3'] b=gnd W=20 L=2 | plan device at (53, 11, 55, 31)
+OK   | XMPO: pfet g=qb9 s/d=['q', 'vdd'] b=vdd W=20 L=2 | plan device at (77, 43, 79, 63)
+OK   | XMNO: nfet g=qb9 s/d=['gnd', 'q'] b=gnd W=10 L=2 | plan device at (77, 11, 79, 21)
+
+--- diffusion nodes: area and perimeter (perimeter counts every edge, incl. the gate edge, as Magic does) ---
+net    type  area l2  area um2  perim l  perim um gate-edge l
+gnd    n         260    2.1060      132    11.880          60
+n1     n          50    0.4050       30     2.700          10
+n1     p         200    1.6200       90     8.100          40
+n2     n         120    0.9720       52     4.680          40
+n3     n         100    0.8100       50     4.500          20
+n3     p         100    0.8100       50     4.500          20
+n4     n         120    0.9720       52     4.680          40
+n5     p         240    1.9440       92     8.280          80
+q      n          50    0.4050       30     2.700          10
+q      p         100    0.8100       50     4.500          20
+qb9    n         100    0.8100       50     4.500          20
+qb9    p         100    0.8100       50     4.500          20
+vdd    p         420    3.4020      192    17.280         100
+
+RESULT: PASS, 84 rule checks, 0 failure(s), 55 cuts, 11 devices vs 11 in cells_4f.sp

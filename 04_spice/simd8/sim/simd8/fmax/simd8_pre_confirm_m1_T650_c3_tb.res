@@ -1,0 +1,1 @@
+CHECK_RESULT simd8_pre_confirm_m1_T650_c3 checks=1280 failures=0

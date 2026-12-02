@@ -1,0 +1,33 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Wed Dec  2 03:49:41 2026
+| Host         : Bhargav08 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file {C:/Sem 3/vlsi_pro/09_part3_fpga/build_v5/fpga_simd_top/utilization_hier.rpt}
+| Design       : fpga_simd_top
+| Device       : xc7s50csga324-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------+--------------+------------+------------+---------+------+-----+--------+--------+------------+
+|      Instance     |    Module    | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++-------------------+--------------+------------+------------+---------+------+-----+--------+--------+------------+
+| fpga_simd_top     |        (top) |        140 |        140 |       0 |    0 | 320 |      0 |      0 |          0 |
+|   (fpga_simd_top) |        (top) |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   u_sys           | p5_simd8_sys |        140 |        140 |       0 |    0 | 320 |      0 |      0 |          0 |
+|     (u_sys)       | p5_simd8_sys |         60 |         60 |       0 |    0 | 126 |      0 |      0 |          0 |
+|     u_ctrl        |      p5_ctrl |         49 |         49 |       0 |    0 | 125 |      0 |      0 |          0 |
++-------------------+--------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

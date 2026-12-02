@@ -1,0 +1,24 @@
+| units: 9 tech: scmos format: MIT
+n d a_6_11# gnd 2 10 11 11
+p d vdd a_13_43# 2 40 11 43
+n a_29_11# a_47_11# gnd 2 20 53 11
+n clk gnd a_21_11# 2 20 19 11
+p clk a_29_11# vdd 2 20 45 63
+n qb9 gnd q 2 10 77 11
+p clk a_13_43# a_6_11# 2 40 19 43
+p qb9 vdd q 2 20 77 43
+n a_6_11# a_21_11# a_29_11# 2 20 27 11
+p a_29_11# vdd qb9 2 20 53 63
+n clk qb9 a_47_11# 2 20 45 11
+R q 44
+R qb9 267
+R clk 732
+R d 300
+R gnd 144
+C vdd GND 5.26
+R vdd 1658
+R a_47_11# 22
+R a_21_11# 22
+R a_6_11# 190
+R a_13_43# 50
+R a_29_11# 359

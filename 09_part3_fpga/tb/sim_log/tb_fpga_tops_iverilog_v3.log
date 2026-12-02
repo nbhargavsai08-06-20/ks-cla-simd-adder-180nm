@@ -1,0 +1,20 @@
+iverilog 12.0 (cloud container), Tue Dec  1 14:38:33 UTC 2026 -- v3 (simplified screen, LEDs status only)
+VCD info: dumpfile tb_fpga_tops.vcd opened for output.
+PASS  CLA4 directed @100MHz: PASS led, no ERR
+PASS  SIMD8 directed @100MHz: PASS led, no ERR
+PASS  CLA4 exhaustive 512 @100MHz: >=3 sweeps, 0 errors
+PASS  SIMD8 exhaustive 2^18 @100MHz: >=1 sweep, 0 errors
+PASS  CLA4 exhaustive, rate 01: PASS, no ERR
+PASS  both directed, rate 11: PASS, no ERR
+PASS  CLA4 fault inject: ERR set, PASS clear
+PASS  CLA4 fault inject: 256 errors after 2 sweeps (=2*512/4)
+PASS  SIMD8 fault inject: 65536 (=2^18/4) errors, counter saturates at FFFF
+PASS  CLA4 manual B+7+1 = 0x13 (DUT outputs)
+PASS  CLA4 manual: no ERR
+PASS  SIMD8 manual m0 0F+01 = 010, cout0=1
+PASS  SIMD8 manual m1 0F+01 -> S=00 cout0=1 (carry blocked)
+PASS  SIMD8 manual m1 Cin=1 -> F+1+1 = 11 low lane, S=01
+PASS  SIMD8 manual: no ERR
+PASS  PmodA JA1 sync: one pulse per 16-vector loop
+RESULT: 16 checks, 0 failures
+/mnt/project-files/part3_fpga/09_part3_fpga/tb/tb_fpga_tops.v:131: $finish called at 5284985000 (1ps)

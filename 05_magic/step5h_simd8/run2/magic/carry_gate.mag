@@ -1,0 +1,33 @@
+magic
+tech scmos
+timestamp 1795283641
+<< checkpaint >>
+rect -67 -67 123 161
+<< metal1 >>
+rect 0 86 56 94
+rect 4 34 11 40
+rect 18 34 28 40
+rect 38 34 42 38
+rect 45 34 52 40
+rect 0 0 56 8
+use inv  XIM ../lib
+timestamp 1794152763
+transform 1 0 0 0 1 0
+box 0 0 24 94
+use nand2  XNG ../lib
+timestamp 1794156586
+transform 1 0 24 0 1 0
+box 0 0 32 94
+<< labels >>
+rlabel metal1 4 34 11 40 0 mode
+port 1 nsew
+rlabel metal1 45 34 52 40 0 cout0
+port 2 nsew
+rlabel metal1 38 34 42 38 0 cin1b
+port 3 nsew
+rlabel metal1 0 86 56 94 0 vdd
+port 4 nsew
+rlabel metal1 0 0 56 8 0 gnd
+port 5 nsew
+rlabel metal1 18 34 19 35 0 modeb
+<< end >>

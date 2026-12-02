@@ -1,0 +1,20 @@
+Step 5F-T tspc11: tspc11.mag vs the approved plan ../../plan_rev1/make_tspc11_plan.py
+mag header: magic | tech scmos | timestamp 1794173057
+subcell uses in the .mag: [{'cell': 'inv', 'inst': 'inv_0', 'transform': (1, 0, 66, 0, 1, 0)}, {'cell': 'tspc9', 'inst': 'tspc9_0', 'transform': (1, 0, 0, 0, 1, 0)}]
+expected (cell, transform a b c d e f): [('inv', (1, 0, 66, 0, 1, 0)), ('tspc9', (1, 0, 0, 0, 1, 0))]
+instances: equal to the plan (tspc9 at 0 0, inv at 66 0, no rotation or mirror)
+parent paint: [('m1', 59, 37, 70, 40)] | expected [('m1', 59, 37, 70, 40)] | differing squares 0
+labels in the .mag (name, layer, x1, y1, x2, y2, port index):
+   ('d', 'space', 9, 34, 14, 40, 1)
+   ('clk', 'space', 44, 51, 49, 57, 2)
+   ('q', 'space', 80, 28, 84, 32, 3)
+   ('qb9', 'space', 59, 48, 62, 54, 4)
+   ('vdd', 'space', 0, 86, 90, 94, 5)
+   ('gnd', 'space', 0, 0, 90, 8, 6)
+NOTE label d: stored on space (parent has no metal1 there; the subcell metal1 is under it)
+NOTE label clk: stored on space (parent has no metal1 there; the subcell metal1 is under it)
+NOTE label q: stored on space (parent has no metal1 there; the subcell metal1 is under it)
+NOTE label qb9: stored on space (parent has no metal1 there; the subcell metal1 is under it)
+NOTE label vdd: stored on space (parent has no metal1 there; the subcell metal1 is under it)
+NOTE label gnd: stored on space (parent has no metal1 there; the subcell metal1 is under it)
+RESULT: PASS, tspc11 equals the approved plan

@@ -1,0 +1,22 @@
+timestamp 1794145883
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+port "out" 2 8 8 12 12 m1
+port "in" 1 1 8 5 12 m1
+port "gnd" 3 -10 -12 18 -8 m1
+port "vdd" 4 -10 28 18 32 m1
+node "out" 18 -2.30926e-14 8 8 m1 20 18 20 18 0 0 0 0 0 0 0 0 0 0 80 48 0 0 0 0 0 0 0 0 0 0
+node "in" 100 7.01661e-14 1 8 m1 0 0 0 0 0 0 0 0 0 0 68 64 0 0 16 16 0 0 0 0 0 0 0 0 0 0
+node "gnd" 17 104.563 -10 -12 m1 20 18 16 16 0 0 0 0 464 90 0 0 0 0 208 112 0 0 0 0 0 0 0 0 0 0
+node "vdd" 1701 570.605 -10 28 m1 16 16 20 18 464 90 0 0 0 0 0 0 0 0 208 112 0 0 0 0 0 0 0 0 0 0
+cap "out" "in" 54.984
+cap "out" "vdd" 68.8596
+cap "out" "gnd" 68.8596
+cap "in" "vdd" 116.631
+cap "in" "gnd" 116.63
+fet nfet 5 0 6 1 8 12 "gnd" "in" 4 0 "gnd" 4 0 "out" 4 0
+fet pfet 5 16 6 17 8 12 "vdd" "in" 4 0 "vdd" 4 0 "out" 4 0
+subcap "vdd" -16.0704

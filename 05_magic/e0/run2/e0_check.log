@@ -1,0 +1,84 @@
+=== E0 start (v2) ===
+--- 1. versions and technology as loaded by -T ---
+OK   | version | 
+OK   | tech name | scmos
+OK   | tech version | 2001a {SCMOS: Submit as technology.lambda: SCN6M_DEEP.09 [to process: TSMC18]}
+OK   | tech filename | ../../../SCN6M_DEEP.09.tech27
+OK   | tech lambda | 1 1
+OK   | cif ostyle | 
+OK   | cif istyle | 
+OK   | extract style | 
+OK   | drc style | 
+OK   | snap lambda | 
+ERR  | units lambda | invalid command name "units"
+OK   | scalegrid | 
+--- 2. scale check: 2x2 lambda poly square ---
+OK   | load e0_box | 
+OK   | box values | 0 0 2 2
+ERR  | units microns | invalid command name "units"
+OK   | box values | 0 0 2 2
+ERR  | units lambda | invalid command name "units"
+OK   | save e0_box | 
+OK   | cif write e0_box | 
+OK   | gds write e0_box | 
+--- 3A. e0_inv_A ---
+OK   | load e0_inv_A | 
+OK   | label in center m1 | 
+OK   | port make | 
+OK   | label out center m1 | 
+OK   | port make | 
+OK   | label gnd center m1 | 
+OK   | port make | 
+OK   | label vdd center m1 | 
+OK   | port make | 
+OK   | box values | -10 -12 18 32
+OK   | save e0_inv_A | 
+DRC  | e0_inv_A | errors = 0
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice -o e0_inv_A_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice -o e0_inv_A_pex.spice | 
+--- 3B. e0_inv_B ---
+OK   | load e0_inv_B | 
+OK   | label in center m1 | 
+OK   | port make | 
+OK   | label out center m1 | 
+OK   | port make | 
+OK   | label gnd center m1 | 
+OK   | port make | 
+OK   | label vdd center m1 | 
+OK   | port make | 
+OK   | box values | -11 -12 18 32
+OK   | save e0_inv_B | 
+DRC  | e0_inv_B | errors = 0
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice -o e0_inv_B_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice -o e0_inv_B_pex.spice | 
+--- 3C. e0_inv_C ---
+OK   | load e0_inv_C | 
+OK   | label in center m1 | 
+OK   | port make | 
+OK   | label out center m1 | 
+OK   | port make | 
+OK   | label gnd center m1 | 
+OK   | port make | 
+OK   | label vdd center m1 | 
+OK   | port make | 
+OK   | box values | -11 -12 18 32
+OK   | save e0_inv_C | 
+DRC  | e0_inv_C | errors = 0
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice -o e0_inv_C_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice -o e0_inv_C_pex.spice | 
+=== E0 end (v2) ===

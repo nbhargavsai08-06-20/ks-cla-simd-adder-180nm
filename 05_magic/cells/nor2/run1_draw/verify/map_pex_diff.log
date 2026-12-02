@@ -1,0 +1,16 @@
+model-name mapping ../magic/nor2_pex.spice -> nor2_sim_pex.spice
+--- ../magic/nor2_pex.spice
++++ nor2_sim_pex.spice
+@@ -6 +6 @@
+-M1000 y b gnd gnd nfet w=0.9u l=0.18u
++M1000 y b gnd gnd CMOSN w=0.9u l=0.18u
+@@ -8 +8 @@
+-M1001 a_13_43# b vdd vdd pfet w=3.6u l=0.18u
++M1001 a_13_43# b vdd vdd CMOSP w=3.6u l=0.18u
+@@ -10 +10 @@
+-M1002 gnd a y gnd nfet w=0.9u l=0.18u
++M1002 gnd a y gnd CMOSN w=0.9u l=0.18u
+@@ -12 +12 @@
+-M1003 y a a_13_43# vdd pfet w=3.6u l=0.18u
++M1003 y a a_13_43# vdd CMOSP w=3.6u l=0.18u
+RESULT: OK, 4 device line(s) changed, only field 6 (model name) differs

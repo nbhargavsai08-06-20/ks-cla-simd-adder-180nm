@@ -1,0 +1,9 @@
+VCD info: dumpfile tb_sum_block4.vcd opened for output.
+---- sample vectors ----
+A=1111 B=0000 Cin=0 : p[4:1]=1111 c[2:0]=000 sum=1111 (exp 1111)       ok
+A=1111 B=0000 Cin=1 : p[4:1]=1111 c[2:0]=111 sum=0000 (exp 0000)       ok
+A=0101 B=0011 Cin=0 : p[4:1]=0110 c[2:0]=111 sum=1000 (exp 1000)       ok
+A=1111 B=1111 Cin=1 : p[4:1]=0000 c[2:0]=111 sum=1111 (exp 1111)       ok
+------------------------
+PASS: sum_block4, 516/516 vectors correct (512 exhaustive + 4 named)
+tb/tb_sum_block4.v:96: $finish called at 516000 (1ps)

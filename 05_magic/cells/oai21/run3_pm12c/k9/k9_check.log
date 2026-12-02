@@ -1,0 +1,10 @@
+FAIL | CTRL: hier None / flat None (expect 0 / 0) 
+FAIL | E: hier None / flat None (expect 0 / 0) 
+FAIL | EW: hier None / flat None (expect 0 / 0) 
+FAIL | W5: hier None / flat None (expect 0 / 0) 
+FAIL | H: hier None / flat None (expect 0 / 0) 
+PASS | NEG self-test: hier 1 / flat 1 (expect >= 1 each) | Metal2 spacing < 4 (Mosis #9.2) (1); 
+INFO | V3 partial 3-wide landing: hier None / flat None | None
+INFO | EW instance port map: {'a': 'na', 'b': 'oai21_0/b', 'c': 'nc', 'y': 'oai21_0/y', 'vdd': 'oai21_0/vdd', 'gnd': 'oai21_0/gnd'}
+PASS | EW connectivity: child a -> na, c -> nc (expect na, nc)
+RESULT: FAIL, 5 failed check(s)

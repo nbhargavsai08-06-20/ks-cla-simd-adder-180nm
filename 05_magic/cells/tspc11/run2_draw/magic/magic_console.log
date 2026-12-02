@@ -1,0 +1,49 @@
+
+Magic 8.3 revision 105 - Compiled on Mon, 06 Dec 2021 22:32:27 +0200.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Input style lambda=0.09(p): scaleFactor=9, multiplier=1
+../../../../../SCN6M_DEEP.09.tech27: line 13178: section drc:
+	OK types "space" in more than one plane.
+	Assuming same plane (active) as edge.
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Processing system .magicrc file
+Loading "../../../tspc_scripts_rev1/tspc_draw_verify.tcl" from command line.
+Version 8.3 revision 105.  Compiled on Mon, 06 Dec 2021 22:32:27 +0200.
+The current style is "lambda=0.09(p)".
+The current style is "TSMC0.18um(tsmc18)from:t11b".
+The current style is "default".
+File tspc_drc_selftest.mag couldn't be read
+No such file or directory
+Creating new cell
+No errors found.
+File tspc9.mag couldn't be read
+No such file or directory
+Creating new cell
+No errors found.
+Extracting tspc9 into tspc9.ext:
+exttospice finished.
+exttospice finished.
+File tspc11.mag couldn't be read
+No such file or directory
+Creating new cell
+Moving label "d" from metal1 to space in cell tspc11.
+Moving label "clk" from metal1 to space in cell tspc11.
+Moving label "q" from metal1 to space in cell tspc11.
+Moving label "qb9" from metal1 to space in cell tspc11.
+Moving label "vdd" from metal1 to space in cell tspc11.
+Moving label "gnd" from metal1 to space in cell tspc11.
+No errors found.
+   Writing cell tspc11
+   Writing cell inv
+   Writing cell tspc9
+No errors found.
+Extracting tspc11_flat into tspc11_flat.ext:
+exttospice finished.
+exttospice finished.

@@ -1,0 +1,151 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * xor2_simsw_tb.sp  --  step 4d: xor2 (t2) simultaneous a/b switching (hazard) test
+
+==== RUN 1: ldiff = 0 (primary) ====
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+a                                            0
+b                                            0
+xg.z                                       1.8
+xg.q0                                      1.8
+y                                  1.18785e-08
+xg.n1                              5.88335e-09
+xg.p1                                      1.8
+yl                                         1.8
+vb#branch                                    0
+va#branch                                    0
+vddl#branch                       -1.31774e-11
+vdd#branch                        -3.98742e-11
+
+
+No. of Data Rows : 19116
+---- final values: AVG v(y) 0.5-0.9 ns after each edge ----
+vy_e1_11            =  3.357453e-04 from=  7.500000e-09 to=  7.900500e-09
+vy_e2_00            =  -5.135928e-05 from=  8.500000e-09 to=  8.900500e-09
+vy_e3_01            =  1.799996e+00 from=  9.500000e-09 to=  9.900500e-09
+vy_e4_10            =  1.799835e+00 from=  1.050000e-08 to=  1.090050e-08
+vy_e5_01            =  1.799996e+00 from=  1.150000e-08 to=  1.190050e-08
+vy_e6_00            =  -4.160756e-05 from=  1.250000e-08 to=  1.290050e-08
+edge 1 AB 00->11 final: expected y=0  PASS
+edge 2 AB 11->00 final: expected y=0  PASS
+edge 3 AB 00->01 final: expected y=1  PASS
+edge 4 AB 01->10 final: expected y=1  PASS
+edge 5 AB 10->01 final: expected y=1  PASS
+edge 6 AB 01->00 final: expected y=0  PASS
+FINAL VALUES XOR2: PASS (6/6)
+---- simultaneous edges: output and internal-node extremes, 0.05 ns before to 0.6 ns after ----
+gy_e1_00_11         =  9.963065e-02 at=  7.029500e-09
+gyt_e1_00_11        =  7.029500e-09 with=  9.963065e-02
+gx_e1_00_11         =  -1.089784e-02 at=  7.082500e-09
+gxx_e1_00_11        =  2.104759e+00 at=  7.024500e-09
+tx_e1_ar_zf         =  3.004061e-11 targ=  7.055041e-09 trig=  7.025000e-09
+gy_e2_11_00         =  5.440917e-01 at=  8.067500e-09
+gyt_e2_11_00        =  8.067500e-09 with=  5.440917e-01
+gx_e2_11_00         =  -1.277346e-01 at=  8.024500e-09
+gxx_e2_11_00        =  1.800002e+00 at=  8.389500e-09
+gw_e2_w10           =  3.905356e-11 targ=  8.092030e-09 trig=  8.052976e-09
+tx_e2_af_zr         =  3.792778e-11 targ=  8.062928e-09 trig=  8.025000e-09
+gy_e4_01_10         =  1.717116e+00 at=  1.005450e-08
+gyt_e4_01_10        =  1.005450e-08 with=  1.717116e+00
+gx_e4_01_10         =  2.002425e-06 at=  1.059850e-08
+gxx_e4_01_10        =  6.560295e-02 at=  1.005000e-08
+gy_e5_10_01         =  1.744928e+00 at=  1.105000e-08
+gyt_e5_10_01        =  1.105000e-08 with=  1.744928e+00
+gx_e5_10_01         =  -7.602641e-02 at=  1.101750e-08
+gxx_e5_10_01        =  7.303892e-02 at=  1.105650e-08
+binary raw file "xor2_simsw_tb.raw"
+==== RUN 2: ldiff = 5 lambda = 0.45u (ESTIMATED diffusion sensitivity, not MAGIC-extracted) ====
+Reset re-loads circuit * xor2_simsw_tb.sp  --  step 4d: xor2 (t2) simultaneous a/b switching (hazard) test
+
+Circuit: * xor2_simsw_tb.sp  --  step 4d: xor2 (t2) simultaneous a/b switching (hazard) test
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+a                                            0
+b                                            0
+xg.z                                       1.8
+xg.q0                                      1.8
+y                                   1.1872e-08
+xg.n1                              5.89047e-09
+xg.p1                                      1.8
+yl                                         1.8
+vb#branch                                    0
+va#branch                                    0
+vddl#branch                       -1.31676e-11
+vdd#branch                        -3.98436e-11
+
+
+No. of Data Rows : 19116
+---- final values: AVG v(y) 0.5-0.9 ns after each edge ----
+vy_d_e1_11          =  1.011300e-03 from=  7.500000e-09 to=  7.900500e-09
+vy_d_e2_00          =  -1.141554e-04 from=  8.500000e-09 to=  8.900500e-09
+vy_d_e3_01          =  1.799980e+00 from=  9.500000e-09 to=  9.900500e-09
+vy_d_e4_10          =  1.799570e+00 from=  1.050000e-08 to=  1.090050e-08
+vy_d_e5_01          =  1.799988e+00 from=  1.150000e-08 to=  1.190050e-08
+vy_d_e6_00          =  -3.624898e-06 from=  1.250000e-08 to=  1.290050e-08
+edge 1 AB 00->11 final: expected y=0  PASS
+edge 2 AB 11->00 final: expected y=0  PASS
+edge 3 AB 00->01 final: expected y=1  PASS
+edge 4 AB 01->10 final: expected y=1  PASS
+edge 5 AB 10->01 final: expected y=1  PASS
+edge 6 AB 01->00 final: expected y=0  PASS
+FINAL VALUES XOR2 (run 2): PASS (6/6)
+---- simultaneous edges: output and internal-node extremes, 0.05 ns before to 0.6 ns after ----
+gy_d_e1_00_11       =  1.887915e-01 at=  7.093500e-09
+gyt_d_e1_00_11      =  7.093500e-09 with=  1.887915e-01
+gx_d_e1_00_11       =  -1.607779e-02 at=  7.104500e-09
+gxx_d_e1_00_11      =  2.018688e+00 at=  7.024500e-09
+gw_d_e1_w10         =  1.301094e-11 targ=  7.100264e-09 trig=  7.087253e-09
+tx_d_e1_ar_zf       =  3.562164e-11 targ=  7.060622e-09 trig=  7.025000e-09
+gy_d_e2_11_00       =  2.733694e-01 at=  8.078500e-09
+gyt_d_e2_11_00      =  8.078500e-09 with=  2.733694e-01
+gx_d_e2_11_00       =  -8.600886e-02 at=  8.022500e-09
+gxx_d_e2_11_00      =  1.800001e+00 at=  8.579500e-09
+gw_d_e2_w10         =  3.050280e-11 targ=  8.096106e-09 trig=  8.065604e-09
+tx_d_e2_af_zr       =  4.653841e-11 targ=  8.071538e-09 trig=  8.025000e-09
+gy_d_e4_01_10       =  1.669347e+00 at=  1.005650e-08
+gyt_d_e4_01_10      =  1.005650e-08 with=  1.669347e+00
+gx_d_e4_01_10       =  5.773207e-06 at=  1.059950e-08
+gxx_d_e4_01_10      =  5.361684e-02 at=  1.002250e-08
+gy_d_e5_10_01       =  1.773948e+00 at=  1.102150e-08
+gyt_d_e5_10_01      =  1.102150e-08 with=  1.773948e+00
+gx_d_e5_10_01       =  -6.398178e-02 at=  1.101850e-08
+gxx_d_e5_10_01      =  1.647677e-01 at=  1.105850e-08
+Note: Simulation executed from .control section 

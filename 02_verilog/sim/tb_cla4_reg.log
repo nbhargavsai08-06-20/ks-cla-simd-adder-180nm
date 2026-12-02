@@ -1,0 +1,13 @@
+VCD info: dumpfile tb_cla4_reg.vcd opened for output.
+---- named vectors (each applied alone) ----
+A=0101 B=0011 Cin=0  input captured at edge 3, result 0_1000 (Cout_Sum) at edge 4  latency=1 edge        ok
+A=1111 B=0001 Cin=0  input captured at edge 5, result 1_0000 (Cout_Sum) at edge 6  latency=1 edge        ok
+A=1111 B=0000 Cin=0  input captured at edge 7, result 0_1111 (Cout_Sum) at edge 8  latency=1 edge        ok
+A=1111 B=0000 Cin=1  input captured at edge 9, result 1_0000 (Cout_Sum) at edge 10  latency=1 edge        ok
+A=0000 B=0000 Cin=1  input captured at edge 11, result 0_0001 (Cout_Sum) at edge 12  latency=1 edge        ok
+A=1111 B=1111 Cin=1  input captured at edge 13, result 1_1111 (Cout_Sum) at edge 14  latency=1 edge        ok
+A=0000 B=0000 Cin=0  input captured at edge 15, result 0_0000 (Cout_Sum) at edge 16  latency=1 edge        ok
+--------------------------------------------
+checks: 2 warm-up, 7 not-early, 7 named results, 512 streamed results (512 vectors incl. flush)
+PASS: cla4_reg, 528/528 checks correct, latency = 1 rising edge after input capture
+tb/tb_cla4_reg.v:174: $finish called at 5286000 (1ps)

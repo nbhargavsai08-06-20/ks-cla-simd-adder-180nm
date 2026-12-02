@@ -1,0 +1,25 @@
+=== Step 5I block carry ===
+OK   | tech name | scmos
+OK   | drc on | 
+OK   | addpath ../lib | 
+OK   | load carry_top | 
+OK   | save carry_top | 
+BBOX | carry_top | 21 94 652 282
+DRC  | carry_top | box 21 94 652 282 | errors 0
+OK   | extract warn all | 
+OK   | extract all | 
+FEEDBACK | count 61
+OK   | ext2spice lvs | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o carry_top_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o carry_top_pex.spice | 
+OK   | gds write carry_top | 
+=== end ===

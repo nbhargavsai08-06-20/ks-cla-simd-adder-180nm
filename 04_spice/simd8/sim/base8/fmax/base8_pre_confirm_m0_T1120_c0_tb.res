@@ -1,0 +1,1 @@
+CHECK_RESULT base8_pre_confirm_m0_T1120_c0 checks=1280 failures=0

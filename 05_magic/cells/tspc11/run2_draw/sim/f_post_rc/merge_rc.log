@@ -1,0 +1,83 @@
+OK   | raw RC netlist: 11 devices (11 expected)
+OK   | raw RC netlist: 38 resistors
+NOTE | net x: no root node in the RC network; hub x.n0 (degree 3) renamed x
+NOTE | net y: no root node in the RC network; hub y.n1 (degree 3) renamed y
+OK   | M1000: raw ['gnd.t2', 'd.t0', 'a_6_11.t0'] nfet ['w=0.9u', 'l=0.18u'] -> gnd.t2 d.t0 x.t0 matches pex gnd d x CMOSN ['w=0.9u', 'l=0.18u']
+OK   | M1000 terminal gnd.t2 is a node of the resistor network
+OK   | M1000 terminal d.t0 is a node of the resistor network
+OK   | M1000 terminal x.t0 is a node of the resistor network
+OK   | M1001: raw ['a_13_43#', 'd.t1', 'vdd.t2'] pfet ['w=3.6u', 'l=0.18u'] -> s1 d.t1 vdd.t2 matches pex s1 d vdd CMOSP ['w=3.6u', 'l=0.18u']
+OK   | M1001 terminal d.t1 is a node of the resistor network
+OK   | M1001 terminal vdd.t2 is a node of the resistor network
+OK   | M1002: raw ['gnd.t3', 'a_29_11.t2', 'a_47_11#'] nfet ['w=1.8u', 'l=0.18u'] -> gnd.t3 y.t2 s3 matches pex gnd y s3 CMOSN ['w=1.8u', 'l=0.18u']
+OK   | M1002 terminal gnd.t3 is a node of the resistor network
+OK   | M1002 terminal y.t2 is a node of the resistor network
+OK   | M1003: raw ['a_21_11#', 'clk.t0', 'gnd.t1'] nfet ['w=1.8u', 'l=0.18u'] -> s2 clk.t0 gnd.t1 matches pex s2 clk gnd CMOSN ['w=1.8u', 'l=0.18u']
+OK   | M1003 terminal clk.t0 is a node of the resistor network
+OK   | M1003 terminal gnd.t1 is a node of the resistor network
+OK   | M1004: raw ['vdd.t1', 'clk.t1', 'a_29_11.t1'] pfet ['w=1.8u', 'l=0.18u'] -> vdd.t1 clk.t1 y.t1 matches pex vdd clk y CMOSP ['w=1.8u', 'l=0.18u']
+OK   | M1004 terminal vdd.t1 is a node of the resistor network
+OK   | M1004 terminal clk.t1 is a node of the resistor network
+OK   | M1004 terminal y.t1 is a node of the resistor network
+OK   | M1005: raw ['q.t1', 'qb9.t2', 'gnd.t0'] nfet ['w=0.9u', 'l=0.18u'] -> q.t1 qb9.t2 gnd.t0 matches pex q qb9 gnd CMOSN ['w=0.9u', 'l=0.18u']
+OK   | M1005 terminal q.t1 is a node of the resistor network
+OK   | M1005 terminal qb9.t2 is a node of the resistor network
+OK   | M1005 terminal gnd.t0 is a node of the resistor network
+OK   | M1006: raw ['a_6_11.t1', 'clk.t2', 'a_13_43#'] pfet ['w=3.6u', 'l=0.18u'] -> x.t1 clk.t2 s1 matches pex x clk s1 CMOSP ['w=3.6u', 'l=0.18u']
+OK   | M1006 terminal x.t1 is a node of the resistor network
+OK   | M1006 terminal clk.t2 is a node of the resistor network
+OK   | M1007: raw ['q.t0', 'qb9.t3', 'vdd.t0'] pfet ['w=1.8u', 'l=0.18u'] -> q.t0 qb9.t3 vdd.t0 matches pex q qb9 vdd CMOSP ['w=1.8u', 'l=0.18u']
+OK   | M1007 terminal q.t0 is a node of the resistor network
+OK   | M1007 terminal qb9.t3 is a node of the resistor network
+OK   | M1007 terminal vdd.t0 is a node of the resistor network
+OK   | M1008: raw ['a_29_11.t0', 'a_6_11.t2', 'a_21_11#'] nfet ['w=1.8u', 'l=0.18u'] -> y.t0 x.t2 s2 matches pex y x s2 CMOSN ['w=1.8u', 'l=0.18u']
+OK   | M1008 terminal y.t0 is a node of the resistor network
+OK   | M1008 terminal x.t2 is a node of the resistor network
+OK   | M1009: raw ['qb9.t1', 'a_29_11.t3', 'vdd.t3'] pfet ['w=1.8u', 'l=0.18u'] -> qb9.t1 y.t3 vdd.t3 matches pex qb9 y vdd CMOSP ['w=1.8u', 'l=0.18u']
+OK   | M1009 terminal qb9.t1 is a node of the resistor network
+OK   | M1009 terminal y.t3 is a node of the resistor network
+OK   | M1009 terminal vdd.t3 is a node of the resistor network
+OK   | M1010: raw ['a_47_11#', 'clk.t3', 'qb9.t0'] nfet ['w=1.8u', 'l=0.18u'] -> s3 clk.t3 qb9.t0 matches pex s3 clk qb9 CMOSN ['w=1.8u', 'l=0.18u']
+OK   | M1010 terminal clk.t3 is a node of the resistor network
+OK   | M1010 terminal qb9.t0 is a node of the resistor network
+OK   | C0 y gnd: both ends exist in the merged netlist
+OK   | C1 d x: both ends exist in the merged netlist
+OK   | C2 qb9 q: both ends exist in the merged netlist
+OK   | C3 clk qb9: both ends exist in the merged netlist
+OK   | C4 d clk: both ends exist in the merged netlist
+OK   | C5 clk x: both ends exist in the merged netlist
+OK   | C6 y qb9: both ends exist in the merged netlist
+OK   | C7 y x: both ends exist in the merged netlist
+OK   | C8 y clk: both ends exist in the merged netlist
+OK   | C9 x s2: both ends exist in the merged netlist
+OK   | C10 vdd qb9: both ends exist in the merged netlist
+OK   | C11 d vdd: both ends exist in the merged netlist
+OK   | C12 vdd x: both ends exist in the merged netlist
+OK   | C13 vdd q: both ends exist in the merged netlist
+OK   | C14 clk vdd: both ends exist in the merged netlist
+OK   | C15 gnd qb9: both ends exist in the merged netlist
+OK   | C16 gnd d: both ends exist in the merged netlist
+OK   | C17 gnd x: both ends exist in the merged netlist
+OK   | C18 gnd q: both ends exist in the merged netlist
+OK   | C19 y vdd: both ends exist in the merged netlist
+OK   | C20 gnd clk: both ends exist in the merged netlist
+OK   | 11 devices written
+OK   | node clk: its resistor tree stays inside net clk
+OK   | node d: its resistor tree stays inside net d
+OK   | node gnd: its resistor tree stays inside net gnd
+OK   | node q: its resistor tree stays inside net q
+OK   | node qb9: its resistor tree stays inside net qb9
+OK   | node vdd: its resistor tree stays inside net vdd
+OK   | node x: its resistor tree stays inside net x
+OK   | node y: its resistor tree stays inside net y
+OK   | net clk: 6 nodes, one connected resistor tree, root node present: True
+OK   | net d: 4 nodes, one connected resistor tree, root node present: True
+OK   | net gnd: 8 nodes, one connected resistor tree, root node present: True
+OK   | net q: 3 nodes, one connected resistor tree, root node present: True
+OK   | net qb9: 7 nodes, one connected resistor tree, root node present: True
+OK   | net vdd: 8 nodes, one connected resistor tree, root node present: True
+OK   | net x: 4 nodes, one connected resistor tree, root node present: True
+OK   | net y: 6 nodes, one connected resistor tree, root node present: True
+clk pin -> gate R [Meas, Magic extresist]: M1003 (clk.t0) 351.9 ohm, M1004 (clk.t1) 74.7 ohm, M1006 (clk.t2) 513.6 ohm, M1010 (clk.t3) 128.6 ohm
+resistors: 38 (on clk 5), total R per net: clk 582.9, d 178.7, gnd 25.3, q 16.1, qb9 147.6, vdd 24.8, x 75.3, y 214.1
+RESULT: OK, 11 devices + 38 R + all C of the C extraction, 0 failed check(s)

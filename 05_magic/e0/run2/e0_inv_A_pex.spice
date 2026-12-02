@@ -1,0 +1,24 @@
+* NGSPICE file created from e0_inv_A.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt e0_inv_A in out gnd vdd
+M1000 out in vdd w_n6_10# pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.162p ps=1.62u
+M1001 out in gnd Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0.162p ps=1.62u
+C0 out w_n6_10# 0.03fF
+C1 w_n6_10# vdd 0.03fF
+C2 in w_n6_10# 0.09fF
+C3 gnd out 0.04fF
+C4 out vdd 0.04fF
+C5 in gnd 0.03fF
+C6 in out 0.05fF
+C7 in vdd 0.03fF
+C8 w_n6_10# Gnd 0.39fF
+C9 gnd Gnd 0.13fF
+C10 out Gnd 0.03fF
+C11 vdd Gnd 0.10fF
+C12 in Gnd 0.09fF
+.ends
+

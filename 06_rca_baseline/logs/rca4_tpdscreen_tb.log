@@ -1,0 +1,1046 @@
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * rca4_tpdscreen_tb.sp - rca baseline re-measurement at 1 ps of the 8 slowest screened transitions, both directions (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                           0
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                         1.8
+b1                                           0
+b2                                           0
+b3                                           0
+cin                                        1.8
+xdut.xra0.s1                               1.8
+xdut.xra0.x                                1.8
+xdut.xra0.y                                1.8
+xdut.xra0.s2                           1.41588
+xdut.nqa0                             0.372202
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                          0.429502
+xdut.xra2.x                        1.17623e-08
+xdut.xra2.y                                1.8
+xdut.xra2.s2                          0.037844
+xdut.nqa2                             0.372201
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                          0.429502
+xdut.xrb0.x                        1.17623e-08
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                          0.037844
+xdut.nqb0                             0.372201
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                          0.429502
+xdut.xrci.x                        1.17623e-08
+xdut.xrci.y                                1.8
+xdut.xrci.s2                          0.037844
+xdut.nqcin                            0.372201
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.p2t                     7.06225e-09
+xdut.xcore.g2t                             1.8
+xdut.xcore.p4t                     7.06225e-09
+xdut.xcore.g4t                             1.8
+xdut.xcore.c1                              1.8
+xdut.xcore.xc1.n1                  6.66767e-09
+xdut.xcore.xc1.p1                          1.8
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xc2.n1                  1.26606e-08
+xdut.xcore.xc2.p1                          1.8
+xdut.xcore.c3                              1.8
+xdut.xcore.xc3.n1                  6.66767e-09
+xdut.xcore.xc3.p1                          1.8
+xdut.xcore.c4b                     1.26606e-08
+xdut.xcore.xc4.n1                  1.26606e-08
+xdut.xcore.xc4.p1                          1.8
+xdut.c4                                    1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                      1.80001
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.x                   1.45062e-08
+xdut.xcore.xs3.n0                   7.2531e-09
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  3.33384e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17622e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10595e-06
+vddc#branch                       -4.67629e-10
+vddi#branch                       -1.30141e-06
+
+ Reference value :  5.69280e-10 Reference value :  1.20628e-09 Reference value :  1.84428e-09 Reference value :  2.40650e-09 Reference value :  3.05150e-09 Reference value :  3.70650e-09 Reference value :  4.35050e-09 Reference value :  5.01850e-09 Reference value :  5.66150e-09 Reference value :  6.20950e-09 Reference value :  6.82250e-09 Reference value :  7.49850e-09 Reference value :  8.10950e-09 Reference value :  8.73650e-09 Reference value :  9.37250e-09 Reference value :  1.00295e-08 Reference value :  1.06315e-08 Reference value :  1.12855e-08 Reference value :  1.19375e-08 Reference value :  1.25565e-08 Reference value :  1.32125e-08 Reference value :  1.38765e-08 Reference value :  1.43765e-08 Reference value :  1.50045e-08 Reference value :  1.56595e-08 Reference value :  1.62735e-08 Reference value :  1.69475e-08 Reference value :  1.76265e-08 Reference value :  1.82305e-08 Reference value :  1.88445e-08 Reference value :  1.94595e-08 Reference value :  2.00665e-08 Reference value :  2.06705e-08 Reference value :  2.12945e-08 Reference value :  2.19215e-08 Reference value :  2.24865e-08 Reference value :  2.30845e-08 Reference value :  2.37115e-08 Reference value :  2.43225e-08 Reference value :  2.49975e-08 Reference value :  2.56535e-08 Reference value :  2.62295e-08 Reference value :  2.68205e-08 Reference value :  2.74745e-08 Reference value :  2.80695e-08 Reference value :  2.86375e-08 Reference value :  2.93035e-08 Reference value :  2.99805e-08 Reference value :  3.05585e-08 Reference value :  3.12255e-08 Reference value :  3.18645e-08 Reference value :  3.24755e-08 Reference value :  3.31535e-08 Reference value :  3.38145e-08 Reference value :  3.43855e-08 Reference value :  3.50415e-08 Reference value :  3.57105e-08 Reference value :  3.63515e-08 Reference value :  3.69955e-08 Reference value :  3.76445e-08 Reference value :  3.82515e-08 Reference value :  3.88715e-08 Reference value :  3.95365e-08 Reference value :  4.01745e-08 Reference value :  4.08235e-08 Reference value :  4.14335e-08 Reference value :  4.20685e-08 Reference value :  4.26715e-08 Reference value :  4.32865e-08 Reference value :  4.38995e-08 Reference value :  4.44485e-08 Reference value :  4.51115e-08 Reference value :  4.57755e-08 Reference value :  4.63385e-08 Reference value :  4.69925e-08 Reference value :  4.76425e-08 Reference value :  4.82825e-08 Reference value :  4.89075e-08 Reference value :  4.95745e-08 Reference value :  5.02225e-08 Reference value :  5.08745e-08 Reference value :  5.15735e-08 Reference value :  5.22155e-08 Reference value :  5.28875e-08 Reference value :  5.35795e-08 Reference value :  5.41935e-08 Reference value :  5.48525e-08 Reference value :  5.55335e-08 Reference value :  5.61675e-08 Reference value :  5.68595e-08 Reference value :  5.75495e-08 Reference value :  5.81855e-08 Reference value :  5.88375e-08 Reference value :  5.94465e-08 Reference value :  5.99635e-08 Reference value :  6.05805e-08 Reference value :  6.12535e-08 Reference value :  6.19245e-08 Reference value :  6.25165e-08 Reference value :  6.31635e-08 Reference value :  6.38175e-08 Reference value :  6.44465e-08 Reference value :  6.51015e-08 Reference value :  6.57725e-08 Reference value :  6.63665e-08 Reference value :  6.69725e-08 Reference value :  6.76085e-08 Reference value :  6.82025e-08 Reference value :  6.88155e-08 Reference value :  6.93885e-08 Reference value :  6.99705e-08 Reference value :  7.03875e-08 Reference value :  7.08675e-08 Reference value :  7.13245e-08 Reference value :  7.19005e-08 Reference value :  7.25035e-08 Reference value :  7.31495e-08 Reference value :  7.37475e-08 Reference value :  7.43075e-08 Reference value :  7.48855e-08 Reference value :  7.54985e-08 Reference value :  7.60815e-08 Reference value :  7.66815e-08 Reference value :  7.72915e-08 Reference value :  7.79195e-08 Reference value :  7.84885e-08 Reference value :  7.91635e-08 Reference value :  7.98345e-08 Reference value :  8.04975e-08 Reference value :  8.11545e-08 Reference value :  8.18265e-08 Reference value :  8.24285e-08 Reference value :  8.30845e-08 Reference value :  8.37505e-08 Reference value :  8.43335e-08 Reference value :  8.49345e-08 Reference value :  8.55825e-08 Reference value :  8.62085e-08 Reference value :  8.68515e-08 Reference value :  8.75315e-08 Reference value :  8.81815e-08 Reference value :  8.88605e-08 Reference value :  8.95525e-08 Reference value :  9.01955e-08 Reference value :  9.08345e-08 Reference value :  9.14775e-08 Reference value :  9.21235e-08 Reference value :  9.27785e-08 Reference value :  9.34725e-08 Reference value :  9.41135e-08 Reference value :  9.47215e-08 Reference value :  9.53435e-08 Reference value :  9.60155e-08 Reference value :  9.66495e-08 Reference value :  9.73485e-08 Reference value :  9.80095e-08 Reference value :  9.85395e-08 Reference value :  9.92095e-08 Reference value :  9.98865e-08 Reference value :  1.00546e-07 Reference value :  1.01181e-07 Reference value :  1.01839e-07 Reference value :  1.02400e-07 Reference value :  1.03071e-07 Reference value :  1.03744e-07 Reference value :  1.04384e-07 Reference value :  1.05073e-07 Reference value :  1.05675e-07 Reference value :  1.06236e-07 Reference value :  1.06888e-07 Reference value :  1.07553e-07 Reference value :  1.08186e-07 Reference value :  1.08862e-07 Reference value :  1.09534e-07 Reference value :  1.10152e-07 Reference value :  1.10798e-07 Reference value :  1.11425e-07 Reference value :  1.11991e-07
+No. of Data Rows : 112479
+clkchk              =  1.000000e-08
+l_2_a1              =  1.012150e-08
+l_2_b0              =  1.013235e-08
+l_2_b1              =  1.008770e-08
+o_2_s0              =  1.035486e-08
+f_2_s0              =  1.035486e-08
+r_2_s0              =  1.405707e-08
+o_2_s1              =  1.043989e-08
+f_2_s1              =  1.043989e-08
+r_2_s1              =  1.405706e-08
+o_2_s2              =  1.060805e-08
+f_2_s2              =  1.060805e-08
+r_2_s2              =  1.405707e-08
+o_2_s3              =  1.065576e-08
+f_2_s3              =  1.065576e-08
+r_2_s3              =  1.405706e-08
+o_2_c4              =  1.067531e-08
+f_2_c4              =  1.067531e-08
+r_2_c4              =  1.410563e-08
+l_3_a1              =  1.407750e-08
+l_3_b0              =  1.408657e-08
+l_3_b1              =  1.413411e-08
+o_3_s0              =  1.429240e-08
+f_3_s0              =  1.429240e-08
+r_3_s0              =  1.810604e-08
+o_3_s1              =  1.435759e-08
+f_3_s1              =  1.435759e-08
+r_3_s1              =  1.810604e-08
+o_3_s2              =  1.453213e-08
+f_3_s2              =  1.453213e-08
+r_3_s2              =  1.810604e-08
+o_3_s3              =  1.460074e-08
+f_3_s3              =  1.460074e-08
+r_3_s3              =  1.810604e-08
+o_3_c4              =  1.466262e-08
+f_3_c4              =  1.466262e-08
+r_3_c4              =  1.805722e-08
+l_4_a0              =  1.807749e-08
+l_4_a2              =  1.812149e-08
+l_4_b0              =  1.813410e-08
+l_4_b2              =  1.808771e-08
+l_4_b3              =  1.808719e-08
+gx_4_s0             =  3.034111e-02 at=  2.003750e-08
+gn_4_s0             =  -2.125822e-02 at=  1.802850e-08
+gx_4_s1             =  2.964540e-02 at=  2.003750e-08
+gn_4_s1             =  -1.909286e-02 at=  1.802850e-08
+gx_4_s2             =  3.244069e-02 at=  2.003750e-08
+gn_4_s2             =  -2.024040e-02 at=  1.802850e-08
+o_4_s3              =  1.832420e-08
+f_4_s3              =  1.832420e-08
+r_4_s3              =  2.205707e-08
+gx_4_c4             =  1.846608e+00 at=  1.802500e-08
+gn_4_c4             =  1.751212e+00 at=  2.002500e-08
+l_5_a0              =  2.212760e-08
+l_5_a2              =  2.207750e-08
+l_5_a3              =  2.212797e-08
+l_5_b2              =  2.213410e-08
+l_5_b3              =  2.212941e-08
+o_5_s0              =  2.234152e-08
+f_5_s0              =  2.234152e-08
+r_5_s0              =  2.605707e-08
+o_5_s1              =  2.242651e-08
+f_5_s1              =  2.242651e-08
+r_5_s1              =  2.605706e-08
+o_5_s2              =  2.259640e-08
+f_5_s2              =  2.259640e-08
+r_5_s2              =  2.605707e-08
+o_5_s3              =  2.266448e-08
+f_5_s3              =  2.266448e-08
+r_5_s3              =  2.610604e-08
+o_5_c4              =  2.230024e-08
+f_5_c4              =  2.230024e-08
+r_5_c4              =  2.610563e-08
+l_6_a0              =  2.608275e-08
+l_6_a2              =  2.612180e-08
+l_6_a3              =  2.608223e-08
+l_6_b2              =  2.608765e-08
+l_6_b3              =  2.608556e-08
+o_6_s0              =  2.627803e-08
+f_6_s0              =  2.627803e-08
+r_6_s0              =  3.010604e-08
+o_6_s1              =  2.634413e-08
+f_6_s1              =  2.634413e-08
+r_6_s1              =  3.010604e-08
+o_6_s2              =  2.651896e-08
+f_6_s2              =  2.651896e-08
+r_6_s2              =  3.010604e-08
+o_6_s3              =  2.662667e-08
+f_6_s3              =  2.662667e-08
+r_6_s3              =  3.005707e-08
+o_6_c4              =  2.627185e-08
+f_6_c4              =  2.627185e-08
+r_6_c4              =  3.005722e-08
+l_7_a0              =  3.012760e-08
+l_7_a3              =  3.012792e-08
+l_7_b3              =  3.012942e-08
+o_7_s0              =  3.034136e-08
+f_7_s0              =  3.034136e-08
+r_7_s0              =  3.405707e-08
+o_7_s1              =  3.042628e-08
+f_7_s1              =  3.042628e-08
+r_7_s1              =  3.405706e-08
+o_7_s2              =  3.059583e-08
+f_7_s2              =  3.059583e-08
+r_7_s2              =  3.405707e-08
+o_7_s3              =  3.066378e-08
+f_7_s3              =  3.066378e-08
+r_7_s3              =  3.410604e-08
+o_7_c4              =  3.030000e-08
+f_7_c4              =  3.030000e-08
+r_7_c4              =  3.410558e-08
+l_8_a2              =  3.407752e-08
+l_8_b0              =  3.408794e-08
+l_8_b2              =  3.413443e-08
+l_8_b3              =  3.408658e-08
+o_8_s0              =  3.429376e-08
+f_8_s0              =  3.429376e-08
+r_8_s0              =  3.810604e-08
+o_8_s1              =  3.435872e-08
+f_8_s1              =  3.435872e-08
+r_8_s1              =  3.810604e-08
+o_8_s2              =  3.453309e-08
+f_8_s2              =  3.453309e-08
+r_8_s2              =  3.810604e-08
+gx_8_s3             =  1.870754e+00 at=  3.453650e-08
+gn_8_s3             =  -1.996728e-02 at=  3.600050e-08
+o_8_c4              =  3.466242e-08
+f_8_c4              =  3.466242e-08
+r_8_c4              =  3.805722e-08
+l_9_a2              =  3.812151e-08
+l_9_b0              =  3.813229e-08
+l_9_b2              =  3.808765e-08
+l_9_b3              =  3.813229e-08
+o_9_s0              =  3.835444e-08
+f_9_s0              =  3.835444e-08
+r_9_s0              =  4.205707e-08
+o_9_s1              =  3.843942e-08
+f_9_s1              =  3.843942e-08
+r_9_s1              =  4.205706e-08
+o_9_s2              =  3.860900e-08
+f_9_s2              =  3.860900e-08
+r_9_s2              =  4.205707e-08
+gx_9_s3             =  1.797169e+00 at=  3.847550e-08
+gn_9_s3             =  -7.506321e-02 at=  3.828350e-08
+o_9_c4              =  3.841027e-08
+f_9_c4              =  3.841027e-08
+r_9_c4              =  4.210558e-08
+l_10_a1             =  4.212763e-08
+l_10_a2             =  4.207767e-08
+l_10_a3             =  4.208264e-08
+gx_10_s0            =  1.844453e+00 at=  4.202500e-08
+gn_10_s0            =  1.751844e+00 at=  4.402500e-08
+o_10_s1             =  4.229497e-08
+f_10_s1             =  4.229497e-08
+r_10_s1             =  4.610604e-08
+o_10_s2             =  4.230182e-08
+f_10_s2             =  4.230182e-08
+r_10_s2             =  4.610604e-08
+gx_10_s3            =  2.448888e-01 at=  4.221350e-08
+gn_10_s3            =  -1.959675e-02 at=  4.202850e-08
+o_10_c4             =  4.233881e-08
+f_10_c4             =  4.233881e-08
+r_10_c4             =  4.605722e-08
+l_11_a2             =  4.613069e-08
+l_11_b0             =  4.608666e-08
+l_11_b1             =  4.608802e-08
+l_11_b3             =  4.608714e-08
+o_11_s0             =  4.629300e-08
+f_11_s0             =  4.629300e-08
+r_11_s0             =  5.010609e-08
+gx_11_s1            =  9.755172e-01 at=  4.628150e-08
+gn_11_s1            =  -2.335978e-02 at=  4.618650e-08
+gx_11_s2            =  1.842062e+00 at=  4.645650e-08
+gn_11_s2            =  -3.045858e-02 at=  4.630350e-08
+o_11_s3             =  4.662768e-08
+f_11_s3             =  4.662768e-08
+r_11_s3             =  5.005707e-08
+gx_11_c4            =  1.846617e+00 at=  4.602500e-08
+gn_11_c4            =  1.751209e+00 at=  4.802500e-08
+l_12_a2             =  5.007766e-08
+l_12_b0             =  5.013229e-08
+l_12_b1             =  5.013229e-08
+l_12_b3             =  5.013175e-08
+o_12_s0             =  5.035489e-08
+f_12_s0             =  5.035489e-08
+r_12_s0             =  5.405707e-08
+gx_12_s1            =  1.637747e+00 at=  5.040550e-08
+gn_12_s1            =  -8.877128e-02 at=  5.028450e-08
+gx_12_s2            =  1.632716e+00 at=  5.041750e-08
+gn_12_s2            =  -4.904140e-02 at=  5.030150e-08
+o_12_s3             =  5.038764e-08
+f_12_s3             =  5.038764e-08
+r_12_s3             =  5.410604e-08
+gx_12_c4            =  1.893754e+00 at=  5.029350e-08
+gn_12_c4            =  2.644142e-01 at=  5.037650e-08
+l_13_b0             =  5.408657e-08
+l_13_b1             =  5.408658e-08
+l_13_b2             =  5.413232e-08
+l_13_b3             =  5.408714e-08
+o_13_s0             =  5.429257e-08
+f_13_s0             =  5.429257e-08
+r_13_s0             =  5.810604e-08
+gx_13_s1            =  9.918497e-01 at=  5.428150e-08
+gn_13_s1            =  -2.342183e-02 at=  5.418550e-08
+gx_13_s2            =  1.822212e+00 at=  5.445650e-08
+gn_13_s2            =  -3.698930e-02 at=  5.431450e-08
+o_13_s3             =  5.462673e-08
+f_13_s3             =  5.462673e-08
+r_13_s3             =  5.805707e-08
+gx_13_c4            =  1.846823e+00 at=  5.402500e-08
+gn_13_c4            =  1.751239e+00 at=  5.602500e-08
+l_14_a0             =  5.807749e-08
+l_14_b0             =  5.813410e-08
+l_14_b1             =  5.813229e-08
+gx_14_s0            =  3.036194e-02 at=  6.003750e-08
+gn_14_s0            =  -2.125348e-02 at=  5.802850e-08
+o_14_s1             =  5.833991e-08
+f_14_s1             =  5.833991e-08
+r_14_s1             =  6.205707e-08
+o_14_s2             =  5.855459e-08
+f_14_s2             =  5.855459e-08
+r_14_s2             =  6.205707e-08
+o_14_s3             =  5.862722e-08
+f_14_s3             =  5.862722e-08
+r_14_s3             =  6.210604e-08
+gx_14_c4            =  1.846732e+00 at=  5.802500e-08
+gn_14_c4            =  1.751237e+00 at=  6.002500e-08
+l_15_a0             =  6.212148e-08
+l_15_b0             =  6.208765e-08
+l_15_b1             =  6.208658e-08
+gx_15_s0            =  3.031296e-02 at=  6.403750e-08
+gn_15_s0            =  -2.137085e-02 at=  6.202850e-08
+o_15_s1             =  6.227878e-08
+f_15_s1             =  6.227878e-08
+r_15_s1             =  6.610604e-08
+o_15_s2             =  6.243192e-08
+f_15_s2             =  6.243192e-08
+r_15_s2             =  6.610604e-08
+o_15_s3             =  6.253849e-08
+f_15_s3             =  6.253849e-08
+r_15_s3             =  6.605707e-08
+gx_15_c4            =  1.846765e+00 at=  6.202500e-08
+gn_15_c4            =  1.751253e+00 at=  6.402500e-08
+l_16_a0             =  6.607764e-08
+l_16_b1             =  6.613229e-08
+l_16_b3             =  6.613189e-08
+o_16_s0             =  6.632650e-08
+f_16_s0             =  6.632650e-08
+r_16_s0             =  7.005707e-08
+o_16_s1             =  6.633991e-08
+f_16_s1             =  6.633991e-08
+r_16_s1             =  7.005707e-08
+o_16_s2             =  6.655712e-08
+f_16_s2             =  6.655712e-08
+r_16_s2             =  7.005707e-08
+gx_16_s3            =  1.871885e+00 at=  6.633350e-08
+gn_16_s3            =  -3.685127e-02 at=  6.649750e-08
+o_16_c4             =  6.661571e-08
+f_16_c4             =  6.634009e-08
+r_16_c4             =  7.010563e-08
+l_17_a2             =  7.012180e-08
+l_17_b0             =  7.013231e-08
+l_17_b1             =  7.008658e-08
+l_17_b2             =  7.008771e-08
+o_17_s0             =  7.040152e-08
+f_17_s0             =  7.040152e-08
+r_17_s0             =  7.410604e-08
+o_17_s1             =  7.028043e-08
+f_17_s1             =  7.028043e-08
+r_17_s1             =  7.410604e-08
+o_17_s2             =  7.048928e-08
+f_17_s2             =  7.048928e-08
+r_17_s2             =  7.410604e-08
+o_17_s3             =  7.055787e-08
+f_17_s3             =  7.055787e-08
+r_17_s3             =  7.410609e-08
+o_17_c4             =  7.061977e-08
+f_17_c4             =  7.061977e-08
+r_17_c4             =  7.405722e-08
+l_18_a2             =  7.407750e-08
+l_18_b0             =  7.408714e-08
+l_18_b1             =  7.413229e-08
+l_18_b2             =  7.413410e-08
+o_18_s0             =  7.433736e-08
+f_18_s0             =  7.433736e-08
+r_18_s0             =  7.805707e-08
+o_18_s1             =  7.433993e-08
+f_18_s1             =  7.433993e-08
+r_18_s1             =  7.805707e-08
+o_18_s2             =  7.455586e-08
+f_18_s2             =  7.455586e-08
+r_18_s2             =  7.805707e-08
+o_18_s3             =  7.460324e-08
+f_18_s3             =  7.460324e-08
+r_18_s3             =  7.805706e-08
+o_18_c4             =  7.462248e-08
+f_18_c4             =  7.462248e-08
+r_18_c4             =  7.810558e-08
+l_19_b0             =  7.813174e-08
+l_19_b1             =  7.808658e-08
+l_19_b3             =  7.808718e-08
+o_19_s0             =  7.839939e-08
+f_19_s0             =  7.839939e-08
+r_19_s0             =  8.210604e-08
+o_19_s1             =  7.828090e-08
+f_19_s1             =  7.828090e-08
+r_19_s1             =  8.210604e-08
+o_19_s2             =  7.848879e-08
+f_19_s2             =  7.848879e-08
+r_19_s2             =  8.210604e-08
+gx_19_s3            =  1.844761e+00 at=  7.802500e-08
+gn_19_s3            =  -4.249858e-02 at=  7.853850e-08
+o_19_c4             =  7.826888e-08
+f_19_c4             =  7.826888e-08
+r_19_c4             =  8.205722e-08
+l_20_a2             =  8.212152e-08
+l_20_b1             =  8.213229e-08
+l_20_b2             =  8.208768e-08
+l_20_b3             =  8.213175e-08
+gx_20_s0            =  3.036518e-02 at=  8.403750e-08
+gn_20_s0            =  -2.119270e-02 at=  8.202850e-08
+o_20_s1             =  8.234009e-08
+f_20_s1             =  8.234009e-08
+r_20_s1             =  8.605707e-08
+o_20_s2             =  8.255696e-08
+f_20_s2             =  8.255696e-08
+r_20_s2             =  8.605707e-08
+gx_20_s3            =  1.872623e+00 at=  8.233350e-08
+gn_20_s3            =  -3.697563e-02 at=  8.249650e-08
+o_20_c4             =  8.261561e-08
+f_20_c4             =  8.233989e-08
+r_20_c4             =  8.610558e-08
+l_21_a2             =  8.607751e-08
+l_21_b1             =  8.608658e-08
+l_21_b2             =  8.613438e-08
+l_21_b3             =  8.608714e-08
+gx_21_s0            =  3.034354e-02 at=  8.803750e-08
+gn_21_s0            =  -2.131446e-02 at=  8.602850e-08
+o_21_s1             =  8.627873e-08
+f_21_s1             =  8.627873e-08
+r_21_s1             =  9.010604e-08
+o_21_s2             =  8.643136e-08
+f_21_s2             =  8.643136e-08
+r_21_s2             =  9.010604e-08
+gx_21_s3            =  1.844852e+00 at=  8.602500e-08
+gn_21_s3            =  -4.279198e-02 at=  8.648650e-08
+o_21_c4             =  8.626873e-08
+f_21_c4             =  8.626873e-08
+r_21_c4             =  9.005722e-08
+l_22_a0             =  9.012141e-08
+l_22_a2             =  9.012761e-08
+l_22_b0             =  9.008773e-08
+l_22_b3             =  9.013175e-08
+l_22_cin            =  9.013893e-08
+o_22_s0             =  9.021437e-08
+f_22_s0             =  9.021437e-08
+r_22_s0             =  9.405706e-08
+o_22_s1             =  9.035590e-08
+f_22_s1             =  9.035590e-08
+r_22_s1             =  9.405706e-08
+gx_22_s2            =  1.333759e+00 at=  9.042050e-08
+gn_22_s2            =  -3.959194e-02 at=  9.031350e-08
+gx_22_s3            =  1.845818e+00 at=  9.002500e-08
+gn_22_s3            =  1.472261e+00 at=  9.038850e-08
+o_22_c4             =  9.034274e-08
+f_22_c4             =  9.034274e-08
+r_22_c4             =  9.410558e-08
+l_23_a0             =  9.407741e-08
+l_23_a1             =  9.407751e-08
+l_23_a3             =  9.412153e-08
+l_23_b0             =  9.413430e-08
+l_23_b1             =  9.413417e-08
+l_23_b2             =  9.408791e-08
+l_23_b3             =  9.408766e-08
+l_23_cin            =  9.409634e-08
+o_23_s0             =  9.414499e-08
+f_23_s0             =  9.414499e-08
+r_23_s0             =  9.810604e-08
+o_23_s1             =  9.429938e-08
+f_23_s1             =  9.429938e-08
+r_23_s1             =  9.810604e-08
+gx_23_s2            =  1.879443e+00 at=  9.442450e-08
+gn_23_s2            =  -2.068308e-02 at=  9.599950e-08
+o_23_s3             =  9.455319e-08
+f_23_s3             =  9.455319e-08
+r_23_s3             =  9.810609e-08
+o_23_c4             =  9.461491e-08
+f_23_c4             =  9.461491e-08
+r_23_c4             =  9.805722e-08
+l_24_a0             =  9.812142e-08
+l_24_a1             =  9.812149e-08
+l_24_a3             =  9.807749e-08
+l_24_b0             =  9.808768e-08
+l_24_b1             =  9.808766e-08
+l_24_b2             =  9.813230e-08
+l_24_b3             =  9.813411e-08
+l_24_cin            =  9.813888e-08
+o_24_s0             =  9.821432e-08
+f_24_s0             =  9.821432e-08
+r_24_s0             =  1.020571e-07
+o_24_s1             =  9.835572e-08
+f_24_s1             =  9.835572e-08
+r_24_s1             =  1.020571e-07
+gx_24_s2            =  1.162105e+00 at=  9.842650e-08
+gn_24_s2            =  -3.362838e-02 at=  9.832650e-08
+o_24_s3             =  9.844660e-08
+f_24_s3             =  9.844660e-08
+r_24_s3             =  1.020571e-07
+o_24_c4             =  9.846508e-08
+f_24_c4             =  9.846508e-08
+Warning: r_24_c4 is a scalar - interpolation is not possible
+Warning: f_24_c4 is a scalar - interpolation is not possible
+Warning: o_24_c4 is a scalar - interpolation is not possible
+Warning: r_24_s3 is a scalar - interpolation is not possible
+Warning: f_24_s3 is a scalar - interpolation is not possible
+Warning: o_24_s3 is a scalar - interpolation is not possible
+Warning: gn_24_s2 is a scalar - interpolation is not possible
+Warning: gx_24_s2 is a scalar - interpolation is not possible
+Warning: r_24_s1 is a scalar - interpolation is not possible
+Warning: f_24_s1 is a scalar - interpolation is not possible
+Warning: o_24_s1 is a scalar - interpolation is not possible
+Warning: r_24_s0 is a scalar - interpolation is not possible
+Warning: f_24_s0 is a scalar - interpolation is not possible
+Warning: o_24_s0 is a scalar - interpolation is not possible
+Warning: l_24_cin is a scalar - interpolation is not possible
+Warning: l_24_b3 is a scalar - interpolation is not possible
+Warning: l_24_b2 is a scalar - interpolation is not possible
+Warning: l_24_b1 is a scalar - interpolation is not possible
+Warning: l_24_b0 is a scalar - interpolation is not possible
+Warning: l_24_a3 is a scalar - interpolation is not possible
+Warning: l_24_a1 is a scalar - interpolation is not possible
+Warning: l_24_a0 is a scalar - interpolation is not possible
+Warning: r_23_c4 is a scalar - interpolation is not possible
+Warning: f_23_c4 is a scalar - interpolation is not possible
+Warning: o_23_c4 is a scalar - interpolation is not possible
+Warning: r_23_s3 is a scalar - interpolation is not possible
+Warning: f_23_s3 is a scalar - interpolation is not possible
+Warning: o_23_s3 is a scalar - interpolation is not possible
+Warning: gn_23_s2 is a scalar - interpolation is not possible
+Warning: gx_23_s2 is a scalar - interpolation is not possible
+Warning: r_23_s1 is a scalar - interpolation is not possible
+Warning: f_23_s1 is a scalar - interpolation is not possible
+Warning: o_23_s1 is a scalar - interpolation is not possible
+Warning: r_23_s0 is a scalar - interpolation is not possible
+Warning: f_23_s0 is a scalar - interpolation is not possible
+Warning: o_23_s0 is a scalar - interpolation is not possible
+Warning: l_23_cin is a scalar - interpolation is not possible
+Warning: l_23_b3 is a scalar - interpolation is not possible
+Warning: l_23_b2 is a scalar - interpolation is not possible
+Warning: l_23_b1 is a scalar - interpolation is not possible
+Warning: l_23_b0 is a scalar - interpolation is not possible
+Warning: l_23_a3 is a scalar - interpolation is not possible
+Warning: l_23_a1 is a scalar - interpolation is not possible
+Warning: l_23_a0 is a scalar - interpolation is not possible
+Warning: r_22_c4 is a scalar - interpolation is not possible
+Warning: f_22_c4 is a scalar - interpolation is not possible
+Warning: o_22_c4 is a scalar - interpolation is not possible
+Warning: gn_22_s3 is a scalar - interpolation is not possible
+Warning: gx_22_s3 is a scalar - interpolation is not possible
+Warning: gn_22_s2 is a scalar - interpolation is not possible
+Warning: gx_22_s2 is a scalar - interpolation is not possible
+Warning: r_22_s1 is a scalar - interpolation is not possible
+Warning: f_22_s1 is a scalar - interpolation is not possible
+Warning: o_22_s1 is a scalar - interpolation is not possible
+Warning: r_22_s0 is a scalar - interpolation is not possible
+Warning: f_22_s0 is a scalar - interpolation is not possible
+Warning: o_22_s0 is a scalar - interpolation is not possible
+Warning: l_22_cin is a scalar - interpolation is not possible
+Warning: l_22_b3 is a scalar - interpolation is not possible
+Warning: l_22_b0 is a scalar - interpolation is not possible
+Warning: l_22_a2 is a scalar - interpolation is not possible
+Warning: l_22_a0 is a scalar - interpolation is not possible
+Warning: r_21_c4 is a scalar - interpolation is not possible
+Warning: f_21_c4 is a scalar - interpolation is not possible
+Warning: o_21_c4 is a scalar - interpolation is not possible
+Warning: gn_21_s3 is a scalar - interpolation is not possible
+Warning: gx_21_s3 is a scalar - interpolation is not possible
+Warning: r_21_s2 is a scalar - interpolation is not possible
+Warning: f_21_s2 is a scalar - interpolation is not possible
+Warning: o_21_s2 is a scalar - interpolation is not possible
+Warning: r_21_s1 is a scalar - interpolation is not possible
+Warning: f_21_s1 is a scalar - interpolation is not possible
+Warning: o_21_s1 is a scalar - interpolation is not possible
+Warning: gn_21_s0 is a scalar - interpolation is not possible
+Warning: gx_21_s0 is a scalar - interpolation is not possible
+Warning: l_21_b3 is a scalar - interpolation is not possible
+Warning: l_21_b2 is a scalar - interpolation is not possible
+Warning: l_21_b1 is a scalar - interpolation is not possible
+Warning: l_21_a2 is a scalar - interpolation is not possible
+Warning: r_20_c4 is a scalar - interpolation is not possible
+Warning: f_20_c4 is a scalar - interpolation is not possible
+Warning: o_20_c4 is a scalar - interpolation is not possible
+Warning: gn_20_s3 is a scalar - interpolation is not possible
+Warning: gx_20_s3 is a scalar - interpolation is not possible
+Warning: r_20_s2 is a scalar - interpolation is not possible
+Warning: f_20_s2 is a scalar - interpolation is not possible
+Warning: o_20_s2 is a scalar - interpolation is not possible
+Warning: r_20_s1 is a scalar - interpolation is not possible
+Warning: f_20_s1 is a scalar - interpolation is not possible
+Warning: o_20_s1 is a scalar - interpolation is not possible
+Warning: gn_20_s0 is a scalar - interpolation is not possible
+Warning: gx_20_s0 is a scalar - interpolation is not possible
+Warning: l_20_b3 is a scalar - interpolation is not possible
+Warning: l_20_b2 is a scalar - interpolation is not possible
+Warning: l_20_b1 is a scalar - interpolation is not possible
+Warning: l_20_a2 is a scalar - interpolation is not possible
+Warning: r_19_c4 is a scalar - interpolation is not possible
+Warning: f_19_c4 is a scalar - interpolation is not possible
+Warning: o_19_c4 is a scalar - interpolation is not possible
+Warning: gn_19_s3 is a scalar - interpolation is not possible
+Warning: gx_19_s3 is a scalar - interpolation is not possible
+Warning: r_19_s2 is a scalar - interpolation is not possible
+Warning: f_19_s2 is a scalar - interpolation is not possible
+Warning: o_19_s2 is a scalar - interpolation is not possible
+Warning: r_19_s1 is a scalar - interpolation is not possible
+Warning: f_19_s1 is a scalar - interpolation is not possible
+Warning: o_19_s1 is a scalar - interpolation is not possible
+Warning: r_19_s0 is a scalar - interpolation is not possible
+Warning: f_19_s0 is a scalar - interpolation is not possible
+Warning: o_19_s0 is a scalar - interpolation is not possible
+Warning: l_19_b3 is a scalar - interpolation is not possible
+Warning: l_19_b1 is a scalar - interpolation is not possible
+Warning: l_19_b0 is a scalar - interpolation is not possible
+Warning: r_18_c4 is a scalar - interpolation is not possible
+Warning: f_18_c4 is a scalar - interpolation is not possible
+Warning: o_18_c4 is a scalar - interpolation is not possible
+Warning: r_18_s3 is a scalar - interpolation is not possible
+Warning: f_18_s3 is a scalar - interpolation is not possible
+Warning: o_18_s3 is a scalar - interpolation is not possible
+Warning: r_18_s2 is a scalar - interpolation is not possible
+Warning: f_18_s2 is a scalar - interpolation is not possible
+Warning: o_18_s2 is a scalar - interpolation is not possible
+Warning: r_18_s1 is a scalar - interpolation is not possible
+Warning: f_18_s1 is a scalar - interpolation is not possible
+Warning: o_18_s1 is a scalar - interpolation is not possible
+Warning: r_18_s0 is a scalar - interpolation is not possible
+Warning: f_18_s0 is a scalar - interpolation is not possible
+Warning: o_18_s0 is a scalar - interpolation is not possible
+Warning: l_18_b2 is a scalar - interpolation is not possible
+Warning: l_18_b1 is a scalar - interpolation is not possible
+Warning: l_18_b0 is a scalar - interpolation is not possible
+Warning: l_18_a2 is a scalar - interpolation is not possible
+Warning: r_17_c4 is a scalar - interpolation is not possible
+Warning: f_17_c4 is a scalar - interpolation is not possible
+Warning: o_17_c4 is a scalar - interpolation is not possible
+Warning: r_17_s3 is a scalar - interpolation is not possible
+Warning: f_17_s3 is a scalar - interpolation is not possible
+Warning: o_17_s3 is a scalar - interpolation is not possible
+Warning: r_17_s2 is a scalar - interpolation is not possible
+Warning: f_17_s2 is a scalar - interpolation is not possible
+Warning: o_17_s2 is a scalar - interpolation is not possible
+Warning: r_17_s1 is a scalar - interpolation is not possible
+Warning: f_17_s1 is a scalar - interpolation is not possible
+Warning: o_17_s1 is a scalar - interpolation is not possible
+Warning: r_17_s0 is a scalar - interpolation is not possible
+Warning: f_17_s0 is a scalar - interpolation is not possible
+Warning: o_17_s0 is a scalar - interpolation is not possible
+Warning: l_17_b2 is a scalar - interpolation is not possible
+Warning: l_17_b1 is a scalar - interpolation is not possible
+Warning: l_17_b0 is a scalar - interpolation is not possible
+Warning: l_17_a2 is a scalar - interpolation is not possible
+Warning: r_16_c4 is a scalar - interpolation is not possible
+Warning: f_16_c4 is a scalar - interpolation is not possible
+Warning: o_16_c4 is a scalar - interpolation is not possible
+Warning: gn_16_s3 is a scalar - interpolation is not possible
+Warning: gx_16_s3 is a scalar - interpolation is not possible
+Warning: r_16_s2 is a scalar - interpolation is not possible
+Warning: f_16_s2 is a scalar - interpolation is not possible
+Warning: o_16_s2 is a scalar - interpolation is not possible
+Warning: r_16_s1 is a scalar - interpolation is not possible
+Warning: f_16_s1 is a scalar - interpolation is not possible
+Warning: o_16_s1 is a scalar - interpolation is not possible
+Warning: r_16_s0 is a scalar - interpolation is not possible
+Warning: f_16_s0 is a scalar - interpolation is not possible
+Warning: o_16_s0 is a scalar - interpolation is not possible
+Warning: l_16_b3 is a scalar - interpolation is not possible
+Warning: l_16_b1 is a scalar - interpolation is not possible
+Warning: l_16_a0 is a scalar - interpolation is not possible
+Warning: gn_15_c4 is a scalar - interpolation is not possible
+Warning: gx_15_c4 is a scalar - interpolation is not possible
+Warning: r_15_s3 is a scalar - interpolation is not possible
+Warning: f_15_s3 is a scalar - interpolation is not possible
+Warning: o_15_s3 is a scalar - interpolation is not possible
+Warning: r_15_s2 is a scalar - interpolation is not possible
+Warning: f_15_s2 is a scalar - interpolation is not possible
+Warning: o_15_s2 is a scalar - interpolation is not possible
+Warning: r_15_s1 is a scalar - interpolation is not possible
+Warning: f_15_s1 is a scalar - interpolation is not possible
+Warning: o_15_s1 is a scalar - interpolation is not possible
+Warning: gn_15_s0 is a scalar - interpolation is not possible
+Warning: gx_15_s0 is a scalar - interpolation is not possible
+Warning: l_15_b1 is a scalar - interpolation is not possible
+Warning: l_15_b0 is a scalar - interpolation is not possible
+Warning: l_15_a0 is a scalar - interpolation is not possible
+Warning: gn_14_c4 is a scalar - interpolation is not possible
+Warning: gx_14_c4 is a scalar - interpolation is not possible
+Warning: r_14_s3 is a scalar - interpolation is not possible
+Warning: f_14_s3 is a scalar - interpolation is not possible
+Warning: o_14_s3 is a scalar - interpolation is not possible
+Warning: r_14_s2 is a scalar - interpolation is not possible
+Warning: f_14_s2 is a scalar - interpolation is not possible
+Warning: o_14_s2 is a scalar - interpolation is not possible
+Warning: r_14_s1 is a scalar - interpolation is not possible
+Warning: f_14_s1 is a scalar - interpolation is not possible
+Warning: o_14_s1 is a scalar - interpolation is not possible
+Warning: gn_14_s0 is a scalar - interpolation is not possible
+Warning: gx_14_s0 is a scalar - interpolation is not possible
+Warning: l_14_b1 is a scalar - interpolation is not possible
+Warning: l_14_b0 is a scalar - interpolation is not possible
+Warning: l_14_a0 is a scalar - interpolation is not possible
+Warning: gn_13_c4 is a scalar - interpolation is not possible
+Warning: gx_13_c4 is a scalar - interpolation is not possible
+Warning: r_13_s3 is a scalar - interpolation is not possible
+Warning: f_13_s3 is a scalar - interpolation is not possible
+Warning: o_13_s3 is a scalar - interpolation is not possible
+Warning: gn_13_s2 is a scalar - interpolation is not possible
+Warning: gx_13_s2 is a scalar - interpolation is not possible
+Warning: gn_13_s1 is a scalar - interpolation is not possible
+Warning: gx_13_s1 is a scalar - interpolation is not possible
+Warning: r_13_s0 is a scalar - interpolation is not possible
+Warning: f_13_s0 is a scalar - interpolation is not possible
+Warning: o_13_s0 is a scalar - interpolation is not possible
+Warning: l_13_b3 is a scalar - interpolation is not possible
+Warning: l_13_b2 is a scalar - interpolation is not possible
+Warning: l_13_b1 is a scalar - interpolation is not possible
+Warning: l_13_b0 is a scalar - interpolation is not possible
+Warning: gn_12_c4 is a scalar - interpolation is not possible
+Warning: gx_12_c4 is a scalar - interpolation is not possible
+Warning: r_12_s3 is a scalar - interpolation is not possible
+Warning: f_12_s3 is a scalar - interpolation is not possible
+Warning: o_12_s3 is a scalar - interpolation is not possible
+Warning: gn_12_s2 is a scalar - interpolation is not possible
+Warning: gx_12_s2 is a scalar - interpolation is not possible
+Warning: gn_12_s1 is a scalar - interpolation is not possible
+Warning: gx_12_s1 is a scalar - interpolation is not possible
+Warning: r_12_s0 is a scalar - interpolation is not possible
+Warning: f_12_s0 is a scalar - interpolation is not possible
+Warning: o_12_s0 is a scalar - interpolation is not possible
+Warning: l_12_b3 is a scalar - interpolation is not possible
+Warning: l_12_b1 is a scalar - interpolation is not possible
+Warning: l_12_b0 is a scalar - interpolation is not possible
+Warning: l_12_a2 is a scalar - interpolation is not possible
+Warning: gn_11_c4 is a scalar - interpolation is not possible
+Warning: gx_11_c4 is a scalar - interpolation is not possible
+Warning: r_11_s3 is a scalar - interpolation is not possible
+Warning: f_11_s3 is a scalar - interpolation is not possible
+Warning: o_11_s3 is a scalar - interpolation is not possible
+Warning: gn_11_s2 is a scalar - interpolation is not possible
+Warning: gx_11_s2 is a scalar - interpolation is not possible
+Warning: gn_11_s1 is a scalar - interpolation is not possible
+Warning: gx_11_s1 is a scalar - interpolation is not possible
+Warning: r_11_s0 is a scalar - interpolation is not possible
+Warning: f_11_s0 is a scalar - interpolation is not possible
+Warning: o_11_s0 is a scalar - interpolation is not possible
+Warning: l_11_b3 is a scalar - interpolation is not possible
+Warning: l_11_b1 is a scalar - interpolation is not possible
+Warning: l_11_b0 is a scalar - interpolation is not possible
+Warning: l_11_a2 is a scalar - interpolation is not possible
+Warning: r_10_c4 is a scalar - interpolation is not possible
+Warning: f_10_c4 is a scalar - interpolation is not possible
+Warning: o_10_c4 is a scalar - interpolation is not possible
+Warning: gn_10_s3 is a scalar - interpolation is not possible
+Warning: gx_10_s3 is a scalar - interpolation is not possible
+Warning: r_10_s2 is a scalar - interpolation is not possible
+Warning: f_10_s2 is a scalar - interpolation is not possible
+Warning: o_10_s2 is a scalar - interpolation is not possible
+Warning: r_10_s1 is a scalar - interpolation is not possible
+Warning: f_10_s1 is a scalar - interpolation is not possible
+Warning: o_10_s1 is a scalar - interpolation is not possible
+Warning: gn_10_s0 is a scalar - interpolation is not possible
+Warning: gx_10_s0 is a scalar - interpolation is not possible
+Warning: l_10_a3 is a scalar - interpolation is not possible
+Warning: l_10_a2 is a scalar - interpolation is not possible
+Warning: l_10_a1 is a scalar - interpolation is not possible
+Warning: r_9_c4 is a scalar - interpolation is not possible
+Warning: f_9_c4 is a scalar - interpolation is not possible
+Warning: o_9_c4 is a scalar - interpolation is not possible
+Warning: gn_9_s3 is a scalar - interpolation is not possible
+Warning: gx_9_s3 is a scalar - interpolation is not possible
+Warning: r_9_s2 is a scalar - interpolation is not possible
+Warning: f_9_s2 is a scalar - interpolation is not possible
+Warning: o_9_s2 is a scalar - interpolation is not possible
+Warning: r_9_s1 is a scalar - interpolation is not possible
+Warning: f_9_s1 is a scalar - interpolation is not possible
+Warning: o_9_s1 is a scalar - interpolation is not possible
+Warning: r_9_s0 is a scalar - interpolation is not possible
+Warning: f_9_s0 is a scalar - interpolation is not possible
+Warning: o_9_s0 is a scalar - interpolation is not possible
+Warning: l_9_b3 is a scalar - interpolation is not possible
+Warning: l_9_b2 is a scalar - interpolation is not possible
+Warning: l_9_b0 is a scalar - interpolation is not possible
+Warning: l_9_a2 is a scalar - interpolation is not possible
+Warning: r_8_c4 is a scalar - interpolation is not possible
+Warning: f_8_c4 is a scalar - interpolation is not possible
+Warning: o_8_c4 is a scalar - interpolation is not possible
+Warning: gn_8_s3 is a scalar - interpolation is not possible
+Warning: gx_8_s3 is a scalar - interpolation is not possible
+Warning: r_8_s2 is a scalar - interpolation is not possible
+Warning: f_8_s2 is a scalar - interpolation is not possible
+Warning: o_8_s2 is a scalar - interpolation is not possible
+Warning: r_8_s1 is a scalar - interpolation is not possible
+Warning: f_8_s1 is a scalar - interpolation is not possible
+Warning: o_8_s1 is a scalar - interpolation is not possible
+Warning: r_8_s0 is a scalar - interpolation is not possible
+Warning: f_8_s0 is a scalar - interpolation is not possible
+Warning: o_8_s0 is a scalar - interpolation is not possible
+Warning: l_8_b3 is a scalar - interpolation is not possible
+Warning: l_8_b2 is a scalar - interpolation is not possible
+Warning: l_8_b0 is a scalar - interpolation is not possible
+Warning: l_8_a2 is a scalar - interpolation is not possible
+Warning: r_7_c4 is a scalar - interpolation is not possible
+Warning: f_7_c4 is a scalar - interpolation is not possible
+Warning: o_7_c4 is a scalar - interpolation is not possible
+Warning: r_7_s3 is a scalar - interpolation is not possible
+Warning: f_7_s3 is a scalar - interpolation is not possible
+Warning: o_7_s3 is a scalar - interpolation is not possible
+Warning: r_7_s2 is a scalar - interpolation is not possible
+Warning: f_7_s2 is a scalar - interpolation is not possible
+Warning: o_7_s2 is a scalar - interpolation is not possible
+Warning: r_7_s1 is a scalar - interpolation is not possible
+Warning: f_7_s1 is a scalar - interpolation is not possible
+Warning: o_7_s1 is a scalar - interpolation is not possible
+Warning: r_7_s0 is a scalar - interpolation is not possible
+Warning: f_7_s0 is a scalar - interpolation is not possible
+Warning: o_7_s0 is a scalar - interpolation is not possible
+Warning: l_7_b3 is a scalar - interpolation is not possible
+Warning: l_7_a3 is a scalar - interpolation is not possible
+Warning: l_7_a0 is a scalar - interpolation is not possible
+Warning: r_6_c4 is a scalar - interpolation is not possible
+Warning: f_6_c4 is a scalar - interpolation is not possible
+Warning: o_6_c4 is a scalar - interpolation is not possible
+Warning: r_6_s3 is a scalar - interpolation is not possible
+Warning: f_6_s3 is a scalar - interpolation is not possible
+Warning: o_6_s3 is a scalar - interpolation is not possible
+Warning: r_6_s2 is a scalar - interpolation is not possible
+Warning: f_6_s2 is a scalar - interpolation is not possible
+Warning: o_6_s2 is a scalar - interpolation is not possible
+Warning: r_6_s1 is a scalar - interpolation is not possible
+Warning: f_6_s1 is a scalar - interpolation is not possible
+Warning: o_6_s1 is a scalar - interpolation is not possible
+Warning: r_6_s0 is a scalar - interpolation is not possible
+Warning: f_6_s0 is a scalar - interpolation is not possible
+Warning: o_6_s0 is a scalar - interpolation is not possible
+Warning: l_6_b3 is a scalar - interpolation is not possible
+Warning: l_6_b2 is a scalar - interpolation is not possible
+Warning: l_6_a3 is a scalar - interpolation is not possible
+Warning: l_6_a2 is a scalar - interpolation is not possible
+Warning: l_6_a0 is a scalar - interpolation is not possible
+Warning: r_5_c4 is a scalar - interpolation is not possible
+Warning: f_5_c4 is a scalar - interpolation is not possible
+Warning: o_5_c4 is a scalar - interpolation is not possible
+Warning: r_5_s3 is a scalar - interpolation is not possible
+Warning: f_5_s3 is a scalar - interpolation is not possible
+Warning: o_5_s3 is a scalar - interpolation is not possible
+Warning: r_5_s2 is a scalar - interpolation is not possible
+Warning: f_5_s2 is a scalar - interpolation is not possible
+Warning: o_5_s2 is a scalar - interpolation is not possible
+Warning: r_5_s1 is a scalar - interpolation is not possible
+Warning: f_5_s1 is a scalar - interpolation is not possible
+Warning: o_5_s1 is a scalar - interpolation is not possible
+Warning: r_5_s0 is a scalar - interpolation is not possible
+Warning: f_5_s0 is a scalar - interpolation is not possible
+Warning: o_5_s0 is a scalar - interpolation is not possible
+Warning: l_5_b3 is a scalar - interpolation is not possible
+Warning: l_5_b2 is a scalar - interpolation is not possible
+Warning: l_5_a3 is a scalar - interpolation is not possible
+Warning: l_5_a2 is a scalar - interpolation is not possible
+Warning: l_5_a0 is a scalar - interpolation is not possible
+Warning: gn_4_c4 is a scalar - interpolation is not possible
+Warning: gx_4_c4 is a scalar - interpolation is not possible
+Warning: r_4_s3 is a scalar - interpolation is not possible
+Warning: f_4_s3 is a scalar - interpolation is not possible
+Warning: o_4_s3 is a scalar - interpolation is not possible
+Warning: gn_4_s2 is a scalar - interpolation is not possible
+Warning: gx_4_s2 is a scalar - interpolation is not possible
+Warning: gn_4_s1 is a scalar - interpolation is not possible
+Warning: gx_4_s1 is a scalar - interpolation is not possible
+Warning: gn_4_s0 is a scalar - interpolation is not possible
+Warning: gx_4_s0 is a scalar - interpolation is not possible
+Warning: l_4_b3 is a scalar - interpolation is not possible
+Warning: l_4_b2 is a scalar - interpolation is not possible
+Warning: l_4_b0 is a scalar - interpolation is not possible
+Warning: l_4_a2 is a scalar - interpolation is not possible
+Warning: l_4_a0 is a scalar - interpolation is not possible
+Warning: r_3_c4 is a scalar - interpolation is not possible
+Warning: f_3_c4 is a scalar - interpolation is not possible
+Warning: o_3_c4 is a scalar - interpolation is not possible
+Warning: r_3_s3 is a scalar - interpolation is not possible
+Warning: f_3_s3 is a scalar - interpolation is not possible
+Warning: o_3_s3 is a scalar - interpolation is not possible
+Warning: r_3_s2 is a scalar - interpolation is not possible
+Warning: f_3_s2 is a scalar - interpolation is not possible
+Warning: o_3_s2 is a scalar - interpolation is not possible
+Warning: r_3_s1 is a scalar - interpolation is not possible
+Warning: f_3_s1 is a scalar - interpolation is not possible
+Warning: o_3_s1 is a scalar - interpolation is not possible
+Warning: r_3_s0 is a scalar - interpolation is not possible
+Warning: f_3_s0 is a scalar - interpolation is not possible
+Warning: o_3_s0 is a scalar - interpolation is not possible
+Warning: l_3_b1 is a scalar - interpolation is not possible
+Warning: l_3_b0 is a scalar - interpolation is not possible
+Warning: l_3_a1 is a scalar - interpolation is not possible
+Warning: r_2_c4 is a scalar - interpolation is not possible
+Warning: f_2_c4 is a scalar - interpolation is not possible
+Warning: o_2_c4 is a scalar - interpolation is not possible
+Warning: r_2_s3 is a scalar - interpolation is not possible
+Warning: f_2_s3 is a scalar - interpolation is not possible
+Warning: o_2_s3 is a scalar - interpolation is not possible
+Warning: r_2_s2 is a scalar - interpolation is not possible
+Warning: f_2_s2 is a scalar - interpolation is not possible
+Warning: o_2_s2 is a scalar - interpolation is not possible
+Warning: r_2_s1 is a scalar - interpolation is not possible
+Warning: f_2_s1 is a scalar - interpolation is not possible
+Warning: o_2_s1 is a scalar - interpolation is not possible
+Warning: r_2_s0 is a scalar - interpolation is not possible
+Warning: f_2_s0 is a scalar - interpolation is not possible
+Warning: o_2_s0 is a scalar - interpolation is not possible
+Warning: l_2_b1 is a scalar - interpolation is not possible
+Warning: l_2_b0 is a scalar - interpolation is not possible
+Warning: l_2_a1 is a scalar - interpolation is not possible
+Warning: clkchk is a scalar - interpolation is not possible
+r_24_c4             =  1.021056e-07
+FUNC_RESULT tpdscreen checks=240 failures=0 registered_failures=0 core_window_failures=0
+Note: Simulation executed from .control section 

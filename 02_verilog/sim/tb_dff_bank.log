@@ -1,0 +1,14 @@
+VCD info: dumpfile tb_dff_bank.vcd opened for output.
+---- named patterns (checked) ----
+t= 18.0 ns  d9 was 111111111 -> q9=111111111   d5 was 11111 -> q5=11111        ok
+t= 28.0 ns  d9 was 000000000 -> q9=000000000   d5 was 00000 -> q5=00000        ok
+t= 38.0 ns  d9 was 101010101 -> q9=101010101   d5 was 10101 -> q5=10101        ok
+t= 48.0 ns  d9 was 010101010 -> q9=010101010   d5 was 01010 -> q5=01010        ok
+t= 58.0 ns  d9 was 000000001 -> q9=000000001   d5 was 00001 -> q5=00001        ok
+t= 68.0 ns  d9 was 100000000 -> q9=100000000   d5 was 10000 -> q5=10000        ok
+t= 78.0 ns  d9 was 011111111 -> q9=011111111   d5 was 01111 -> q5=01111        ok
+----------------------------------
+cycles: 1 initial + 7 named + 512 exhaustive
+checks: 2 X-before-first-edge, 1040 no-change-before-edge, 1040 capture, 1038 no-change-while-high
+PASS: dff_bank (WIDTH=9 and WIDTH=5), 3120/3120 checks correct
+tb/tb_dff_bank.v:144: $finish called at 5200000 (1ps)

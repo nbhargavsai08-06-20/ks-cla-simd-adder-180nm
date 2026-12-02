@@ -1,0 +1,46 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Bhargav Sai N, 2025102032 - saved GTKWave view
+[*]
+[dumpfile] "../../02_verilog/sim/tb_cla4_reg.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+*-14.016301 -1 25000 35000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[markername] Ae3: 5+3 in
+[markername] Be4: Sum=8 out
+[signals_width] 366
+@200
+---- clock (rising edges at 5,15,25 ns) ---
+@28
+tb_cla4_reg.clk
+@24
+tb_cla4_reg.edge_k
+@200
+---- inputs (driven at falling edges) ---
+@24
+tb_cla4_reg.A[3:0]
+tb_cla4_reg.B[3:0]
+@28
+tb_cla4_reg.Cin
+@200
+---- input register: 9 DFF ---
+@24
+tb_cla4_reg.dut.A_r[3:0]
+tb_cla4_reg.dut.B_r[3:0]
+@28
+tb_cla4_reg.dut.Cin_r
+@200
+---- combinational cla4_core ---
+@24
+tb_cla4_reg.dut.core_Sum[3:0]
+@28
+tb_cla4_reg.dut.core_Cout
+@200
+---- output register: 5 DFF ---
+@24
+tb_cla4_reg.Sum[3:0]
+@28
+tb_cla4_reg.Cout
+[pattern_trace] 1
+[pattern_trace] 0

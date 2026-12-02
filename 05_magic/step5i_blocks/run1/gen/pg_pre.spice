@@ -1,0 +1,12 @@
+* pg_pre.spice - pre-layout pg block from 04_spice/cla4/lib/cells_4f.sp (Bhargav Sai N, 2025102032)
+.subckt pg_top cinb gb1 gb2 gb3 gb4 pb1 pb2 pb3 pb4 qa0 qa1 qa2 qa3 qb0 qb1 qb2 qb3 qcin vddc gnd
+XG1 qa0 qb0 gb1 vddc gnd nand2
+XG2 qa1 qb1 gb2 vddc gnd nand2
+XG3 qa2 qb2 gb3 vddc gnd nand2
+XG4 qa3 qb3 gb4 vddc gnd nand2
+XP1 qa0 qb0 gb1 pb1 vddc gnd oai21
+XP2 qa1 qb1 gb2 pb2 vddc gnd oai21
+XP3 qa2 qb2 gb3 pb3 vddc gnd oai21
+XP4 qa3 qb3 gb4 pb4 vddc gnd oai21
+XCI qcin cinb vddc gnd inv
+.ends pg_top

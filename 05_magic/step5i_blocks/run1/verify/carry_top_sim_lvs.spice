@@ -1,0 +1,132 @@
+* NGSPICE file created from carry_top.ext - technology: scmos
+
+.subckt carry_top c2b c3b c4 cinb g10 gb1 gb2 gb3 gb4 pb1 pb2 pb3 pb4 qcin vddc gnd
+M1000 gnd cinb XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=11.745p pd=65.7u as=1.782p ps=9.18u
+M1001 XG40/a_13_43# cinb vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=24.462p ps=121.14u
+M1002 vddc XG41/y c4 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1003 XG40/a_6_11# XP41/y gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 c4 XP41/y XG40/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 c4 XG41/y XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1006 XG30/a_13_11# XP32/y gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1007 vddc XP32/y XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1008 c3b g10 XG30/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1009 XG30/a_6_43# g10 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 gnd XG32/y c3b gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1011 c3b XG32/y XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1012 XG41/a_13_11# XP43/y gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1013 vddc XP43/y XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1014 XG41/y XG41/a XG41/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1015 XG41/a_6_43# XG41/a vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1016 gnd XG43/y XG41/y gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1017 XG41/y XG43/y XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1018 gnd cinb XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1019 XG10/a_13_43# cinb vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1020 vddc gb1 g10 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1021 XG10/a_6_11# pb1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1022 g10 pb1 XG10/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1023 g10 gb1 XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1024 XG20/a_13_11# qcin gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1025 vddc qcin XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1026 c2b XP41/b XG20/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1027 XG20/a_6_43# XP41/b vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1028 gnd XG41/a c2b gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1029 c2b XG41/a XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1030 gnd gb1 XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1031 XG21/a_13_43# gb1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1032 vddc gb2 XG41/a vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1033 XG21/a_6_11# pb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1034 XG41/a pb2 XG21/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1035 XG41/a gb2 XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1036 gnd gb2 XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1037 XG32/a_13_43# gb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1038 vddc gb3 XG32/y vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1039 XG32/a_6_11# pb3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1040 XG32/y pb3 XG32/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1041 XG32/y gb3 XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1042 gnd gb3 XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1043 XG43/a_13_43# gb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1044 vddc gb4 XG43/y vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1045 XG43/a_6_11# pb4 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1046 XG43/y pb4 XG43/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1047 XG43/y gb4 XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1048 XP41/a_13_11# XP41/b gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1049 XP41/y XP41/b vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1050 XP41/y XP43/y XP41/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1051 vddc XP43/y XP41/y vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1052 XP41/b pb1 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1053 XP21/a_13_43# pb1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1054 gnd pb2 XP41/b gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1055 XP41/b pb2 XP21/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1056 XP32/y pb2 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1057 XP32/a_13_43# pb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1058 gnd pb3 XP32/y gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1059 XP32/y pb3 XP32/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1060 XP43/y pb3 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1061 XP43/a_13_43# pb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1062 gnd pb4 XP43/y gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1063 XP43/y pb4 XP43/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+.ends

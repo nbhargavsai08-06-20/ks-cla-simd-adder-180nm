@@ -1,0 +1,2847 @@
+* cla4_hold_tb.sp - Step 4F hold / short-path test: Cin and a0 toggling every cycle (race test) (Bhargav 2025102032)
+* Vector k applied at k*T + 100 ps (T = 4000.0 ps), captured at (k+0.5)T, result registered at (k+1.5)T.
+* Sequence (A,B,Cin per cycle): 0000/0000/0 0000/0000/0 0000/0000/0 0000/0000/1 0000/0000/0 0000/0000/1 0000/0000/0 0000/0000/1 0000/0000/0 0000/0000/1 0001/0000/0 0001/0000/1 0001/0000/0 0001/0000/1 0001/0000/0 0001/0000/1 0001/0000/0 0001/0000/1 1111/0000/0 1111/0000/1 1111/0000/0 1111/0000/1 1111/0000/0 1111/0000/1 1111/0000/0 1111/0000/1 0000/0000/0 0001/0000/0 0000/0000/0 0001/0000/0 0000/0000/0 0001/0000/0 0000/0000/0 0001/0000/0 0001/0000/0 0001/0000/0
+.include ../../given_by_prof/TSMC_180nm.txt
+.include lib/cells_4f.sp
+.include lib/cla4_core.sp
+.include lib/cla4_reg.sp
+.param lambda=0.09u
+.param lch={2*lambda}
+.param ldiff=0
+.param supply=1.8
+.temp 27
+
+VDDI vddi 0 {supply}
+VDDC vddc 0 {supply}
+VDDO vddo 0 {supply}
+VDDL vddl 0 {supply}
+
+VCLK clk 0 PULSE(0 {supply} 1.975000e-09 5.000e-11 5.000e-11 1.950000e-09 4.000000e-09)
+
+VA0 a0 0 PWL(0.000000n 0 40.075000n 0 40.125000n {supply} 104.075000n {supply} 104.125000n 0 108.075000n 0 108.125000n {supply} 112.075000n {supply} 112.125000n 0 116.075000n 0 116.125000n {supply} 120.075000n {supply} 120.125000n 0 124.075000n 0 124.125000n {supply} 128.075000n {supply} 128.125000n 0 132.075000n 0 132.125000n {supply})
+VA1 a1 0 PWL(0.000000n 0 72.075000n 0 72.125000n {supply} 104.075000n {supply} 104.125000n 0)
+VA2 a2 0 PWL(0.000000n 0 72.075000n 0 72.125000n {supply} 104.075000n {supply} 104.125000n 0)
+VA3 a3 0 PWL(0.000000n 0 72.075000n 0 72.125000n {supply} 104.075000n {supply} 104.125000n 0)
+VB0 b0 0 PWL(0.000000n 0)
+VB1 b1 0 PWL(0.000000n 0)
+VB2 b2 0 PWL(0.000000n 0)
+VB3 b3 0 PWL(0.000000n 0)
+VCIN cin 0 PWL(0.000000n 0 12.075000n 0 12.125000n {supply} 16.075000n {supply} 16.125000n 0 20.075000n 0 20.125000n {supply} 24.075000n {supply} 24.125000n 0 28.075000n 0 28.125000n {supply} 32.075000n {supply} 32.125000n 0 36.075000n 0 36.125000n {supply} 40.075000n {supply} 40.125000n 0 44.075000n 0 44.125000n {supply} 48.075000n {supply} 48.125000n 0 52.075000n 0 52.125000n {supply} 56.075000n {supply} 56.125000n 0 60.075000n 0 60.125000n {supply} 64.075000n {supply} 64.125000n 0 68.075000n 0 68.125000n {supply} 72.075000n {supply} 72.125000n 0 76.075000n 0 76.125000n {supply} 80.075000n {supply} 80.125000n 0 84.075000n 0 84.125000n {supply} 88.075000n {supply} 88.125000n 0 92.075000n 0 92.125000n {supply} 96.075000n {supply} 96.125000n 0 100.075000n 0 100.125000n {supply} 104.075000n {supply} 104.125000n 0)
+
+XDUT a0 a1 a2 a3 b0 b1 b2 b3 cin clk q0 q1 q2 q3 qc vddi vddc vddo 0 cla4_reg
+* revised F3: handout 20λ/10λ inverter on each registered Sum Q; FO1 measurement load on Cout Q
+XLS0 q0 l0 vddl 0 inv
+XLS1 q1 l1 vddl 0 inv
+XLS2 q2 l2 vddl 0 inv
+XLS3 q3 l3 vddl 0 inv
+XLCO qc lc vddl 0 inv
+
+.save v(clk) v(xdut.qa0) v(xdut.qa1) v(xdut.qa2) v(xdut.qa3) v(xdut.qb0) v(xdut.qb1) v(xdut.qb2) v(xdut.qb3) v(xdut.qcin) v(xdut.s0) v(xdut.s1) v(xdut.s2) v(xdut.s3) v(xdut.c4) v(q0) v(q1) v(q2) v(q3) v(qc) i(vddi) i(vddc) i(vddo) i(vddl) i(vclk) v(xdut.xcore.cinb) v(xdut.xcore.g10) v(xdut.xcore.c2b) v(xdut.xcore.c3b) v(xdut.xcore.pb1) v(xdut.xcore.pb3) v(xdut.xcore.pb4) v(xdut.xcore.gb1)
+.tran 1e-12 148.0000n
+.control
+run
+set curplottitle="Bhargav-2025102032-Step4F-hold"
+meas tran CLKCHK WHEN v(clk)=0.9 RISE=3
+wrdata cla4_hold_tb_waves.txt v(clk) v(xdut.qa0) v(xdut.qa1) v(xdut.qa2) v(xdut.qa3) v(xdut.qb0) v(xdut.qb1) v(xdut.qb2) v(xdut.qb3) v(xdut.qcin) v(xdut.s0) v(xdut.s1) v(xdut.s2) v(xdut.s3) v(xdut.c4) v(q0) v(q1) v(q2) v(q3) v(qc) v(xdut.xcore.cinb) v(xdut.xcore.g10) v(xdut.xcore.c2b) v(xdut.xcore.c3b) v(xdut.xcore.pb1) v(xdut.xcore.pb3) v(xdut.xcore.pb4) v(xdut.xcore.gb1)
+meas tran L_3_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=1.400000e-08 TO=1.800000e-08
+meas tran O_3_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.400000e-08 TO=1.800000e-08
+meas tran F_3_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.400000e-08 TO=1.800000e-08
+meas tran R_3_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.800000e-08 TO=2.200000e-08
+meas tran GX_3_s1 MAX v(xdut.s1) FROM=1.400000e-08 TO=1.800000e-08
+meas tran GN_3_s1 MIN v(xdut.s1) FROM=1.400000e-08 TO=1.800000e-08
+meas tran GX_3_s2 MAX v(xdut.s2) FROM=1.400000e-08 TO=1.800000e-08
+meas tran GN_3_s2 MIN v(xdut.s2) FROM=1.400000e-08 TO=1.800000e-08
+meas tran GX_3_s3 MAX v(xdut.s3) FROM=1.400000e-08 TO=1.800000e-08
+meas tran GN_3_s3 MIN v(xdut.s3) FROM=1.400000e-08 TO=1.800000e-08
+meas tran GX_3_c4 MAX v(xdut.c4) FROM=1.400000e-08 TO=1.800000e-08
+meas tran GN_3_c4 MIN v(xdut.c4) FROM=1.400000e-08 TO=1.800000e-08
+meas tran L_4_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=1.800000e-08 TO=2.200000e-08
+meas tran O_4_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.800000e-08 TO=2.200000e-08
+meas tran F_4_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.800000e-08 TO=2.200000e-08
+meas tran R_4_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=2.200000e-08 TO=2.600000e-08
+meas tran GX_4_s1 MAX v(xdut.s1) FROM=1.800000e-08 TO=2.200000e-08
+meas tran GN_4_s1 MIN v(xdut.s1) FROM=1.800000e-08 TO=2.200000e-08
+meas tran GX_4_s2 MAX v(xdut.s2) FROM=1.800000e-08 TO=2.200000e-08
+meas tran GN_4_s2 MIN v(xdut.s2) FROM=1.800000e-08 TO=2.200000e-08
+meas tran GX_4_s3 MAX v(xdut.s3) FROM=1.800000e-08 TO=2.200000e-08
+meas tran GN_4_s3 MIN v(xdut.s3) FROM=1.800000e-08 TO=2.200000e-08
+meas tran GX_4_c4 MAX v(xdut.c4) FROM=1.800000e-08 TO=2.200000e-08
+meas tran GN_4_c4 MIN v(xdut.c4) FROM=1.800000e-08 TO=2.200000e-08
+meas tran L_5_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=2.200000e-08 TO=2.600000e-08
+meas tran O_5_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=2.200000e-08 TO=2.600000e-08
+meas tran F_5_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=2.200000e-08 TO=2.600000e-08
+meas tran R_5_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=2.600000e-08 TO=3.000000e-08
+meas tran GX_5_s1 MAX v(xdut.s1) FROM=2.200000e-08 TO=2.600000e-08
+meas tran GN_5_s1 MIN v(xdut.s1) FROM=2.200000e-08 TO=2.600000e-08
+meas tran GX_5_s2 MAX v(xdut.s2) FROM=2.200000e-08 TO=2.600000e-08
+meas tran GN_5_s2 MIN v(xdut.s2) FROM=2.200000e-08 TO=2.600000e-08
+meas tran GX_5_s3 MAX v(xdut.s3) FROM=2.200000e-08 TO=2.600000e-08
+meas tran GN_5_s3 MIN v(xdut.s3) FROM=2.200000e-08 TO=2.600000e-08
+meas tran GX_5_c4 MAX v(xdut.c4) FROM=2.200000e-08 TO=2.600000e-08
+meas tran GN_5_c4 MIN v(xdut.c4) FROM=2.200000e-08 TO=2.600000e-08
+meas tran L_6_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=2.600000e-08 TO=3.000000e-08
+meas tran O_6_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=2.600000e-08 TO=3.000000e-08
+meas tran F_6_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=2.600000e-08 TO=3.000000e-08
+meas tran R_6_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=3.000000e-08 TO=3.400000e-08
+meas tran GX_6_s1 MAX v(xdut.s1) FROM=2.600000e-08 TO=3.000000e-08
+meas tran GN_6_s1 MIN v(xdut.s1) FROM=2.600000e-08 TO=3.000000e-08
+meas tran GX_6_s2 MAX v(xdut.s2) FROM=2.600000e-08 TO=3.000000e-08
+meas tran GN_6_s2 MIN v(xdut.s2) FROM=2.600000e-08 TO=3.000000e-08
+meas tran GX_6_s3 MAX v(xdut.s3) FROM=2.600000e-08 TO=3.000000e-08
+meas tran GN_6_s3 MIN v(xdut.s3) FROM=2.600000e-08 TO=3.000000e-08
+meas tran GX_6_c4 MAX v(xdut.c4) FROM=2.600000e-08 TO=3.000000e-08
+meas tran GN_6_c4 MIN v(xdut.c4) FROM=2.600000e-08 TO=3.000000e-08
+meas tran L_7_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=3.000000e-08 TO=3.400000e-08
+meas tran O_7_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=3.000000e-08 TO=3.400000e-08
+meas tran F_7_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=3.000000e-08 TO=3.400000e-08
+meas tran R_7_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=3.400000e-08 TO=3.800000e-08
+meas tran GX_7_s1 MAX v(xdut.s1) FROM=3.000000e-08 TO=3.400000e-08
+meas tran GN_7_s1 MIN v(xdut.s1) FROM=3.000000e-08 TO=3.400000e-08
+meas tran GX_7_s2 MAX v(xdut.s2) FROM=3.000000e-08 TO=3.400000e-08
+meas tran GN_7_s2 MIN v(xdut.s2) FROM=3.000000e-08 TO=3.400000e-08
+meas tran GX_7_s3 MAX v(xdut.s3) FROM=3.000000e-08 TO=3.400000e-08
+meas tran GN_7_s3 MIN v(xdut.s3) FROM=3.000000e-08 TO=3.400000e-08
+meas tran GX_7_c4 MAX v(xdut.c4) FROM=3.000000e-08 TO=3.400000e-08
+meas tran GN_7_c4 MIN v(xdut.c4) FROM=3.000000e-08 TO=3.400000e-08
+meas tran L_8_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=3.400000e-08 TO=3.800000e-08
+meas tran O_8_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=3.400000e-08 TO=3.800000e-08
+meas tran F_8_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=3.400000e-08 TO=3.800000e-08
+meas tran R_8_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=3.800000e-08 TO=4.200000e-08
+meas tran GX_8_s1 MAX v(xdut.s1) FROM=3.400000e-08 TO=3.800000e-08
+meas tran GN_8_s1 MIN v(xdut.s1) FROM=3.400000e-08 TO=3.800000e-08
+meas tran GX_8_s2 MAX v(xdut.s2) FROM=3.400000e-08 TO=3.800000e-08
+meas tran GN_8_s2 MIN v(xdut.s2) FROM=3.400000e-08 TO=3.800000e-08
+meas tran GX_8_s3 MAX v(xdut.s3) FROM=3.400000e-08 TO=3.800000e-08
+meas tran GN_8_s3 MIN v(xdut.s3) FROM=3.400000e-08 TO=3.800000e-08
+meas tran GX_8_c4 MAX v(xdut.c4) FROM=3.400000e-08 TO=3.800000e-08
+meas tran GN_8_c4 MIN v(xdut.c4) FROM=3.400000e-08 TO=3.800000e-08
+meas tran L_9_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=3.800000e-08 TO=4.200000e-08
+meas tran O_9_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=3.800000e-08 TO=4.200000e-08
+meas tran F_9_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=3.800000e-08 TO=4.200000e-08
+meas tran R_9_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=4.200000e-08 TO=4.600000e-08
+meas tran GX_9_s1 MAX v(xdut.s1) FROM=3.800000e-08 TO=4.200000e-08
+meas tran GN_9_s1 MIN v(xdut.s1) FROM=3.800000e-08 TO=4.200000e-08
+meas tran GX_9_s2 MAX v(xdut.s2) FROM=3.800000e-08 TO=4.200000e-08
+meas tran GN_9_s2 MIN v(xdut.s2) FROM=3.800000e-08 TO=4.200000e-08
+meas tran GX_9_s3 MAX v(xdut.s3) FROM=3.800000e-08 TO=4.200000e-08
+meas tran GN_9_s3 MIN v(xdut.s3) FROM=3.800000e-08 TO=4.200000e-08
+meas tran GX_9_c4 MAX v(xdut.c4) FROM=3.800000e-08 TO=4.200000e-08
+meas tran GN_9_c4 MIN v(xdut.c4) FROM=3.800000e-08 TO=4.200000e-08
+meas tran L_10_a0 WHEN v(xdut.qa0)=0.9 CROSS=LAST FROM=4.200000e-08 TO=4.600000e-08
+meas tran L_10_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=4.200000e-08 TO=4.600000e-08
+meas tran GX_10_s0 MAX v(xdut.s0) FROM=4.200000e-08 TO=4.600000e-08
+meas tran GN_10_s0 MIN v(xdut.s0) FROM=4.200000e-08 TO=4.600000e-08
+meas tran GX_10_s1 MAX v(xdut.s1) FROM=4.200000e-08 TO=4.600000e-08
+meas tran GN_10_s1 MIN v(xdut.s1) FROM=4.200000e-08 TO=4.600000e-08
+meas tran GX_10_s2 MAX v(xdut.s2) FROM=4.200000e-08 TO=4.600000e-08
+meas tran GN_10_s2 MIN v(xdut.s2) FROM=4.200000e-08 TO=4.600000e-08
+meas tran GX_10_s3 MAX v(xdut.s3) FROM=4.200000e-08 TO=4.600000e-08
+meas tran GN_10_s3 MIN v(xdut.s3) FROM=4.200000e-08 TO=4.600000e-08
+meas tran GX_10_c4 MAX v(xdut.c4) FROM=4.200000e-08 TO=4.600000e-08
+meas tran GN_10_c4 MIN v(xdut.c4) FROM=4.200000e-08 TO=4.600000e-08
+meas tran L_11_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=4.600000e-08 TO=5.000000e-08
+meas tran O_11_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=4.600000e-08 TO=5.000000e-08
+meas tran F_11_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=4.600000e-08 TO=5.000000e-08
+meas tran R_11_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=5.000000e-08 TO=5.400000e-08
+meas tran O_11_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=4.600000e-08 TO=5.000000e-08
+meas tran F_11_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=4.600000e-08 TO=5.000000e-08
+meas tran R_11_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=5.000000e-08 TO=5.400000e-08
+meas tran GX_11_s2 MAX v(xdut.s2) FROM=4.600000e-08 TO=5.000000e-08
+meas tran GN_11_s2 MIN v(xdut.s2) FROM=4.600000e-08 TO=5.000000e-08
+meas tran GX_11_s3 MAX v(xdut.s3) FROM=4.600000e-08 TO=5.000000e-08
+meas tran GN_11_s3 MIN v(xdut.s3) FROM=4.600000e-08 TO=5.000000e-08
+meas tran GX_11_c4 MAX v(xdut.c4) FROM=4.600000e-08 TO=5.000000e-08
+meas tran GN_11_c4 MIN v(xdut.c4) FROM=4.600000e-08 TO=5.000000e-08
+meas tran L_12_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=5.000000e-08 TO=5.400000e-08
+meas tran O_12_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=5.000000e-08 TO=5.400000e-08
+meas tran F_12_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=5.000000e-08 TO=5.400000e-08
+meas tran R_12_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=5.400000e-08 TO=5.800000e-08
+meas tran O_12_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=5.000000e-08 TO=5.400000e-08
+meas tran F_12_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=5.000000e-08 TO=5.400000e-08
+meas tran R_12_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=5.400000e-08 TO=5.800000e-08
+meas tran GX_12_s2 MAX v(xdut.s2) FROM=5.000000e-08 TO=5.400000e-08
+meas tran GN_12_s2 MIN v(xdut.s2) FROM=5.000000e-08 TO=5.400000e-08
+meas tran GX_12_s3 MAX v(xdut.s3) FROM=5.000000e-08 TO=5.400000e-08
+meas tran GN_12_s3 MIN v(xdut.s3) FROM=5.000000e-08 TO=5.400000e-08
+meas tran GX_12_c4 MAX v(xdut.c4) FROM=5.000000e-08 TO=5.400000e-08
+meas tran GN_12_c4 MIN v(xdut.c4) FROM=5.000000e-08 TO=5.400000e-08
+meas tran L_13_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=5.400000e-08 TO=5.800000e-08
+meas tran O_13_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=5.400000e-08 TO=5.800000e-08
+meas tran F_13_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=5.400000e-08 TO=5.800000e-08
+meas tran R_13_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=5.800000e-08 TO=6.200000e-08
+meas tran O_13_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=5.400000e-08 TO=5.800000e-08
+meas tran F_13_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=5.400000e-08 TO=5.800000e-08
+meas tran R_13_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=5.800000e-08 TO=6.200000e-08
+meas tran GX_13_s2 MAX v(xdut.s2) FROM=5.400000e-08 TO=5.800000e-08
+meas tran GN_13_s2 MIN v(xdut.s2) FROM=5.400000e-08 TO=5.800000e-08
+meas tran GX_13_s3 MAX v(xdut.s3) FROM=5.400000e-08 TO=5.800000e-08
+meas tran GN_13_s3 MIN v(xdut.s3) FROM=5.400000e-08 TO=5.800000e-08
+meas tran GX_13_c4 MAX v(xdut.c4) FROM=5.400000e-08 TO=5.800000e-08
+meas tran GN_13_c4 MIN v(xdut.c4) FROM=5.400000e-08 TO=5.800000e-08
+meas tran L_14_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=5.800000e-08 TO=6.200000e-08
+meas tran O_14_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=5.800000e-08 TO=6.200000e-08
+meas tran F_14_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=5.800000e-08 TO=6.200000e-08
+meas tran R_14_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=6.200000e-08 TO=6.600000e-08
+meas tran O_14_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=5.800000e-08 TO=6.200000e-08
+meas tran F_14_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=5.800000e-08 TO=6.200000e-08
+meas tran R_14_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=6.200000e-08 TO=6.600000e-08
+meas tran GX_14_s2 MAX v(xdut.s2) FROM=5.800000e-08 TO=6.200000e-08
+meas tran GN_14_s2 MIN v(xdut.s2) FROM=5.800000e-08 TO=6.200000e-08
+meas tran GX_14_s3 MAX v(xdut.s3) FROM=5.800000e-08 TO=6.200000e-08
+meas tran GN_14_s3 MIN v(xdut.s3) FROM=5.800000e-08 TO=6.200000e-08
+meas tran GX_14_c4 MAX v(xdut.c4) FROM=5.800000e-08 TO=6.200000e-08
+meas tran GN_14_c4 MIN v(xdut.c4) FROM=5.800000e-08 TO=6.200000e-08
+meas tran L_15_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=6.200000e-08 TO=6.600000e-08
+meas tran O_15_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=6.200000e-08 TO=6.600000e-08
+meas tran F_15_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=6.200000e-08 TO=6.600000e-08
+meas tran R_15_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=6.600000e-08 TO=7.000000e-08
+meas tran O_15_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=6.200000e-08 TO=6.600000e-08
+meas tran F_15_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=6.200000e-08 TO=6.600000e-08
+meas tran R_15_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=6.600000e-08 TO=7.000000e-08
+meas tran GX_15_s2 MAX v(xdut.s2) FROM=6.200000e-08 TO=6.600000e-08
+meas tran GN_15_s2 MIN v(xdut.s2) FROM=6.200000e-08 TO=6.600000e-08
+meas tran GX_15_s3 MAX v(xdut.s3) FROM=6.200000e-08 TO=6.600000e-08
+meas tran GN_15_s3 MIN v(xdut.s3) FROM=6.200000e-08 TO=6.600000e-08
+meas tran GX_15_c4 MAX v(xdut.c4) FROM=6.200000e-08 TO=6.600000e-08
+meas tran GN_15_c4 MIN v(xdut.c4) FROM=6.200000e-08 TO=6.600000e-08
+meas tran L_16_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=6.600000e-08 TO=7.000000e-08
+meas tran O_16_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=6.600000e-08 TO=7.000000e-08
+meas tran F_16_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=6.600000e-08 TO=7.000000e-08
+meas tran R_16_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=7.000000e-08 TO=7.400000e-08
+meas tran O_16_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=6.600000e-08 TO=7.000000e-08
+meas tran F_16_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=6.600000e-08 TO=7.000000e-08
+meas tran R_16_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=7.000000e-08 TO=7.400000e-08
+meas tran GX_16_s2 MAX v(xdut.s2) FROM=6.600000e-08 TO=7.000000e-08
+meas tran GN_16_s2 MIN v(xdut.s2) FROM=6.600000e-08 TO=7.000000e-08
+meas tran GX_16_s3 MAX v(xdut.s3) FROM=6.600000e-08 TO=7.000000e-08
+meas tran GN_16_s3 MIN v(xdut.s3) FROM=6.600000e-08 TO=7.000000e-08
+meas tran GX_16_c4 MAX v(xdut.c4) FROM=6.600000e-08 TO=7.000000e-08
+meas tran GN_16_c4 MIN v(xdut.c4) FROM=6.600000e-08 TO=7.000000e-08
+meas tran L_17_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=7.000000e-08 TO=7.400000e-08
+meas tran O_17_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=7.000000e-08 TO=7.400000e-08
+meas tran F_17_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=7.000000e-08 TO=7.400000e-08
+meas tran R_17_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=7.400000e-08 TO=7.800000e-08
+meas tran O_17_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=7.000000e-08 TO=7.400000e-08
+meas tran F_17_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=7.000000e-08 TO=7.400000e-08
+meas tran R_17_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=7.400000e-08 TO=7.800000e-08
+meas tran GX_17_s2 MAX v(xdut.s2) FROM=7.000000e-08 TO=7.400000e-08
+meas tran GN_17_s2 MIN v(xdut.s2) FROM=7.000000e-08 TO=7.400000e-08
+meas tran GX_17_s3 MAX v(xdut.s3) FROM=7.000000e-08 TO=7.400000e-08
+meas tran GN_17_s3 MIN v(xdut.s3) FROM=7.000000e-08 TO=7.400000e-08
+meas tran GX_17_c4 MAX v(xdut.c4) FROM=7.000000e-08 TO=7.400000e-08
+meas tran GN_17_c4 MIN v(xdut.c4) FROM=7.000000e-08 TO=7.400000e-08
+meas tran L_18_a1 WHEN v(xdut.qa1)=0.9 CROSS=LAST FROM=7.400000e-08 TO=7.800000e-08
+meas tran L_18_a2 WHEN v(xdut.qa2)=0.9 CROSS=LAST FROM=7.400000e-08 TO=7.800000e-08
+meas tran L_18_a3 WHEN v(xdut.qa3)=0.9 CROSS=LAST FROM=7.400000e-08 TO=7.800000e-08
+meas tran L_18_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=7.400000e-08 TO=7.800000e-08
+meas tran O_18_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=7.400000e-08 TO=7.800000e-08
+meas tran F_18_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=7.400000e-08 TO=7.800000e-08
+meas tran R_18_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=7.800000e-08 TO=8.200000e-08
+meas tran GX_18_s1 MAX v(xdut.s1) FROM=7.400000e-08 TO=7.800000e-08
+meas tran GN_18_s1 MIN v(xdut.s1) FROM=7.400000e-08 TO=7.800000e-08
+meas tran O_18_s2 WHEN v(xdut.s2)=0.9 CROSS=LAST FROM=7.400000e-08 TO=7.800000e-08
+meas tran F_18_s2 WHEN v(xdut.s2)=0.9 CROSS=1 FROM=7.400000e-08 TO=7.800000e-08
+meas tran R_18_s2 WHEN v(q2)=0.9 CROSS=LAST FROM=7.800000e-08 TO=8.200000e-08
+meas tran O_18_s3 WHEN v(xdut.s3)=0.9 CROSS=LAST FROM=7.400000e-08 TO=7.800000e-08
+meas tran F_18_s3 WHEN v(xdut.s3)=0.9 CROSS=1 FROM=7.400000e-08 TO=7.800000e-08
+meas tran R_18_s3 WHEN v(q3)=0.9 CROSS=LAST FROM=7.800000e-08 TO=8.200000e-08
+meas tran GX_18_c4 MAX v(xdut.c4) FROM=7.400000e-08 TO=7.800000e-08
+meas tran GN_18_c4 MIN v(xdut.c4) FROM=7.400000e-08 TO=7.800000e-08
+meas tran L_19_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=7.800000e-08 TO=8.200000e-08
+meas tran O_19_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=7.800000e-08 TO=8.200000e-08
+meas tran F_19_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran R_19_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran O_19_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=7.800000e-08 TO=8.200000e-08
+meas tran F_19_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran R_19_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran O_19_s2 WHEN v(xdut.s2)=0.9 CROSS=LAST FROM=7.800000e-08 TO=8.200000e-08
+meas tran F_19_s2 WHEN v(xdut.s2)=0.9 CROSS=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran R_19_s2 WHEN v(q2)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran O_19_s3 WHEN v(xdut.s3)=0.9 CROSS=LAST FROM=7.800000e-08 TO=8.200000e-08
+meas tran F_19_s3 WHEN v(xdut.s3)=0.9 CROSS=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran R_19_s3 WHEN v(q3)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran O_19_c4 WHEN v(xdut.c4)=0.9 CROSS=LAST FROM=7.800000e-08 TO=8.200000e-08
+meas tran F_19_c4 WHEN v(xdut.c4)=0.9 CROSS=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran R_19_c4 WHEN v(qc)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran L_20_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran O_20_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran F_20_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran R_20_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran O_20_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran F_20_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran R_20_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran O_20_s2 WHEN v(xdut.s2)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran F_20_s2 WHEN v(xdut.s2)=0.9 CROSS=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran R_20_s2 WHEN v(q2)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran O_20_s3 WHEN v(xdut.s3)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran F_20_s3 WHEN v(xdut.s3)=0.9 CROSS=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran R_20_s3 WHEN v(q3)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran O_20_c4 WHEN v(xdut.c4)=0.9 CROSS=LAST FROM=8.200000e-08 TO=8.600000e-08
+meas tran F_20_c4 WHEN v(xdut.c4)=0.9 CROSS=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran R_20_c4 WHEN v(qc)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran L_21_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran O_21_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran F_21_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran R_21_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran O_21_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran F_21_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran R_21_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran O_21_s2 WHEN v(xdut.s2)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran F_21_s2 WHEN v(xdut.s2)=0.9 CROSS=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran R_21_s2 WHEN v(q2)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran O_21_s3 WHEN v(xdut.s3)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran F_21_s3 WHEN v(xdut.s3)=0.9 CROSS=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran R_21_s3 WHEN v(q3)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran O_21_c4 WHEN v(xdut.c4)=0.9 CROSS=LAST FROM=8.600000e-08 TO=9.000000e-08
+meas tran F_21_c4 WHEN v(xdut.c4)=0.9 CROSS=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran R_21_c4 WHEN v(qc)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran L_22_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran O_22_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran F_22_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran R_22_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran O_22_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran F_22_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran R_22_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran O_22_s2 WHEN v(xdut.s2)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran F_22_s2 WHEN v(xdut.s2)=0.9 CROSS=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran R_22_s2 WHEN v(q2)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran O_22_s3 WHEN v(xdut.s3)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran F_22_s3 WHEN v(xdut.s3)=0.9 CROSS=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran R_22_s3 WHEN v(q3)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran O_22_c4 WHEN v(xdut.c4)=0.9 CROSS=LAST FROM=9.000000e-08 TO=9.400000e-08
+meas tran F_22_c4 WHEN v(xdut.c4)=0.9 CROSS=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran R_22_c4 WHEN v(qc)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran L_23_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran O_23_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran F_23_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran R_23_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran O_23_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran F_23_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran R_23_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran O_23_s2 WHEN v(xdut.s2)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran F_23_s2 WHEN v(xdut.s2)=0.9 CROSS=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran R_23_s2 WHEN v(q2)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran O_23_s3 WHEN v(xdut.s3)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran F_23_s3 WHEN v(xdut.s3)=0.9 CROSS=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran R_23_s3 WHEN v(q3)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran O_23_c4 WHEN v(xdut.c4)=0.9 CROSS=LAST FROM=9.400000e-08 TO=9.800000e-08
+meas tran F_23_c4 WHEN v(xdut.c4)=0.9 CROSS=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran R_23_c4 WHEN v(qc)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran L_24_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran O_24_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran F_24_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran R_24_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran O_24_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran F_24_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran R_24_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran O_24_s2 WHEN v(xdut.s2)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran F_24_s2 WHEN v(xdut.s2)=0.9 CROSS=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran R_24_s2 WHEN v(q2)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran O_24_s3 WHEN v(xdut.s3)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran F_24_s3 WHEN v(xdut.s3)=0.9 CROSS=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran R_24_s3 WHEN v(q3)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran O_24_c4 WHEN v(xdut.c4)=0.9 CROSS=LAST FROM=9.800000e-08 TO=1.020000e-07
+meas tran F_24_c4 WHEN v(xdut.c4)=0.9 CROSS=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran R_24_c4 WHEN v(qc)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran L_25_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran O_25_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran F_25_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran R_25_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran O_25_s1 WHEN v(xdut.s1)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran F_25_s1 WHEN v(xdut.s1)=0.9 CROSS=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran R_25_s1 WHEN v(q1)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran O_25_s2 WHEN v(xdut.s2)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran F_25_s2 WHEN v(xdut.s2)=0.9 CROSS=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran R_25_s2 WHEN v(q2)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran O_25_s3 WHEN v(xdut.s3)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran F_25_s3 WHEN v(xdut.s3)=0.9 CROSS=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran R_25_s3 WHEN v(q3)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran O_25_c4 WHEN v(xdut.c4)=0.9 CROSS=LAST FROM=1.020000e-07 TO=1.060000e-07
+meas tran F_25_c4 WHEN v(xdut.c4)=0.9 CROSS=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran R_25_c4 WHEN v(qc)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran L_26_a0 WHEN v(xdut.qa0)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran L_26_a1 WHEN v(xdut.qa1)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran L_26_a2 WHEN v(xdut.qa2)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran L_26_a3 WHEN v(xdut.qa3)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran L_26_cin WHEN v(xdut.qcin)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran GX_26_s0 MAX v(xdut.s0) FROM=1.060000e-07 TO=1.100000e-07
+meas tran GN_26_s0 MIN v(xdut.s0) FROM=1.060000e-07 TO=1.100000e-07
+meas tran GX_26_s1 MAX v(xdut.s1) FROM=1.060000e-07 TO=1.100000e-07
+meas tran GN_26_s1 MIN v(xdut.s1) FROM=1.060000e-07 TO=1.100000e-07
+meas tran GX_26_s2 MAX v(xdut.s2) FROM=1.060000e-07 TO=1.100000e-07
+meas tran GN_26_s2 MIN v(xdut.s2) FROM=1.060000e-07 TO=1.100000e-07
+meas tran GX_26_s3 MAX v(xdut.s3) FROM=1.060000e-07 TO=1.100000e-07
+meas tran GN_26_s3 MIN v(xdut.s3) FROM=1.060000e-07 TO=1.100000e-07
+meas tran O_26_c4 WHEN v(xdut.c4)=0.9 CROSS=LAST FROM=1.060000e-07 TO=1.100000e-07
+meas tran F_26_c4 WHEN v(xdut.c4)=0.9 CROSS=1 FROM=1.060000e-07 TO=1.100000e-07
+meas tran R_26_c4 WHEN v(qc)=0.9 CROSS=LAST FROM=1.100000e-07 TO=1.140000e-07
+meas tran L_27_a0 WHEN v(xdut.qa0)=0.9 CROSS=LAST FROM=1.100000e-07 TO=1.140000e-07
+meas tran O_27_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.100000e-07 TO=1.140000e-07
+meas tran F_27_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.100000e-07 TO=1.140000e-07
+meas tran R_27_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.140000e-07 TO=1.180000e-07
+meas tran GX_27_s1 MAX v(xdut.s1) FROM=1.100000e-07 TO=1.140000e-07
+meas tran GN_27_s1 MIN v(xdut.s1) FROM=1.100000e-07 TO=1.140000e-07
+meas tran GX_27_s2 MAX v(xdut.s2) FROM=1.100000e-07 TO=1.140000e-07
+meas tran GN_27_s2 MIN v(xdut.s2) FROM=1.100000e-07 TO=1.140000e-07
+meas tran GX_27_s3 MAX v(xdut.s3) FROM=1.100000e-07 TO=1.140000e-07
+meas tran GN_27_s3 MIN v(xdut.s3) FROM=1.100000e-07 TO=1.140000e-07
+meas tran GX_27_c4 MAX v(xdut.c4) FROM=1.100000e-07 TO=1.140000e-07
+meas tran GN_27_c4 MIN v(xdut.c4) FROM=1.100000e-07 TO=1.140000e-07
+meas tran L_28_a0 WHEN v(xdut.qa0)=0.9 CROSS=LAST FROM=1.140000e-07 TO=1.180000e-07
+meas tran O_28_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.140000e-07 TO=1.180000e-07
+meas tran F_28_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.140000e-07 TO=1.180000e-07
+meas tran R_28_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.180000e-07 TO=1.220000e-07
+meas tran GX_28_s1 MAX v(xdut.s1) FROM=1.140000e-07 TO=1.180000e-07
+meas tran GN_28_s1 MIN v(xdut.s1) FROM=1.140000e-07 TO=1.180000e-07
+meas tran GX_28_s2 MAX v(xdut.s2) FROM=1.140000e-07 TO=1.180000e-07
+meas tran GN_28_s2 MIN v(xdut.s2) FROM=1.140000e-07 TO=1.180000e-07
+meas tran GX_28_s3 MAX v(xdut.s3) FROM=1.140000e-07 TO=1.180000e-07
+meas tran GN_28_s3 MIN v(xdut.s3) FROM=1.140000e-07 TO=1.180000e-07
+meas tran GX_28_c4 MAX v(xdut.c4) FROM=1.140000e-07 TO=1.180000e-07
+meas tran GN_28_c4 MIN v(xdut.c4) FROM=1.140000e-07 TO=1.180000e-07
+meas tran L_29_a0 WHEN v(xdut.qa0)=0.9 CROSS=LAST FROM=1.180000e-07 TO=1.220000e-07
+meas tran O_29_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.180000e-07 TO=1.220000e-07
+meas tran F_29_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.180000e-07 TO=1.220000e-07
+meas tran R_29_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.220000e-07 TO=1.260000e-07
+meas tran GX_29_s1 MAX v(xdut.s1) FROM=1.180000e-07 TO=1.220000e-07
+meas tran GN_29_s1 MIN v(xdut.s1) FROM=1.180000e-07 TO=1.220000e-07
+meas tran GX_29_s2 MAX v(xdut.s2) FROM=1.180000e-07 TO=1.220000e-07
+meas tran GN_29_s2 MIN v(xdut.s2) FROM=1.180000e-07 TO=1.220000e-07
+meas tran GX_29_s3 MAX v(xdut.s3) FROM=1.180000e-07 TO=1.220000e-07
+meas tran GN_29_s3 MIN v(xdut.s3) FROM=1.180000e-07 TO=1.220000e-07
+meas tran GX_29_c4 MAX v(xdut.c4) FROM=1.180000e-07 TO=1.220000e-07
+meas tran GN_29_c4 MIN v(xdut.c4) FROM=1.180000e-07 TO=1.220000e-07
+meas tran L_30_a0 WHEN v(xdut.qa0)=0.9 CROSS=LAST FROM=1.220000e-07 TO=1.260000e-07
+meas tran O_30_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.220000e-07 TO=1.260000e-07
+meas tran F_30_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.220000e-07 TO=1.260000e-07
+meas tran R_30_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.260000e-07 TO=1.300000e-07
+meas tran GX_30_s1 MAX v(xdut.s1) FROM=1.220000e-07 TO=1.260000e-07
+meas tran GN_30_s1 MIN v(xdut.s1) FROM=1.220000e-07 TO=1.260000e-07
+meas tran GX_30_s2 MAX v(xdut.s2) FROM=1.220000e-07 TO=1.260000e-07
+meas tran GN_30_s2 MIN v(xdut.s2) FROM=1.220000e-07 TO=1.260000e-07
+meas tran GX_30_s3 MAX v(xdut.s3) FROM=1.220000e-07 TO=1.260000e-07
+meas tran GN_30_s3 MIN v(xdut.s3) FROM=1.220000e-07 TO=1.260000e-07
+meas tran GX_30_c4 MAX v(xdut.c4) FROM=1.220000e-07 TO=1.260000e-07
+meas tran GN_30_c4 MIN v(xdut.c4) FROM=1.220000e-07 TO=1.260000e-07
+meas tran L_31_a0 WHEN v(xdut.qa0)=0.9 CROSS=LAST FROM=1.260000e-07 TO=1.300000e-07
+meas tran O_31_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.260000e-07 TO=1.300000e-07
+meas tran F_31_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.260000e-07 TO=1.300000e-07
+meas tran R_31_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.300000e-07 TO=1.340000e-07
+meas tran GX_31_s1 MAX v(xdut.s1) FROM=1.260000e-07 TO=1.300000e-07
+meas tran GN_31_s1 MIN v(xdut.s1) FROM=1.260000e-07 TO=1.300000e-07
+meas tran GX_31_s2 MAX v(xdut.s2) FROM=1.260000e-07 TO=1.300000e-07
+meas tran GN_31_s2 MIN v(xdut.s2) FROM=1.260000e-07 TO=1.300000e-07
+meas tran GX_31_s3 MAX v(xdut.s3) FROM=1.260000e-07 TO=1.300000e-07
+meas tran GN_31_s3 MIN v(xdut.s3) FROM=1.260000e-07 TO=1.300000e-07
+meas tran GX_31_c4 MAX v(xdut.c4) FROM=1.260000e-07 TO=1.300000e-07
+meas tran GN_31_c4 MIN v(xdut.c4) FROM=1.260000e-07 TO=1.300000e-07
+meas tran L_32_a0 WHEN v(xdut.qa0)=0.9 CROSS=LAST FROM=1.300000e-07 TO=1.340000e-07
+meas tran O_32_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.300000e-07 TO=1.340000e-07
+meas tran F_32_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.300000e-07 TO=1.340000e-07
+meas tran R_32_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.340000e-07 TO=1.380000e-07
+meas tran GX_32_s1 MAX v(xdut.s1) FROM=1.300000e-07 TO=1.340000e-07
+meas tran GN_32_s1 MIN v(xdut.s1) FROM=1.300000e-07 TO=1.340000e-07
+meas tran GX_32_s2 MAX v(xdut.s2) FROM=1.300000e-07 TO=1.340000e-07
+meas tran GN_32_s2 MIN v(xdut.s2) FROM=1.300000e-07 TO=1.340000e-07
+meas tran GX_32_s3 MAX v(xdut.s3) FROM=1.300000e-07 TO=1.340000e-07
+meas tran GN_32_s3 MIN v(xdut.s3) FROM=1.300000e-07 TO=1.340000e-07
+meas tran GX_32_c4 MAX v(xdut.c4) FROM=1.300000e-07 TO=1.340000e-07
+meas tran GN_32_c4 MIN v(xdut.c4) FROM=1.300000e-07 TO=1.340000e-07
+meas tran L_33_a0 WHEN v(xdut.qa0)=0.9 CROSS=LAST FROM=1.340000e-07 TO=1.380000e-07
+meas tran O_33_s0 WHEN v(xdut.s0)=0.9 CROSS=LAST FROM=1.340000e-07 TO=1.380000e-07
+meas tran F_33_s0 WHEN v(xdut.s0)=0.9 CROSS=1 FROM=1.340000e-07 TO=1.380000e-07
+meas tran R_33_s0 WHEN v(q0)=0.9 CROSS=LAST FROM=1.380000e-07 TO=1.420000e-07
+meas tran GX_33_s1 MAX v(xdut.s1) FROM=1.340000e-07 TO=1.380000e-07
+meas tran GN_33_s1 MIN v(xdut.s1) FROM=1.340000e-07 TO=1.380000e-07
+meas tran GX_33_s2 MAX v(xdut.s2) FROM=1.340000e-07 TO=1.380000e-07
+meas tran GN_33_s2 MIN v(xdut.s2) FROM=1.340000e-07 TO=1.380000e-07
+meas tran GX_33_s3 MAX v(xdut.s3) FROM=1.340000e-07 TO=1.380000e-07
+meas tran GN_33_s3 MIN v(xdut.s3) FROM=1.340000e-07 TO=1.380000e-07
+meas tran GX_33_c4 MAX v(xdut.c4) FROM=1.340000e-07 TO=1.380000e-07
+meas tran GN_33_c4 MIN v(xdut.c4) FROM=1.340000e-07 TO=1.380000e-07
+
+meas tran D10_3_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=1.400000e-08 TO=1.800000e-08
+meas tran D10_4_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=1.800000e-08 TO=2.200000e-08
+meas tran D10_5_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=2.200000e-08 TO=2.600000e-08
+meas tran D10_6_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=2.600000e-08 TO=3.000000e-08
+meas tran D10_7_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=3.000000e-08 TO=3.400000e-08
+meas tran D10_8_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=3.400000e-08 TO=3.800000e-08
+meas tran D10_9_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=3.800000e-08 TO=4.200000e-08
+meas tran D10_11_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=4.600000e-08 TO=5.000000e-08
+meas tran D10_11_s1 WHEN v(xdut.s1)=0.18 RISE=1 FROM=4.600000e-08 TO=5.000000e-08
+meas tran D10_12_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=5.000000e-08 TO=5.400000e-08
+meas tran D10_12_s1 WHEN v(xdut.s1)=1.62 FALL=1 FROM=5.000000e-08 TO=5.400000e-08
+meas tran D10_13_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=5.400000e-08 TO=5.800000e-08
+meas tran D10_13_s1 WHEN v(xdut.s1)=0.18 RISE=1 FROM=5.400000e-08 TO=5.800000e-08
+meas tran D10_14_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=5.800000e-08 TO=6.200000e-08
+meas tran D10_14_s1 WHEN v(xdut.s1)=1.62 FALL=1 FROM=5.800000e-08 TO=6.200000e-08
+meas tran D10_15_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=6.200000e-08 TO=6.600000e-08
+meas tran D10_15_s1 WHEN v(xdut.s1)=0.18 RISE=1 FROM=6.200000e-08 TO=6.600000e-08
+meas tran D10_16_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=6.600000e-08 TO=7.000000e-08
+meas tran D10_16_s1 WHEN v(xdut.s1)=1.62 FALL=1 FROM=6.600000e-08 TO=7.000000e-08
+meas tran D10_17_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=7.000000e-08 TO=7.400000e-08
+meas tran D10_17_s1 WHEN v(xdut.s1)=0.18 RISE=1 FROM=7.000000e-08 TO=7.400000e-08
+meas tran D10_18_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=7.400000e-08 TO=7.800000e-08
+meas tran D10_18_s2 WHEN v(xdut.s2)=0.18 RISE=1 FROM=7.400000e-08 TO=7.800000e-08
+meas tran D10_18_s3 WHEN v(xdut.s3)=0.18 RISE=1 FROM=7.400000e-08 TO=7.800000e-08
+meas tran D10_19_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran D10_19_s1 WHEN v(xdut.s1)=1.62 FALL=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran D10_19_s2 WHEN v(xdut.s2)=1.62 FALL=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran D10_19_s3 WHEN v(xdut.s3)=1.62 FALL=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran D10_19_c4 WHEN v(xdut.c4)=0.18 RISE=1 FROM=7.800000e-08 TO=8.200000e-08
+meas tran D10_20_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran D10_20_s1 WHEN v(xdut.s1)=0.18 RISE=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran D10_20_s2 WHEN v(xdut.s2)=0.18 RISE=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran D10_20_s3 WHEN v(xdut.s3)=0.18 RISE=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran D10_20_c4 WHEN v(xdut.c4)=1.62 FALL=1 FROM=8.200000e-08 TO=8.600000e-08
+meas tran D10_21_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran D10_21_s1 WHEN v(xdut.s1)=1.62 FALL=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran D10_21_s2 WHEN v(xdut.s2)=1.62 FALL=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran D10_21_s3 WHEN v(xdut.s3)=1.62 FALL=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran D10_21_c4 WHEN v(xdut.c4)=0.18 RISE=1 FROM=8.600000e-08 TO=9.000000e-08
+meas tran D10_22_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran D10_22_s1 WHEN v(xdut.s1)=0.18 RISE=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran D10_22_s2 WHEN v(xdut.s2)=0.18 RISE=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran D10_22_s3 WHEN v(xdut.s3)=0.18 RISE=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran D10_22_c4 WHEN v(xdut.c4)=1.62 FALL=1 FROM=9.000000e-08 TO=9.400000e-08
+meas tran D10_23_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran D10_23_s1 WHEN v(xdut.s1)=1.62 FALL=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran D10_23_s2 WHEN v(xdut.s2)=1.62 FALL=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran D10_23_s3 WHEN v(xdut.s3)=1.62 FALL=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran D10_23_c4 WHEN v(xdut.c4)=0.18 RISE=1 FROM=9.400000e-08 TO=9.800000e-08
+meas tran D10_24_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran D10_24_s1 WHEN v(xdut.s1)=0.18 RISE=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran D10_24_s2 WHEN v(xdut.s2)=0.18 RISE=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran D10_24_s3 WHEN v(xdut.s3)=0.18 RISE=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran D10_24_c4 WHEN v(xdut.c4)=1.62 FALL=1 FROM=9.800000e-08 TO=1.020000e-07
+meas tran D10_25_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran D10_25_s1 WHEN v(xdut.s1)=1.62 FALL=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran D10_25_s2 WHEN v(xdut.s2)=1.62 FALL=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran D10_25_s3 WHEN v(xdut.s3)=1.62 FALL=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran D10_25_c4 WHEN v(xdut.c4)=0.18 RISE=1 FROM=1.020000e-07 TO=1.060000e-07
+meas tran D10_26_c4 WHEN v(xdut.c4)=1.62 FALL=1 FROM=1.060000e-07 TO=1.100000e-07
+meas tran D10_27_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=1.100000e-07 TO=1.140000e-07
+meas tran D10_28_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=1.140000e-07 TO=1.180000e-07
+meas tran D10_29_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=1.180000e-07 TO=1.220000e-07
+meas tran D10_30_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=1.220000e-07 TO=1.260000e-07
+meas tran D10_31_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=1.260000e-07 TO=1.300000e-07
+meas tran D10_32_s0 WHEN v(xdut.s0)=1.62 FALL=1 FROM=1.300000e-07 TO=1.340000e-07
+meas tran D10_33_s0 WHEN v(xdut.s0)=0.18 RISE=1 FROM=1.340000e-07 TO=1.380000e-07
+
+linearize
+let nfail = 0
+let nchk = 0
+let m = mean(v(xdut.s0)[12800,13800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[16800,17800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[12800,13800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[16800,17800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[12800,13800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[16800,17800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[12800,13800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[16800,17800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[12800,13800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[16800,17800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=2 vec=0 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[16800,17800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[20800,21800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[16800,17800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[20800,21800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[16800,17800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[20800,21800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[16800,17800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[20800,21800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[16800,17800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[20800,21800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=3 vec=256 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[20800,21800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[24800,25800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[20800,21800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[24800,25800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[20800,21800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[24800,25800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[20800,21800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[24800,25800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[20800,21800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[24800,25800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=4 vec=0 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[24800,25800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[28800,29800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[24800,25800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[28800,29800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[24800,25800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[28800,29800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[24800,25800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[28800,29800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[24800,25800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[28800,29800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=5 vec=256 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[28800,29800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[32800,33800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[28800,29800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[32800,33800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[28800,29800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[32800,33800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[28800,29800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[32800,33800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[28800,29800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[32800,33800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=6 vec=0 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[32800,33800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[36800,37800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[32800,33800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[36800,37800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[32800,33800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[36800,37800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[32800,33800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[36800,37800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[32800,33800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[36800,37800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=7 vec=256 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[36800,37800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[40800,41800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[36800,37800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[40800,41800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[36800,37800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[40800,41800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[36800,37800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[40800,41800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[36800,37800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[40800,41800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=8 vec=0 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[40800,41800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[44800,45800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[40800,41800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[44800,45800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[40800,41800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[44800,45800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[40800,41800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[44800,45800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[40800,41800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[44800,45800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=9 vec=256 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[44800,45800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[48800,49800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[44800,45800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[48800,49800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[44800,45800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[48800,49800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[44800,45800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[48800,49800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[44800,45800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[48800,49800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=10 vec=1 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[48800,49800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[52800,53800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[48800,49800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 core s1 expected=1 measured=$&m"
+end
+let m = mean(v(q1)[52800,53800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 reg s1 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s2)[48800,49800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[52800,53800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[48800,49800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[52800,53800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[48800,49800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[52800,53800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=11 vec=257 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[52800,53800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[56800,57800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[52800,53800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[56800,57800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[52800,53800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[56800,57800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[52800,53800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[56800,57800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[52800,53800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[56800,57800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=12 vec=1 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[56800,57800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[60800,61800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[56800,57800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 core s1 expected=1 measured=$&m"
+end
+let m = mean(v(q1)[60800,61800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 reg s1 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s2)[56800,57800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[60800,61800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[56800,57800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[60800,61800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[56800,57800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[60800,61800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=13 vec=257 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[60800,61800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[64800,65800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[60800,61800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[64800,65800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[60800,61800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[64800,65800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[60800,61800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[64800,65800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[60800,61800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[64800,65800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=14 vec=1 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[64800,65800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[68800,69800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[64800,65800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 core s1 expected=1 measured=$&m"
+end
+let m = mean(v(q1)[68800,69800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 reg s1 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s2)[64800,65800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[68800,69800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[64800,65800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[68800,69800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[64800,65800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[68800,69800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=15 vec=257 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[68800,69800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[72800,73800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[68800,69800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[72800,73800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[68800,69800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[72800,73800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[68800,69800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[72800,73800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[68800,69800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[72800,73800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=16 vec=1 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[72800,73800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[76800,77800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[72800,73800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 core s1 expected=1 measured=$&m"
+end
+let m = mean(v(q1)[76800,77800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 reg s1 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s2)[72800,73800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[76800,77800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[72800,73800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[76800,77800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[72800,73800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[76800,77800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=17 vec=257 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[76800,77800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[80800,81800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[76800,77800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 core s1 expected=1 measured=$&m"
+end
+let m = mean(v(q1)[80800,81800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 reg s1 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s2)[76800,77800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 core s2 expected=1 measured=$&m"
+end
+let m = mean(v(q2)[80800,81800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 reg s2 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s3)[76800,77800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 core s3 expected=1 measured=$&m"
+end
+let m = mean(v(q3)[80800,81800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 reg s3 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.c4)[76800,77800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[80800,81800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=18 vec=15 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[80800,81800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[84800,85800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[80800,81800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[84800,85800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[80800,81800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[84800,85800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[80800,81800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[84800,85800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[80800,81800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 core c4 expected=1 measured=$&m"
+end
+let m = mean(v(qc)[84800,85800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=19 vec=271 reg c4 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s0)[84800,85800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[88800,89800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[84800,85800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 core s1 expected=1 measured=$&m"
+end
+let m = mean(v(q1)[88800,89800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 reg s1 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s2)[84800,85800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 core s2 expected=1 measured=$&m"
+end
+let m = mean(v(q2)[88800,89800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 reg s2 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s3)[84800,85800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 core s3 expected=1 measured=$&m"
+end
+let m = mean(v(q3)[88800,89800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 reg s3 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.c4)[84800,85800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[88800,89800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=20 vec=15 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[88800,89800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[92800,93800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[88800,89800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[92800,93800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[88800,89800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[92800,93800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[88800,89800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[92800,93800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[88800,89800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 core c4 expected=1 measured=$&m"
+end
+let m = mean(v(qc)[92800,93800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=21 vec=271 reg c4 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s0)[92800,93800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[96800,97800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[92800,93800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 core s1 expected=1 measured=$&m"
+end
+let m = mean(v(q1)[96800,97800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 reg s1 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s2)[92800,93800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 core s2 expected=1 measured=$&m"
+end
+let m = mean(v(q2)[96800,97800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 reg s2 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s3)[92800,93800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 core s3 expected=1 measured=$&m"
+end
+let m = mean(v(q3)[96800,97800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 reg s3 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.c4)[92800,93800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[96800,97800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=22 vec=15 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[96800,97800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[100800,101800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[96800,97800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[100800,101800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[96800,97800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[100800,101800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[96800,97800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[100800,101800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[96800,97800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 core c4 expected=1 measured=$&m"
+end
+let m = mean(v(qc)[100800,101800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=23 vec=271 reg c4 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s0)[100800,101800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[104800,105800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[100800,101800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 core s1 expected=1 measured=$&m"
+end
+let m = mean(v(q1)[104800,105800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 reg s1 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s2)[100800,101800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 core s2 expected=1 measured=$&m"
+end
+let m = mean(v(q2)[104800,105800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 reg s2 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s3)[100800,101800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 core s3 expected=1 measured=$&m"
+end
+let m = mean(v(q3)[104800,105800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 reg s3 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.c4)[100800,101800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[104800,105800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=24 vec=15 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[104800,105800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[108800,109800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[104800,105800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[108800,109800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[104800,105800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[108800,109800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[104800,105800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[108800,109800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[104800,105800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 core c4 expected=1 measured=$&m"
+end
+let m = mean(v(qc)[108800,109800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=25 vec=271 reg c4 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s0)[108800,109800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[112800,113800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[108800,109800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[112800,113800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[108800,109800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[112800,113800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[108800,109800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[112800,113800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[108800,109800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[112800,113800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=26 vec=0 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[112800,113800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[116800,117800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[112800,113800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[116800,117800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[112800,113800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[116800,117800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[112800,113800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[116800,117800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[112800,113800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[116800,117800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=27 vec=1 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[116800,117800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[120800,121800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[116800,117800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[120800,121800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[116800,117800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[120800,121800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[116800,117800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[120800,121800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[116800,117800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[120800,121800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=28 vec=0 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[120800,121800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[124800,125800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[120800,121800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[124800,125800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[120800,121800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[124800,125800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[120800,121800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[124800,125800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[120800,121800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[124800,125800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=29 vec=1 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[124800,125800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[128800,129800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[124800,125800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[128800,129800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[124800,125800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[128800,129800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[124800,125800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[128800,129800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[124800,125800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[128800,129800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=30 vec=0 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[128800,129800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[132800,133800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[128800,129800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[132800,133800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[128800,129800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[132800,133800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[128800,129800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[132800,133800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[128800,129800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[132800,133800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=31 vec=1 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[132800,133800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 core s0 expected=0 measured=$&m"
+end
+let m = mean(v(q0)[136800,137800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 reg s0 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s1)[132800,133800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[136800,137800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[132800,133800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[136800,137800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[132800,133800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[136800,137800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[132800,133800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[136800,137800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=32 vec=0 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[136800,137800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[140800,141800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[136800,137800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[140800,141800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[136800,137800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[140800,141800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[136800,137800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[140800,141800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[136800,137800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[140800,141800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=33 vec=1 reg c4 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s0)[140800,141800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 core s0 expected=1 measured=$&m"
+end
+let m = mean(v(q0)[144800,145800])
+let bad = m lt 1.62
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 reg s0 expected=1 measured=$&m"
+end
+let m = mean(v(xdut.s1)[140800,141800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 core s1 expected=0 measured=$&m"
+end
+let m = mean(v(q1)[144800,145800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 reg s1 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s2)[140800,141800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 core s2 expected=0 measured=$&m"
+end
+let m = mean(v(q2)[144800,145800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 reg s2 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.s3)[140800,141800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 core s3 expected=0 measured=$&m"
+end
+let m = mean(v(q3)[144800,145800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 reg s3 expected=0 measured=$&m"
+end
+let m = mean(v(xdut.c4)[140800,141800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 core c4 expected=0 measured=$&m"
+end
+let m = mean(v(qc)[144800,145800])
+let bad = m gt 0.18
+let nfail = nfail + bad
+let nchk = nchk + 1
+if bad > 0
+  echo "FAILCHK hold k=34 vec=1 reg c4 expected=0 measured=$&m"
+end
+echo "FUNC_RESULT hold checks=$&nchk failures=$&nfail"
+
+.endc
+.end

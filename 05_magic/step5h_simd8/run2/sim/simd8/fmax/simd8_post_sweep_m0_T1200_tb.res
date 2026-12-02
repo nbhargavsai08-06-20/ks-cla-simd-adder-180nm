@@ -1,0 +1,23 @@
+FAILCHK simd8_post_sweep_m0_T1200 reg k=5 sc6 expect=1 got=1.565787
+FAILCHK simd8_post_sweep_m0_T1200 reg k=52 sc7 expect=0 got=1.800001
+FAILCHK simd8_post_sweep_m0_T1200 reg k=55 sc6 expect=0 got=1.80005
+FAILCHK simd8_post_sweep_m0_T1200 reg k=55 sc7 expect=0 got=1.800055
+FAILCHK simd8_post_sweep_m0_T1200 reg k=56 sc6 expect=1 got=-1.130238e-07
+FAILCHK simd8_post_sweep_m0_T1200 reg k=56 sc7 expect=1 got=-1.067602e-07
+FAILCHK simd8_post_sweep_m0_T1200 reg k=64 sc6 expect=1 got=-0.0003106208
+FAILCHK simd8_post_sweep_m0_T1200 reg k=64 sc7 expect=1 got=-1.46052e-05
+FAILCHK simd8_post_sweep_m0_T1200 reg k=65 sc7 expect=0 got=1.745888
+FAILCHK simd8_post_sweep_m0_T1200 reg k=66 sc6 expect=1 got=-0.0002424016
+FAILCHK simd8_post_sweep_m0_T1200 reg k=66 sc7 expect=1 got=6.60962e-06
+FAILCHK simd8_post_sweep_m0_T1200 reg k=67 sc5 expect=0 got=1.800252
+FAILCHK simd8_post_sweep_m0_T1200 reg k=67 sc6 expect=0 got=1.80004
+FAILCHK simd8_post_sweep_m0_T1200 reg k=67 sc7 expect=0 got=1.800173
+FAILCHK simd8_post_sweep_m0_T1200 reg k=68 sc6 expect=1 got=-0.0002016444
+FAILCHK simd8_post_sweep_m0_T1200 reg k=68 sc7 expect=1 got=9.124838e-06
+FAILCHK simd8_post_sweep_m0_T1200 reg k=69 sc5 expect=0 got=1.800113
+FAILCHK simd8_post_sweep_m0_T1200 reg k=69 sc6 expect=0 got=1.80005
+FAILCHK simd8_post_sweep_m0_T1200 reg k=69 sc7 expect=0 got=1.800036
+FAILCHK simd8_post_sweep_m0_T1200 reg k=70 sc6 expect=1 got=-4.098854e-05
+FAILCHK simd8_post_sweep_m0_T1200 reg k=70 sc7 expect=1 got=-7.477302e-05
+FAILCHK simd8_post_sweep_m0_T1200 reg k=71 sc7 expect=0 got=1.800001
+CHECK_RESULT simd8_post_sweep_m0_T1200 checks=740 failures=22

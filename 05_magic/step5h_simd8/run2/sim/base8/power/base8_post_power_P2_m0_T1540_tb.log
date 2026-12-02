@@ -1,0 +1,362 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: singular matrix:  check node xdut.xc1/cin
+
+Note: Starting dynamic gmin stepping
+Warning: singular matrix:  check node xdut.xc1/cin
+
+Warning: Dynamic gmin stepping failed
+Note: Starting true gmin stepping
+Warning: singular matrix:  check node xdut.xc1/cin
+
+Warning: singular matrix:  check node xdut.xc1/cin
+
+Warning: singular matrix:  check node xdut.xc1/cin
+
+Warning: singular matrix:  check node xdut.xc1/cin
+
+Warning: True gmin stepping failed
+Note: Starting source stepping
+Warning: source stepping failed
+Note: Transient op started
+Note: Transient op finished successfully
+
+Note: No compatibility mode selected!
+
+
+Circuit: * base8_post_power_p2_m0_t1540: average power over 10 clock cycles, case p2, mode 0, t = 1540 ps (bhargav sai n, 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                           0
+a1                                           0
+a2                                           0
+a3                                           0
+a4                                           0
+a5                                         1.8
+a6                                         1.8
+a7                                           0
+b0                                         1.8
+b1                                           0
+b2                                           0
+b3                                         1.8
+b4                                         1.8
+b5                                           0
+b6                                           0
+b7                                         1.8
+cin                                          0
+xdut.cinb0                             1.79995
+xdut.xc0/g41b                          1.79969
+xdut.cout0c                        9.23684e-05
+xdut.xc0/p41b                          1.80027
+xdut.xc0/p32                      -0.000569475
+xdut.c3b_0                             1.79963
+xdut.g10_0                        -6.27529e-05
+xdut.xc0/g32                       -0.00035261
+xdut.xc0/p43                      -0.000508746
+xdut.xc0/g21                      -0.000144303
+xdut.xc0/g43                      -0.000333624
+xdut.gb1_0                             1.79993
+xdut.pb1_0                             1.79997
+xdut.xc0/gb2                           1.79991
+xdut.xc0/pb2                           1.79993
+xdut.xc0/gb3                           1.79989
+xdut.pb3_0                             1.79989
+xdut.xc0/gb4                           1.80011
+xdut.pb4_0                             1.79993
+xdut.qcin0                            0.213103
+xdut.c2b_0                             1.79965
+xdut.xc0/p21                      -0.000489043
+xdut.qb0                              0.231116
+xdut.qa0                              0.217658
+xdut.qb1                              0.231116
+xdut.qa1                              0.229353
+xdut.qb2                               0.23111
+xdut.qa2                              0.229339
+xdut.sc0                          -0.000124186
+xdut.xc0/xrs0/inv_0/in                0.906684
+s0                                    0.208759
+xdut.qb3                              0.231137
+xdut.qa3                              0.229393
+xdut.sc1                          -0.000203353
+xdut.xc0/xrs1/inv_0/in                 0.90315
+s1                                    0.221151
+xdut.sc2                          -0.000218479
+xdut.xc0/xrs2/inv_0/in                0.903151
+s2                                    0.221153
+xdut.sc3                          -0.000186567
+xdut.xc0/xrs3/inv_0/in                0.903151
+s3                                    0.221152
+xdut.xc0/z3                       -0.000468801
+xdut.xc0/x1                            1.79979
+xdut.xc0/z2                        -0.00048174
+xdut.xc0/x0                             1.7998
+xdut.xc0/xls0/out                      1.80021
+xdut.xc0/xls1/out                      1.80024
+xdut.xc0/xrco/inv_0/in                0.897843
+co0                                   0.244151
+xdut.xc0/xls2/out                      1.80024
+xdut.xc0/xls3/out                      1.80024
+xdut.xc0/xrb0/inv_0/in                0.900603
+xdut.xc0/xra0/inv_0/in                0.904015
+xdut.xc0/xrb1/inv_0/in                0.900614
+xdut.xc0/xra1/inv_0/in                0.901027
+xdut.xc0/xra2/inv_0/in                0.901025
+xdut.xc0/xrb2/inv_0/in                0.900614
+xdut.xc0/xrb3/inv_0/in                0.900606
+xdut.xc0/xra3/inv_0/in                0.901033
+xdut.xc0/xlco/out                      1.80025
+xdut.cin1b                             1.79993
+xdut.xc1/g41b                          1.79959
+xdut.coutc                        -0.000284508
+xdut.xc1/p41b                          1.80025
+xdut.xc1/p32                      -0.000569163
+xdut.c3b_1                             1.79963
+xdut.g10_1                        -6.30421e-05
+xdut.xc1/g32                      -0.000351682
+xdut.xc1/p43                      -0.000498579
+xdut.xc1/g21                      -0.000142307
+xdut.xc1/g43                      -0.000318784
+xdut.gb1_1                             1.79993
+xdut.pb1_1                             1.79997
+xdut.xc1/gb2                           1.79991
+xdut.xc1/pb2                           1.79993
+xdut.xc1/gb3                           1.79989
+xdut.pb3_1                             1.79989
+xdut.xc1/gb4                           1.80011
+xdut.pb4_1                             1.79993
+xdut.c2b_1                             1.79966
+xdut.xc1/p21                      -0.000487262
+xdut.qb4                              0.231118
+xdut.qa4                              0.217663
+xdut.qb5                              0.231116
+xdut.qa5                              0.229351
+xdut.qb6                              0.231111
+xdut.qa6                              0.229337
+xdut.sc4                          -0.000178497
+xdut.xc1/xrs0/inv_0/in                 0.90315
+s4                                    0.221151
+xdut.qb7                              0.231138
+xdut.qa7                              0.229394
+xdut.sc5                          -0.000203318
+xdut.xc1/xrs1/inv_0/in                 0.90315
+s5                                    0.221152
+xdut.sc6                          -0.000217668
+xdut.xc1/xrs2/inv_0/in                0.903151
+s6                                    0.221152
+xdut.sc7                           -0.00018554
+xdut.xc1/xrs3/inv_0/in                0.903151
+s7                                    0.221152
+xdut.xc1/z3                       -0.000468013
+xdut.xc1/x1                            1.79979
+xdut.xc1/z2                       -0.000481402
+xdut.xc1/x0                            1.79986
+xdut.xc1/xls0/out                      1.80024
+xdut.xc1/xls1/out                      1.80024
+xdut.xc1/xrco/inv_0/in                0.897838
+co                                     0.24414
+xdut.xc1/xls2/out                      1.80024
+xdut.xc1/xls3/out                      1.80024
+xdut.xc1/xrb0/inv_0/in                0.900604
+xdut.xc1/xra0/inv_0/in                0.904016
+xdut.xc1/xrb1/inv_0/in                0.900614
+xdut.xc1/xra1/inv_0/in                0.901016
+xdut.xc1/xra2/inv_0/in                0.901014
+xdut.xc1/xrb2/inv_0/in                0.900614
+xdut.xc1/xrb3/inv_0/in                0.900606
+xdut.xc1/xra3/inv_0/in                0.901033
+xdut.xc1/xlco/out                      1.80026
+xdut.xrci0/inv_0/in                   0.895084
+xdut.xc1/cin                          0.984224
+vcin#branch                       -1.31712e-08
+vb7#branch                         4.28258e-08
+vb6#branch                        -1.42695e-08
+vb5#branch                        -1.43672e-08
+vb4#branch                         4.27493e-08
+vb3#branch                         4.28258e-08
+vb2#branch                        -1.42694e-08
+vb1#branch                         -1.4367e-08
+vb0#branch                         4.27491e-08
+va7#branch                        -1.17799e-08
+va6#branch                         5.19303e-08
+va5#branch                         5.46253e-08
+va4#branch                        -1.22244e-08
+va3#branch                        -1.17797e-08
+va2#branch                        -1.21925e-08
+va1#branch                        -1.17726e-08
+va0#branch                        -1.22254e-08
+vclk#branch                        4.93879e-07
+vddl#branch                        5.92212e-07
+vddo#branch                       -0.000757255
+vddc#branch                        1.05172e-05
+vddi#branch                        -0.00129548
+
+
+No. of Data Rows : 24921
+q_vddi              =  -1.10988e-11 from=  3.85000e-09 to=  1.92500e-08
+p_vddi = 1.297265e-03
+q_vddc              =  -1.28576e-11 from=  3.85000e-09 to=  1.92500e-08
+p_vddc = 1.502833e-03
+q_vddo              =  -5.39938e-12 from=  3.85000e-09 to=  1.92500e-08
+p_vddo = 6.310969e-04
+q_vddl              =  -3.05204e-13 from=  3.85000e-09 to=  1.92500e-08
+p_vddl = 3.567318e-05
+e_clk               =  1.93744e-12 from=  3.85000e-09 to=  1.92500e-08
+p_clk = 1.258077e-04
+e_dat               =  4.02877e-13 from=  3.85000e-09 to=  1.92500e-08
+p_dat = 2.616084e-05
+p_dut = 3.431194e-03
+q_1_sc0             =  -2.011444e-07
+q_1_sc1             =  -2.766073e-08
+q_1_sc2             =  1.800000e+00
+q_1_sc3             =  -3.443815e-08
+q_1_sc4             =  1.800001e+00
+q_1_sc5             =  1.800001e+00
+q_1_sc6             =  -1.335861e-07
+q_1_sc7             =  -1.878539e-07
+q_1_cout0c          =  1.800000e+00
+q_1_coutc           =  1.800000e+00
+q_2_sc0             =  1.800001e+00
+q_2_sc1             =  -1.976444e-07
+q_2_sc2             =  1.800001e+00
+q_2_sc3             =  -2.013409e-07
+q_2_sc4             =  -3.538102e-08
+q_2_sc5             =  -1.939644e-07
+q_2_sc6             =  1.800001e+00
+q_2_sc7             =  1.800001e+00
+q_2_cout0c          =  1.800001e+00
+q_2_coutc           =  1.800001e+00
+q_3_sc0             =  -2.021472e-07
+q_3_sc1             =  1.800000e+00
+q_3_sc2             =  -1.869446e-07
+q_3_sc3             =  1.800001e+00
+q_3_sc4             =  -1.940791e-07
+q_3_sc5             =  1.800000e+00
+q_3_sc6             =  -1.930514e-07
+q_3_sc7             =  -1.901475e-07
+q_3_cout0c          =  1.800001e+00
+q_3_coutc           =  1.800001e+00
+q_4_sc0             =  1.800001e+00
+q_4_sc1             =  1.800001e+00
+q_4_sc2             =  1.800000e+00
+q_4_sc3             =  -1.916910e-07
+q_4_sc4             =  1.800001e+00
+q_4_sc5             =  1.800001e+00
+q_4_sc6             =  1.800001e+00
+q_4_sc7             =  1.800000e+00
+q_4_cout0c          =  1.800001e+00
+q_4_coutc           =  -2.508290e-08
+q_5_sc0             =  -2.019653e-07
+q_5_sc1             =  1.800001e+00
+q_5_sc2             =  1.800001e+00
+q_5_sc3             =  1.800000e+00
+q_5_sc4             =  -3.537681e-08
+q_5_sc5             =  -3.589261e-08
+q_5_sc6             =  -1.940191e-07
+q_5_sc7             =  1.800001e+00
+q_5_cout0c          =  -2.839326e-08
+q_5_coutc           =  -1.835798e-08
+q_6_sc0             =  1.800001e+00
+q_6_sc1             =  1.800001e+00
+q_6_sc2             =  -1.916478e-07
+q_6_sc3             =  1.800001e+00
+q_6_sc4             =  -1.946244e-07
+q_6_sc5             =  -3.205053e-08
+q_6_sc6             =  1.800001e+00
+q_6_sc7             =  1.800001e+00
+q_6_cout0c          =  -1.812543e-07
+q_6_coutc           =  -1.806707e-07
+q_7_sc0             =  -4.970043e-08
+q_7_sc1             =  1.800001e+00
+q_7_sc2             =  1.800001e+00
+q_7_sc3             =  -4.374126e-08
+q_7_sc4             =  1.800000e+00
+q_7_sc5             =  -3.466324e-08
+q_7_sc6             =  -1.938051e-07
+q_7_sc7             =  -1.898394e-07
+q_7_cout0c          =  1.800000e+00
+q_7_coutc           =  1.800000e+00
+q_8_sc0             =  -8.755688e-08
+q_8_sc1             =  1.800001e+00
+q_8_sc2             =  -7.839096e-08
+q_8_sc3             =  -8.003484e-08
+q_8_sc4             =  1.800001e+00
+q_8_sc5             =  -1.949689e-07
+q_8_sc6             =  1.800000e+00
+q_8_sc7             =  1.800000e+00
+q_8_cout0c          =  1.800001e+00
+q_8_coutc           =  1.800001e+00
+q_9_sc0             =  -2.010805e-07
+q_9_sc1             =  1.800001e+00
+q_9_sc2             =  -4.012587e-08
+q_9_sc3             =  -2.032217e-07
+q_9_sc4             =  -1.933507e-07
+q_9_sc5             =  1.800000e+00
+q_9_sc6             =  1.800001e+00
+q_9_sc7             =  1.800001e+00
+q_9_cout0c          =  1.800001e+00
+q_9_coutc           =  -1.216172e-08
+q_10_sc0            =  1.800001e+00
+q_10_sc1            =  -3.941534e-08
+q_10_sc2            =  -1.928506e-07
+q_10_sc3            =  1.800001e+00
+q_10_sc4            =  1.800000e+00
+q_10_sc5            =  1.800001e+00
+q_10_sc6            =  1.800001e+00
+q_10_sc7            =  1.800001e+00
+q_10_cout0c         =  -1.816853e-07
+q_10_coutc          =  -1.804338e-07
+q_11_sc0            =  -2.011446e-07
+q_11_sc1            =  -2.766107e-08
+q_11_sc2            =  1.800000e+00
+q_11_sc3            =  -3.448499e-08
+q_11_sc4            =  1.800001e+00
+q_11_sc5            =  1.800001e+00
+q_11_sc6            =  -1.335997e-07
+q_11_sc7            =  -1.878538e-07
+q_11_cout0c         =  1.800000e+00
+q_11_coutc          =  1.800000e+00
+q_12_sc0            =  1.800001e+00
+q_12_sc1            =  -1.976383e-07
+q_12_sc2            =  1.800001e+00
+q_12_sc3            =  -2.013506e-07
+q_12_sc4            =  -3.538101e-08
+q_12_sc5            =  -1.939644e-07
+q_12_sc6            =  1.800001e+00
+q_12_sc7            =  1.800001e+00
+q_12_cout0c         =  1.800001e+00
+q_12_coutc          =  1.800001e+00
+q_13_sc0            =  -2.021391e-07
+q_13_sc1            =  1.800000e+00
+q_13_sc2            =  -1.869501e-07
+q_13_sc3            =  1.800001e+00
+q_13_sc4            =  -1.940704e-07
+q_13_sc5            =  1.800000e+00
+q_13_sc6            =  -1.930436e-07
+q_13_sc7            =  -1.901386e-07
+q_13_cout0c         =  1.800001e+00
+q_13_coutc          =  1.800001e+00
+Note: Simulation executed from .control section 
+ngspice exit code: 0

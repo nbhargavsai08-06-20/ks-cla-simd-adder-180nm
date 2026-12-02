@@ -1,0 +1,109 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * aoi21_tb.sp  --  step 4c: static cmos aoi21 characterisation
+
+==== RUN 1: ldiff = 0 (no diffusion capacitance, primary) ====
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+a                                            0
+b                                            0
+c                                            0
+y                                          1.8
+yl                                 7.12264e-09
+vc#branch                                    0
+vb#branch                                    0
+va#branch                                    0
+vddl#branch                       -1.07155e-11
+vdd#branch                        -1.96645e-11
+
+ Reference value :  3.42050e-09 Reference value :  6.64350e-09 Reference value :  1.05005e-08 Reference value :  1.40885e-08 Reference value :  1.78105e-08 Reference value :  2.14895e-08 Reference value :  2.50585e-08 Reference value :  2.84385e-08 Reference value :  3.19515e-08 Reference value :  3.54815e-08 Reference value :  3.92615e-08 Reference value :  4.30635e-08 Reference value :  4.64735e-08
+No. of Data Rows : 49296
+---- truth table: AVG v(y) 0.4-0.9 ns after the edge that enters each state (cycle 2) ----
+vy_000              =  1.800000e+00 from=  1.840000e-08 to=  1.890050e-08
+vy_001              =  1.171253e-07 from=  1.740000e-08 to=  1.790050e-08
+vy_010              =  1.800000e+00 from=  1.940000e-08 to=  1.990050e-08
+vy_011              =  7.189365e-08 from=  2.040000e-08 to=  2.090050e-08
+vy_100              =  1.799652e+00 from=  2.540000e-08 to=  2.590050e-08
+vy_101              =  7.115492e-08 from=  2.640000e-08 to=  2.690050e-08
+vy_110              =  1.022988e-03 from=  2.240000e-08 to=  2.290050e-08
+vy_111              =  1.822120e-09 from=  2.940000e-08 to=  2.990050e-08
+ABC=000: expected Y=1  PASS
+ABC=001: expected Y=0  PASS
+ABC=010: expected Y=1  PASS
+ABC=011: expected Y=0  PASS
+ABC=100: expected Y=1  PASS
+ABC=101: expected Y=0  PASS
+ABC=110: expected Y=0  PASS
+ABC=111: expected Y=0  PASS
+TRUTH TABLE AOI21: PASS (8/8)
+---- output levels ----
+voh                 =  1.800000e+00 from=  1.840000e-08 to=  1.890050e-08
+vol                 =  1.171253e-07 from=  1.740000e-08 to=  1.790050e-08
+---- delays (50 %-50 %) and output transition times (10-90 %), cycle 2 ----
+tp_e01_cr_yf        =  4.931283e-11 targ=  1.707431e-08 trig=  1.702500e-08
+tt_e01_cr_yf        =  6.033976e-11 targ=  1.711169e-08 trig=  1.705135e-08
+tp_e02_cf_yr        =  4.178651e-11 targ=  1.806679e-08 trig=  1.802500e-08
+tt_e02_cf_yr        =  6.238997e-11 targ=  1.810908e-08 trig=  1.804669e-08
+tp_e04_cr_yf        =  5.014419e-11 targ=  2.007514e-08 trig=  2.002500e-08
+tt_e04_cr_yf        =  6.032351e-11 targ=  2.011252e-08 trig=  2.005220e-08
+tp_e05_cf_yr        =  5.010038e-11 targ=  2.107510e-08 trig=  2.102500e-08
+tt_e05_cf_yr        =  8.572975e-11 targ=  2.113549e-08 trig=  2.104976e-08
+tp_e06_ar_yf        =  6.167618e-11 targ=  2.208668e-08 trig=  2.202500e-08
+tt_e06_ar_yf        =  8.436661e-11 targ=  2.213472e-08 trig=  2.205036e-08
+tp_e07_af_yr        =  6.953109e-11 targ=  2.309453e-08 trig=  2.302500e-08
+tt_e07_af_yr        =  8.797625e-11 targ=  2.315501e-08 trig=  2.306704e-08
+tp_e10_cr_yf        =  5.071942e-11 targ=  2.607572e-08 trig=  2.602500e-08
+tt_e10_cr_yf        =  7.616480e-11 targ=  2.612836e-08 trig=  2.605219e-08
+tp_e11_cf_yr        =  6.424157e-11 targ=  2.708924e-08 trig=  2.702500e-08
+tt_e11_cf_yr        =  1.010209e-10 targ=  2.715367e-08 trig=  2.705265e-08
+tp_e12_br_yf        =  6.554415e-11 targ=  2.809054e-08 trig=  2.802500e-08
+tt_e12_br_yf        =  8.440747e-11 targ=  2.813859e-08 trig=  2.805418e-08
+tp_e15_bf_yr        =  8.227230e-11 targ=  3.110727e-08 trig=  3.102500e-08
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+tt_e15_bf_yr        =  1.025276e-10 targ=  3.117171e-08 trig=  3.106919e-08
+---- glitch check: y extreme 0.05 ns before to 0.5 ns after edges that must NOT change y ----
+g_e03_br_yr         =  1.800000e+00 at=  1.949850e-08
+g_e08_bf_yr         =  1.752693e+00 at=  2.405010e-08
+g_e09_ar_yr         =  1.793880e+00 at=  2.509750e-08
+g_e13_cr_yf         =  6.954664e-02 at=  2.902550e-08
+g_e14_cf_yf         =  3.988790e-04 at=  3.018250e-08
+g_e16_af_yr         =  1.711579e+00 at=  3.205000e-08
+---- average power of the gate (VDD only), 17-49 ns = 2 whole 16 ns patterns ----
+idd_avg             =  -1.582145e-05 from=  1.700000e-08 to=  4.900000e-08
+iddl_avg            =  -1.653363e-06 from=  1.700000e-08 to=  4.900000e-08
+pavg = 2.847861e-05
+binary raw file "aoi21_tb.raw"
+Note: Simulation executed from .control section 
+ngspice exit code: 0

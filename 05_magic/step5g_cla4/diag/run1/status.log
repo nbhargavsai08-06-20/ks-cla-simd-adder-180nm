@@ -1,0 +1,12 @@
+=== Step 5G delay diagnosis, run1 (inputs md5 OK) ===
+VARIANTS pre full bare junc wire ko_qb0 ko_qa0 ko_gb1 ko_pb1 ko_pb2 ko_gb2 ko_g21 ko_p21 ko_qcin ko_c2b ko_pb3 ko_z2 ko_s2 ko_coreint
+ngspice: 19 testbenches, 4 in parallel (about 10 s each) ...
+ngspice: all runs completed
+  CHECK full s2 tpd = 666.62 ps (Step 5G run2 table: 666.62 ps) -> PASS
+  CHECK bare vs pre s2 = 485.17 vs 485.17 ps (diff -0.00)
+  === stage-group totals along the full-variant chain (ps): pre L0 205.74, prefix 172.33, sum 107.10; full L0 265.95, prefix 244.36, sum 156.31
+  pre 485.17 | bare 485.17 | +junction only 91.42 | +wiring only 90.25 | interaction -0.22 | full 666.62 | total 181.45 (+37.4 %)
+  worst knock-outs: ko_p21 41.99 ps; ko_c2b 31.03 ps; ko_gb1 29.97 ps; 
+waveform text files gzipped in place (sim/*/diag_*_waves.txt.gz)
+existing files: ALL 1857 UNCHANGED
+DONE: full table in 05_magic/step5g_cla4/diag/run1/diag_report.txt

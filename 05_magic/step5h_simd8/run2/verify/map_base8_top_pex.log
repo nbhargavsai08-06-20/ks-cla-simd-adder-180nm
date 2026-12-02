@@ -1,0 +1,2307 @@
+model-name mapping base8_top_pex_sel.spice -> base8_top_sim_pex.spice
+--- base8_top_pex_sel.spice
++++ base8_top_sim_pex.spice
+@@ -5 +5 @@
+-M1000 gnd cinb0 XC0/XG40/a_6_11# gnd nfet w=1.8u l=0.18u
++M1000 gnd cinb0 XC0/XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -7 +7 @@
+-M1001 XC0/XG40/a_13_43# cinb0 vddc vddc pfet w=3.6u l=0.18u
++M1001 XC0/XG40/a_13_43# cinb0 vddc vddc CMOSP w=3.6u l=0.18u
+@@ -9 +9 @@
+-M1002 vddc XC0/g41b cout0c vddc pfet w=1.8u l=0.18u
++M1002 vddc XC0/g41b cout0c vddc CMOSP w=1.8u l=0.18u
+@@ -11,9 +11,9 @@
+-M1003 XC0/XG40/a_6_11# XC0/p41b gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1004 cout0c XC0/p41b XC0/XG40/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1005 cout0c XC0/g41b XC0/XG40/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1006 XC0/XG30/a_13_11# XC0/p32 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1007 vddc XC0/p32 XC0/XG30/a_6_43# vddc pfet w=3.6u l=0.18u
++M1003 XC0/XG40/a_6_11# XC0/p41b gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1004 cout0c XC0/p41b XC0/XG40/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1005 cout0c XC0/g41b XC0/XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1006 XC0/XG30/a_13_11# XC0/p32 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1007 vddc XC0/p32 XC0/XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -21 +21 @@
+-M1008 c3b_0 g10_0 XC0/XG30/a_13_11# gnd nfet w=1.8u l=0.18u
++M1008 c3b_0 g10_0 XC0/XG30/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -23,9 +23,9 @@
+-M1009 XC0/XG30/a_6_43# g10_0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1010 gnd XC0/g32 c3b_0 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1011 c3b_0 XC0/g32 XC0/XG30/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1012 XC0/XG41/a_13_11# XC0/p43 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1013 vddc XC0/p43 XC0/XG41/a_6_43# vddc pfet w=3.6u l=0.18u
++M1009 XC0/XG30/a_6_43# g10_0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1010 gnd XC0/g32 c3b_0 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1011 c3b_0 XC0/g32 XC0/XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1012 XC0/XG41/a_13_11# XC0/p43 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1013 vddc XC0/p43 XC0/XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -33 +33 @@
+-M1014 XC0/g41b XC0/g21 XC0/XG41/a_13_11# gnd nfet w=1.8u l=0.18u
++M1014 XC0/g41b XC0/g21 XC0/XG41/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -35,7 +35,7 @@
+-M1015 XC0/XG41/a_6_43# XC0/g21 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1016 gnd XC0/g43 XC0/g41b gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1017 XC0/g41b XC0/g43 XC0/XG41/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1018 gnd cinb0 XC0/XG10/a_6_11# gnd nfet w=1.8u l=0.18u
++M1015 XC0/XG41/a_6_43# XC0/g21 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1016 gnd XC0/g43 XC0/g41b gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1017 XC0/g41b XC0/g43 XC0/XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1018 gnd cinb0 XC0/XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -43,3 +43,3 @@
+-M1019 XC0/XG10/a_13_43# cinb0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1020 vddc gb1_0 g10_0 vddc pfet w=1.8u l=0.18u
++M1019 XC0/XG10/a_13_43# cinb0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1020 vddc gb1_0 g10_0 vddc CMOSP w=1.8u l=0.18u
+@@ -47,7 +47,7 @@
+-M1021 XC0/XG10/a_6_11# pb1_0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1022 g10_0 pb1_0 XC0/XG10/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1023 g10_0 gb1_0 XC0/XG10/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1024 gnd gb1_0 XC0/XG21/a_6_11# gnd nfet w=1.8u l=0.18u
++M1021 XC0/XG10/a_6_11# pb1_0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1022 g10_0 pb1_0 XC0/XG10/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1023 g10_0 gb1_0 XC0/XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1024 gnd gb1_0 XC0/XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -55,3 +55,3 @@
+-M1025 XC0/XG21/a_13_43# gb1_0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1026 vddc XC0/gb2 XC0/g21 vddc pfet w=1.8u l=0.18u
++M1025 XC0/XG21/a_13_43# gb1_0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1026 vddc XC0/gb2 XC0/g21 vddc CMOSP w=1.8u l=0.18u
+@@ -59,7 +59,7 @@
+-M1027 XC0/XG21/a_6_11# XC0/pb2 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1028 XC0/g21 XC0/pb2 XC0/XG21/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1029 XC0/g21 XC0/gb2 XC0/XG21/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1030 gnd XC0/gb2 XC0/XG32/a_6_11# gnd nfet w=1.8u l=0.18u
++M1027 XC0/XG21/a_6_11# XC0/pb2 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1028 XC0/g21 XC0/pb2 XC0/XG21/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1029 XC0/g21 XC0/gb2 XC0/XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1030 gnd XC0/gb2 XC0/XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -67,3 +67,3 @@
+-M1031 XC0/XG32/a_13_43# XC0/gb2 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1032 vddc XC0/gb3 XC0/g32 vddc pfet w=1.8u l=0.18u
++M1031 XC0/XG32/a_13_43# XC0/gb2 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1032 vddc XC0/gb3 XC0/g32 vddc CMOSP w=1.8u l=0.18u
+@@ -71,7 +71,7 @@
+-M1033 XC0/XG32/a_6_11# pb3_0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1034 XC0/g32 pb3_0 XC0/XG32/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1035 XC0/g32 XC0/gb3 XC0/XG32/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1036 gnd XC0/gb3 XC0/XG43/a_6_11# gnd nfet w=1.8u l=0.18u
++M1033 XC0/XG32/a_6_11# pb3_0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1034 XC0/g32 pb3_0 XC0/XG32/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1035 XC0/g32 XC0/gb3 XC0/XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1036 gnd XC0/gb3 XC0/XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -79,3 +79,3 @@
+-M1037 XC0/XG43/a_13_43# XC0/gb3 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1038 vddc XC0/gb4 XC0/g43 vddc pfet w=1.8u l=0.18u
++M1037 XC0/XG43/a_13_43# XC0/gb3 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1038 vddc XC0/gb4 XC0/g43 vddc CMOSP w=1.8u l=0.18u
+@@ -83,9 +83,9 @@
+-M1039 XC0/XG43/a_6_11# pb4_0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1040 XC0/g43 pb4_0 XC0/XG43/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1041 XC0/g43 XC0/gb4 XC0/XG43/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1042 XC0/XG20/a_13_11# qcin0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1043 vddc qcin0 XC0/XG20/a_6_43# vddc pfet w=3.6u l=0.18u
++M1039 XC0/XG43/a_6_11# pb4_0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1040 XC0/g43 pb4_0 XC0/XG43/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1041 XC0/g43 XC0/gb4 XC0/XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1042 XC0/XG20/a_13_11# qcin0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1043 vddc qcin0 XC0/XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -93 +93 @@
+-M1044 c2b_0 XC0/p21 XC0/XG20/a_13_11# gnd nfet w=1.8u l=0.18u
++M1044 c2b_0 XC0/p21 XC0/XG20/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -95,7 +95,7 @@
+-M1045 XC0/XG20/a_6_43# XC0/p21 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1046 gnd XC0/g21 c2b_0 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1047 c2b_0 XC0/g21 XC0/XG20/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1048 gnd qb0 XC0/XP1/a_6_11# gnd nfet w=1.8u l=0.18u
++M1045 XC0/XG20/a_6_43# XC0/p21 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1046 gnd XC0/g21 c2b_0 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1047 c2b_0 XC0/g21 XC0/XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1048 gnd qb0 XC0/XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -103,3 +103,3 @@
+-M1049 XC0/XP1/a_13_43# qb0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1050 vddc gb1_0 pb1_0 vddc pfet w=1.8u l=0.18u
++M1049 XC0/XP1/a_13_43# qb0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1050 vddc gb1_0 pb1_0 vddc CMOSP w=1.8u l=0.18u
+@@ -107,15 +107,15 @@
+-M1051 XC0/XP1/a_6_11# qa0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1052 pb1_0 qa0 XC0/XP1/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1053 pb1_0 gb1_0 XC0/XP1/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1054 XC0/XP41/a_13_11# XC0/p21 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1055 XC0/p41b XC0/p21 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1056 XC0/p41b XC0/p43 XC0/XP41/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1057 vddc XC0/p43 XC0/p41b vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1058 gnd qb1 XC0/XP2/a_6_11# gnd nfet w=1.8u l=0.18u
++M1051 XC0/XP1/a_6_11# qa0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1052 pb1_0 qa0 XC0/XP1/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1053 pb1_0 gb1_0 XC0/XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1054 XC0/XP41/a_13_11# XC0/p21 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1055 XC0/p41b XC0/p21 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1056 XC0/p41b XC0/p43 XC0/XP41/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1057 vddc XC0/p43 XC0/p41b vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1058 gnd qb1 XC0/XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -123,3 +123,3 @@
+-M1059 XC0/XP2/a_13_43# qb1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1060 vddc XC0/gb2 XC0/pb2 vddc pfet w=1.8u l=0.18u
++M1059 XC0/XP2/a_13_43# qb1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1060 vddc XC0/gb2 XC0/pb2 vddc CMOSP w=1.8u l=0.18u
+@@ -127,7 +127,7 @@
+-M1061 XC0/XP2/a_6_11# qa1 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1062 XC0/pb2 qa1 XC0/XP2/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1063 XC0/pb2 XC0/gb2 XC0/XP2/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1064 gnd qb2 XC0/XP3/a_6_11# gnd nfet w=1.8u l=0.18u
++M1061 XC0/XP2/a_6_11# qa1 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1062 XC0/pb2 qa1 XC0/XP2/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1063 XC0/pb2 XC0/gb2 XC0/XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1064 gnd qb2 XC0/XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -135,3 +135,3 @@
+-M1065 XC0/XP3/a_13_43# qb2 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1066 vddc XC0/gb3 pb3_0 vddc pfet w=1.8u l=0.18u
++M1065 XC0/XP3/a_13_43# qb2 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1066 vddc XC0/gb3 pb3_0 vddc CMOSP w=1.8u l=0.18u
+@@ -139,7 +139,7 @@
+-M1067 XC0/XP3/a_6_11# qa2 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1068 pb3_0 qa2 XC0/XP3/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1069 pb3_0 XC0/gb3 XC0/XP3/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1070 gnd sc0 XC0/XRS0/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1067 XC0/XP3/a_6_11# qa2 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1068 pb3_0 qa2 XC0/XP3/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1069 pb3_0 XC0/gb3 XC0/XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1070 gnd sc0 XC0/XRS0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -147 +147 @@
+-M1071 XC0/XRS0/tspc9_0/a_13_43# sc0 vddo vddo pfet w=3.6u l=0.18u
++M1071 XC0/XRS0/tspc9_0/a_13_43# sc0 vddo vddo CMOSP w=3.6u l=0.18u
+@@ -149 +149 @@
+-M1072 gnd XC0/XRS0/tspc9_0/a_29_11# XC0/XRS0/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1072 gnd XC0/XRS0/tspc9_0/a_29_11# XC0/XRS0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -151,17 +151,17 @@
+-M1073 XC0/XRS0/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1074 vddo clk XC0/XRS0/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1075 XC0/XRS0/tspc9_0/a_6_11# clk XC0/XRS0/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1076 XC0/XRS0/tspc9_0/a_29_11# XC0/XRS0/tspc9_0/a_6_11# XC0/XRS0/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1077 XC0/XRS0/inv_0/in XC0/XRS0/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1078 XC0/XRS0/tspc9_0/a_47_11# clk XC0/XRS0/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1079 s0 XC0/XRS0/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1080 s0 XC0/XRS0/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1081 XC0/p21 pb1_0 gnd gnd nfet w=0.9u l=0.18u
++M1073 XC0/XRS0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1074 vddo clk XC0/XRS0/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1075 XC0/XRS0/tspc9_0/a_6_11# clk XC0/XRS0/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1076 XC0/XRS0/tspc9_0/a_29_11# XC0/XRS0/tspc9_0/a_6_11# XC0/XRS0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1077 XC0/XRS0/inv_0/in XC0/XRS0/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1078 XC0/XRS0/tspc9_0/a_47_11# clk XC0/XRS0/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1079 s0 XC0/XRS0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1080 s0 XC0/XRS0/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1081 XC0/p21 pb1_0 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -169,7 +169,7 @@
+-M1082 XC0/XP21/a_13_43# pb1_0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1083 gnd XC0/pb2 XC0/p21 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1084 XC0/p21 XC0/pb2 XC0/XP21/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1085 XC0/p32 XC0/pb2 gnd gnd nfet w=0.9u l=0.18u
++M1082 XC0/XP21/a_13_43# pb1_0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1083 gnd XC0/pb2 XC0/p21 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1084 XC0/p21 XC0/pb2 XC0/XP21/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1085 XC0/p32 XC0/pb2 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -177,7 +177,7 @@
+-M1086 XC0/XP32/a_13_43# XC0/pb2 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1087 gnd pb3_0 XC0/p32 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1088 XC0/p32 pb3_0 XC0/XP32/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1089 XC0/p43 pb3_0 gnd gnd nfet w=0.9u l=0.18u
++M1086 XC0/XP32/a_13_43# XC0/pb2 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1087 gnd pb3_0 XC0/p32 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1088 XC0/p32 pb3_0 XC0/XP32/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1089 XC0/p43 pb3_0 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -185,7 +185,7 @@
+-M1090 XC0/XP43/a_13_43# pb3_0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1091 gnd pb4_0 XC0/p43 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1092 XC0/p43 pb4_0 XC0/XP43/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1093 gnd qb3 XC0/XP4/a_6_11# gnd nfet w=1.8u l=0.18u
++M1090 XC0/XP43/a_13_43# pb3_0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1091 gnd pb4_0 XC0/p43 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1092 XC0/p43 pb4_0 XC0/XP43/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1093 gnd qb3 XC0/XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -193,3 +193,3 @@
+-M1094 XC0/XP4/a_13_43# qb3 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1095 vddc XC0/gb4 pb4_0 vddc pfet w=1.8u l=0.18u
++M1094 XC0/XP4/a_13_43# qb3 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1095 vddc XC0/gb4 pb4_0 vddc CMOSP w=1.8u l=0.18u
+@@ -197,7 +197,7 @@
+-M1096 XC0/XP4/a_6_11# qa3 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1097 pb4_0 qa3 XC0/XP4/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1098 pb4_0 XC0/gb4 XC0/XP4/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1099 gnd sc1 XC0/XRS1/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1096 XC0/XP4/a_6_11# qa3 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1097 pb4_0 qa3 XC0/XP4/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1098 pb4_0 XC0/gb4 XC0/XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1099 gnd sc1 XC0/XRS1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -205,3 +205,3 @@
+-M1100 XC0/XRS1/tspc9_0/a_13_43# sc1 vddo vddo pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1101 gnd XC0/XRS1/tspc9_0/a_29_11# XC0/XRS1/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1100 XC0/XRS1/tspc9_0/a_13_43# sc1 vddo vddo CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1101 gnd XC0/XRS1/tspc9_0/a_29_11# XC0/XRS1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -209,17 +209,17 @@
+-M1102 XC0/XRS1/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1103 vddo clk XC0/XRS1/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1104 XC0/XRS1/tspc9_0/a_6_11# clk XC0/XRS1/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1105 XC0/XRS1/tspc9_0/a_29_11# XC0/XRS1/tspc9_0/a_6_11# XC0/XRS1/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1106 XC0/XRS1/inv_0/in XC0/XRS1/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1107 XC0/XRS1/tspc9_0/a_47_11# clk XC0/XRS1/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1108 s1 XC0/XRS1/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1109 s1 XC0/XRS1/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1110 gnd sc2 XC0/XRS2/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1102 XC0/XRS1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1103 vddo clk XC0/XRS1/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1104 XC0/XRS1/tspc9_0/a_6_11# clk XC0/XRS1/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1105 XC0/XRS1/tspc9_0/a_29_11# XC0/XRS1/tspc9_0/a_6_11# XC0/XRS1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1106 XC0/XRS1/inv_0/in XC0/XRS1/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1107 XC0/XRS1/tspc9_0/a_47_11# clk XC0/XRS1/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1108 s1 XC0/XRS1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1109 s1 XC0/XRS1/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1110 gnd sc2 XC0/XRS2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -227,3 +227,3 @@
+-M1111 XC0/XRS2/tspc9_0/a_13_43# sc2 vddo vddo pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1112 gnd XC0/XRS2/tspc9_0/a_29_11# XC0/XRS2/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1111 XC0/XRS2/tspc9_0/a_13_43# sc2 vddo vddo CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1112 gnd XC0/XRS2/tspc9_0/a_29_11# XC0/XRS2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -231,17 +231,17 @@
+-M1113 XC0/XRS2/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1114 vddo clk XC0/XRS2/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1115 XC0/XRS2/tspc9_0/a_6_11# clk XC0/XRS2/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1116 XC0/XRS2/tspc9_0/a_29_11# XC0/XRS2/tspc9_0/a_6_11# XC0/XRS2/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1117 XC0/XRS2/inv_0/in XC0/XRS2/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1118 XC0/XRS2/tspc9_0/a_47_11# clk XC0/XRS2/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1119 s2 XC0/XRS2/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1120 s2 XC0/XRS2/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1121 gnd sc3 XC0/XRS3/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1113 XC0/XRS2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1114 vddo clk XC0/XRS2/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1115 XC0/XRS2/tspc9_0/a_6_11# clk XC0/XRS2/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1116 XC0/XRS2/tspc9_0/a_29_11# XC0/XRS2/tspc9_0/a_6_11# XC0/XRS2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1117 XC0/XRS2/inv_0/in XC0/XRS2/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1118 XC0/XRS2/tspc9_0/a_47_11# clk XC0/XRS2/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1119 s2 XC0/XRS2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1120 s2 XC0/XRS2/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1121 gnd sc3 XC0/XRS3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -249,3 +249,3 @@
+-M1122 XC0/XRS3/tspc9_0/a_13_43# sc3 vddo vddo pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1123 gnd XC0/XRS3/tspc9_0/a_29_11# XC0/XRS3/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1122 XC0/XRS3/tspc9_0/a_13_43# sc3 vddo vddo CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1123 gnd XC0/XRS3/tspc9_0/a_29_11# XC0/XRS3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -253,17 +253,17 @@
+-M1124 XC0/XRS3/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1125 vddo clk XC0/XRS3/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1126 XC0/XRS3/tspc9_0/a_6_11# clk XC0/XRS3/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1127 XC0/XRS3/tspc9_0/a_29_11# XC0/XRS3/tspc9_0/a_6_11# XC0/XRS3/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1128 XC0/XRS3/inv_0/in XC0/XRS3/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1129 XC0/XRS3/tspc9_0/a_47_11# clk XC0/XRS3/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1130 s3 XC0/XRS3/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1131 s3 XC0/XRS3/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1132 XC0/z3 pb4_0 gnd gnd nfet w=0.9u l=0.18u
++M1124 XC0/XRS3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1125 vddo clk XC0/XRS3/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1126 XC0/XRS3/tspc9_0/a_6_11# clk XC0/XRS3/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1127 XC0/XRS3/tspc9_0/a_29_11# XC0/XRS3/tspc9_0/a_6_11# XC0/XRS3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1128 XC0/XRS3/inv_0/in XC0/XRS3/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1129 XC0/XRS3/tspc9_0/a_47_11# clk XC0/XRS3/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1130 s3 XC0/XRS3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1131 s3 XC0/XRS3/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1132 XC0/z3 pb4_0 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -271,15 +271,15 @@
+-M1133 XC0/XS3n/a_13_43# pb4_0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1134 gnd c3b_0 XC0/z3 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1135 XC0/z3 c3b_0 XC0/XS3n/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1136 XC0/XS1n/a_13_11# XC0/pb2 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1137 XC0/x1 XC0/pb2 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1138 XC0/x1 g10_0 XC0/XS1n/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1139 vddc g10_0 XC0/x1 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1140 XC0/z2 pb3_0 gnd gnd nfet w=0.9u l=0.18u
++M1133 XC0/XS3n/a_13_43# pb4_0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1134 gnd c3b_0 XC0/z3 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1135 XC0/z3 c3b_0 XC0/XS3n/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1136 XC0/XS1n/a_13_11# XC0/pb2 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1137 XC0/x1 XC0/pb2 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1138 XC0/x1 g10_0 XC0/XS1n/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1139 vddc g10_0 XC0/x1 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1140 XC0/z2 pb3_0 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -287,9 +287,9 @@
+-M1141 XC0/XS2n/a_13_43# pb3_0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1142 gnd c2b_0 XC0/z2 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1143 XC0/z2 c2b_0 XC0/XS2n/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1144 XC0/XS2o/a_13_11# pb3_0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1145 vddc pb3_0 XC0/XS2o/a_6_43# vddc pfet w=3.6u l=0.18u
++M1141 XC0/XS2n/a_13_43# pb3_0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1142 gnd c2b_0 XC0/z2 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1143 XC0/z2 c2b_0 XC0/XS2n/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1144 XC0/XS2o/a_13_11# pb3_0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1145 vddc pb3_0 XC0/XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -297 +297 @@
+-M1146 sc2 c2b_0 XC0/XS2o/a_13_11# gnd nfet w=1.8u l=0.18u
++M1146 sc2 c2b_0 XC0/XS2o/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -299,9 +299,9 @@
+-M1147 XC0/XS2o/a_6_43# c2b_0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1148 gnd XC0/z2 sc2 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1149 sc2 XC0/z2 XC0/XS2o/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1150 XC0/XS3o/a_13_11# pb4_0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1151 vddc pb4_0 XC0/XS3o/a_6_43# vddc pfet w=3.6u l=0.18u
++M1147 XC0/XS2o/a_6_43# c2b_0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1148 gnd XC0/z2 sc2 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1149 sc2 XC0/z2 XC0/XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1150 XC0/XS3o/a_13_11# pb4_0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1151 vddc pb4_0 XC0/XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -309 +309 @@
+-M1152 sc3 c3b_0 XC0/XS3o/a_13_11# gnd nfet w=1.8u l=0.18u
++M1152 sc3 c3b_0 XC0/XS3o/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -311,15 +311,15 @@
+-M1153 XC0/XS3o/a_6_43# c3b_0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1154 gnd XC0/z3 sc3 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1155 sc3 XC0/z3 XC0/XS3o/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1156 XC0/XS0n/a_13_11# pb1_0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1157 XC0/x0 pb1_0 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1158 XC0/x0 qcin0 XC0/XS0n/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1159 vddc qcin0 XC0/x0 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1160 gnd XC0/pb2 XC0/XS1o/a_6_11# gnd nfet w=1.8u l=0.18u
++M1153 XC0/XS3o/a_6_43# c3b_0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1154 gnd XC0/z3 sc3 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1155 sc3 XC0/z3 XC0/XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1156 XC0/XS0n/a_13_11# pb1_0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1157 XC0/x0 pb1_0 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1158 XC0/x0 qcin0 XC0/XS0n/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1159 vddc qcin0 XC0/x0 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1160 gnd XC0/pb2 XC0/XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -327,3 +327,3 @@
+-M1161 XC0/XS1o/a_13_43# XC0/pb2 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1162 vddc XC0/x1 sc1 vddc pfet w=1.8u l=0.18u
++M1161 XC0/XS1o/a_13_43# XC0/pb2 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1162 vddc XC0/x1 sc1 vddc CMOSP w=1.8u l=0.18u
+@@ -331,7 +331,7 @@
+-M1163 XC0/XS1o/a_6_11# g10_0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1164 sc1 g10_0 XC0/XS1o/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1165 sc1 XC0/x1 XC0/XS1o/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1166 gnd pb1_0 XC0/XS0o/a_6_11# gnd nfet w=1.8u l=0.18u
++M1163 XC0/XS1o/a_6_11# g10_0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1164 sc1 g10_0 XC0/XS1o/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1165 sc1 XC0/x1 XC0/XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1166 gnd pb1_0 XC0/XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -339,3 +339,3 @@
+-M1167 XC0/XS0o/a_13_43# pb1_0 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1168 vddc XC0/x0 sc0 vddc pfet w=1.8u l=0.18u
++M1167 XC0/XS0o/a_13_43# pb1_0 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1168 vddc XC0/x0 sc0 vddc CMOSP w=1.8u l=0.18u
+@@ -343,33 +343,33 @@
+-M1169 XC0/XS0o/a_6_11# qcin0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1170 sc0 qcin0 XC0/XS0o/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1171 sc0 XC0/x0 XC0/XS0o/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1172 XC0/XG1/a_13_11# qb0 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1173 gb1_0 qb0 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1174 gb1_0 qa0 XC0/XG1/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1175 vddc qa0 gb1_0 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1176 XC0/XG2/a_13_11# qb1 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1177 XC0/gb2 qb1 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1178 XC0/gb2 qa1 XC0/XG2/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1179 vddc qa1 XC0/gb2 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1180 XC0/XG3/a_13_11# qb2 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1181 XC0/gb3 qb2 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1182 XC0/gb3 qa2 XC0/XG3/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1183 vddc qa2 XC0/gb3 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1184 XC0/XLS0/out s0 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1185 XC0/XLS0/out s0 vddl vddl pfet w=1.8u l=0.18u
++M1169 XC0/XS0o/a_6_11# qcin0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1170 sc0 qcin0 XC0/XS0o/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1171 sc0 XC0/x0 XC0/XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1172 XC0/XG1/a_13_11# qb0 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1173 gb1_0 qb0 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1174 gb1_0 qa0 XC0/XG1/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1175 vddc qa0 gb1_0 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1176 XC0/XG2/a_13_11# qb1 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1177 XC0/gb2 qb1 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1178 XC0/gb2 qa1 XC0/XG2/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1179 vddc qa1 XC0/gb2 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1180 XC0/XG3/a_13_11# qb2 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1181 XC0/gb3 qb2 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1182 XC0/gb3 qa2 XC0/XG3/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1183 vddc qa2 XC0/gb3 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1184 XC0/XLS0/out s0 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1185 XC0/XLS0/out s0 vddl vddl CMOSP w=1.8u l=0.18u
+@@ -377,13 +377,13 @@
+-M1186 XC0/XG4/a_13_11# qb3 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1187 XC0/gb4 qb3 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1188 XC0/gb4 qa3 XC0/XG4/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1189 vddc qa3 XC0/gb4 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1190 XC0/XLS1/out s1 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1191 XC0/XLS1/out s1 vddl vddl pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1192 gnd cout0c XC0/XRCO/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1186 XC0/XG4/a_13_11# qb3 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1187 XC0/gb4 qb3 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1188 XC0/gb4 qa3 XC0/XG4/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1189 vddc qa3 XC0/gb4 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1190 XC0/XLS1/out s1 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1191 XC0/XLS1/out s1 vddl vddl CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1192 gnd cout0c XC0/XRCO/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -391,3 +391,3 @@
+-M1193 XC0/XRCO/tspc9_0/a_13_43# cout0c vddo vddo pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1194 gnd XC0/XRCO/tspc9_0/a_29_11# XC0/XRCO/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1193 XC0/XRCO/tspc9_0/a_13_43# cout0c vddo vddo CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1194 gnd XC0/XRCO/tspc9_0/a_29_11# XC0/XRCO/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -395,25 +395,25 @@
+-M1195 XC0/XRCO/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1196 vddo clk XC0/XRCO/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1197 XC0/XRCO/tspc9_0/a_6_11# clk XC0/XRCO/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1198 XC0/XRCO/tspc9_0/a_29_11# XC0/XRCO/tspc9_0/a_6_11# XC0/XRCO/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1199 XC0/XRCO/inv_0/in XC0/XRCO/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1200 XC0/XRCO/tspc9_0/a_47_11# clk XC0/XRCO/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1201 cout0 XC0/XRCO/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1202 cout0 XC0/XRCO/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1203 XC0/XLS2/out s2 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1204 XC0/XLS2/out s2 vddl vddl pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1205 XC0/XLS3/out s3 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1206 XC0/XLS3/out s3 vddl vddl pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1207 gnd b0 XC0/XRB0/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1195 XC0/XRCO/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1196 vddo clk XC0/XRCO/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1197 XC0/XRCO/tspc9_0/a_6_11# clk XC0/XRCO/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1198 XC0/XRCO/tspc9_0/a_29_11# XC0/XRCO/tspc9_0/a_6_11# XC0/XRCO/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1199 XC0/XRCO/inv_0/in XC0/XRCO/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1200 XC0/XRCO/tspc9_0/a_47_11# clk XC0/XRCO/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1201 cout0 XC0/XRCO/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1202 cout0 XC0/XRCO/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1203 XC0/XLS2/out s2 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1204 XC0/XLS2/out s2 vddl vddl CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1205 XC0/XLS3/out s3 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1206 XC0/XLS3/out s3 vddl vddl CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1207 gnd b0 XC0/XRB0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -421 +421 @@
+-M1208 XC0/XRB0/tspc9_0/a_13_43# b0 vddi vddi pfet w=3.6u l=0.18u
++M1208 XC0/XRB0/tspc9_0/a_13_43# b0 vddi vddi CMOSP w=3.6u l=0.18u
+@@ -423 +423 @@
+-M1209 gnd XC0/XRB0/tspc9_0/a_29_11# XC0/XRB0/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1209 gnd XC0/XRB0/tspc9_0/a_29_11# XC0/XRB0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -425,17 +425,17 @@
+-M1210 XC0/XRB0/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1211 vddi clk XC0/XRB0/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1212 XC0/XRB0/tspc9_0/a_6_11# clk XC0/XRB0/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1213 XC0/XRB0/tspc9_0/a_29_11# XC0/XRB0/tspc9_0/a_6_11# XC0/XRB0/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1214 XC0/XRB0/inv_0/in XC0/XRB0/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1215 XC0/XRB0/tspc9_0/a_47_11# clk XC0/XRB0/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1216 qb0 XC0/XRB0/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1217 qb0 XC0/XRB0/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1218 gnd a0 XC0/XRA0/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1210 XC0/XRB0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1211 vddi clk XC0/XRB0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1212 XC0/XRB0/tspc9_0/a_6_11# clk XC0/XRB0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1213 XC0/XRB0/tspc9_0/a_29_11# XC0/XRB0/tspc9_0/a_6_11# XC0/XRB0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1214 XC0/XRB0/inv_0/in XC0/XRB0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1215 XC0/XRB0/tspc9_0/a_47_11# clk XC0/XRB0/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1216 qb0 XC0/XRB0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1217 qb0 XC0/XRB0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1218 gnd a0 XC0/XRA0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -443,3 +443,3 @@
+-M1219 XC0/XRA0/tspc9_0/a_13_43# a0 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1220 gnd XC0/XRA0/tspc9_0/a_29_11# XC0/XRA0/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1219 XC0/XRA0/tspc9_0/a_13_43# a0 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1220 gnd XC0/XRA0/tspc9_0/a_29_11# XC0/XRA0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -447,17 +447,17 @@
+-M1221 XC0/XRA0/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1222 vddi clk XC0/XRA0/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1223 XC0/XRA0/tspc9_0/a_6_11# clk XC0/XRA0/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1224 XC0/XRA0/tspc9_0/a_29_11# XC0/XRA0/tspc9_0/a_6_11# XC0/XRA0/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1225 XC0/XRA0/inv_0/in XC0/XRA0/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1226 XC0/XRA0/tspc9_0/a_47_11# clk XC0/XRA0/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1227 qa0 XC0/XRA0/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1228 qa0 XC0/XRA0/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1229 gnd b1 XC0/XRB1/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1221 XC0/XRA0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1222 vddi clk XC0/XRA0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1223 XC0/XRA0/tspc9_0/a_6_11# clk XC0/XRA0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1224 XC0/XRA0/tspc9_0/a_29_11# XC0/XRA0/tspc9_0/a_6_11# XC0/XRA0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1225 XC0/XRA0/inv_0/in XC0/XRA0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1226 XC0/XRA0/tspc9_0/a_47_11# clk XC0/XRA0/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1227 qa0 XC0/XRA0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1228 qa0 XC0/XRA0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1229 gnd b1 XC0/XRB1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -465,3 +465,3 @@
+-M1230 XC0/XRB1/tspc9_0/a_13_43# b1 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1231 gnd XC0/XRB1/tspc9_0/a_29_11# XC0/XRB1/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1230 XC0/XRB1/tspc9_0/a_13_43# b1 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1231 gnd XC0/XRB1/tspc9_0/a_29_11# XC0/XRB1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -469,17 +469,17 @@
+-M1232 XC0/XRB1/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1233 vddi clk XC0/XRB1/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1234 XC0/XRB1/tspc9_0/a_6_11# clk XC0/XRB1/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1235 XC0/XRB1/tspc9_0/a_29_11# XC0/XRB1/tspc9_0/a_6_11# XC0/XRB1/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1236 XC0/XRB1/inv_0/in XC0/XRB1/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1237 XC0/XRB1/tspc9_0/a_47_11# clk XC0/XRB1/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1238 qb1 XC0/XRB1/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1239 qb1 XC0/XRB1/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1240 gnd a1 XC0/XRA1/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1232 XC0/XRB1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1233 vddi clk XC0/XRB1/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1234 XC0/XRB1/tspc9_0/a_6_11# clk XC0/XRB1/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1235 XC0/XRB1/tspc9_0/a_29_11# XC0/XRB1/tspc9_0/a_6_11# XC0/XRB1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1236 XC0/XRB1/inv_0/in XC0/XRB1/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1237 XC0/XRB1/tspc9_0/a_47_11# clk XC0/XRB1/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1238 qb1 XC0/XRB1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1239 qb1 XC0/XRB1/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1240 gnd a1 XC0/XRA1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -487,3 +487,3 @@
+-M1241 XC0/XRA1/tspc9_0/a_13_43# a1 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1242 gnd XC0/XRA1/tspc9_0/a_29_11# XC0/XRA1/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1241 XC0/XRA1/tspc9_0/a_13_43# a1 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1242 gnd XC0/XRA1/tspc9_0/a_29_11# XC0/XRA1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -491,17 +491,17 @@
+-M1243 XC0/XRA1/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1244 vddi clk XC0/XRA1/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1245 XC0/XRA1/tspc9_0/a_6_11# clk XC0/XRA1/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1246 XC0/XRA1/tspc9_0/a_29_11# XC0/XRA1/tspc9_0/a_6_11# XC0/XRA1/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1247 XC0/XRA1/inv_0/in XC0/XRA1/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1248 XC0/XRA1/tspc9_0/a_47_11# clk XC0/XRA1/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1249 qa1 XC0/XRA1/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1250 qa1 XC0/XRA1/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1251 gnd a2 XC0/XRA2/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1243 XC0/XRA1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1244 vddi clk XC0/XRA1/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1245 XC0/XRA1/tspc9_0/a_6_11# clk XC0/XRA1/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1246 XC0/XRA1/tspc9_0/a_29_11# XC0/XRA1/tspc9_0/a_6_11# XC0/XRA1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1247 XC0/XRA1/inv_0/in XC0/XRA1/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1248 XC0/XRA1/tspc9_0/a_47_11# clk XC0/XRA1/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1249 qa1 XC0/XRA1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1250 qa1 XC0/XRA1/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1251 gnd a2 XC0/XRA2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -509,3 +509,3 @@
+-M1252 XC0/XRA2/tspc9_0/a_13_43# a2 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1253 gnd XC0/XRA2/tspc9_0/a_29_11# XC0/XRA2/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1252 XC0/XRA2/tspc9_0/a_13_43# a2 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1253 gnd XC0/XRA2/tspc9_0/a_29_11# XC0/XRA2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -513,17 +513,17 @@
+-M1254 XC0/XRA2/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1255 vddi clk XC0/XRA2/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1256 XC0/XRA2/tspc9_0/a_6_11# clk XC0/XRA2/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1257 XC0/XRA2/tspc9_0/a_29_11# XC0/XRA2/tspc9_0/a_6_11# XC0/XRA2/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1258 XC0/XRA2/inv_0/in XC0/XRA2/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1259 XC0/XRA2/tspc9_0/a_47_11# clk XC0/XRA2/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1260 qa2 XC0/XRA2/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1261 qa2 XC0/XRA2/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1262 gnd b2 XC0/XRB2/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1254 XC0/XRA2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1255 vddi clk XC0/XRA2/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1256 XC0/XRA2/tspc9_0/a_6_11# clk XC0/XRA2/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1257 XC0/XRA2/tspc9_0/a_29_11# XC0/XRA2/tspc9_0/a_6_11# XC0/XRA2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1258 XC0/XRA2/inv_0/in XC0/XRA2/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1259 XC0/XRA2/tspc9_0/a_47_11# clk XC0/XRA2/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1260 qa2 XC0/XRA2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1261 qa2 XC0/XRA2/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1262 gnd b2 XC0/XRB2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -531,3 +531,3 @@
+-M1263 XC0/XRB2/tspc9_0/a_13_43# b2 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1264 gnd XC0/XRB2/tspc9_0/a_29_11# XC0/XRB2/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1263 XC0/XRB2/tspc9_0/a_13_43# b2 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1264 gnd XC0/XRB2/tspc9_0/a_29_11# XC0/XRB2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -535,17 +535,17 @@
+-M1265 XC0/XRB2/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1266 vddi clk XC0/XRB2/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1267 XC0/XRB2/tspc9_0/a_6_11# clk XC0/XRB2/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1268 XC0/XRB2/tspc9_0/a_29_11# XC0/XRB2/tspc9_0/a_6_11# XC0/XRB2/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1269 XC0/XRB2/inv_0/in XC0/XRB2/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1270 XC0/XRB2/tspc9_0/a_47_11# clk XC0/XRB2/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1271 qb2 XC0/XRB2/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1272 qb2 XC0/XRB2/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1273 gnd b3 XC0/XRB3/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1265 XC0/XRB2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1266 vddi clk XC0/XRB2/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1267 XC0/XRB2/tspc9_0/a_6_11# clk XC0/XRB2/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1268 XC0/XRB2/tspc9_0/a_29_11# XC0/XRB2/tspc9_0/a_6_11# XC0/XRB2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1269 XC0/XRB2/inv_0/in XC0/XRB2/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1270 XC0/XRB2/tspc9_0/a_47_11# clk XC0/XRB2/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1271 qb2 XC0/XRB2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1272 qb2 XC0/XRB2/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1273 gnd b3 XC0/XRB3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -553,3 +553,3 @@
+-M1274 XC0/XRB3/tspc9_0/a_13_43# b3 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1275 gnd XC0/XRB3/tspc9_0/a_29_11# XC0/XRB3/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1274 XC0/XRB3/tspc9_0/a_13_43# b3 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1275 gnd XC0/XRB3/tspc9_0/a_29_11# XC0/XRB3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -557,17 +557,17 @@
+-M1276 XC0/XRB3/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1277 vddi clk XC0/XRB3/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1278 XC0/XRB3/tspc9_0/a_6_11# clk XC0/XRB3/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1279 XC0/XRB3/tspc9_0/a_29_11# XC0/XRB3/tspc9_0/a_6_11# XC0/XRB3/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1280 XC0/XRB3/inv_0/in XC0/XRB3/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1281 XC0/XRB3/tspc9_0/a_47_11# clk XC0/XRB3/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1282 qb3 XC0/XRB3/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1283 qb3 XC0/XRB3/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1284 gnd a3 XC0/XRA3/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1276 XC0/XRB3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1277 vddi clk XC0/XRB3/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1278 XC0/XRB3/tspc9_0/a_6_11# clk XC0/XRB3/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1279 XC0/XRB3/tspc9_0/a_29_11# XC0/XRB3/tspc9_0/a_6_11# XC0/XRB3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1280 XC0/XRB3/inv_0/in XC0/XRB3/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1281 XC0/XRB3/tspc9_0/a_47_11# clk XC0/XRB3/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1282 qb3 XC0/XRB3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1283 qb3 XC0/XRB3/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1284 gnd a3 XC0/XRA3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -575,3 +575,3 @@
+-M1285 XC0/XRA3/tspc9_0/a_13_43# a3 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1286 gnd XC0/XRA3/tspc9_0/a_29_11# XC0/XRA3/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1285 XC0/XRA3/tspc9_0/a_13_43# a3 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1286 gnd XC0/XRA3/tspc9_0/a_29_11# XC0/XRA3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -579,21 +579,21 @@
+-M1287 XC0/XRA3/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1288 vddi clk XC0/XRA3/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1289 XC0/XRA3/tspc9_0/a_6_11# clk XC0/XRA3/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1290 XC0/XRA3/tspc9_0/a_29_11# XC0/XRA3/tspc9_0/a_6_11# XC0/XRA3/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1291 XC0/XRA3/inv_0/in XC0/XRA3/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1292 XC0/XRA3/tspc9_0/a_47_11# clk XC0/XRA3/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1293 qa3 XC0/XRA3/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1294 qa3 XC0/XRA3/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1295 XC0/XLCO/out cout0 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1296 XC0/XLCO/out cout0 vddl vddl pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1297 gnd cin1b XC1/XG40/a_6_11# gnd nfet w=1.8u l=0.18u
++M1287 XC0/XRA3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1288 vddi clk XC0/XRA3/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1289 XC0/XRA3/tspc9_0/a_6_11# clk XC0/XRA3/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1290 XC0/XRA3/tspc9_0/a_29_11# XC0/XRA3/tspc9_0/a_6_11# XC0/XRA3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1291 XC0/XRA3/inv_0/in XC0/XRA3/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1292 XC0/XRA3/tspc9_0/a_47_11# clk XC0/XRA3/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1293 qa3 XC0/XRA3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1294 qa3 XC0/XRA3/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1295 XC0/XLCO/out cout0 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1296 XC0/XLCO/out cout0 vddl vddl CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1297 gnd cin1b XC1/XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -601,3 +601,3 @@
+-M1298 XC1/XG40/a_13_43# cin1b vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1299 vddc XC1/g41b coutc vddc pfet w=1.8u l=0.18u
++M1298 XC1/XG40/a_13_43# cin1b vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1299 vddc XC1/g41b coutc vddc CMOSP w=1.8u l=0.18u
+@@ -605,9 +605,9 @@
+-M1300 XC1/XG40/a_6_11# XC1/p41b gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1301 coutc XC1/p41b XC1/XG40/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1302 coutc XC1/g41b XC1/XG40/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1303 XC1/XG30/a_13_11# XC1/p32 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1304 vddc XC1/p32 XC1/XG30/a_6_43# vddc pfet w=3.6u l=0.18u
++M1300 XC1/XG40/a_6_11# XC1/p41b gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1301 coutc XC1/p41b XC1/XG40/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1302 coutc XC1/g41b XC1/XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1303 XC1/XG30/a_13_11# XC1/p32 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1304 vddc XC1/p32 XC1/XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -615 +615 @@
+-M1305 c3b_1 g10_1 XC1/XG30/a_13_11# gnd nfet w=1.8u l=0.18u
++M1305 c3b_1 g10_1 XC1/XG30/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -617,9 +617,9 @@
+-M1306 XC1/XG30/a_6_43# g10_1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1307 gnd XC1/g32 c3b_1 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1308 c3b_1 XC1/g32 XC1/XG30/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1309 XC1/XG41/a_13_11# XC1/p43 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1310 vddc XC1/p43 XC1/XG41/a_6_43# vddc pfet w=3.6u l=0.18u
++M1306 XC1/XG30/a_6_43# g10_1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1307 gnd XC1/g32 c3b_1 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1308 c3b_1 XC1/g32 XC1/XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1309 XC1/XG41/a_13_11# XC1/p43 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1310 vddc XC1/p43 XC1/XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -627 +627 @@
+-M1311 XC1/g41b XC1/g21 XC1/XG41/a_13_11# gnd nfet w=1.8u l=0.18u
++M1311 XC1/g41b XC1/g21 XC1/XG41/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -629,7 +629,7 @@
+-M1312 XC1/XG41/a_6_43# XC1/g21 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1313 gnd XC1/g43 XC1/g41b gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1314 XC1/g41b XC1/g43 XC1/XG41/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1315 gnd cin1b XC1/XG10/a_6_11# gnd nfet w=1.8u l=0.18u
++M1312 XC1/XG41/a_6_43# XC1/g21 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1313 gnd XC1/g43 XC1/g41b gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1314 XC1/g41b XC1/g43 XC1/XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1315 gnd cin1b XC1/XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -637,3 +637,3 @@
+-M1316 XC1/XG10/a_13_43# cin1b vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1317 vddc gb1_1 g10_1 vddc pfet w=1.8u l=0.18u
++M1316 XC1/XG10/a_13_43# cin1b vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1317 vddc gb1_1 g10_1 vddc CMOSP w=1.8u l=0.18u
+@@ -641,7 +641,7 @@
+-M1318 XC1/XG10/a_6_11# pb1_1 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1319 g10_1 pb1_1 XC1/XG10/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1320 g10_1 gb1_1 XC1/XG10/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1321 gnd gb1_1 XC1/XG21/a_6_11# gnd nfet w=1.8u l=0.18u
++M1318 XC1/XG10/a_6_11# pb1_1 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1319 g10_1 pb1_1 XC1/XG10/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1320 g10_1 gb1_1 XC1/XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1321 gnd gb1_1 XC1/XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -649,3 +649,3 @@
+-M1322 XC1/XG21/a_13_43# gb1_1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1323 vddc XC1/gb2 XC1/g21 vddc pfet w=1.8u l=0.18u
++M1322 XC1/XG21/a_13_43# gb1_1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1323 vddc XC1/gb2 XC1/g21 vddc CMOSP w=1.8u l=0.18u
+@@ -653,7 +653,7 @@
+-M1324 XC1/XG21/a_6_11# XC1/pb2 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1325 XC1/g21 XC1/pb2 XC1/XG21/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1326 XC1/g21 XC1/gb2 XC1/XG21/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1327 gnd XC1/gb2 XC1/XG32/a_6_11# gnd nfet w=1.8u l=0.18u
++M1324 XC1/XG21/a_6_11# XC1/pb2 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1325 XC1/g21 XC1/pb2 XC1/XG21/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1326 XC1/g21 XC1/gb2 XC1/XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1327 gnd XC1/gb2 XC1/XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -661,3 +661,3 @@
+-M1328 XC1/XG32/a_13_43# XC1/gb2 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1329 vddc XC1/gb3 XC1/g32 vddc pfet w=1.8u l=0.18u
++M1328 XC1/XG32/a_13_43# XC1/gb2 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1329 vddc XC1/gb3 XC1/g32 vddc CMOSP w=1.8u l=0.18u
+@@ -665,7 +665,7 @@
+-M1330 XC1/XG32/a_6_11# pb3_1 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1331 XC1/g32 pb3_1 XC1/XG32/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1332 XC1/g32 XC1/gb3 XC1/XG32/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1333 gnd XC1/gb3 XC1/XG43/a_6_11# gnd nfet w=1.8u l=0.18u
++M1330 XC1/XG32/a_6_11# pb3_1 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1331 XC1/g32 pb3_1 XC1/XG32/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1332 XC1/g32 XC1/gb3 XC1/XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1333 gnd XC1/gb3 XC1/XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -673,3 +673,3 @@
+-M1334 XC1/XG43/a_13_43# XC1/gb3 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1335 vddc XC1/gb4 XC1/g43 vddc pfet w=1.8u l=0.18u
++M1334 XC1/XG43/a_13_43# XC1/gb3 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1335 vddc XC1/gb4 XC1/g43 vddc CMOSP w=1.8u l=0.18u
+@@ -677,9 +677,9 @@
+-M1336 XC1/XG43/a_6_11# pb4_1 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1337 XC1/g43 pb4_1 XC1/XG43/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1338 XC1/g43 XC1/gb4 XC1/XG43/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1339 XC1/XG20/a_13_11# cout0c gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1340 vddc cout0c XC1/XG20/a_6_43# vddc pfet w=3.6u l=0.18u
++M1336 XC1/XG43/a_6_11# pb4_1 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1337 XC1/g43 pb4_1 XC1/XG43/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1338 XC1/g43 XC1/gb4 XC1/XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1339 XC1/XG20/a_13_11# cout0c gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1340 vddc cout0c XC1/XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -687 +687 @@
+-M1341 c2b_1 XC1/p21 XC1/XG20/a_13_11# gnd nfet w=1.8u l=0.18u
++M1341 c2b_1 XC1/p21 XC1/XG20/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -689,7 +689,7 @@
+-M1342 XC1/XG20/a_6_43# XC1/p21 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1343 gnd XC1/g21 c2b_1 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1344 c2b_1 XC1/g21 XC1/XG20/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1345 gnd qb4 XC1/XP1/a_6_11# gnd nfet w=1.8u l=0.18u
++M1342 XC1/XG20/a_6_43# XC1/p21 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1343 gnd XC1/g21 c2b_1 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1344 c2b_1 XC1/g21 XC1/XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1345 gnd qb4 XC1/XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -697,3 +697,3 @@
+-M1346 XC1/XP1/a_13_43# qb4 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1347 vddc gb1_1 pb1_1 vddc pfet w=1.8u l=0.18u
++M1346 XC1/XP1/a_13_43# qb4 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1347 vddc gb1_1 pb1_1 vddc CMOSP w=1.8u l=0.18u
+@@ -701,15 +701,15 @@
+-M1348 XC1/XP1/a_6_11# qa4 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1349 pb1_1 qa4 XC1/XP1/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1350 pb1_1 gb1_1 XC1/XP1/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1351 XC1/XP41/a_13_11# XC1/p21 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1352 XC1/p41b XC1/p21 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1353 XC1/p41b XC1/p43 XC1/XP41/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1354 vddc XC1/p43 XC1/p41b vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1355 gnd qb5 XC1/XP2/a_6_11# gnd nfet w=1.8u l=0.18u
++M1348 XC1/XP1/a_6_11# qa4 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1349 pb1_1 qa4 XC1/XP1/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1350 pb1_1 gb1_1 XC1/XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1351 XC1/XP41/a_13_11# XC1/p21 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1352 XC1/p41b XC1/p21 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1353 XC1/p41b XC1/p43 XC1/XP41/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1354 vddc XC1/p43 XC1/p41b vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1355 gnd qb5 XC1/XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -717,3 +717,3 @@
+-M1356 XC1/XP2/a_13_43# qb5 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1357 vddc XC1/gb2 XC1/pb2 vddc pfet w=1.8u l=0.18u
++M1356 XC1/XP2/a_13_43# qb5 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1357 vddc XC1/gb2 XC1/pb2 vddc CMOSP w=1.8u l=0.18u
+@@ -721,7 +721,7 @@
+-M1358 XC1/XP2/a_6_11# qa5 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1359 XC1/pb2 qa5 XC1/XP2/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1360 XC1/pb2 XC1/gb2 XC1/XP2/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1361 gnd qb6 XC1/XP3/a_6_11# gnd nfet w=1.8u l=0.18u
++M1358 XC1/XP2/a_6_11# qa5 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1359 XC1/pb2 qa5 XC1/XP2/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1360 XC1/pb2 XC1/gb2 XC1/XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1361 gnd qb6 XC1/XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -729,3 +729,3 @@
+-M1362 XC1/XP3/a_13_43# qb6 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1363 vddc XC1/gb3 pb3_1 vddc pfet w=1.8u l=0.18u
++M1362 XC1/XP3/a_13_43# qb6 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1363 vddc XC1/gb3 pb3_1 vddc CMOSP w=1.8u l=0.18u
+@@ -733,7 +733,7 @@
+-M1364 XC1/XP3/a_6_11# qa6 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1365 pb3_1 qa6 XC1/XP3/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1366 pb3_1 XC1/gb3 XC1/XP3/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1367 gnd sc4 XC1/XRS0/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1364 XC1/XP3/a_6_11# qa6 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1365 pb3_1 qa6 XC1/XP3/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1366 pb3_1 XC1/gb3 XC1/XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1367 gnd sc4 XC1/XRS0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -741,3 +741,3 @@
+-M1368 XC1/XRS0/tspc9_0/a_13_43# sc4 vddo vddo pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1369 gnd XC1/XRS0/tspc9_0/a_29_11# XC1/XRS0/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1368 XC1/XRS0/tspc9_0/a_13_43# sc4 vddo vddo CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1369 gnd XC1/XRS0/tspc9_0/a_29_11# XC1/XRS0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -745,17 +745,17 @@
+-M1370 XC1/XRS0/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1371 vddo clk XC1/XRS0/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1372 XC1/XRS0/tspc9_0/a_6_11# clk XC1/XRS0/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1373 XC1/XRS0/tspc9_0/a_29_11# XC1/XRS0/tspc9_0/a_6_11# XC1/XRS0/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1374 XC1/XRS0/inv_0/in XC1/XRS0/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1375 XC1/XRS0/tspc9_0/a_47_11# clk XC1/XRS0/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1376 s4 XC1/XRS0/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1377 s4 XC1/XRS0/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1378 XC1/p21 pb1_1 gnd gnd nfet w=0.9u l=0.18u
++M1370 XC1/XRS0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1371 vddo clk XC1/XRS0/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1372 XC1/XRS0/tspc9_0/a_6_11# clk XC1/XRS0/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1373 XC1/XRS0/tspc9_0/a_29_11# XC1/XRS0/tspc9_0/a_6_11# XC1/XRS0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1374 XC1/XRS0/inv_0/in XC1/XRS0/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1375 XC1/XRS0/tspc9_0/a_47_11# clk XC1/XRS0/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1376 s4 XC1/XRS0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1377 s4 XC1/XRS0/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1378 XC1/p21 pb1_1 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -763,7 +763,7 @@
+-M1379 XC1/XP21/a_13_43# pb1_1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1380 gnd XC1/pb2 XC1/p21 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1381 XC1/p21 XC1/pb2 XC1/XP21/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1382 XC1/p32 XC1/pb2 gnd gnd nfet w=0.9u l=0.18u
++M1379 XC1/XP21/a_13_43# pb1_1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1380 gnd XC1/pb2 XC1/p21 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1381 XC1/p21 XC1/pb2 XC1/XP21/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1382 XC1/p32 XC1/pb2 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -771,7 +771,7 @@
+-M1383 XC1/XP32/a_13_43# XC1/pb2 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1384 gnd pb3_1 XC1/p32 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1385 XC1/p32 pb3_1 XC1/XP32/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1386 XC1/p43 pb3_1 gnd gnd nfet w=0.9u l=0.18u
++M1383 XC1/XP32/a_13_43# XC1/pb2 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1384 gnd pb3_1 XC1/p32 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1385 XC1/p32 pb3_1 XC1/XP32/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1386 XC1/p43 pb3_1 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -779,7 +779,7 @@
+-M1387 XC1/XP43/a_13_43# pb3_1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1388 gnd pb4_1 XC1/p43 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1389 XC1/p43 pb4_1 XC1/XP43/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1390 gnd qb7 XC1/XP4/a_6_11# gnd nfet w=1.8u l=0.18u
++M1387 XC1/XP43/a_13_43# pb3_1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1388 gnd pb4_1 XC1/p43 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1389 XC1/p43 pb4_1 XC1/XP43/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1390 gnd qb7 XC1/XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -787,3 +787,3 @@
+-M1391 XC1/XP4/a_13_43# qb7 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1392 vddc XC1/gb4 pb4_1 vddc pfet w=1.8u l=0.18u
++M1391 XC1/XP4/a_13_43# qb7 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1392 vddc XC1/gb4 pb4_1 vddc CMOSP w=1.8u l=0.18u
+@@ -791,7 +791,7 @@
+-M1393 XC1/XP4/a_6_11# qa7 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1394 pb4_1 qa7 XC1/XP4/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1395 pb4_1 XC1/gb4 XC1/XP4/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1396 gnd sc5 XC1/XRS1/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1393 XC1/XP4/a_6_11# qa7 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1394 pb4_1 qa7 XC1/XP4/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1395 pb4_1 XC1/gb4 XC1/XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1396 gnd sc5 XC1/XRS1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -799,3 +799,3 @@
+-M1397 XC1/XRS1/tspc9_0/a_13_43# sc5 vddo vddo pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1398 gnd XC1/XRS1/tspc9_0/a_29_11# XC1/XRS1/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1397 XC1/XRS1/tspc9_0/a_13_43# sc5 vddo vddo CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1398 gnd XC1/XRS1/tspc9_0/a_29_11# XC1/XRS1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -803,17 +803,17 @@
+-M1399 XC1/XRS1/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1400 vddo clk XC1/XRS1/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1401 XC1/XRS1/tspc9_0/a_6_11# clk XC1/XRS1/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1402 XC1/XRS1/tspc9_0/a_29_11# XC1/XRS1/tspc9_0/a_6_11# XC1/XRS1/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1403 XC1/XRS1/inv_0/in XC1/XRS1/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1404 XC1/XRS1/tspc9_0/a_47_11# clk XC1/XRS1/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1405 s5 XC1/XRS1/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1406 s5 XC1/XRS1/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1407 gnd sc6 XC1/XRS2/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1399 XC1/XRS1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1400 vddo clk XC1/XRS1/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1401 XC1/XRS1/tspc9_0/a_6_11# clk XC1/XRS1/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1402 XC1/XRS1/tspc9_0/a_29_11# XC1/XRS1/tspc9_0/a_6_11# XC1/XRS1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1403 XC1/XRS1/inv_0/in XC1/XRS1/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1404 XC1/XRS1/tspc9_0/a_47_11# clk XC1/XRS1/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1405 s5 XC1/XRS1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1406 s5 XC1/XRS1/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1407 gnd sc6 XC1/XRS2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -821,3 +821,3 @@
+-M1408 XC1/XRS2/tspc9_0/a_13_43# sc6 vddo vddo pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1409 gnd XC1/XRS2/tspc9_0/a_29_11# XC1/XRS2/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1408 XC1/XRS2/tspc9_0/a_13_43# sc6 vddo vddo CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1409 gnd XC1/XRS2/tspc9_0/a_29_11# XC1/XRS2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -825,17 +825,17 @@
+-M1410 XC1/XRS2/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1411 vddo clk XC1/XRS2/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1412 XC1/XRS2/tspc9_0/a_6_11# clk XC1/XRS2/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1413 XC1/XRS2/tspc9_0/a_29_11# XC1/XRS2/tspc9_0/a_6_11# XC1/XRS2/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1414 XC1/XRS2/inv_0/in XC1/XRS2/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1415 XC1/XRS2/tspc9_0/a_47_11# clk XC1/XRS2/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1416 s6 XC1/XRS2/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1417 s6 XC1/XRS2/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1418 gnd sc7 XC1/XRS3/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1410 XC1/XRS2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1411 vddo clk XC1/XRS2/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1412 XC1/XRS2/tspc9_0/a_6_11# clk XC1/XRS2/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1413 XC1/XRS2/tspc9_0/a_29_11# XC1/XRS2/tspc9_0/a_6_11# XC1/XRS2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1414 XC1/XRS2/inv_0/in XC1/XRS2/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1415 XC1/XRS2/tspc9_0/a_47_11# clk XC1/XRS2/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1416 s6 XC1/XRS2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1417 s6 XC1/XRS2/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1418 gnd sc7 XC1/XRS3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -843,3 +843,3 @@
+-M1419 XC1/XRS3/tspc9_0/a_13_43# sc7 vddo vddo pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1420 gnd XC1/XRS3/tspc9_0/a_29_11# XC1/XRS3/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1419 XC1/XRS3/tspc9_0/a_13_43# sc7 vddo vddo CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1420 gnd XC1/XRS3/tspc9_0/a_29_11# XC1/XRS3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -847,17 +847,17 @@
+-M1421 XC1/XRS3/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1422 vddo clk XC1/XRS3/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1423 XC1/XRS3/tspc9_0/a_6_11# clk XC1/XRS3/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1424 XC1/XRS3/tspc9_0/a_29_11# XC1/XRS3/tspc9_0/a_6_11# XC1/XRS3/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1425 XC1/XRS3/inv_0/in XC1/XRS3/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1426 XC1/XRS3/tspc9_0/a_47_11# clk XC1/XRS3/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1427 s7 XC1/XRS3/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1428 s7 XC1/XRS3/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1429 XC1/z3 pb4_1 gnd gnd nfet w=0.9u l=0.18u
++M1421 XC1/XRS3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1422 vddo clk XC1/XRS3/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1423 XC1/XRS3/tspc9_0/a_6_11# clk XC1/XRS3/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1424 XC1/XRS3/tspc9_0/a_29_11# XC1/XRS3/tspc9_0/a_6_11# XC1/XRS3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1425 XC1/XRS3/inv_0/in XC1/XRS3/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1426 XC1/XRS3/tspc9_0/a_47_11# clk XC1/XRS3/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1427 s7 XC1/XRS3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1428 s7 XC1/XRS3/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1429 XC1/z3 pb4_1 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -865,15 +865,15 @@
+-M1430 XC1/XS3n/a_13_43# pb4_1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1431 gnd c3b_1 XC1/z3 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1432 XC1/z3 c3b_1 XC1/XS3n/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1433 XC1/XS1n/a_13_11# XC1/pb2 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1434 XC1/x1 XC1/pb2 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1435 XC1/x1 g10_1 XC1/XS1n/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1436 vddc g10_1 XC1/x1 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1437 XC1/z2 pb3_1 gnd gnd nfet w=0.9u l=0.18u
++M1430 XC1/XS3n/a_13_43# pb4_1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1431 gnd c3b_1 XC1/z3 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1432 XC1/z3 c3b_1 XC1/XS3n/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1433 XC1/XS1n/a_13_11# XC1/pb2 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1434 XC1/x1 XC1/pb2 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1435 XC1/x1 g10_1 XC1/XS1n/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1436 vddc g10_1 XC1/x1 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1437 XC1/z2 pb3_1 gnd gnd CMOSN w=0.9u l=0.18u
+@@ -881,9 +881,9 @@
+-M1438 XC1/XS2n/a_13_43# pb3_1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1439 gnd c2b_1 XC1/z2 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1440 XC1/z2 c2b_1 XC1/XS2n/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1441 XC1/XS2o/a_13_11# pb3_1 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1442 vddc pb3_1 XC1/XS2o/a_6_43# vddc pfet w=3.6u l=0.18u
++M1438 XC1/XS2n/a_13_43# pb3_1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1439 gnd c2b_1 XC1/z2 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1440 XC1/z2 c2b_1 XC1/XS2n/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1441 XC1/XS2o/a_13_11# pb3_1 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1442 vddc pb3_1 XC1/XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -891 +891 @@
+-M1443 sc6 c2b_1 XC1/XS2o/a_13_11# gnd nfet w=1.8u l=0.18u
++M1443 sc6 c2b_1 XC1/XS2o/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -893,9 +893,9 @@
+-M1444 XC1/XS2o/a_6_43# c2b_1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1445 gnd XC1/z2 sc6 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1446 sc6 XC1/z2 XC1/XS2o/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1447 XC1/XS3o/a_13_11# pb4_1 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1448 vddc pb4_1 XC1/XS3o/a_6_43# vddc pfet w=3.6u l=0.18u
++M1444 XC1/XS2o/a_6_43# c2b_1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1445 gnd XC1/z2 sc6 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1446 sc6 XC1/z2 XC1/XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1447 XC1/XS3o/a_13_11# pb4_1 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1448 vddc pb4_1 XC1/XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
+@@ -903 +903 @@
+-M1449 sc7 c3b_1 XC1/XS3o/a_13_11# gnd nfet w=1.8u l=0.18u
++M1449 sc7 c3b_1 XC1/XS3o/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -905,15 +905,15 @@
+-M1450 XC1/XS3o/a_6_43# c3b_1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1451 gnd XC1/z3 sc7 gnd nfet w=0.9u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1452 sc7 XC1/z3 XC1/XS3o/a_6_43# vddc pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1453 XC1/XS0n/a_13_11# pb1_1 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1454 XC1/x0 pb1_1 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1455 XC1/x0 cout0c XC1/XS0n/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1456 vddc cout0c XC1/x0 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1457 gnd XC1/pb2 XC1/XS1o/a_6_11# gnd nfet w=1.8u l=0.18u
++M1450 XC1/XS3o/a_6_43# c3b_1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1451 gnd XC1/z3 sc7 gnd CMOSN w=0.9u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1452 sc7 XC1/z3 XC1/XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1453 XC1/XS0n/a_13_11# pb1_1 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1454 XC1/x0 pb1_1 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1455 XC1/x0 cout0c XC1/XS0n/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1456 vddc cout0c XC1/x0 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1457 gnd XC1/pb2 XC1/XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -921,3 +921,3 @@
+-M1458 XC1/XS1o/a_13_43# XC1/pb2 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1459 vddc XC1/x1 sc5 vddc pfet w=1.8u l=0.18u
++M1458 XC1/XS1o/a_13_43# XC1/pb2 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1459 vddc XC1/x1 sc5 vddc CMOSP w=1.8u l=0.18u
+@@ -925,7 +925,7 @@
+-M1460 XC1/XS1o/a_6_11# g10_1 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1461 sc5 g10_1 XC1/XS1o/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1462 sc5 XC1/x1 XC1/XS1o/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1463 gnd pb1_1 XC1/XS0o/a_6_11# gnd nfet w=1.8u l=0.18u
++M1460 XC1/XS1o/a_6_11# g10_1 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1461 sc5 g10_1 XC1/XS1o/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1462 sc5 XC1/x1 XC1/XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1463 gnd pb1_1 XC1/XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
+@@ -933,3 +933,3 @@
+-M1464 XC1/XS0o/a_13_43# pb1_1 vddc vddc pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1465 vddc XC1/x0 sc4 vddc pfet w=1.8u l=0.18u
++M1464 XC1/XS0o/a_13_43# pb1_1 vddc vddc CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1465 vddc XC1/x0 sc4 vddc CMOSP w=1.8u l=0.18u
+@@ -937,47 +937,47 @@
+-M1466 XC1/XS0o/a_6_11# cout0c gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1467 sc4 cout0c XC1/XS0o/a_13_43# vddc pfet w=3.6u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1468 sc4 XC1/x0 XC1/XS0o/a_6_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1469 XC1/XG1/a_13_11# qb4 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1470 gb1_1 qb4 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1471 gb1_1 qa4 XC1/XG1/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1472 vddc qa4 gb1_1 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1473 XC1/XG2/a_13_11# qb5 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1474 XC1/gb2 qb5 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1475 XC1/gb2 qa5 XC1/XG2/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1476 vddc qa5 XC1/gb2 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1477 XC1/XG3/a_13_11# qb6 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1478 XC1/gb3 qb6 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1479 XC1/gb3 qa6 XC1/XG3/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1480 vddc qa6 XC1/gb3 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1481 XC1/XLS0/out s4 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1482 XC1/XLS0/out s4 vddl vddl pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1483 XC1/XG4/a_13_11# qb7 gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1484 XC1/gb4 qb7 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1485 XC1/gb4 qa7 XC1/XG4/a_13_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1486 vddc qa7 XC1/gb4 vddc pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0p ps=0u
+-M1487 XC1/XLS1/out s5 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1488 XC1/XLS1/out s5 vddl vddl pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1489 gnd coutc XC1/XRCO/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1466 XC1/XS0o/a_6_11# cout0c gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1467 sc4 cout0c XC1/XS0o/a_13_43# vddc CMOSP w=3.6u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1468 sc4 XC1/x0 XC1/XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1469 XC1/XG1/a_13_11# qb4 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1470 gb1_1 qb4 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1471 gb1_1 qa4 XC1/XG1/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1472 vddc qa4 gb1_1 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1473 XC1/XG2/a_13_11# qb5 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1474 XC1/gb2 qb5 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1475 XC1/gb2 qa5 XC1/XG2/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1476 vddc qa5 XC1/gb2 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1477 XC1/XG3/a_13_11# qb6 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1478 XC1/gb3 qb6 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1479 XC1/gb3 qa6 XC1/XG3/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1480 vddc qa6 XC1/gb3 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1481 XC1/XLS0/out s4 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1482 XC1/XLS0/out s4 vddl vddl CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1483 XC1/XG4/a_13_11# qb7 gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1484 XC1/gb4 qb7 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1485 XC1/gb4 qa7 XC1/XG4/a_13_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1486 vddc qa7 XC1/gb4 vddc CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0p ps=0u
++M1487 XC1/XLS1/out s5 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1488 XC1/XLS1/out s5 vddl vddl CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1489 gnd coutc XC1/XRCO/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -985,3 +985,3 @@
+-M1490 XC1/XRCO/tspc9_0/a_13_43# coutc vddo vddo pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1491 gnd XC1/XRCO/tspc9_0/a_29_11# XC1/XRCO/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1490 XC1/XRCO/tspc9_0/a_13_43# coutc vddo vddo CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1491 gnd XC1/XRCO/tspc9_0/a_29_11# XC1/XRCO/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -989,25 +989,25 @@
+-M1492 XC1/XRCO/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1493 vddo clk XC1/XRCO/tspc9_0/a_29_11# vddo pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1494 XC1/XRCO/tspc9_0/a_6_11# clk XC1/XRCO/tspc9_0/a_13_43# vddo pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1495 XC1/XRCO/tspc9_0/a_29_11# XC1/XRCO/tspc9_0/a_6_11# XC1/XRCO/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1496 XC1/XRCO/inv_0/in XC1/XRCO/tspc9_0/a_29_11# vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1497 XC1/XRCO/tspc9_0/a_47_11# clk XC1/XRCO/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1498 cout XC1/XRCO/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1499 cout XC1/XRCO/inv_0/in vddo vddo pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1500 XC1/XLS2/out s6 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1501 XC1/XLS2/out s6 vddl vddl pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1502 XC1/XLS3/out s7 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1503 XC1/XLS3/out s7 vddl vddl pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1504 gnd b4 XC1/XRB0/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1492 XC1/XRCO/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1493 vddo clk XC1/XRCO/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1494 XC1/XRCO/tspc9_0/a_6_11# clk XC1/XRCO/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1495 XC1/XRCO/tspc9_0/a_29_11# XC1/XRCO/tspc9_0/a_6_11# XC1/XRCO/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1496 XC1/XRCO/inv_0/in XC1/XRCO/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1497 XC1/XRCO/tspc9_0/a_47_11# clk XC1/XRCO/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1498 cout XC1/XRCO/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1499 cout XC1/XRCO/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1500 XC1/XLS2/out s6 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1501 XC1/XLS2/out s6 vddl vddl CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1502 XC1/XLS3/out s7 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1503 XC1/XLS3/out s7 vddl vddl CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1504 gnd b4 XC1/XRB0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -1015,3 +1015,3 @@
+-M1505 XC1/XRB0/tspc9_0/a_13_43# b4 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1506 gnd XC1/XRB0/tspc9_0/a_29_11# XC1/XRB0/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1505 XC1/XRB0/tspc9_0/a_13_43# b4 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1506 gnd XC1/XRB0/tspc9_0/a_29_11# XC1/XRB0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -1019,17 +1019,17 @@
+-M1507 XC1/XRB0/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1508 vddi clk XC1/XRB0/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1509 XC1/XRB0/tspc9_0/a_6_11# clk XC1/XRB0/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1510 XC1/XRB0/tspc9_0/a_29_11# XC1/XRB0/tspc9_0/a_6_11# XC1/XRB0/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1511 XC1/XRB0/inv_0/in XC1/XRB0/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1512 XC1/XRB0/tspc9_0/a_47_11# clk XC1/XRB0/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1513 qb4 XC1/XRB0/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1514 qb4 XC1/XRB0/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1515 gnd a4 XC1/XRA0/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1507 XC1/XRB0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1508 vddi clk XC1/XRB0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1509 XC1/XRB0/tspc9_0/a_6_11# clk XC1/XRB0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1510 XC1/XRB0/tspc9_0/a_29_11# XC1/XRB0/tspc9_0/a_6_11# XC1/XRB0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1511 XC1/XRB0/inv_0/in XC1/XRB0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1512 XC1/XRB0/tspc9_0/a_47_11# clk XC1/XRB0/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1513 qb4 XC1/XRB0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1514 qb4 XC1/XRB0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1515 gnd a4 XC1/XRA0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -1037,3 +1037,3 @@
+-M1516 XC1/XRA0/tspc9_0/a_13_43# a4 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1517 gnd XC1/XRA0/tspc9_0/a_29_11# XC1/XRA0/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1516 XC1/XRA0/tspc9_0/a_13_43# a4 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1517 gnd XC1/XRA0/tspc9_0/a_29_11# XC1/XRA0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -1041,17 +1041,17 @@
+-M1518 XC1/XRA0/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1519 vddi clk XC1/XRA0/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1520 XC1/XRA0/tspc9_0/a_6_11# clk XC1/XRA0/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1521 XC1/XRA0/tspc9_0/a_29_11# XC1/XRA0/tspc9_0/a_6_11# XC1/XRA0/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1522 XC1/XRA0/inv_0/in XC1/XRA0/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1523 XC1/XRA0/tspc9_0/a_47_11# clk XC1/XRA0/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1524 qa4 XC1/XRA0/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1525 qa4 XC1/XRA0/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1526 gnd b5 XC1/XRB1/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1518 XC1/XRA0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1519 vddi clk XC1/XRA0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1520 XC1/XRA0/tspc9_0/a_6_11# clk XC1/XRA0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1521 XC1/XRA0/tspc9_0/a_29_11# XC1/XRA0/tspc9_0/a_6_11# XC1/XRA0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1522 XC1/XRA0/inv_0/in XC1/XRA0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1523 XC1/XRA0/tspc9_0/a_47_11# clk XC1/XRA0/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1524 qa4 XC1/XRA0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1525 qa4 XC1/XRA0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1526 gnd b5 XC1/XRB1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -1059,3 +1059,3 @@
+-M1527 XC1/XRB1/tspc9_0/a_13_43# b5 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1528 gnd XC1/XRB1/tspc9_0/a_29_11# XC1/XRB1/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1527 XC1/XRB1/tspc9_0/a_13_43# b5 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1528 gnd XC1/XRB1/tspc9_0/a_29_11# XC1/XRB1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -1063,17 +1063,17 @@
+-M1529 XC1/XRB1/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1530 vddi clk XC1/XRB1/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1531 XC1/XRB1/tspc9_0/a_6_11# clk XC1/XRB1/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1532 XC1/XRB1/tspc9_0/a_29_11# XC1/XRB1/tspc9_0/a_6_11# XC1/XRB1/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1533 XC1/XRB1/inv_0/in XC1/XRB1/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1534 XC1/XRB1/tspc9_0/a_47_11# clk XC1/XRB1/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1535 qb5 XC1/XRB1/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1536 qb5 XC1/XRB1/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1537 gnd a5 XC1/XRA1/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1529 XC1/XRB1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1530 vddi clk XC1/XRB1/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1531 XC1/XRB1/tspc9_0/a_6_11# clk XC1/XRB1/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1532 XC1/XRB1/tspc9_0/a_29_11# XC1/XRB1/tspc9_0/a_6_11# XC1/XRB1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1533 XC1/XRB1/inv_0/in XC1/XRB1/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1534 XC1/XRB1/tspc9_0/a_47_11# clk XC1/XRB1/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1535 qb5 XC1/XRB1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1536 qb5 XC1/XRB1/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1537 gnd a5 XC1/XRA1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -1081,3 +1081,3 @@
+-M1538 XC1/XRA1/tspc9_0/a_13_43# a5 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1539 gnd XC1/XRA1/tspc9_0/a_29_11# XC1/XRA1/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1538 XC1/XRA1/tspc9_0/a_13_43# a5 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1539 gnd XC1/XRA1/tspc9_0/a_29_11# XC1/XRA1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -1085,17 +1085,17 @@
+-M1540 XC1/XRA1/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1541 vddi clk XC1/XRA1/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1542 XC1/XRA1/tspc9_0/a_6_11# clk XC1/XRA1/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1543 XC1/XRA1/tspc9_0/a_29_11# XC1/XRA1/tspc9_0/a_6_11# XC1/XRA1/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1544 XC1/XRA1/inv_0/in XC1/XRA1/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1545 XC1/XRA1/tspc9_0/a_47_11# clk XC1/XRA1/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1546 qa5 XC1/XRA1/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1547 qa5 XC1/XRA1/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1548 gnd a6 XC1/XRA2/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1540 XC1/XRA1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1541 vddi clk XC1/XRA1/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1542 XC1/XRA1/tspc9_0/a_6_11# clk XC1/XRA1/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1543 XC1/XRA1/tspc9_0/a_29_11# XC1/XRA1/tspc9_0/a_6_11# XC1/XRA1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1544 XC1/XRA1/inv_0/in XC1/XRA1/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1545 XC1/XRA1/tspc9_0/a_47_11# clk XC1/XRA1/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1546 qa5 XC1/XRA1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1547 qa5 XC1/XRA1/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1548 gnd a6 XC1/XRA2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -1103,3 +1103,3 @@
+-M1549 XC1/XRA2/tspc9_0/a_13_43# a6 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1550 gnd XC1/XRA2/tspc9_0/a_29_11# XC1/XRA2/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1549 XC1/XRA2/tspc9_0/a_13_43# a6 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1550 gnd XC1/XRA2/tspc9_0/a_29_11# XC1/XRA2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -1107,17 +1107,17 @@
+-M1551 XC1/XRA2/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1552 vddi clk XC1/XRA2/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1553 XC1/XRA2/tspc9_0/a_6_11# clk XC1/XRA2/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1554 XC1/XRA2/tspc9_0/a_29_11# XC1/XRA2/tspc9_0/a_6_11# XC1/XRA2/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1555 XC1/XRA2/inv_0/in XC1/XRA2/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1556 XC1/XRA2/tspc9_0/a_47_11# clk XC1/XRA2/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1557 qa6 XC1/XRA2/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1558 qa6 XC1/XRA2/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1559 gnd b6 XC1/XRB2/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1551 XC1/XRA2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1552 vddi clk XC1/XRA2/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1553 XC1/XRA2/tspc9_0/a_6_11# clk XC1/XRA2/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1554 XC1/XRA2/tspc9_0/a_29_11# XC1/XRA2/tspc9_0/a_6_11# XC1/XRA2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1555 XC1/XRA2/inv_0/in XC1/XRA2/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1556 XC1/XRA2/tspc9_0/a_47_11# clk XC1/XRA2/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1557 qa6 XC1/XRA2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1558 qa6 XC1/XRA2/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1559 gnd b6 XC1/XRB2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -1125,3 +1125,3 @@
+-M1560 XC1/XRB2/tspc9_0/a_13_43# b6 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1561 gnd XC1/XRB2/tspc9_0/a_29_11# XC1/XRB2/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1560 XC1/XRB2/tspc9_0/a_13_43# b6 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1561 gnd XC1/XRB2/tspc9_0/a_29_11# XC1/XRB2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -1129,17 +1129,17 @@
+-M1562 XC1/XRB2/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1563 vddi clk XC1/XRB2/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1564 XC1/XRB2/tspc9_0/a_6_11# clk XC1/XRB2/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1565 XC1/XRB2/tspc9_0/a_29_11# XC1/XRB2/tspc9_0/a_6_11# XC1/XRB2/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1566 XC1/XRB2/inv_0/in XC1/XRB2/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1567 XC1/XRB2/tspc9_0/a_47_11# clk XC1/XRB2/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1568 qb6 XC1/XRB2/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1569 qb6 XC1/XRB2/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1570 gnd b7 XC1/XRB3/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1562 XC1/XRB2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1563 vddi clk XC1/XRB2/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1564 XC1/XRB2/tspc9_0/a_6_11# clk XC1/XRB2/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1565 XC1/XRB2/tspc9_0/a_29_11# XC1/XRB2/tspc9_0/a_6_11# XC1/XRB2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1566 XC1/XRB2/inv_0/in XC1/XRB2/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1567 XC1/XRB2/tspc9_0/a_47_11# clk XC1/XRB2/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1568 qb6 XC1/XRB2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1569 qb6 XC1/XRB2/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1570 gnd b7 XC1/XRB3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -1147,3 +1147,3 @@
+-M1571 XC1/XRB3/tspc9_0/a_13_43# b7 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1572 gnd XC1/XRB3/tspc9_0/a_29_11# XC1/XRB3/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1571 XC1/XRB3/tspc9_0/a_13_43# b7 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1572 gnd XC1/XRB3/tspc9_0/a_29_11# XC1/XRB3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -1151,17 +1151,17 @@
+-M1573 XC1/XRB3/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1574 vddi clk XC1/XRB3/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1575 XC1/XRB3/tspc9_0/a_6_11# clk XC1/XRB3/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1576 XC1/XRB3/tspc9_0/a_29_11# XC1/XRB3/tspc9_0/a_6_11# XC1/XRB3/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1577 XC1/XRB3/inv_0/in XC1/XRB3/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1578 XC1/XRB3/tspc9_0/a_47_11# clk XC1/XRB3/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1579 qb7 XC1/XRB3/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1580 qb7 XC1/XRB3/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1581 gnd a7 XC1/XRA3/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1573 XC1/XRB3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1574 vddi clk XC1/XRB3/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1575 XC1/XRB3/tspc9_0/a_6_11# clk XC1/XRB3/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1576 XC1/XRB3/tspc9_0/a_29_11# XC1/XRB3/tspc9_0/a_6_11# XC1/XRB3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1577 XC1/XRB3/inv_0/in XC1/XRB3/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1578 XC1/XRB3/tspc9_0/a_47_11# clk XC1/XRB3/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1579 qb7 XC1/XRB3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1580 qb7 XC1/XRB3/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1581 gnd a7 XC1/XRA3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -1169,3 +1169,3 @@
+-M1582 XC1/XRA3/tspc9_0/a_13_43# a7 vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1583 gnd XC1/XRA3/tspc9_0/a_29_11# XC1/XRA3/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1582 XC1/XRA3/tspc9_0/a_13_43# a7 vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1583 gnd XC1/XRA3/tspc9_0/a_29_11# XC1/XRA3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -1173,21 +1173,21 @@
+-M1584 XC1/XRA3/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1585 vddi clk XC1/XRA3/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1586 XC1/XRA3/tspc9_0/a_6_11# clk XC1/XRA3/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1587 XC1/XRA3/tspc9_0/a_29_11# XC1/XRA3/tspc9_0/a_6_11# XC1/XRA3/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1588 XC1/XRA3/inv_0/in XC1/XRA3/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1589 XC1/XRA3/tspc9_0/a_47_11# clk XC1/XRA3/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1590 qa7 XC1/XRA3/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1591 qa7 XC1/XRA3/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1592 XC1/XLCO/out cout gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1593 XC1/XLCO/out cout vddl vddl pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1594 gnd cin XRCI0/tspc9_0/a_6_11# gnd nfet w=0.9u l=0.18u
++M1584 XC1/XRA3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1585 vddi clk XC1/XRA3/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1586 XC1/XRA3/tspc9_0/a_6_11# clk XC1/XRA3/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1587 XC1/XRA3/tspc9_0/a_29_11# XC1/XRA3/tspc9_0/a_6_11# XC1/XRA3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1588 XC1/XRA3/inv_0/in XC1/XRA3/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1589 XC1/XRA3/tspc9_0/a_47_11# clk XC1/XRA3/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1590 qa7 XC1/XRA3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1591 qa7 XC1/XRA3/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1592 XC1/XLCO/out cout gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1593 XC1/XLCO/out cout vddl vddl CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1594 gnd cin XRCI0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
+@@ -1195,3 +1195,3 @@
+-M1595 XRCI0/tspc9_0/a_13_43# cin vddi vddi pfet w=3.6u l=0.18u
+-+  ad=1.944p pd=8.28u as=0p ps=0u
+-M1596 gnd XRCI0/tspc9_0/a_29_11# XRCI0/tspc9_0/a_47_11# gnd nfet w=1.8u l=0.18u
++M1595 XRCI0/tspc9_0/a_13_43# cin vddi vddi CMOSP w=3.6u l=0.18u
+++  ad=1.944p pd=8.28u as=0p ps=0u
++M1596 gnd XRCI0/tspc9_0/a_29_11# XRCI0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
+@@ -1199,23 +1199,23 @@
+-M1597 XRCI0/tspc9_0/a_21_11# clk gnd gnd nfet w=1.8u l=0.18u
+-+  ad=0.972p pd=4.68u as=0p ps=0u
+-M1598 vddi clk XRCI0/tspc9_0/a_29_11# vddi pfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1599 XRCI0/tspc9_0/a_6_11# clk XRCI0/tspc9_0/a_13_43# vddi pfet w=3.6u l=0.18u
+-+  ad=1.62p pd=8.1u as=0p ps=0u
+-M1600 XRCI0/tspc9_0/a_29_11# XRCI0/tspc9_0/a_6_11# XRCI0/tspc9_0/a_21_11# gnd nfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1601 XRCI0/inv_0/in XRCI0/tspc9_0/a_29_11# vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1602 XRCI0/tspc9_0/a_47_11# clk XRCI0/inv_0/in gnd nfet w=1.8u l=0.18u
+-+  ad=0p pd=0u as=0.81p ps=4.5u
+-M1603 qcin0 XRCI0/inv_0/in gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1604 qcin0 XRCI0/inv_0/in vddi vddi pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1605 cinb0 qcin0 gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1606 cinb0 qcin0 vddc vddc pfet w=1.8u l=0.18u
+-+  ad=0.81p pd=4.5u as=0p ps=0u
+-M1607 cin1b cout0c gnd gnd nfet w=0.9u l=0.18u
+-+  ad=0.405p pd=2.7u as=0p ps=0u
+-M1608 cin1b cout0c vddc vddc pfet w=1.8u l=0.18u
++M1597 XRCI0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
+++  ad=0.972p pd=4.68u as=0p ps=0u
++M1598 vddi clk XRCI0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1599 XRCI0/tspc9_0/a_6_11# clk XRCI0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
+++  ad=1.62p pd=8.1u as=0p ps=0u
++M1600 XRCI0/tspc9_0/a_29_11# XRCI0/tspc9_0/a_6_11# XRCI0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1601 XRCI0/inv_0/in XRCI0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1602 XRCI0/tspc9_0/a_47_11# clk XRCI0/inv_0/in gnd CMOSN w=1.8u l=0.18u
+++  ad=0p pd=0u as=0.81p ps=4.5u
++M1603 qcin0 XRCI0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1604 qcin0 XRCI0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1605 cinb0 qcin0 gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1606 cinb0 qcin0 vddc vddc CMOSP w=1.8u l=0.18u
+++  ad=0.81p pd=4.5u as=0p ps=0u
++M1607 cin1b cout0c gnd gnd CMOSN w=0.9u l=0.18u
+++  ad=0.405p pd=2.7u as=0p ps=0u
++M1608 cin1b cout0c vddc vddc CMOSP w=1.8u l=0.18u
+RESULT: OK, 609 device line(s) changed, only field 6 (model name) differs

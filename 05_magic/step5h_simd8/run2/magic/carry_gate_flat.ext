@@ -1,0 +1,41 @@
+timestamp 1795283644
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+node "a_37_11#" 22 0 37 11 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XNG/y" 53 3.55271e-15 37 43 pdif 100 50 120 52 0 0 0 0 0 0 0 0 0 0 240 128 0 0 0 0 0 0 0 0 0 0
+equiv "XNG/y" "cin1b"
+node "XNG/a" 207 3.24185e-14 43 8 p 0 0 0 0 0 0 0 0 0 0 146 130 0 0 42 26 0 0 0 0 0 0 0 0 0 0
+equiv "XNG/a" "cout0"
+node "XNG/b" 252 -1.56319e-13 13 11 ndif 50 30 100 50 0 0 0 0 0 0 146 130 0 0 310 146 0 0 0 0 0 0 0 0 0 0
+equiv "XNG/b" "XIM/out"
+equiv "XNG/b" "modeb"
+node "XIM/in" 207 7.14984e-14 6 34 p 0 0 0 0 0 0 0 0 0 0 146 130 0 0 42 26 0 0 0 0 0 0 0 0 0 0
+equiv "XIM/in" "mode"
+node "XNG/gnd" 102 72.144 0 0 pw 150 80 32 32 0 0 0 0 2072 186 0 0 0 0 592 200 0 0 0 0 0 0 0 0 0 0
+equiv "XNG/gnd" "XIM/gnd"
+equiv "XNG/gnd" "gnd"
+node "XNG/vdd" 1113 3278.19 0 37 nw 32 32 300 150 3192 226 0 0 0 0 0 0 0 0 964 386 0 0 0 0 0 0 0 0 0 0
+equiv "XNG/vdd" "XIM/vdd"
+equiv "XNG/vdd" "vdd"
+cap "XNG/a" "XNG/b" 67.986
+cap "XNG/y" "a_37_11#" 17.928
+cap "XNG/y" "XNG/b" 82.476
+cap "XNG/vdd" "XNG/b" 417.773
+cap "XNG/vdd" "XIM/in" 154.444
+cap "XNG/gnd" "XNG/b" 416.438
+cap "XNG/y" "XNG/a" 227.778
+cap "XNG/gnd" "XIM/in" 181.68
+cap "XNG/vdd" "XNG/a" 154.444
+cap "XNG/y" "XNG/vdd" 435.994
+cap "XNG/gnd" "XNG/a" 123.58
+cap "XIM/in" "XNG/b" 82.476
+cap "XNG/y" "XNG/gnd" 145.888
+fet nfet 43 11 44 12 40 44 "XNG/gnd" "XNG/a" 4 0 "a_37_11#" 20 0 "XNG/y" 20 0
+fet nfet 35 11 36 12 40 44 "XNG/gnd" "XNG/b" 4 0 "XNG/gnd" 20 0 "a_37_11#" 20 0
+fet nfet 11 11 12 12 20 24 "XNG/gnd" "XIM/in" 4 0 "XNG/gnd" 10 0 "XNG/b" 10 0
+fet pfet 43 43 44 44 40 44 "XNG/vdd" "XNG/a" 4 0 "XNG/y" 20 0 "XNG/vdd" 20 0
+fet pfet 35 43 36 44 40 44 "XNG/vdd" "XNG/b" 4 0 "XNG/vdd" 20 0 "XNG/y" 20 0
+fet pfet 11 43 12 44 40 44 "XNG/vdd" "XIM/in" 4 0 "XNG/vdd" 20 0 "XNG/b" 20 0

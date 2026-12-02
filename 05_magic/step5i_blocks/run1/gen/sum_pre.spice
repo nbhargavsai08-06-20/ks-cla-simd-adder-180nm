@@ -1,0 +1,11 @@
+* sum_pre.spice - pre-layout sum block from 04_spice/cla4/lib/cells_4f.sp (Bhargav Sai N, 2025102032)
+.subckt sum_top c2b c3b g10 pb1 pb2 pb3 pb4 qcin s0 s1 s2 s3 vddc gnd
+XS0n qcin pb1 x0 vddc gnd nand2
+XS0o qcin pb1 x0 s0 vddc gnd oai21
+XS1n g10 pb2 x1 vddc gnd nand2
+XS1o g10 pb2 x1 s1 vddc gnd oai21
+XS2n c2b pb3 z2 vddc gnd nor2
+XS2o c2b pb3 z2 s2 vddc gnd aoi21
+XS3n c3b pb4 z3 vddc gnd nor2
+XS3o c3b pb4 z3 s3 vddc gnd aoi21
+.ends sum_top

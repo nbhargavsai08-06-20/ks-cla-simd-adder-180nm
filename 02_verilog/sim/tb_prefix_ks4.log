@@ -1,0 +1,12 @@
+VCD info: dumpfile tb_prefix_ks4.vcd opened for output.
+---- sample vectors: c[3:0] = {c4,c3,c2,c1} ----
+A=1111 B=0000 cin=0 : c=0000  (expect 0000)
+A=1111 B=0000 cin=1 : c=1111  (expect 1111, carry runs through all levels)
+A=1111 B=0001 cin=0 : c=1111  (expect 1111)
+A=1111 B=1111 cin=0 : c=1111  (expect 1111, all generate)
+A=0000 B=0000 cin=0 : c=0000  (expect 0000)
+--------------------------------------------------
+Part A (arithmetic reference, valid P/G) : 512 vectors, 0 errors
+Part B (ripple reference, all raw g/p)   : 1024 vectors, 0 errors
+PASS: prefix_ks4, 1536/1536 vectors correct
+tb/tb_prefix_ks4.v:112: $finish called at 1541000 (1ps)

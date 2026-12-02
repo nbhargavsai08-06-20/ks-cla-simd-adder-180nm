@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Bhargav Sai N, 2025102032 - saved GTKWave view
+[*]
+[dumpfile] "../../02_verilog/sim/tb_carry_gate.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+*-11.750000 -1 1000 6000 11000 16000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[markername] A00
+[markername] B01 pass
+[markername] C10
+[markername] D11 block
+[signals_width] 350
+@200
+---- inputs ---
+@28
+tb_carry_gate.simd_mode
+tb_carry_gate.cout0
+@200
+---- output and truth-table reference ---
+@28
+tb_carry_gate.cin1
+tb_carry_gate.exp_cin1
+[pattern_trace] 1
+[pattern_trace] 0

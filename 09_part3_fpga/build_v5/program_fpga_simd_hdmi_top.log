@@ -1,0 +1,79 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 25-oct-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec  2 16:33:32 2026
+# Process ID         : 37112
+# Current directory  : C:/Sem 3/vlsi_pro/09_part3_fpga
+# Command line       : vivado.exe -mode batch -nojournal -log build_v5\program_fpga_simd_hdmi_top.log -source scripts\program.tcl -tclargs build_v5\fpga_simd_hdmi_top.bit
+# Log file           : C:/Sem 3/vlsi_pro/09_part3_fpga/build_v5/program_fpga_simd_hdmi_top.log
+# Journal file       : 
+# Running On         : Bhargav08
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-14650HX
+# CPU Frequency      : 2419 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 16869 MB
+# Swap memory        : 26843 MB
+# Total Virtual      : 43712 MB
+# Available Virtual  : 18561 MB
+#-----------------------------------------------------------
+source {scripts\program.tcl}
+# set bit [file normalize [lindex $argv 0]]
+# if {![file exists $bit]} { error "PROGRAM: bitstream not found: $bit" }
+# open_hw_manager
+open_hw_manager: Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 596.602 ; gain = 273.254
+# connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2026.1
+  **** Build date : May 29 2026 at 14:55:19
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx cs_server v2026.1
+  **** Build Info : #60 | 2026-06-15 19:15 UTC | a9691a9
+    ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 602.582 ; gain = 5.980
+# set targets [get_hw_targets *]
+# puts "PROGRAM: targets = $targets"
+PROGRAM: targets = localhost:3121/xilinx_tcf/Xilinx/887235230375A
+# if {[llength $targets] == 0} { error "PROGRAM: no JTAG cable found - is the board plugged in and switched on?" }
+# current_hw_target [lindex $targets 0]
+# open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/887235230375A
+# set devs [get_hw_devices xc7s50*]
+# puts "PROGRAM: devices = [get_hw_devices]"
+PROGRAM: devices = xc7s50_0
+# if {[llength $devs] == 0} { error "PROGRAM: no xc7s50 on the JTAG chain" }
+# set dev [lindex $devs 0]
+# current_hw_device $dev
+# refresh_hw_device -update_hw_probes false $dev
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+# set_property PROGRAM.FILE $bit $dev
+# program_hw_devices $dev
+INFO: [Labtools 27-3164] End of startup status: HIGH
+# refresh_hw_device $dev
+INFO: [Labtools 27-1434] Device xc7s50 (JTAG device index = 0) is programmed with a design that has no supported soft debug core(s) in it.
+# if {[catch {set done [get_property REGISTER.CONFIG_STATUS.BIT14_DONE_PIN $dev]}]} { set done "?" }
+# puts "PROGRAM: OK DONE_PIN=$done file=$bit"
+PROGRAM: OK DONE_PIN=1 file=C:/Sem 3/vlsi_pro/09_part3_fpga/build_v5/fpga_simd_hdmi_top.bit
+# close_hw_target
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3121/xilinx_tcf/Xilinx/887235230375A
+# disconnect_hw_server
+# close_hw_manager
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  2 16:33:51 2026...

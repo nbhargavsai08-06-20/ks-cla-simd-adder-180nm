@@ -1,0 +1,21 @@
+FAILCHK simd8_pre_sweep_m1_T600 reg k=52 sc2 expect=0 got=1.764679
+FAILCHK simd8_pre_sweep_m1_T600 reg k=52 sc3 expect=0 got=1.800005
+FAILCHK simd8_pre_sweep_m1_T600 reg k=52 sc6 expect=0 got=1.228268
+FAILCHK simd8_pre_sweep_m1_T600 reg k=52 sc7 expect=0 got=1.800005
+FAILCHK simd8_pre_sweep_m1_T600 reg k=55 sc2 expect=0 got=1.799835
+FAILCHK simd8_pre_sweep_m1_T600 reg k=56 sc3 expect=1 got=2.963736e-07
+FAILCHK simd8_pre_sweep_m1_T600 reg k=58 sc2 expect=0 got=1.799818
+FAILCHK simd8_pre_sweep_m1_T600 reg k=61 sc2 expect=0 got=1.799834
+FAILCHK simd8_pre_sweep_m1_T600 reg k=61 sc3 expect=0 got=1.80108
+FAILCHK simd8_pre_sweep_m1_T600 reg k=63 sc2 expect=0 got=1.800033
+FAILCHK simd8_pre_sweep_m1_T600 reg k=63 sc3 expect=0 got=1.800003
+FAILCHK simd8_pre_sweep_m1_T600 reg k=64 sc2 expect=1 got=0.02262655
+FAILCHK simd8_pre_sweep_m1_T600 reg k=67 sc2 expect=0 got=1.800056
+FAILCHK simd8_pre_sweep_m1_T600 reg k=67 sc3 expect=0 got=1.800006
+FAILCHK simd8_pre_sweep_m1_T600 reg k=67 sc6 expect=0 got=1.800056
+FAILCHK simd8_pre_sweep_m1_T600 reg k=67 sc7 expect=0 got=1.800006
+FAILCHK simd8_pre_sweep_m1_T600 reg k=69 sc2 expect=0 got=1.800035
+FAILCHK simd8_pre_sweep_m1_T600 reg k=69 sc3 expect=0 got=1.800997
+FAILCHK simd8_pre_sweep_m1_T600 reg k=70 sc2 expect=1 got=1.145702
+FAILCHK simd8_pre_sweep_m1_T600 reg k=73 sc2 expect=1 got=-0.0001053182
+CHECK_RESULT simd8_pre_sweep_m1_T600 checks=740 failures=20

@@ -1,0 +1,34 @@
+Capacitance totals from nand2.ext [Meas, Magic extraction, style TSMC0.18um(tsmc18)from:t11b]
+
+Coupling capacitors (.ext aF | ext2spice fF as printed):
+   vdd        - y         :   435.994 aF | 0.44 fF
+   a          - y         :   227.778 aF | 0.23 fF
+   gnd        - b         :   178.564 aF | 0.18 fF
+   vdd        - a         :   154.444 aF | 0.15 fF
+   vdd        - b         :   154.444 aF | 0.15 fF
+   gnd        - y         :   145.888 aF | 0.15 fF
+   gnd        - a         :   123.580 aF | 0.12 fF
+   b          - y         :    82.476 aF | 0.08 fF
+   b          - a         :    67.986 aF | 0.07 fF
+   a_13_11#   - y         :    17.928 aF | 0.02 fF
+
+Node capacitance to substrate (.ext node field), and subcap lines:
+   a_13_11#  :            0 aF
+   y         :    3.553e-15 aF
+   a         :    3.242e-14 aF
+   b         :     7.15e-14 aF
+   gnd       :         48.1 aF
+   vdd       :         1880 aF
+
+Coupling capacitance attached to each net (.ext aF vs the rounded netlist), plus substrate capacitance:
+   net         .ext coupling aF  netlist fF  rounding diff aF  substrate aF (.ext)
+   a_13_11#              17.928       0.020             2.072                    0
+   y                    910.064       0.920             9.936            3.553e-15
+   a                    573.788       0.570            -3.788            3.242e-14
+   b                    483.470       0.480            -3.470             7.15e-14
+   gnd                  448.032       0.450             1.968                 48.1
+   vdd                  744.882       0.740            -4.882                 1880
+
+Output net y wiring load (all caps on "y", .ext): 910.064 aF = 0.9101 fF
+Internal net a_13_11# wiring load (.ext): 17.928 aF = 0.0179 fF
+RESULT: OK, 10 coupling caps in .ext, 10 capacitors in the netlist; y total 0.9101 fF, a_13_11# total 0.0179 fF

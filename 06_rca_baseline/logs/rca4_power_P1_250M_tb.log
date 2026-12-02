@@ -1,0 +1,252 @@
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * rca4_power_p1_250m_tb.sp - rca baseline power case p1 at t = 4000.0 ps, all supplies separate (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                           0
+a1                                           0
+a2                                           0
+a3                                           0
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+cin                                          0
+xdut.xra0.s1                               1.8
+xdut.xra0.x                                1.8
+xdut.xra0.y                                1.8
+xdut.xra0.s2                           1.41588
+xdut.nqa0                             0.372202
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                               1.8
+xdut.xra1.x                                1.8
+xdut.xra1.y                                1.8
+xdut.xra1.s2                           1.41588
+xdut.nqa1                             0.372202
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                               1.8
+xdut.xra2.x                                1.8
+xdut.xra2.y                                1.8
+xdut.xra2.s2                           1.41588
+xdut.nqa2                             0.372202
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                               1.8
+xdut.xra3.x                                1.8
+xdut.xra3.y                                1.8
+xdut.xra3.s2                           1.41588
+xdut.nqa3                             0.372202
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.p2t                     7.06225e-09
+xdut.xcore.g2t                             1.8
+xdut.xcore.p4t                     7.06225e-09
+xdut.xcore.g4t                             1.8
+xdut.xcore.c1                              1.8
+xdut.xcore.xc1.n1                  6.66767e-09
+xdut.xcore.xc1.p1                          1.8
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xc2.n1                  1.26606e-08
+xdut.xcore.xc2.p1                          1.8
+xdut.xcore.c3                              1.8
+xdut.xcore.xc3.n1                  6.66767e-09
+xdut.xcore.xc3.p1                          1.8
+xdut.xcore.c4b                     1.26606e-08
+xdut.xcore.xc4.n1                  1.26606e-08
+xdut.xcore.xc4.p1                          1.8
+xdut.c4                                    1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                          1.8
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.x                   1.45062e-08
+xdut.xcore.xs3.n0                   7.2531e-09
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  3.33384e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10595e-06
+vddc#branch                       -4.67627e-10
+vddi#branch                       -1.30145e-06
+
+ Reference value :  4.35864e-10 Reference value :  1.12586e-09 Reference value :  1.82986e-09 Reference value :  2.41250e-09 Reference value :  3.10950e-09 Reference value :  3.72850e-09 Reference value :  4.34050e-09 Reference value :  4.90150e-09 Reference value :  5.51850e-09 Reference value :  6.10850e-09 Reference value :  6.67250e-09 Reference value :  7.35250e-09 Reference value :  7.98650e-09 Reference value :  8.58250e-09 Reference value :  9.28350e-09 Reference value :  9.96750e-09 Reference value :  1.05235e-08 Reference value :  1.11355e-08 Reference value :  1.17655e-08 Reference value :  1.23415e-08 Reference value :  1.29365e-08 Reference value :  1.35305e-08 Reference value :  1.40975e-08 Reference value :  1.46415e-08 Reference value :  1.52395e-08 Reference value :  1.58345e-08 Reference value :  1.64745e-08 Reference value :  1.71665e-08 Reference value :  1.77945e-08 Reference value :  1.83475e-08 Reference value :  1.89425e-08 Reference value :  1.95005e-08 Reference value :  2.00515e-08 Reference value :  2.06385e-08 Reference value :  2.12425e-08 Reference value :  2.18695e-08 Reference value :  2.24005e-08 Reference value :  2.29735e-08 Reference value :  2.35825e-08 Reference value :  2.41415e-08 Reference value :  2.47475e-08 Reference value :  2.53475e-08 Reference value :  2.59425e-08 Reference value :  2.64425e-08 Reference value :  2.70095e-08 Reference value :  2.75475e-08 Reference value :  2.80655e-08 Reference value :  2.86375e-08 Reference value :  2.92355e-08 Reference value :  2.97995e-08 Reference value :  3.02585e-08 Reference value :  3.08505e-08 Reference value :  3.14505e-08 Reference value :  3.20735e-08 Reference value :  3.26755e-08 Reference value :  3.32045e-08 Reference value :  3.37685e-08 Reference value :  3.43175e-08 Reference value :  3.49285e-08 Reference value :  3.55695e-08 Reference value :  3.61685e-08 Reference value :  3.67975e-08 Reference value :  3.74515e-08 Reference value :  3.80785e-08 Reference value :  3.86555e-08 Reference value :  3.92405e-08 Reference value :  3.98265e-08 Reference value :  4.03075e-08 Reference value :  4.07695e-08 Reference value :  4.13005e-08 Reference value :  4.19055e-08 Reference value :  4.23905e-08 Reference value :  4.29385e-08 Reference value :  4.34265e-08 Reference value :  4.39315e-08 Reference value :  4.44525e-08 Reference value :  4.50275e-08 Reference value :  4.56835e-08 Reference value :  4.62475e-08 Reference value :  4.67455e-08 Reference value :  4.74255e-08 Reference value :  4.80475e-08 Reference value :  4.86675e-08 Reference value :  4.92915e-08 Reference value :  4.99255e-08 Reference value :  5.04855e-08 Reference value :  5.11335e-08 Reference value :  5.17905e-08 Reference value :  5.23685e-08 Reference value :  5.29965e-08 Reference value :  5.36575e-08 Reference value :  5.42425e-08 Reference value :  5.48325e-08 Reference value :  5.54485e-08 Reference value :  5.60655e-08 Reference value :  5.67035e-08 Reference value :  5.73665e-08 Reference value :  5.80285e-08 Reference value :  5.85635e-08 Reference value :  5.91475e-08 Reference value :  5.97755e-08 Reference value :  6.04035e-08 Reference value :  6.10435e-08 Reference value :  6.16515e-08 Reference value :  6.22235e-08 Reference value :  6.28015e-08 Reference value :  6.34385e-08 Reference value :  6.39985e-08
+No. of Data Rows : 64291
+Warning: p_dut is a scalar - interpolation is not possible
+Warning: p_dat is a scalar - interpolation is not possible
+Warning: e_dat is a scalar - interpolation is not possible
+Warning: p_clk is a scalar - interpolation is not possible
+Warning: e_clk is a scalar - interpolation is not possible
+Warning: p_vddl is a scalar - interpolation is not possible
+Warning: q_vddl is a scalar - interpolation is not possible
+Warning: p_vddo is a scalar - interpolation is not possible
+Warning: q_vddo is a scalar - interpolation is not possible
+Warning: p_vddc is a scalar - interpolation is not possible
+Warning: q_vddc is a scalar - interpolation is not possible
+Warning: p_vddi is a scalar - interpolation is not possible
+Warning: q_vddi is a scalar - interpolation is not possible
+Warning: clkchk is a scalar - interpolation is not possible
+clkchk              =  1.000000e-08
+q_vddi              =  -2.61786e-12 from=  1.00000e-08 to=  5.00000e-08
+p_vddi = 1.178037e-04
+q_vddc              =  -2.72976e-12 from=  1.00000e-08 to=  5.00000e-08
+p_vddc = 1.228392e-04
+q_vddo              =  -2.22314e-12 from=  1.00000e-08 to=  5.00000e-08
+p_vddo = 1.000412e-04
+q_vddl              =  -1.08118e-13 from=  1.00000e-08 to=  5.00000e-08
+p_vddl = 4.865315e-06
+e_clk               =  1.06164e-12 from=  1.00000e-08 to=  5.00000e-08
+p_clk = 2.654105e-05
+e_dat               =  4.23058e-14 from=  1.00000e-08 to=  5.00000e-08
+p_dat = 1.057645e-06
+p_dut = 3.406841e-04
+FUNC_RESULT power_P1_250M checks=120 failures=0 registered_failures=0 core_window_failures=0
+Note: Simulation executed from .control section 

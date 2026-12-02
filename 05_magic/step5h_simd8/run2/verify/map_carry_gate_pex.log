@@ -1,0 +1,22 @@
+model-name mapping carry_gate_pex_sel.spice -> carry_gate_sim_pex.spice
+--- carry_gate_pex_sel.spice
++++ carry_gate_sim_pex.spice
+@@ -4 +4 @@
+-M1000 modeb mode gnd gnd nfet w=0.9u l=0.18u
++M1000 modeb mode gnd gnd CMOSN w=0.9u l=0.18u
+@@ -6 +6 @@
+-M1001 modeb mode vdd vdd pfet w=1.8u l=0.18u
++M1001 modeb mode vdd vdd CMOSP w=1.8u l=0.18u
+@@ -8 +8 @@
+-M1002 XNG/a_13_11# modeb gnd gnd nfet w=1.8u l=0.18u
++M1002 XNG/a_13_11# modeb gnd gnd CMOSN w=1.8u l=0.18u
+@@ -10 +10 @@
+-M1003 cin1b modeb vdd vdd pfet w=1.8u l=0.18u
++M1003 cin1b modeb vdd vdd CMOSP w=1.8u l=0.18u
+@@ -12 +12 @@
+-M1004 cin1b cout0 XNG/a_13_11# gnd nfet w=1.8u l=0.18u
++M1004 cin1b cout0 XNG/a_13_11# gnd CMOSN w=1.8u l=0.18u
+@@ -14 +14 @@
+-M1005 vdd cout0 cin1b vdd pfet w=1.8u l=0.18u
++M1005 vdd cout0 cin1b vdd CMOSP w=1.8u l=0.18u
+RESULT: OK, 6 device line(s) changed, only field 6 (model name) differs

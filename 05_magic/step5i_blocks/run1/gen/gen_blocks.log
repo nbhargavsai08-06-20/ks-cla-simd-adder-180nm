@@ -1,0 +1,4 @@
+pg: 9 cells, bbox 74,188 676,282 (602x94 lambda), 42 devices, in ['qa0', 'qa1', 'qa2', 'qa3', 'qb0', 'qb1', 'qb2', 'qb3', 'qcin'], out ['cinb', 'gb1', 'gb2', 'gb3', 'gb4', 'pb1', 'pb2', 'pb3', 'pb4'], shapes 210 (dropped 53), missing labels []
+carry: 12 cells, bbox 21,94 652,282 (631x188 lambda), 64 devices, in ['cinb', 'gb1', 'gb2', 'gb3', 'gb4', 'pb1', 'pb2', 'pb3', 'pb4', 'qcin'], out ['c2b', 'c3b', 'c4', 'g10'], shapes 282 (dropped 25), missing labels []
+sum: 8 cells, bbox 74,94 610,282 (536x188 lambda), 40 devices, in ['c2b', 'c3b', 'g10', 'pb1', 'pb2', 'pb3', 'pb4', 'qcin'], out ['s0', 's1', 's2', 's3'], shapes 165 (dropped 52), missing labels []
+RESULT: OK

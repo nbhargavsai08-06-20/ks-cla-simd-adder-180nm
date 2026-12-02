@@ -1,0 +1,1030 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * l0_shared_tb.sp  --  step 4d: l0 xnor sharing the existing g_bar nand2, and realistic l0 load
+
+==== RUN 1: ldiff = 0 (primary) ====
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd0                                       1.8
+vdd1                                       1.8
+vdd2                                       1.8
+vdd3                                       1.8
+vdd4                                       1.8
+vddl                                       1.8
+lo                                           0
+hi                                         1.8
+a                                            0
+b                                            0
+xs0.x                                      1.8
+xs0.n0                                0.037844
+pb0                                        1.8
+xs0.n1                                 1.39843
+xs0.p1                                     1.8
+f0                                 7.06226e-09
+gb1                                        1.8
+xn1.n0                                0.037844
+pb1                                        1.8
+xo1.n1                                 1.39843
+xo1.p1                                     1.8
+f1                                 7.06226e-09
+g1o                                        1.8
+xl1.n1                                 1.39843
+xl1.p1                                     1.8
+f1g                                7.06226e-09
+gb2                                        1.8
+xn2.n0                                0.037844
+pb2                                        1.8
+xo2.n1                                 1.39843
+xo2.p1                                     1.8
+g10                                1.93332e-08
+xl2g.n1                             9.6666e-09
+xl2g.p1                               0.429502
+f2g                                        1.8
+p21                                1.17623e-08
+xl2p.q0                               0.429502
+f2p                                        1.8
+xl2s.x                             1.45062e-08
+xl2s.n0                             7.2531e-09
+s0                                         1.8
+xl2s.n1                            3.33384e-09
+xl2s.p1                                    1.8
+f2s                                7.06225e-09
+gb3                                        1.8
+xn3.n0                                0.037844
+g3o                                        1.8
+xl3.n1                                 1.39843
+xl3.p1                                     1.8
+f3g                                7.06226e-09
+gb4                                        1.8
+xn4.n0                                0.037844
+pb4                                        1.8
+xo4.n1                                 1.39843
+xo4.p1                                     1.8
+g21                                1.93332e-08
+xl4a.n1                             9.6666e-09
+xl4a.p1                               0.429502
+f4a                                        1.8
+g32                                1.93332e-08
+xl4b.n1                             9.6666e-09
+xl4b.p1                               0.429502
+f4b                                        1.8
+p21b                               1.26606e-08
+xl4c.q0                                    1.8
+f4c                                        1.8
+p32                                1.17623e-08
+xl4d.q0                               0.429502
+f4d                                        1.8
+xl4s.x                             1.45062e-08
+xl4s.n0                             7.2531e-09
+s1                                         1.8
+xl4s.n1                            3.33384e-09
+xl4s.p1                                    1.8
+f4s                                7.12264e-09
+vb#branch                                    0
+va#branch                                    0
+vhi#branch                                   0
+vlo#branch                                   0
+vddl#branch                       -4.08011e-10
+vdd4#branch                       -4.17548e-11
+vdd3#branch                        -6.5033e-12
+vdd2#branch                       -4.17548e-11
+vdd1#branch                       -4.17549e-11
+vdd0#branch                       -4.17549e-11
+
+
+No. of Data Rows : 43260
+---- final values of p_bar and g_bar in every circuit, 0.5-0.9 ns after each edge of cycle 2 ----
+v_c0_e1             =  1.256688e-06 from=  1.550000e-08 to=  1.590050e-08
+vg_c0_e1            =  1.799842e+00 from=  1.550000e-08 to=  1.590050e-08
+v_c1_e1             =  1.091565e-06 from=  1.550000e-08 to=  1.590050e-08
+vg_c1_e1            =  1.799840e+00 from=  1.550000e-08 to=  1.590050e-08
+v_c2_e1             =  1.927406e-04 from=  1.550000e-08 to=  1.590050e-08
+vg_c2_e1            =  1.799978e+00 from=  1.550000e-08 to=  1.590050e-08
+vg_c3_e1            =  1.799844e+00 from=  1.550000e-08 to=  1.590050e-08
+v_c4_e1             =  3.392357e-04 from=  1.550000e-08 to=  1.590050e-08
+vg_c4_e1            =  1.799959e+00 from=  1.550000e-08 to=  1.590050e-08
+v_c0_e2             =  1.800155e+00 from=  1.650000e-08 to=  1.690050e-08
+vg_c0_e2            =  -6.079826e-07 from=  1.650000e-08 to=  1.690050e-08
+v_c1_e2             =  1.800152e+00 from=  1.650000e-08 to=  1.690050e-08
+vg_c1_e2            =  -6.643933e-07 from=  1.650000e-08 to=  1.690050e-08
+v_c2_e2             =  1.798939e+00 from=  1.650000e-08 to=  1.690050e-08
+vg_c2_e2            =  4.298125e-05 from=  1.650000e-08 to=  1.690050e-08
+vg_c3_e2            =  8.817953e-09 from=  1.650000e-08 to=  1.690050e-08
+v_c4_e2             =  1.793621e+00 from=  1.650000e-08 to=  1.690050e-08
+vg_c4_e2            =  4.299681e-04 from=  1.650000e-08 to=  1.690050e-08
+v_c0_e3             =  2.382872e-04 from=  1.750000e-08 to=  1.790050e-08
+vg_c0_e3            =  1.799997e+00 from=  1.750000e-08 to=  1.790050e-08
+v_c1_e3             =  2.501375e-04 from=  1.750000e-08 to=  1.790050e-08
+vg_c1_e3            =  1.799996e+00 from=  1.750000e-08 to=  1.790050e-08
+v_c2_e3             =  6.307854e-04 from=  1.750000e-08 to=  1.790050e-08
+vg_c2_e3            =  1.800153e+00 from=  1.750000e-08 to=  1.790050e-08
+vg_c3_e3            =  1.800000e+00 from=  1.750000e-08 to=  1.790050e-08
+v_c4_e3             =  2.114628e-03 from=  1.750000e-08 to=  1.790050e-08
+vg_c4_e3            =  1.799722e+00 from=  1.750000e-08 to=  1.790050e-08
+v_c0_e4             =  1.799728e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_c0_e4            =  1.799984e+00 from=  1.850000e-08 to=  1.890050e-08
+v_c1_e4             =  1.799729e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_c1_e4            =  1.799984e+00 from=  1.850000e-08 to=  1.890050e-08
+v_c2_e4             =  1.797824e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_c2_e4            =  1.800022e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_c3_e4            =  1.799939e+00 from=  1.850000e-08 to=  1.890050e-08
+v_c4_e4             =  1.794918e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_c4_e4            =  1.800065e+00 from=  1.850000e-08 to=  1.890050e-08
+v_c0_e5             =  2.218693e-04 from=  1.950000e-08 to=  1.990050e-08
+vg_c0_e5            =  1.799997e+00 from=  1.950000e-08 to=  1.990050e-08
+v_c1_e5             =  2.216989e-04 from=  1.950000e-08 to=  1.990050e-08
+vg_c1_e5            =  1.799997e+00 from=  1.950000e-08 to=  1.990050e-08
+v_c2_e5             =  4.861965e-04 from=  1.950000e-08 to=  1.990050e-08
+vg_c2_e5            =  1.800136e+00 from=  1.950000e-08 to=  1.990050e-08
+vg_c3_e5            =  1.800000e+00 from=  1.950000e-08 to=  1.990050e-08
+v_c4_e5             =  6.921335e-04 from=  1.950000e-08 to=  1.990050e-08
+vg_c4_e5            =  1.800094e+00 from=  1.950000e-08 to=  1.990050e-08
+v_c0_e6             =  1.800000e+00 from=  2.050000e-08 to=  2.090050e-08
+vg_c0_e6            =  2.927634e-08 from=  2.050000e-08 to=  2.090050e-08
+v_c1_e6             =  1.800000e+00 from=  2.050000e-08 to=  2.090050e-08
+vg_c1_e6            =  -8.706923e-10 from=  2.050000e-08 to=  2.090050e-08
+v_c2_e6             =  1.798835e+00 from=  2.050000e-08 to=  2.090050e-08
+vg_c2_e6            =  4.122798e-05 from=  2.050000e-08 to=  2.090050e-08
+vg_c3_e6            =  1.040519e-08 from=  2.050000e-08 to=  2.090050e-08
+v_c4_e6             =  1.793723e+00 from=  2.050000e-08 to=  2.090050e-08
+vg_c4_e6            =  4.162530e-04 from=  2.050000e-08 to=  2.090050e-08
+v_c0_e7             =  1.244731e-06 from=  2.150000e-08 to=  2.190050e-08
+vg_c0_e7            =  1.799829e+00 from=  2.150000e-08 to=  2.190050e-08
+v_c1_e7             =  1.397871e-06 from=  2.150000e-08 to=  2.190050e-08
+vg_c1_e7            =  1.799819e+00 from=  2.150000e-08 to=  2.190050e-08
+v_c2_e7             =  3.087266e-04 from=  2.150000e-08 to=  2.190050e-08
+vg_c2_e7            =  1.799980e+00 from=  2.150000e-08 to=  2.190050e-08
+vg_c3_e7            =  1.799832e+00 from=  2.150000e-08 to=  2.190050e-08
+v_c4_e7             =  1.730366e-03 from=  2.150000e-08 to=  2.190050e-08
+vg_c4_e7            =  1.799514e+00 from=  2.150000e-08 to=  2.190050e-08
+v_c0_e8             =  1.799731e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_c0_e8            =  1.800044e+00 from=  2.250000e-08 to=  2.290050e-08
+v_c1_e8             =  1.799732e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_c1_e8            =  1.800044e+00 from=  2.250000e-08 to=  2.290050e-08
+v_c2_e8             =  1.797903e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_c2_e8            =  1.800081e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_c3_e8            =  1.800000e+00 from=  2.250000e-08 to=  2.290050e-08
+v_c4_e8             =  1.795156e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_c4_e8            =  1.800120e+00 from=  2.250000e-08 to=  2.290050e-08
+v_c0_e9             =  1.800173e+00 from=  2.350000e-08 to=  2.390050e-08
+vg_c0_e9            =  -8.445378e-07 from=  2.350000e-08 to=  2.390050e-08
+v_c1_e9             =  1.800171e+00 from=  2.350000e-08 to=  2.390050e-08
+vg_c1_e9            =  -8.470972e-07 from=  2.350000e-08 to=  2.390050e-08
+v_c2_e9             =  1.800071e+00 from=  2.350000e-08 to=  2.390050e-08
+vg_c2_e9            =  -7.414700e-07 from=  2.350000e-08 to=  2.390050e-08
+vg_c3_e9            =  8.097802e-09 from=  2.350000e-08 to=  2.390050e-08
+v_c4_e9             =  1.800000e+00 from=  2.350000e-08 to=  2.390050e-08
+vg_c4_e9            =  7.798342e-05 from=  2.350000e-08 to=  2.390050e-08
+v_c0_e10            =  1.799736e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_c0_e10           =  1.799977e+00 from=  2.450000e-08 to=  2.490050e-08
+v_c1_e10            =  1.799726e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_c1_e10           =  1.799978e+00 from=  2.450000e-08 to=  2.490050e-08
+v_c2_e10            =  1.799371e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_c2_e10           =  1.799981e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_c3_e10           =  1.799934e+00 from=  2.450000e-08 to=  2.490050e-08
+v_c4_e10            =  1.799283e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_c4_e10           =  1.799884e+00 from=  2.450000e-08 to=  2.490050e-08
+v_c0_e11            =  2.218708e-04 from=  2.550000e-08 to=  2.590050e-08
+vg_c0_e11           =  1.799997e+00 from=  2.550000e-08 to=  2.590050e-08
+v_c1_e11            =  2.216985e-04 from=  2.550000e-08 to=  2.590050e-08
+vg_c1_e11           =  1.799997e+00 from=  2.550000e-08 to=  2.590050e-08
+v_c2_e11            =  4.869186e-04 from=  2.550000e-08 to=  2.590050e-08
+vg_c2_e11           =  1.800136e+00 from=  2.550000e-08 to=  2.590050e-08
+vg_c3_e11           =  1.800000e+00 from=  2.550000e-08 to=  2.590050e-08
+v_c4_e11            =  6.945230e-04 from=  2.550000e-08 to=  2.590050e-08
+vg_c4_e11           =  1.800072e+00 from=  2.550000e-08 to=  2.590050e-08
+v_c0_e12            =  1.055280e-06 from=  2.650000e-08 to=  2.690050e-08
+vg_c0_e12           =  1.799841e+00 from=  2.650000e-08 to=  2.690050e-08
+v_c1_e12            =  1.097766e-06 from=  2.650000e-08 to=  2.690050e-08
+vg_c1_e12           =  1.799839e+00 from=  2.650000e-08 to=  2.690050e-08
+v_c2_e12            =  4.479567e-05 from=  2.650000e-08 to=  2.690050e-08
+vg_c2_e12           =  1.799873e+00 from=  2.650000e-08 to=  2.690050e-08
+vg_c3_e12           =  1.799842e+00 from=  2.650000e-08 to=  2.690050e-08
+v_c4_e12            =  4.740593e-05 from=  2.650000e-08 to=  2.690050e-08
+vg_c4_e12           =  1.799839e+00 from=  2.650000e-08 to=  2.690050e-08
+v_c0_e13            =  2.074938e-04 from=  2.750000e-08 to=  2.790050e-08
+vg_c0_e13           =  1.799998e+00 from=  2.750000e-08 to=  2.790050e-08
+v_c1_e13            =  2.074937e-04 from=  2.750000e-08 to=  2.790050e-08
+vg_c1_e13           =  1.799997e+00 from=  2.750000e-08 to=  2.790050e-08
+v_c2_e13            =  2.440380e-04 from=  2.750000e-08 to=  2.790050e-08
+vg_c2_e13           =  1.800017e+00 from=  2.750000e-08 to=  2.790050e-08
+vg_c3_e13           =  1.800000e+00 from=  2.750000e-08 to=  2.790050e-08
+v_c4_e13            =  2.495101e-04 from=  2.750000e-08 to=  2.790050e-08
+vg_c4_e13           =  1.799993e+00 from=  2.750000e-08 to=  2.790050e-08
+v_c0_e14            =  1.799728e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_c0_e14           =  1.799984e+00 from=  2.850000e-08 to=  2.890050e-08
+v_c1_e14            =  1.799729e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_c1_e14           =  1.799984e+00 from=  2.850000e-08 to=  2.890050e-08
+v_c2_e14            =  1.797819e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_c2_e14           =  1.800022e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_c3_e14           =  1.799939e+00 from=  2.850000e-08 to=  2.890050e-08
+v_c4_e14            =  1.794899e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_c4_e14           =  1.800087e+00 from=  2.850000e-08 to=  2.890050e-08
+C0 edge 1 AB=10 pbar: expected pb0=0  PASS
+C0 edge 1 AB=10 gbar: expected xs0.x=1  PASS
+C1 edge 1 AB=10 pbar: expected pb1=0  PASS
+C1 edge 1 AB=10 gbar: expected gb1=1  PASS
+C2 edge 1 AB=10 pbar: expected pb2=0  PASS
+C2 edge 1 AB=10 gbar: expected gb2=1  PASS
+C3 edge 1 AB=10 gbar: expected gb3=1  PASS
+C4 edge 1 AB=10 pbar: expected pb4=0  PASS
+C4 edge 1 AB=10 gbar: expected gb4=1  PASS
+C0 edge 2 AB=11 pbar: expected pb0=1  PASS
+C0 edge 2 AB=11 gbar: expected xs0.x=0  PASS
+C1 edge 2 AB=11 pbar: expected pb1=1  PASS
+C1 edge 2 AB=11 gbar: expected gb1=0  PASS
+C2 edge 2 AB=11 pbar: expected pb2=1  PASS
+C2 edge 2 AB=11 gbar: expected gb2=0  PASS
+C3 edge 2 AB=11 gbar: expected gb3=0  PASS
+C4 edge 2 AB=11 pbar: expected pb4=1  PASS
+C4 edge 2 AB=11 gbar: expected gb4=0  PASS
+C0 edge 3 AB=01 pbar: expected pb0=0  PASS
+C0 edge 3 AB=01 gbar: expected xs0.x=1  PASS
+C1 edge 3 AB=01 pbar: expected pb1=0  PASS
+C1 edge 3 AB=01 gbar: expected gb1=1  PASS
+C2 edge 3 AB=01 pbar: expected pb2=0  PASS
+C2 edge 3 AB=01 gbar: expected gb2=1  PASS
+C3 edge 3 AB=01 gbar: expected gb3=1  PASS
+C4 edge 3 AB=01 pbar: expected pb4=0  PASS
+C4 edge 3 AB=01 gbar: expected gb4=1  PASS
+C0 edge 4 AB=00 pbar: expected pb0=1  PASS
+C0 edge 4 AB=00 gbar: expected xs0.x=1  PASS
+C1 edge 4 AB=00 pbar: expected pb1=1  PASS
+C1 edge 4 AB=00 gbar: expected gb1=1  PASS
+C2 edge 4 AB=00 pbar: expected pb2=1  PASS
+C2 edge 4 AB=00 gbar: expected gb2=1  PASS
+C3 edge 4 AB=00 gbar: expected gb3=1  PASS
+C4 edge 4 AB=00 pbar: expected pb4=1  PASS
+C4 edge 4 AB=00 gbar: expected gb4=1  PASS
+C0 edge 5 AB=01 pbar: expected pb0=0  PASS
+C0 edge 5 AB=01 gbar: expected xs0.x=1  PASS
+C1 edge 5 AB=01 pbar: expected pb1=0  PASS
+C1 edge 5 AB=01 gbar: expected gb1=1  PASS
+C2 edge 5 AB=01 pbar: expected pb2=0  PASS
+C2 edge 5 AB=01 gbar: expected gb2=1  PASS
+C3 edge 5 AB=01 gbar: expected gb3=1  PASS
+C4 edge 5 AB=01 pbar: expected pb4=0  PASS
+C4 edge 5 AB=01 gbar: expected gb4=1  PASS
+C0 edge 6 AB=11 pbar: expected pb0=1  PASS
+C0 edge 6 AB=11 gbar: expected xs0.x=0  PASS
+C1 edge 6 AB=11 pbar: expected pb1=1  PASS
+C1 edge 6 AB=11 gbar: expected gb1=0  PASS
+C2 edge 6 AB=11 pbar: expected pb2=1  PASS
+C2 edge 6 AB=11 gbar: expected gb2=0  PASS
+C3 edge 6 AB=11 gbar: expected gb3=0  PASS
+C4 edge 6 AB=11 pbar: expected pb4=1  PASS
+C4 edge 6 AB=11 gbar: expected gb4=0  PASS
+C0 edge 7 AB=10 pbar: expected pb0=0  PASS
+C0 edge 7 AB=10 gbar: expected xs0.x=1  PASS
+C1 edge 7 AB=10 pbar: expected pb1=0  PASS
+C1 edge 7 AB=10 gbar: expected gb1=1  PASS
+C2 edge 7 AB=10 pbar: expected pb2=0  PASS
+C2 edge 7 AB=10 gbar: expected gb2=1  PASS
+C3 edge 7 AB=10 gbar: expected gb3=1  PASS
+C4 edge 7 AB=10 pbar: expected pb4=0  PASS
+C4 edge 7 AB=10 gbar: expected gb4=1  PASS
+C0 edge 8 AB=00 pbar: expected pb0=1  PASS
+C0 edge 8 AB=00 gbar: expected xs0.x=1  PASS
+C1 edge 8 AB=00 pbar: expected pb1=1  PASS
+C1 edge 8 AB=00 gbar: expected gb1=1  PASS
+C2 edge 8 AB=00 pbar: expected pb2=1  PASS
+C2 edge 8 AB=00 gbar: expected gb2=1  PASS
+C3 edge 8 AB=00 gbar: expected gb3=1  PASS
+C4 edge 8 AB=00 pbar: expected pb4=1  PASS
+C4 edge 8 AB=00 gbar: expected gb4=1  PASS
+C0 edge 9 AB=11 pbar: expected pb0=1  PASS
+C0 edge 9 AB=11 gbar: expected xs0.x=0  PASS
+C1 edge 9 AB=11 pbar: expected pb1=1  PASS
+C1 edge 9 AB=11 gbar: expected gb1=0  PASS
+C2 edge 9 AB=11 pbar: expected pb2=1  PASS
+C2 edge 9 AB=11 gbar: expected gb2=0  PASS
+C3 edge 9 AB=11 gbar: expected gb3=0  PASS
+C4 edge 9 AB=11 pbar: expected pb4=1  PASS
+C4 edge 9 AB=11 gbar: expected gb4=0  PASS
+C0 edge 10 AB=00 pbar: expected pb0=1  PASS
+C0 edge 10 AB=00 gbar: expected xs0.x=1  PASS
+C1 edge 10 AB=00 pbar: expected pb1=1  PASS
+C1 edge 10 AB=00 gbar: expected gb1=1  PASS
+C2 edge 10 AB=00 pbar: expected pb2=1  PASS
+C2 edge 10 AB=00 gbar: expected gb2=1  PASS
+C3 edge 10 AB=00 gbar: expected gb3=1  PASS
+C4 edge 10 AB=00 pbar: expected pb4=1  PASS
+C4 edge 10 AB=00 gbar: expected gb4=1  PASS
+C0 edge 11 AB=01 pbar: expected pb0=0  PASS
+C0 edge 11 AB=01 gbar: expected xs0.x=1  PASS
+C1 edge 11 AB=01 pbar: expected pb1=0  PASS
+C1 edge 11 AB=01 gbar: expected gb1=1  PASS
+C2 edge 11 AB=01 pbar: expected pb2=0  PASS
+C2 edge 11 AB=01 gbar: expected gb2=1  PASS
+C3 edge 11 AB=01 gbar: expected gb3=1  PASS
+C4 edge 11 AB=01 pbar: expected pb4=0  PASS
+C4 edge 11 AB=01 gbar: expected gb4=1  PASS
+C0 edge 12 AB=10 pbar: expected pb0=0  PASS
+C0 edge 12 AB=10 gbar: expected xs0.x=1  PASS
+C1 edge 12 AB=10 pbar: expected pb1=0  PASS
+C1 edge 12 AB=10 gbar: expected gb1=1  PASS
+C2 edge 12 AB=10 pbar: expected pb2=0  PASS
+C2 edge 12 AB=10 gbar: expected gb2=1  PASS
+C3 edge 12 AB=10 gbar: expected gb3=1  PASS
+C4 edge 12 AB=10 pbar: expected pb4=0  PASS
+C4 edge 12 AB=10 gbar: expected gb4=1  PASS
+C0 edge 13 AB=01 pbar: expected pb0=0  PASS
+C0 edge 13 AB=01 gbar: expected xs0.x=1  PASS
+C1 edge 13 AB=01 pbar: expected pb1=0  PASS
+C1 edge 13 AB=01 gbar: expected gb1=1  PASS
+C2 edge 13 AB=01 pbar: expected pb2=0  PASS
+C2 edge 13 AB=01 gbar: expected gb2=1  PASS
+C3 edge 13 AB=01 gbar: expected gb3=1  PASS
+C4 edge 13 AB=01 pbar: expected pb4=0  PASS
+C4 edge 13 AB=01 gbar: expected gb4=1  PASS
+C0 edge 14 AB=00 pbar: expected pb0=1  PASS
+C0 edge 14 AB=00 gbar: expected xs0.x=1  PASS
+C1 edge 14 AB=00 pbar: expected pb1=1  PASS
+C1 edge 14 AB=00 gbar: expected gb1=1  PASS
+C2 edge 14 AB=00 pbar: expected pb2=1  PASS
+C2 edge 14 AB=00 gbar: expected gb2=1  PASS
+C3 edge 14 AB=00 gbar: expected gb3=1  PASS
+C4 edge 14 AB=00 pbar: expected pb4=1  PASS
+C4 edge 14 AB=00 gbar: expected gb4=1  PASS
+L0 FINAL VALUES: PASS (126/126)
+---- 50 % delays: p_bar (single-input edges 1-8) and g_bar (every edge that changes it) ----
+tp_c0_e1_ar_pbf     =  3.729034e-11 targ=  1.506229e-08 trig=  1.502500e-08
+tt_c0_e1_pbf        =  4.392547e-11 targ=  1.509284e-08 trig=  1.504891e-08
+tp_c1_e1_ar_pbf     =  3.688388e-11 targ=  1.506188e-08 trig=  1.502500e-08
+tt_c1_e1_pbf        =  4.328068e-11 targ=  1.509210e-08 trig=  1.504882e-08
+tp_c2_e1_ar_pbf     =  8.854117e-11 targ=  1.511354e-08 trig=  1.502500e-08
+tt_c2_e1_pbf        =  1.570123e-10 targ=  1.521803e-08 trig=  1.506102e-08
+tp_c4_e1_ar_pbf     =  1.016076e-10 targ=  1.512661e-08 trig=  1.502500e-08
+tt_c4_e1_pbf        =  1.991914e-10 targ=  1.526247e-08 trig=  1.506328e-08
+tp_c0_e2_br_pbr     =  7.497221e-11 targ=  1.609997e-08 trig=  1.602500e-08
+tt_c0_e2_pbr        =  5.913988e-11 targ=  1.613773e-08 trig=  1.607859e-08
+tg_c0_e2_br_gbf     =  3.337128e-11 targ=  1.605837e-08 trig=  1.602500e-08
+tp_c1_e2_br_pbr     =  8.839620e-11 targ=  1.611340e-08 trig=  1.602500e-08
+tt_c1_e2_pbr        =  6.323470e-11 targ=  1.615209e-08 trig=  1.608885e-08
+tg_c1_e2_br_gbf     =  4.208418e-11 targ=  1.606708e-08 trig=  1.602500e-08
+tp_c2_e2_br_pbr     =  1.672702e-10 targ=  1.619227e-08 trig=  1.602500e-08
+tt_c2_e2_pbr        =  2.113184e-10 targ=  1.632225e-08 trig=  1.611093e-08
+tg_c2_e2_br_gbf     =  4.223952e-11 targ=  1.606724e-08 trig=  1.602500e-08
+tg_c3_e2_br_gbf     =  3.046994e-11 targ=  1.605547e-08 trig=  1.602500e-08
+tp_c4_e2_br_pbr     =  2.191664e-10 targ=  1.624417e-08 trig=  1.602500e-08
+tt_c4_e2_pbr        =  2.706574e-10 targ=  1.640972e-08 trig=  1.613906e-08
+tg_c4_e2_br_gbf     =  5.794362e-11 targ=  1.608294e-08 trig=  1.602500e-08
+tp_c0_e3_af_pbf     =  7.971089e-11 targ=  1.710471e-08 trig=  1.702500e-08
+tt_c0_e3_pbf        =  1.027695e-10 targ=  1.713908e-08 trig=  1.703631e-08
+tg_c0_e3_af_gbr     =  4.130699e-11 targ=  1.706631e-08 trig=  1.702500e-08
+tp_c1_e3_af_pbf     =  1.000655e-10 targ=  1.712507e-08 trig=  1.702500e-08
+tt_c1_e3_pbf        =  1.244624e-10 targ=  1.716023e-08 trig=  1.703577e-08
+tg_c1_e3_af_gbr     =  5.528416e-11 targ=  1.708028e-08 trig=  1.702500e-08
+tp_c2_e3_af_pbf     =  1.516347e-10 targ=  1.717663e-08 trig=  1.702500e-08
+tt_c2_e3_pbf        =  1.806272e-10 targ=  1.728419e-08 trig=  1.710357e-08
+tg_c2_e3_af_gbr     =  5.738055e-11 targ=  1.708238e-08 trig=  1.702500e-08
+tg_c3_e3_af_gbr     =  3.904777e-11 targ=  1.706405e-08 trig=  1.702500e-08
+tp_c4_e3_af_pbf     =  2.072411e-10 targ=  1.723224e-08 trig=  1.702500e-08
+tt_c4_e3_pbf        =  2.364250e-10 targ=  1.737143e-08 trig=  1.713500e-08
+tg_c4_e3_af_gbr     =  8.278176e-11 targ=  1.710778e-08 trig=  1.702500e-08
+tp_c0_e4_bf_pbr     =  5.878257e-11 targ=  1.808378e-08 trig=  1.802500e-08
+tt_c0_e4_pbr        =  7.403880e-11 targ=  1.813069e-08 trig=  1.805665e-08
+tp_c1_e4_bf_pbr     =  5.885150e-11 targ=  1.808385e-08 trig=  1.802500e-08
+tt_c1_e4_pbr        =  7.379118e-11 targ=  1.813077e-08 trig=  1.805697e-08
+tp_c2_e4_bf_pbr     =  1.338115e-10 targ=  1.815881e-08 trig=  1.802500e-08
+tt_c2_e4_pbr        =  2.357304e-10 targ=  1.830659e-08 trig=  1.807086e-08
+tp_c4_e4_bf_pbr     =  1.549419e-10 targ=  1.817994e-08 trig=  1.802500e-08
+tt_c4_e4_pbr        =  2.872943e-10 targ=  1.836142e-08 trig=  1.807412e-08
+tp_c0_e5_br_pbf     =  4.763076e-11 targ=  1.907263e-08 trig=  1.902500e-08
+tt_c0_e5_pbf        =  5.634268e-11 targ=  1.910657e-08 trig=  1.905022e-08
+tp_c1_e5_br_pbf     =  4.725163e-11 targ=  1.907225e-08 trig=  1.902500e-08
+tt_c1_e5_pbf        =  5.598935e-11 targ=  1.910609e-08 trig=  1.905010e-08
+tp_c2_e5_br_pbf     =  9.766509e-11 targ=  1.912267e-08 trig=  1.902500e-08
+tt_c2_e5_pbf        =  1.698939e-10 targ=  1.922986e-08 trig=  1.905997e-08
+tp_c4_e5_br_pbf     =  1.107732e-10 targ=  1.913577e-08 trig=  1.902500e-08
+tt_c4_e5_pbf        =  2.117624e-10 targ=  1.927382e-08 trig=  1.906206e-08
+tp_c0_e6_ar_pbr     =  7.300719e-11 targ=  2.009801e-08 trig=  2.002500e-08
+tt_c0_e6_pbr        =  5.946597e-11 targ=  2.013593e-08 trig=  2.007646e-08
+tg_c0_e6_ar_gbf     =  3.145299e-11 targ=  2.005645e-08 trig=  2.002500e-08
+tp_c1_e6_ar_pbr     =  8.675190e-11 targ=  2.011175e-08 trig=  2.002500e-08
+tt_c1_e6_pbr        =  6.340055e-11 targ=  2.015055e-08 trig=  2.008715e-08
+tg_c1_e6_ar_gbf     =  4.017127e-11 targ=  2.006517e-08 trig=  2.002500e-08
+tp_c2_e6_ar_pbr     =  1.641688e-10 targ=  2.018917e-08 trig=  2.002500e-08
+tt_c2_e6_pbr        =  2.119707e-10 targ=  2.031934e-08 trig=  2.010737e-08
+tg_c2_e6_ar_gbf     =  4.056100e-11 targ=  2.006556e-08 trig=  2.002500e-08
+tg_c3_e6_ar_gbf     =  2.866436e-11 targ=  2.005366e-08 trig=  2.002500e-08
+tp_c4_e6_ar_pbr     =  2.166132e-10 targ=  2.024161e-08 trig=  2.002500e-08
+tt_c4_e6_pbr        =  2.713443e-10 targ=  2.040734e-08 trig=  2.013599e-08
+tg_c4_e6_ar_gbf     =  5.634711e-11 targ=  2.008135e-08 trig=  2.002500e-08
+tp_c0_e7_bf_pbf     =  8.322484e-11 targ=  2.110822e-08 trig=  2.102500e-08
+tt_c0_e7_pbf        =  5.064959e-11 targ=  2.113991e-08 trig=  2.108926e-08
+tg_c0_e7_bf_gbr     =  4.965188e-11 targ=  2.107465e-08 trig=  2.102500e-08
+tp_c1_e7_bf_pbf     =  1.000801e-10 targ=  2.112508e-08 trig=  2.102500e-08
+tt_c1_e7_pbf        =  5.622956e-11 targ=  2.115823e-08 trig=  2.110200e-08
+tg_c1_e7_bf_gbr     =  6.378241e-11 targ=  2.108878e-08 trig=  2.102500e-08
+tp_c2_e7_bf_pbf     =  1.574863e-10 targ=  2.118249e-08 trig=  2.102500e-08
+tt_c2_e7_pbf        =  1.655521e-10 targ=  2.128722e-08 trig=  2.112167e-08
+tg_c2_e7_bf_gbr     =  6.556925e-11 targ=  2.109057e-08 trig=  2.102500e-08
+tg_c3_e7_bf_gbr     =  4.792051e-11 targ=  2.107292e-08 trig=  2.102500e-08
+tp_c4_e7_bf_pbf     =  2.106224e-10 targ=  2.123562e-08 trig=  2.102500e-08
+tt_c4_e7_pbf        =  2.210979e-10 targ=  2.137278e-08 trig=  2.115168e-08
+tg_c4_e7_bf_gbr     =  9.073943e-11 targ=  2.111574e-08 trig=  2.102500e-08
+tp_c0_e8_af_pbr     =  5.248011e-11 targ=  2.207748e-08 trig=  2.202500e-08
+tt_c0_e8_pbr        =  7.322512e-11 targ=  2.212440e-08 trig=  2.205117e-08
+tp_c1_e8_af_pbr     =  5.263084e-11 targ=  2.207763e-08 trig=  2.202500e-08
+tt_c1_e8_pbr        =  7.308519e-11 targ=  2.212452e-08 trig=  2.205144e-08
+tp_c2_e8_af_pbr     =  1.293315e-10 targ=  2.215433e-08 trig=  2.202500e-08
+tt_c2_e8_pbr        =  2.356442e-10 targ=  2.230212e-08 trig=  2.206647e-08
+tp_c4_e8_af_pbr     =  1.507287e-10 targ=  2.217573e-08 trig=  2.202500e-08
+tt_c4_e8_pbr        =  2.871886e-10 targ=  2.235721e-08 trig=  2.207002e-08
+tg_c0_e9_ar_gbf     =  3.087037e-11 targ=  2.305587e-08 trig=  2.302500e-08
+tg_c1_e9_ar_gbf     =  3.870986e-11 targ=  2.306371e-08 trig=  2.302500e-08
+tg_c2_e9_ar_gbf     =  4.471753e-11 targ=  2.306972e-08 trig=  2.302500e-08
+tg_c3_e9_ar_gbf     =  3.597768e-11 targ=  2.306098e-08 trig=  2.302500e-08
+tg_c4_e9_ar_gbf     =  6.109513e-11 targ=  2.308610e-08 trig=  2.302500e-08
+tg_c0_e10_af_gbr    =  2.965285e-11 targ=  2.405465e-08 trig=  2.402500e-08
+tg_c1_e10_af_gbr    =  3.655223e-11 targ=  2.406155e-08 trig=  2.402500e-08
+tg_c2_e10_af_gbr    =  3.761605e-11 targ=  2.406262e-08 trig=  2.402500e-08
+tg_c3_e10_af_gbr    =  2.864838e-11 targ=  2.405365e-08 trig=  2.402500e-08
+tg_c4_e10_af_gbr    =  4.972580e-11 targ=  2.407473e-08 trig=  2.402500e-08
+tp_c0_e11_br_pbf    =  4.763378e-11 targ=  2.507263e-08 trig=  2.502500e-08
+tt_c0_e11_pbf       =  5.634248e-11 targ=  2.510657e-08 trig=  2.505023e-08
+tp_c1_e11_br_pbf    =  4.725070e-11 targ=  2.507225e-08 trig=  2.502500e-08
+tt_c1_e11_pbf       =  5.598950e-11 targ=  2.510609e-08 trig=  2.505010e-08
+tp_c2_e11_br_pbf    =  9.788992e-11 targ=  2.512289e-08 trig=  2.502500e-08
+tt_c2_e11_pbf       =  1.702524e-10 targ=  2.523028e-08 trig=  2.506002e-08
+tp_c4_e11_br_pbf    =  1.110511e-10 targ=  2.513605e-08 trig=  2.502500e-08
+tt_c4_e11_pbf       =  2.121482e-10 targ=  2.527427e-08 trig=  2.506212e-08
+tp_c0_e14_bf_pbr    =  5.879663e-11 targ=  2.808380e-08 trig=  2.802500e-08
+tt_c0_e14_pbr       =  7.403937e-11 targ=  2.813071e-08 trig=  2.805667e-08
+tp_c1_e14_bf_pbr    =  5.887009e-11 targ=  2.808387e-08 trig=  2.802500e-08
+tt_c1_e14_pbr       =  7.379192e-11 targ=  2.813078e-08 trig=  2.805699e-08
+tp_c2_e14_bf_pbr    =  1.340696e-10 targ=  2.815907e-08 trig=  2.802500e-08
+tt_c2_e14_pbr       =  2.359720e-10 targ=  2.830689e-08 trig=  2.807092e-08
+tp_c4_e14_bf_pbr    =  1.552558e-10 targ=  2.818026e-08 trig=  2.802500e-08
+tt_c4_e14_pbr       =  2.875547e-10 targ=  2.836175e-08 trig=  2.807420e-08
+---- simultaneous edges: p_bar extremes (should stay constant) and propagation into L1 / sum (C2) ----
+gp_c0_e9            =  1.098751e+00 at=  2.306050e-08
+gw_c0_e9_w90        =  4.829276e-11 targ=  2.309379e-08 trig=  2.304550e-08
+gp_c1_e9            =  7.969968e-01 at=  2.306850e-08
+gw_c1_e9_w90        =  7.244796e-11 targ=  2.311785e-08 trig=  2.304540e-08
+gw_c1_e9_w50        =  1.782419e-11 targ=  2.307807e-08 trig=  2.306024e-08
+gp_c2_e9            =  1.468092e+00 at=  2.307850e-08
+gw_c2_e9_w90        =  6.929739e-11 targ=  2.312691e-08 trig=  2.305761e-08
+gp_c4_e9            =  1.361884e+00 at=  2.309850e-08
+gw_c4_e9_w90        =  1.167690e-10 targ=  2.317588e-08 trig=  2.305911e-08
+dmin_g10_e9         =  -1.342740e-01 at=  2.306450e-08
+dmax_g10_e9         =  1.800002e+00 at=  2.352850e-08
+dmin_p21_e9         =  -1.317227e-02 at=  2.305750e-08
+dmax_p21_e9         =  4.639020e-03 at=  2.302950e-08
+dmin_s0_e9          =  1.796400e+00 at=  2.305250e-08
+dmax_s0_e9          =  1.802753e+00 at=  2.308750e-08
+gp_c0_e10           =  1.596413e+00 at=  2.403950e-08
+gw_c0_e10_w90       =  1.098977e-11 targ=  2.404477e-08 trig=  2.403378e-08
+gp_c1_e10           =  1.585220e+00 at=  2.404050e-08
+gw_c1_e10_w90       =  1.553878e-11 targ=  2.404870e-08 trig=  2.403316e-08
+gp_c2_e10           =  1.664366e+00 at=  2.404550e-08
+gp_c4_e10           =  1.669585e+00 at=  2.405000e-08
+dmin_g10_e10        =  1.987360e-04 at=  2.479950e-08
+dmax_g10_e10        =  1.917293e+00 at=  2.406150e-08
+dmin_p21_e10        =  -3.685583e-03 at=  2.403650e-08
+dmax_p21_e10        =  3.343519e-03 at=  2.406150e-08
+dmin_s0_e10         =  1.799327e+00 at=  2.403450e-08
+dmax_s0_e10         =  1.801973e+00 at=  2.405650e-08
+gp_c0_e12           =  6.888631e-02 at=  2.605000e-08
+gp_c1_e12           =  6.829424e-02 at=  2.605000e-08
+gp_c2_e12           =  4.504677e-02 at=  2.605000e-08
+gp_c4_e12           =  4.236446e-02 at=  2.605000e-08
+dmin_g10_e12        =  1.791847e+00 at=  2.603750e-08
+dmax_g10_e12        =  1.807730e+00 at=  2.601450e-08
+dmin_p21_e12        =  1.798574e+00 at=  2.608550e-08
+dmax_p21_e12        =  1.802834e+00 at=  2.601950e-08
+dmin_s0_e12         =  -5.832502e-04 at=  2.606050e-08
+dmax_s0_e12         =  8.294752e-04 at=  2.600750e-08
+gp_c0_e13           =  7.318357e-02 at=  2.705550e-08
+gp_c1_e13           =  7.102847e-02 at=  2.705550e-08
+gp_c2_e13           =  3.279836e-02 at=  2.706550e-08
+gp_c4_e13           =  2.743447e-02 at=  2.706650e-08
+dmin_g10_e13        =  1.794484e+00 at=  2.702050e-08
+dmax_g10_e13        =  1.805344e+00 at=  2.706350e-08
+dmin_p21_e13        =  1.796116e+00 at=  2.701750e-08
+dmax_p21_e13        =  1.804916e+00 at=  2.705650e-08
+dmin_s0_e13         =  -1.163026e-03 at=  2.701450e-08
+dmax_s0_e13         =  1.467447e-03 at=  2.703650e-08
+---- average power per circuit (own gate supply only), 15-43 ns = 2 whole 14 ns patterns ----
+idd_c0              =  -2.100037e-05 from=  1.500000e-08 to=  4.300000e-08
+p_c0 = 3.780067e-05
+idd_c1              =  -2.406118e-05 from=  1.500000e-08 to=  4.300000e-08
+p_c1 = 4.331012e-05
+idd_c2              =  -4.995367e-05 from=  1.500000e-08 to=  4.300000e-08
+p_c2 = 8.991661e-05
+idd_c3              =  -5.472161e-06 from=  1.500000e-08 to=  4.300000e-08
+p_c3 = 9.849890e-06
+idd_c4              =  -6.431509e-05 from=  1.500000e-08 to=  4.300000e-08
+p_c4 = 1.157672e-04
+binary raw file "l0_shared_tb.raw"
+==== RUN 2: ldiff = 5 lambda = 0.45u (ESTIMATED diffusion sensitivity, not MAGIC-extracted) ====
+Reset re-loads circuit * l0_shared_tb.sp  --  step 4d: l0 xnor sharing the existing g_bar nand2, and realistic l0 load
+
+Circuit: * l0_shared_tb.sp  --  step 4d: l0 xnor sharing the existing g_bar nand2, and realistic l0 load
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd0                                       1.8
+vdd1                                       1.8
+vdd2                                       1.8
+vdd3                                       1.8
+vdd4                                       1.8
+vddl                                       1.8
+lo                                           0
+hi                                         1.8
+a                                            0
+b                                            0
+xs0.x                                      1.8
+xs0.n0                               0.0379132
+pb0                                        1.8
+xs0.n1                                 1.39845
+xs0.p1                                     1.8
+f0                                 7.05523e-09
+gb1                                        1.8
+xn1.n0                               0.0379132
+pb1                                        1.8
+xo1.n1                                 1.39845
+xo1.p1                                     1.8
+f1                                 7.05523e-09
+g1o                                        1.8
+xl1.n1                                 1.39845
+xl1.p1                                     1.8
+f1g                                7.05523e-09
+gb2                                        1.8
+xn2.n0                               0.0379132
+pb2                                        1.8
+xo2.n1                                 1.39845
+xo2.p1                                     1.8
+g10                                1.93048e-08
+xl2g.n1                            9.65239e-09
+xl2g.p1                               0.429467
+f2g                                        1.8
+p21                                1.17416e-08
+xl2p.q0                               0.429467
+f2p                                        1.8
+xl2s.x                             1.44918e-08
+xl2s.n0                            7.24588e-09
+s0                                         1.8
+xl2s.n1                            3.33384e-09
+xl2s.p1                                    1.8
+f2s                                7.05523e-09
+gb3                                        1.8
+xn3.n0                               0.0379132
+g3o                                        1.8
+xl3.n1                                 1.39845
+xl3.p1                                     1.8
+f3g                                7.05523e-09
+gb4                                        1.8
+xn4.n0                               0.0379132
+pb4                                        1.8
+xo4.n1                                 1.39845
+xo4.p1                                     1.8
+g21                                1.93048e-08
+xl4a.n1                            9.65239e-09
+xl4a.p1                               0.429467
+f4a                                        1.8
+g32                                1.93048e-08
+xl4b.n1                            9.65239e-09
+xl4b.p1                               0.429467
+f4b                                        1.8
+p21b                               1.26536e-08
+xl4c.q0                                    1.8
+f4c                                        1.8
+p32                                1.17416e-08
+xl4d.q0                               0.429467
+f4d                                        1.8
+xl4s.x                             1.44918e-08
+xl4s.n0                            7.24588e-09
+s1                                         1.8
+xl4s.n1                            3.33384e-09
+xl4s.p1                                1.80001
+f4s                                7.11605e-09
+vb#branch                                    0
+va#branch                                    0
+vhi#branch                                   0
+vlo#branch                                   0
+vddl#branch                       -4.07569e-10
+vdd4#branch                       -4.16934e-11
+vdd3#branch                       -6.48159e-12
+vdd2#branch                       -4.16937e-11
+vdd1#branch                       -4.16938e-11
+vdd0#branch                       -4.16936e-11
+
+
+No. of Data Rows : 43260
+---- final values of p_bar and g_bar in every circuit, 0.5-0.9 ns after each edge of cycle 2 ----
+v_d_c0_e1           =  2.962289e-06 from=  1.550000e-08 to=  1.590050e-08
+vg_d_c0_e1          =  1.799591e+00 from=  1.550000e-08 to=  1.590050e-08
+v_d_c1_e1           =  3.073036e-06 from=  1.550000e-08 to=  1.590050e-08
+vg_d_c1_e1          =  1.799585e+00 from=  1.550000e-08 to=  1.590050e-08
+v_d_c2_e1           =  3.430623e-04 from=  1.550000e-08 to=  1.590050e-08
+vg_d_c2_e1          =  1.799766e+00 from=  1.550000e-08 to=  1.590050e-08
+vg_d_c3_e1          =  1.799597e+00 from=  1.550000e-08 to=  1.590050e-08
+v_d_c4_e1           =  8.735378e-04 from=  1.550000e-08 to=  1.590050e-08
+vg_d_c4_e1          =  1.799727e+00 from=  1.550000e-08 to=  1.590050e-08
+v_d_c0_e2           =  1.800026e+00 from=  1.650000e-08 to=  1.690050e-08
+vg_d_c0_e2          =  1.290963e-08 from=  1.650000e-08 to=  1.690050e-08
+v_d_c1_e2           =  1.800026e+00 from=  1.650000e-08 to=  1.690050e-08
+vg_d_c1_e2          =  3.145536e-08 from=  1.650000e-08 to=  1.690050e-08
+v_d_c2_e2           =  1.795808e+00 from=  1.650000e-08 to=  1.690050e-08
+vg_d_c2_e2          =  1.940325e-04 from=  1.650000e-08 to=  1.690050e-08
+vg_d_c3_e2          =  1.155937e-08 from=  1.650000e-08 to=  1.690050e-08
+v_d_c4_e2           =  1.780179e+00 from=  1.650000e-08 to=  1.690050e-08
+vg_d_c4_e2          =  1.002257e-03 from=  1.650000e-08 to=  1.690050e-08
+v_d_c0_e3           =  7.228347e-04 from=  1.750000e-08 to=  1.790050e-08
+vg_d_c0_e3          =  1.799988e+00 from=  1.750000e-08 to=  1.790050e-08
+v_d_c1_e3           =  7.658546e-04 from=  1.750000e-08 to=  1.790050e-08
+vg_d_c1_e3          =  1.799984e+00 from=  1.750000e-08 to=  1.790050e-08
+v_d_c2_e3           =  2.116566e-03 from=  1.750000e-08 to=  1.790050e-08
+vg_d_c2_e3          =  1.800151e+00 from=  1.750000e-08 to=  1.790050e-08
+vg_d_c3_e3          =  1.800000e+00 from=  1.750000e-08 to=  1.790050e-08
+v_d_c4_e3           =  8.542614e-03 from=  1.750000e-08 to=  1.790050e-08
+vg_d_c4_e3          =  1.799972e+00 from=  1.750000e-08 to=  1.790050e-08
+v_d_c0_e4           =  1.799239e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_d_c0_e4          =  1.800048e+00 from=  1.850000e-08 to=  1.890050e-08
+v_d_c1_e4           =  1.799243e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_d_c1_e4          =  1.800048e+00 from=  1.850000e-08 to=  1.890050e-08
+v_d_c2_e4           =  1.793053e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_d_c2_e4          =  1.800172e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_d_c3_e4          =  1.799990e+00 from=  1.850000e-08 to=  1.890050e-08
+v_d_c4_e4           =  1.784309e+00 from=  1.850000e-08 to=  1.890050e-08
+vg_d_c4_e4          =  1.800309e+00 from=  1.850000e-08 to=  1.890050e-08
+v_d_c0_e5           =  6.490196e-04 from=  1.950000e-08 to=  1.990050e-08
+vg_d_c0_e5          =  1.799990e+00 from=  1.950000e-08 to=  1.990050e-08
+v_d_c1_e5           =  6.485382e-04 from=  1.950000e-08 to=  1.990050e-08
+vg_d_c1_e5          =  1.799990e+00 from=  1.950000e-08 to=  1.990050e-08
+v_d_c2_e5           =  1.275464e-03 from=  1.950000e-08 to=  1.990050e-08
+vg_d_c2_e5          =  1.800169e+00 from=  1.950000e-08 to=  1.990050e-08
+vg_d_c3_e5          =  1.800000e+00 from=  1.950000e-08 to=  1.990050e-08
+v_d_c4_e5           =  2.109681e-03 from=  1.950000e-08 to=  1.990050e-08
+vg_d_c4_e5          =  1.800112e+00 from=  1.950000e-08 to=  1.990050e-08
+v_d_c0_e6           =  1.800000e+00 from=  2.050000e-08 to=  2.090050e-08
+vg_d_c0_e6          =  1.817436e-08 from=  2.050000e-08 to=  2.090050e-08
+v_d_c1_e6           =  1.800000e+00 from=  2.050000e-08 to=  2.090050e-08
+vg_d_c1_e6          =  3.217051e-08 from=  2.050000e-08 to=  2.090050e-08
+v_d_c2_e6           =  1.796240e+00 from=  2.050000e-08 to=  2.090050e-08
+vg_d_c2_e6          =  1.710871e-04 from=  2.050000e-08 to=  2.090050e-08
+vg_d_c3_e6          =  1.155921e-08 from=  2.050000e-08 to=  2.090050e-08
+v_d_c4_e6           =  1.782045e+00 from=  2.050000e-08 to=  2.090050e-08
+vg_d_c4_e6          =  9.225938e-04 from=  2.050000e-08 to=  2.090050e-08
+v_d_c0_e7           =  3.752885e-06 from=  2.150000e-08 to=  2.190050e-08
+vg_d_c0_e7          =  1.799544e+00 from=  2.150000e-08 to=  2.190050e-08
+v_d_c1_e7           =  4.457009e-06 from=  2.150000e-08 to=  2.190050e-08
+vg_d_c1_e7          =  1.799515e+00 from=  2.150000e-08 to=  2.190050e-08
+v_d_c2_e7           =  1.010490e-03 from=  2.150000e-08 to=  2.190050e-08
+vg_d_c2_e7          =  1.799680e+00 from=  2.150000e-08 to=  2.190050e-08
+vg_d_c3_e7          =  1.799552e+00 from=  2.150000e-08 to=  2.190050e-08
+v_d_c4_e7           =  6.701517e-03 from=  2.150000e-08 to=  2.190050e-08
+vg_d_c4_e7          =  1.799177e+00 from=  2.150000e-08 to=  2.190050e-08
+v_d_c0_e8           =  1.799263e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_d_c0_e8          =  1.800055e+00 from=  2.250000e-08 to=  2.290050e-08
+v_d_c1_e8           =  1.799266e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_d_c1_e8          =  1.800056e+00 from=  2.250000e-08 to=  2.290050e-08
+v_d_c2_e8           =  1.793900e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_d_c2_e8          =  1.800163e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_d_c3_e8          =  1.800000e+00 from=  2.250000e-08 to=  2.290050e-08
+v_d_c4_e8           =  1.786267e+00 from=  2.250000e-08 to=  2.290050e-08
+vg_d_c4_e8          =  1.800282e+00 from=  2.250000e-08 to=  2.290050e-08
+v_d_c0_e9           =  1.800517e+00 from=  2.350000e-08 to=  2.390050e-08
+vg_d_c0_e9          =  -2.165098e-06 from=  2.350000e-08 to=  2.390050e-08
+v_d_c1_e9           =  1.800510e+00 from=  2.350000e-08 to=  2.390050e-08
+vg_d_c1_e9          =  -2.147475e-06 from=  2.350000e-08 to=  2.390050e-08
+v_d_c2_e9           =  1.800394e+00 from=  2.350000e-08 to=  2.390050e-08
+vg_d_c2_e9          =  9.616003e-06 from=  2.350000e-08 to=  2.390050e-08
+vg_d_c3_e9          =  1.155960e-08 from=  2.350000e-08 to=  2.390050e-08
+v_d_c4_e9           =  1.800103e+00 from=  2.350000e-08 to=  2.390050e-08
+vg_d_c4_e9          =  1.445384e-04 from=  2.350000e-08 to=  2.390050e-08
+v_d_c0_e10          =  1.799279e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_d_c0_e10         =  1.799898e+00 from=  2.450000e-08 to=  2.490050e-08
+v_d_c1_e10          =  1.799250e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_d_c1_e10         =  1.799903e+00 from=  2.450000e-08 to=  2.490050e-08
+v_d_c2_e10          =  1.798619e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_d_c2_e10         =  1.799908e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_d_c3_e10         =  1.799847e+00 from=  2.450000e-08 to=  2.490050e-08
+v_d_c4_e10          =  1.798252e+00 from=  2.450000e-08 to=  2.490050e-08
+vg_d_c4_e10         =  1.799802e+00 from=  2.450000e-08 to=  2.490050e-08
+v_d_c0_e11          =  6.490361e-04 from=  2.550000e-08 to=  2.590050e-08
+vg_d_c0_e11         =  1.799990e+00 from=  2.550000e-08 to=  2.590050e-08
+v_d_c1_e11          =  6.485399e-04 from=  2.550000e-08 to=  2.590050e-08
+vg_d_c1_e11         =  1.799990e+00 from=  2.550000e-08 to=  2.590050e-08
+v_d_c2_e11          =  1.278420e-03 from=  2.550000e-08 to=  2.590050e-08
+vg_d_c2_e11         =  1.800170e+00 from=  2.550000e-08 to=  2.590050e-08
+vg_d_c3_e11         =  1.800000e+00 from=  2.550000e-08 to=  2.590050e-08
+v_d_c4_e11          =  2.119068e-03 from=  2.550000e-08 to=  2.590050e-08
+vg_d_c4_e11         =  1.800086e+00 from=  2.550000e-08 to=  2.590050e-08
+v_d_c0_e12          =  2.956751e-06 from=  2.650000e-08 to=  2.690050e-08
+vg_d_c0_e12         =  1.799592e+00 from=  2.650000e-08 to=  2.690050e-08
+v_d_c1_e12          =  3.059308e-06 from=  2.650000e-08 to=  2.690050e-08
+vg_d_c1_e12         =  1.799586e+00 from=  2.650000e-08 to=  2.690050e-08
+v_d_c2_e12          =  5.073372e-05 from=  2.650000e-08 to=  2.690050e-08
+vg_d_c2_e12         =  1.799625e+00 from=  2.650000e-08 to=  2.690050e-08
+vg_d_c3_e12         =  1.799594e+00 from=  2.650000e-08 to=  2.690050e-08
+v_d_c4_e12          =  5.454211e-05 from=  2.650000e-08 to=  2.690050e-08
+vg_d_c4_e12         =  1.799578e+00 from=  2.650000e-08 to=  2.690050e-08
+v_d_c0_e13          =  5.773932e-04 from=  2.750000e-08 to=  2.790050e-08
+vg_d_c0_e13         =  1.799992e+00 from=  2.750000e-08 to=  2.790050e-08
+v_d_c1_e13          =  5.774009e-04 from=  2.750000e-08 to=  2.790050e-08
+vg_d_c1_e13         =  1.799992e+00 from=  2.750000e-08 to=  2.790050e-08
+v_d_c2_e13          =  6.446000e-04 from=  2.750000e-08 to=  2.790050e-08
+vg_d_c2_e13         =  1.800012e+00 from=  2.750000e-08 to=  2.790050e-08
+vg_d_c3_e13         =  1.800000e+00 from=  2.750000e-08 to=  2.790050e-08
+v_d_c4_e13          =  6.632583e-04 from=  2.750000e-08 to=  2.790050e-08
+vg_d_c4_e13         =  1.799984e+00 from=  2.750000e-08 to=  2.790050e-08
+v_d_c0_e14          =  1.799239e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_d_c0_e14         =  1.800048e+00 from=  2.850000e-08 to=  2.890050e-08
+v_d_c1_e14          =  1.799243e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_d_c1_e14         =  1.800048e+00 from=  2.850000e-08 to=  2.890050e-08
+v_d_c2_e14          =  1.793020e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_d_c2_e14         =  1.800173e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_d_c3_e14         =  1.799990e+00 from=  2.850000e-08 to=  2.890050e-08
+v_d_c4_e14          =  1.784221e+00 from=  2.850000e-08 to=  2.890050e-08
+vg_d_c4_e14         =  1.800334e+00 from=  2.850000e-08 to=  2.890050e-08
+C0 edge 1 AB=10 pbar: expected pb0=0  PASS
+C0 edge 1 AB=10 gbar: expected xs0.x=1  PASS
+C1 edge 1 AB=10 pbar: expected pb1=0  PASS
+C1 edge 1 AB=10 gbar: expected gb1=1  PASS
+C2 edge 1 AB=10 pbar: expected pb2=0  PASS
+C2 edge 1 AB=10 gbar: expected gb2=1  PASS
+C3 edge 1 AB=10 gbar: expected gb3=1  PASS
+C4 edge 1 AB=10 pbar: expected pb4=0  PASS
+C4 edge 1 AB=10 gbar: expected gb4=1  PASS
+C0 edge 2 AB=11 pbar: expected pb0=1  PASS
+C0 edge 2 AB=11 gbar: expected xs0.x=0  PASS
+C1 edge 2 AB=11 pbar: expected pb1=1  PASS
+C1 edge 2 AB=11 gbar: expected gb1=0  PASS
+C2 edge 2 AB=11 pbar: expected pb2=1  PASS
+C2 edge 2 AB=11 gbar: expected gb2=0  PASS
+C3 edge 2 AB=11 gbar: expected gb3=0  PASS
+C4 edge 2 AB=11 pbar: expected pb4=1  PASS
+C4 edge 2 AB=11 gbar: expected gb4=0  PASS
+C0 edge 3 AB=01 pbar: expected pb0=0  PASS
+C0 edge 3 AB=01 gbar: expected xs0.x=1  PASS
+C1 edge 3 AB=01 pbar: expected pb1=0  PASS
+C1 edge 3 AB=01 gbar: expected gb1=1  PASS
+C2 edge 3 AB=01 pbar: expected pb2=0  PASS
+C2 edge 3 AB=01 gbar: expected gb2=1  PASS
+C3 edge 3 AB=01 gbar: expected gb3=1  PASS
+C4 edge 3 AB=01 pbar: expected pb4=0  PASS
+C4 edge 3 AB=01 gbar: expected gb4=1  PASS
+C0 edge 4 AB=00 pbar: expected pb0=1  PASS
+C0 edge 4 AB=00 gbar: expected xs0.x=1  PASS
+C1 edge 4 AB=00 pbar: expected pb1=1  PASS
+C1 edge 4 AB=00 gbar: expected gb1=1  PASS
+C2 edge 4 AB=00 pbar: expected pb2=1  PASS
+C2 edge 4 AB=00 gbar: expected gb2=1  PASS
+C3 edge 4 AB=00 gbar: expected gb3=1  PASS
+C4 edge 4 AB=00 pbar: expected pb4=1  PASS
+C4 edge 4 AB=00 gbar: expected gb4=1  PASS
+C0 edge 5 AB=01 pbar: expected pb0=0  PASS
+C0 edge 5 AB=01 gbar: expected xs0.x=1  PASS
+C1 edge 5 AB=01 pbar: expected pb1=0  PASS
+C1 edge 5 AB=01 gbar: expected gb1=1  PASS
+C2 edge 5 AB=01 pbar: expected pb2=0  PASS
+C2 edge 5 AB=01 gbar: expected gb2=1  PASS
+C3 edge 5 AB=01 gbar: expected gb3=1  PASS
+C4 edge 5 AB=01 pbar: expected pb4=0  PASS
+C4 edge 5 AB=01 gbar: expected gb4=1  PASS
+C0 edge 6 AB=11 pbar: expected pb0=1  PASS
+C0 edge 6 AB=11 gbar: expected xs0.x=0  PASS
+C1 edge 6 AB=11 pbar: expected pb1=1  PASS
+C1 edge 6 AB=11 gbar: expected gb1=0  PASS
+C2 edge 6 AB=11 pbar: expected pb2=1  PASS
+C2 edge 6 AB=11 gbar: expected gb2=0  PASS
+C3 edge 6 AB=11 gbar: expected gb3=0  PASS
+C4 edge 6 AB=11 pbar: expected pb4=1  PASS
+C4 edge 6 AB=11 gbar: expected gb4=0  PASS
+C0 edge 7 AB=10 pbar: expected pb0=0  PASS
+C0 edge 7 AB=10 gbar: expected xs0.x=1  PASS
+C1 edge 7 AB=10 pbar: expected pb1=0  PASS
+C1 edge 7 AB=10 gbar: expected gb1=1  PASS
+C2 edge 7 AB=10 pbar: expected pb2=0  PASS
+C2 edge 7 AB=10 gbar: expected gb2=1  PASS
+C3 edge 7 AB=10 gbar: expected gb3=1  PASS
+C4 edge 7 AB=10 pbar: expected pb4=0  PASS
+C4 edge 7 AB=10 gbar: expected gb4=1  PASS
+C0 edge 8 AB=00 pbar: expected pb0=1  PASS
+C0 edge 8 AB=00 gbar: expected xs0.x=1  PASS
+C1 edge 8 AB=00 pbar: expected pb1=1  PASS
+C1 edge 8 AB=00 gbar: expected gb1=1  PASS
+C2 edge 8 AB=00 pbar: expected pb2=1  PASS
+C2 edge 8 AB=00 gbar: expected gb2=1  PASS
+C3 edge 8 AB=00 gbar: expected gb3=1  PASS
+C4 edge 8 AB=00 pbar: expected pb4=1  PASS
+C4 edge 8 AB=00 gbar: expected gb4=1  PASS
+C0 edge 9 AB=11 pbar: expected pb0=1  PASS
+C0 edge 9 AB=11 gbar: expected xs0.x=0  PASS
+C1 edge 9 AB=11 pbar: expected pb1=1  PASS
+C1 edge 9 AB=11 gbar: expected gb1=0  PASS
+C2 edge 9 AB=11 pbar: expected pb2=1  PASS
+C2 edge 9 AB=11 gbar: expected gb2=0  PASS
+C3 edge 9 AB=11 gbar: expected gb3=0  PASS
+C4 edge 9 AB=11 pbar: expected pb4=1  PASS
+C4 edge 9 AB=11 gbar: expected gb4=0  PASS
+C0 edge 10 AB=00 pbar: expected pb0=1  PASS
+C0 edge 10 AB=00 gbar: expected xs0.x=1  PASS
+C1 edge 10 AB=00 pbar: expected pb1=1  PASS
+C1 edge 10 AB=00 gbar: expected gb1=1  PASS
+C2 edge 10 AB=00 pbar: expected pb2=1  PASS
+C2 edge 10 AB=00 gbar: expected gb2=1  PASS
+C3 edge 10 AB=00 gbar: expected gb3=1  PASS
+C4 edge 10 AB=00 pbar: expected pb4=1  PASS
+C4 edge 10 AB=00 gbar: expected gb4=1  PASS
+C0 edge 11 AB=01 pbar: expected pb0=0  PASS
+C0 edge 11 AB=01 gbar: expected xs0.x=1  PASS
+C1 edge 11 AB=01 pbar: expected pb1=0  PASS
+C1 edge 11 AB=01 gbar: expected gb1=1  PASS
+C2 edge 11 AB=01 pbar: expected pb2=0  PASS
+C2 edge 11 AB=01 gbar: expected gb2=1  PASS
+C3 edge 11 AB=01 gbar: expected gb3=1  PASS
+C4 edge 11 AB=01 pbar: expected pb4=0  PASS
+C4 edge 11 AB=01 gbar: expected gb4=1  PASS
+C0 edge 12 AB=10 pbar: expected pb0=0  PASS
+C0 edge 12 AB=10 gbar: expected xs0.x=1  PASS
+C1 edge 12 AB=10 pbar: expected pb1=0  PASS
+C1 edge 12 AB=10 gbar: expected gb1=1  PASS
+C2 edge 12 AB=10 pbar: expected pb2=0  PASS
+C2 edge 12 AB=10 gbar: expected gb2=1  PASS
+C3 edge 12 AB=10 gbar: expected gb3=1  PASS
+C4 edge 12 AB=10 pbar: expected pb4=0  PASS
+C4 edge 12 AB=10 gbar: expected gb4=1  PASS
+C0 edge 13 AB=01 pbar: expected pb0=0  PASS
+C0 edge 13 AB=01 gbar: expected xs0.x=1  PASS
+C1 edge 13 AB=01 pbar: expected pb1=0  PASS
+C1 edge 13 AB=01 gbar: expected gb1=1  PASS
+C2 edge 13 AB=01 pbar: expected pb2=0  PASS
+C2 edge 13 AB=01 gbar: expected gb2=1  PASS
+C3 edge 13 AB=01 gbar: expected gb3=1  PASS
+C4 edge 13 AB=01 pbar: expected pb4=0  PASS
+C4 edge 13 AB=01 gbar: expected gb4=1  PASS
+C0 edge 14 AB=00 pbar: expected pb0=1  PASS
+C0 edge 14 AB=00 gbar: expected xs0.x=1  PASS
+C1 edge 14 AB=00 pbar: expected pb1=1  PASS
+C1 edge 14 AB=00 gbar: expected gb1=1  PASS
+C2 edge 14 AB=00 pbar: expected pb2=1  PASS
+C2 edge 14 AB=00 gbar: expected gb2=1  PASS
+C3 edge 14 AB=00 gbar: expected gb3=1  PASS
+C4 edge 14 AB=00 pbar: expected pb4=1  PASS
+C4 edge 14 AB=00 gbar: expected gb4=1  PASS
+L0 FINAL VALUES (run 2): PASS (126/126)
+---- 50 % delays: p_bar (single-input edges 1-8) and g_bar (every edge that changes it) ----
+tp_d_c0_e1_ar_pbf   =  5.724358e-11 targ=  1.508224e-08 trig=  1.502500e-08
+tp_d_c1_e1_ar_pbf   =  5.656246e-11 targ=  1.508156e-08 trig=  1.502500e-08
+tp_d_c2_e1_ar_pbf   =  1.083616e-10 targ=  1.513336e-08 trig=  1.502500e-08
+tp_d_c4_e1_ar_pbf   =  1.207576e-10 targ=  1.514576e-08 trig=  1.502500e-08
+tp_d_c0_e2_br_pbr   =  1.064636e-10 targ=  1.613146e-08 trig=  1.602500e-08
+tg_d_c0_e2_br_gbf   =  4.575950e-11 targ=  1.607076e-08 trig=  1.602500e-08
+tp_d_c1_e2_br_pbr   =  1.204355e-10 targ=  1.614544e-08 trig=  1.602500e-08
+tg_d_c1_e2_br_gbf   =  5.464905e-11 targ=  1.607965e-08 trig=  1.602500e-08
+tp_d_c2_e2_br_pbr   =  1.965860e-10 targ=  1.622159e-08 trig=  1.602500e-08
+tg_d_c2_e2_br_gbf   =  5.479660e-11 targ=  1.607980e-08 trig=  1.602500e-08
+tg_d_c3_e2_br_gbf   =  4.320066e-11 targ=  1.606820e-08 trig=  1.602500e-08
+tp_d_c4_e2_br_pbr   =  2.475487e-10 targ=  1.627255e-08 trig=  1.602500e-08
+tg_d_c4_e2_br_gbf   =  7.089196e-11 targ=  1.609589e-08 trig=  1.602500e-08
+tp_d_c0_e3_af_pbf   =  1.137995e-10 targ=  1.713880e-08 trig=  1.702500e-08
+tg_d_c0_e3_af_gbr   =  5.235684e-11 targ=  1.707736e-08 trig=  1.702500e-08
+tp_d_c1_e3_af_pbf   =  1.344803e-10 targ=  1.715948e-08 trig=  1.702500e-08
+tg_d_c1_e3_af_gbr   =  6.676216e-11 targ=  1.709176e-08 trig=  1.702500e-08
+tp_d_c2_e3_af_pbf   =  1.878717e-10 targ=  1.721287e-08 trig=  1.702500e-08
+tg_d_c2_e3_af_gbr   =  6.827742e-11 targ=  1.709328e-08 trig=  1.702500e-08
+tg_d_c3_e3_af_gbr   =  5.064989e-11 targ=  1.707565e-08 trig=  1.702500e-08
+tp_d_c4_e3_af_pbf   =  2.411941e-10 targ=  1.726619e-08 trig=  1.702500e-08
+tg_d_c4_e3_af_gbr   =  9.293113e-11 targ=  1.711793e-08 trig=  1.702500e-08
+tp_d_c0_e4_bf_pbr   =  8.833126e-11 targ=  1.811333e-08 trig=  1.802500e-08
+tp_d_c1_e4_bf_pbr   =  8.836531e-11 targ=  1.811337e-08 trig=  1.802500e-08
+tp_d_c2_e4_bf_pbr   =  1.621674e-10 targ=  1.818717e-08 trig=  1.802500e-08
+tp_d_c4_e4_bf_pbr   =  1.830344e-10 targ=  1.820803e-08 trig=  1.802500e-08
+tp_d_c0_e5_br_pbf   =  7.165917e-11 targ=  1.909666e-08 trig=  1.902500e-08
+tp_d_c1_e5_br_pbf   =  7.130537e-11 targ=  1.909631e-08 trig=  1.902500e-08
+tp_d_c2_e5_br_pbf   =  1.229124e-10 targ=  1.914791e-08 trig=  1.902500e-08
+tp_d_c4_e5_br_pbf   =  1.356728e-10 targ=  1.916067e-08 trig=  1.902500e-08
+tp_d_c0_e6_ar_pbr   =  1.000765e-10 targ=  2.012508e-08 trig=  2.002500e-08
+tg_d_c0_e6_ar_gbf   =  3.988791e-11 targ=  2.006489e-08 trig=  2.002500e-08
+tp_d_c1_e6_ar_pbr   =  1.143531e-10 targ=  2.013935e-08 trig=  2.002500e-08
+tg_d_c1_e6_ar_gbf   =  4.880824e-11 targ=  2.007381e-08 trig=  2.002500e-08
+tp_d_c2_e6_ar_pbr   =  1.888958e-10 targ=  2.021390e-08 trig=  2.002500e-08
+tg_d_c2_e6_ar_gbf   =  4.910284e-11 targ=  2.007410e-08 trig=  2.002500e-08
+tg_d_c3_e6_ar_gbf   =  3.736400e-11 targ=  2.006236e-08 trig=  2.002500e-08
+tp_d_c4_e6_ar_pbr   =  2.402831e-10 targ=  2.026528e-08 trig=  2.002500e-08
+tg_d_c4_e6_ar_gbf   =  6.525875e-11 targ=  2.009026e-08 trig=  2.002500e-08
+tp_d_c0_e7_bf_pbf   =  1.171387e-10 targ=  2.114214e-08 trig=  2.102500e-08
+tg_d_c0_e7_bf_gbr   =  6.701517e-11 targ=  2.109202e-08 trig=  2.102500e-08
+tp_d_c1_e7_bf_pbf   =  1.349142e-10 targ=  2.115991e-08 trig=  2.102500e-08
+tg_d_c1_e7_bf_gbr   =  8.146158e-11 targ=  2.110646e-08 trig=  2.102500e-08
+tp_d_c2_e7_bf_pbf   =  1.914306e-10 targ=  2.121643e-08 trig=  2.102500e-08
+tg_d_c2_e7_bf_gbr   =  8.289219e-11 targ=  2.110789e-08 trig=  2.102500e-08
+tg_d_c3_e7_bf_gbr   =  6.552129e-11 targ=  2.109052e-08 trig=  2.102500e-08
+tp_d_c4_e7_bf_pbf   =  2.422483e-10 targ=  2.126725e-08 trig=  2.102500e-08
+tg_d_c4_e7_bf_gbr   =  1.075771e-10 targ=  2.113258e-08 trig=  2.102500e-08
+tp_d_c0_e8_af_pbr   =  7.464426e-11 targ=  2.209964e-08 trig=  2.202500e-08
+tp_d_c1_e8_af_pbr   =  7.473983e-11 targ=  2.209974e-08 trig=  2.202500e-08
+tp_d_c2_e8_af_pbr   =  1.497809e-10 targ=  2.217478e-08 trig=  2.202500e-08
+tp_d_c4_e8_af_pbr   =  1.708804e-10 targ=  2.219588e-08 trig=  2.202500e-08
+tg_d_c0_e9_ar_gbf   =  4.351604e-11 targ=  2.306852e-08 trig=  2.302500e-08
+tg_d_c1_e9_ar_gbf   =  5.206825e-11 targ=  2.307707e-08 trig=  2.302500e-08
+tg_d_c2_e9_ar_gbf   =  5.689314e-11 targ=  2.308189e-08 trig=  2.302500e-08
+tg_d_c3_e9_ar_gbf   =  4.890177e-11 targ=  2.307390e-08 trig=  2.302500e-08
+tg_d_c4_e9_ar_gbf   =  7.353684e-11 targ=  2.309854e-08 trig=  2.302500e-08
+tg_d_c0_e10_af_gbr  =  3.536143e-11 targ=  2.406036e-08 trig=  2.402500e-08
+tg_d_c1_e10_af_gbr  =  4.250424e-11 targ=  2.406750e-08 trig=  2.402500e-08
+tg_d_c2_e10_af_gbr  =  4.325446e-11 targ=  2.406825e-08 trig=  2.402500e-08
+tg_d_c3_e10_af_gbr  =  3.436818e-11 targ=  2.405937e-08 trig=  2.402500e-08
+tg_d_c4_e10_af_gbr  =  5.524142e-11 targ=  2.408024e-08 trig=  2.402500e-08
+tp_d_c0_e11_br_pbf  =  7.166948e-11 targ=  2.509667e-08 trig=  2.502500e-08
+tp_d_c1_e11_br_pbf  =  7.130644e-11 targ=  2.509631e-08 trig=  2.502500e-08
+tp_d_c2_e11_br_pbf  =  1.230431e-10 targ=  2.514804e-08 trig=  2.502500e-08
+tp_d_c4_e11_br_pbf  =  1.358500e-10 targ=  2.516085e-08 trig=  2.502500e-08
+tp_d_c0_e14_bf_pbr  =  8.838377e-11 targ=  2.811338e-08 trig=  2.802500e-08
+tp_d_c1_e14_bf_pbr  =  8.843045e-11 targ=  2.811343e-08 trig=  2.802500e-08
+tp_d_c2_e14_bf_pbr  =  1.624591e-10 targ=  2.818746e-08 trig=  2.802500e-08
+tp_d_c4_e14_bf_pbr  =  1.834172e-10 targ=  2.820842e-08 trig=  2.802500e-08
+---- simultaneous edges: p_bar extremes (should stay constant) and propagation into L1 / sum (C2) ----
+gp_d_c0_e9          =  1.081820e+00 at=  2.307550e-08
+gw_d_c0_e9_w90      =  7.635120e-11 targ=  2.312795e-08 trig=  2.305160e-08
+gp_d_c1_e9          =  8.779948e-01 at=  2.308450e-08
+gw_d_c1_e9_w90      =  1.010685e-10 targ=  2.315274e-08 trig=  2.305167e-08
+gw_d_c1_e9_w50      =  1.232125e-11 targ=  2.309069e-08 trig=  2.307837e-08
+gp_d_c2_e9          =  1.414526e+00 at=  2.309250e-08
+gw_d_c2_e9_w90      =  1.008013e-10 targ=  2.316216e-08 trig=  2.306136e-08
+gp_d_c4_e9          =  1.332575e+00 at=  2.311150e-08
+gw_d_c4_e9_w90      =  1.488068e-10 targ=  2.321199e-08 trig=  2.306318e-08
+dmin_d_g10_e9       =  -9.827507e-02 at=  2.307550e-08
+dmax_d_g10_e9       =  1.799996e+00 at=  2.379950e-08
+dmin_d_p21_e9       =  -1.047906e-02 at=  2.306550e-08
+dmax_d_p21_e9       =  3.854858e-03 at=  2.302950e-08
+dmin_d_s0_e9        =  1.797640e+00 at=  2.305750e-08
+dmax_d_s0_e9        =  1.801394e+00 at=  2.311050e-08
+gp_d_c0_e10         =  1.664374e+00 at=  2.408950e-08
+gp_d_c1_e10         =  1.663729e+00 at=  2.404850e-08
+gp_d_c2_e10         =  1.702638e+00 at=  2.405000e-08
+gp_d_c4_e10         =  1.705206e+00 at=  2.405000e-08
+dmin_d_g10_e10      =  5.609623e-04 at=  2.479950e-08
+dmax_d_g10_e10      =  1.864363e+00 at=  2.406450e-08
+dmin_d_p21_e10      =  -1.775664e-03 at=  2.404050e-08
+dmax_d_p21_e10      =  1.221340e-03 at=  2.406350e-08
+dmin_d_s0_e10       =  1.799745e+00 at=  2.401150e-08
+dmax_d_s0_e10       =  1.800540e+00 at=  2.406150e-08
+gp_d_c0_e12         =  5.116209e-02 at=  2.605000e-08
+gp_d_c1_e12         =  5.379503e-02 at=  2.605000e-08
+gp_d_c2_e12         =  3.717722e-02 at=  2.605000e-08
+gp_d_c4_e12         =  3.617993e-02 at=  2.605000e-08
+dmin_d_g10_e12      =  1.791839e+00 at=  2.605150e-08
+dmax_d_g10_e12      =  1.803679e+00 at=  2.601650e-08
+dmin_d_p21_e12      =  1.799294e+00 at=  2.611350e-08
+dmax_d_p21_e12      =  1.801829e+00 at=  2.602550e-08
+dmin_d_s0_e12       =  -2.619749e-04 at=  2.606850e-08
+dmax_d_s0_e12       =  5.073682e-04 at=  2.601850e-08
+gp_d_c0_e13         =  1.515274e-01 at=  2.705850e-08
+gp_d_c1_e13         =  1.506779e-01 at=  2.705850e-08
+gp_d_c2_e13         =  8.563632e-02 at=  2.706850e-08
+gp_d_c4_e13         =  7.668625e-02 at=  2.706950e-08
+dmin_d_g10_e13      =  1.796498e+00 at=  2.702350e-08
+dmax_d_g10_e13      =  1.805141e+00 at=  2.706550e-08
+dmin_d_p21_e13      =  1.797594e+00 at=  2.702050e-08
+dmax_d_p21_e13      =  1.806834e+00 at=  2.706050e-08
+dmin_d_s0_e13       =  -7.728466e-04 at=  2.701750e-08
+dmax_d_s0_e13       =  1.989700e-03 at=  2.705450e-08
+---- average power per circuit (own gate supply only), 15-43 ns = 2 whole 14 ns patterns ----
+idd_d_c0            =  -3.357565e-05 from=  1.500000e-08 to=  4.300000e-08
+p_d_c0 = 6.043617e-05
+idd_d_c1            =  -3.663144e-05 from=  1.500000e-08 to=  4.300000e-08
+p_d_c1 = 6.593659e-05
+idd_d_c2            =  -6.223421e-05 from=  1.500000e-08 to=  4.300000e-08
+p_d_c2 = 1.120216e-04
+idd_d_c3            =  -8.739565e-06 from=  1.500000e-08 to=  4.300000e-08
+p_d_c3 = 1.573122e-05
+idd_d_c4            =  -7.645739e-05 from=  1.500000e-08 to=  4.300000e-08
+p_d_c4 = 1.376233e-04
+Note: Simulation executed from .control section 

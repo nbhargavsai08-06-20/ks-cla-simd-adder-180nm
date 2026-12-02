@@ -1,0 +1,3943 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  8.62800e-11 Reference value :  1.07328e-09 Reference value :  1.91328e-09 Reference value :  2.72150e-09 Reference value :  3.78750e-09 Reference value :  4.93050e-09 Reference value :  6.01550e-09 Reference value :  7.10150e-09 Reference value :  8.08050e-09 Reference value :  9.17550e-09
+No. of Data Rows : 9944
+qend                =  -1.286564e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.981556e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.362930e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  1.675217e-05 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799905e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+NOMINAL hold0 th=2.5E-09 tcq_nom=1.53299E-10 limit=1.68628E-10
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  9.22280e-10 Reference value :  1.89428e-09 Reference value :  2.87450e-09 Reference value :  3.81450e-09 Reference value :  4.75150e-09 Reference value :  5.67450e-09 Reference value :  6.31550e-09 Reference value :  7.21250e-09 Reference value :  8.11350e-09 Reference value :  8.91650e-09 Reference value :  9.70450e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859255e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788181e+00 at=  8.023500e-09
+qmax                =  1.822318e+00 at=  6.004500e-09
+yhi                 =  1.981297e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.331559e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-3E-10 qend=1.8 qb9end=-0.185926 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82232 yhi=1.9813 qb9hi=-1.33156E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.00000e-14 Reference value :  4.00000e-14 Reference value :  1.51280e-10 Reference value :  1.06928e-09 Reference value :  1.91628e-09 Reference value :  2.75350e-09 Reference value :  3.58450e-09 Reference value :  4.51850e-09 Reference value :  5.44950e-09 Reference value :  6.44850e-09 Reference value :  7.34150e-09 Reference value :  8.23150e-09 Reference value :  9.22050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859247e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788181e+00 at=  8.023500e-09
+qmax                =  1.822318e+00 at=  6.004500e-09
+yhi                 =  1.981289e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.331227e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2.9E-10 qend=1.8 qb9end=-0.185925 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82232 yhi=1.98129 qb9hi=-1.33123E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  7.86280e-10 Reference value :  1.77628e-09 Reference value :  2.76150e-09 Reference value :  3.71450e-09 Reference value :  4.63950e-09 Reference value :  5.68550e-09 Reference value :  6.55950e-09 Reference value :  7.60850e-09 Reference value :  8.62050e-09 Reference value :  9.54250e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859238e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788181e+00 at=  8.023500e-09
+qmax                =  1.822319e+00 at=  6.004500e-09
+yhi                 =  1.981280e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.330831e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2.8E-10 qend=1.8 qb9end=-0.185924 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82232 yhi=1.98128 qb9hi=-1.33083E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.33280e-10 Reference value :  1.63028e-09 Reference value :  2.67850e-09 Reference value :  3.72650e-09 Reference value :  4.72150e-09 Reference value :  5.50850e-09 Reference value :  6.30450e-09 Reference value :  7.14750e-09 Reference value :  8.04450e-09 Reference value :  8.93450e-09 Reference value :  9.78950e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859227e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788181e+00 at=  8.023500e-09
+qmax                =  1.822319e+00 at=  6.004500e-09
+yhi                 =  1.981269e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.330351e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2.7E-10 qend=1.8 qb9end=-0.185923 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82232 yhi=1.98127 qb9hi=-1.33035E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  7.41280e-10 Reference value :  1.58328e-09 Reference value :  2.44950e-09 Reference value :  3.34850e-09 Reference value :  4.26350e-09 Reference value :  5.21750e-09 Reference value :  5.89050e-09 Reference value :  6.50050e-09 Reference value :  7.31850e-09 Reference value :  8.14050e-09 Reference value :  8.93050e-09 Reference value :  9.64850e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859213e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788181e+00 at=  8.023500e-09
+qmax                =  1.822319e+00 at=  6.004500e-09
+yhi                 =  1.981255e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.329753e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2.6E-10 qend=1.8 qb9end=-0.185921 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82232 yhi=1.98125 qb9hi=-1.32975E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.32280e-10 Reference value :  1.13328e-09 Reference value :  2.03150e-09 Reference value :  2.94450e-09 Reference value :  3.89850e-09 Reference value :  4.82650e-09 Reference value :  5.68050e-09 Reference value :  6.61250e-09 Reference value :  7.61850e-09 Reference value :  8.19250e-09 Reference value :  9.00750e-09 Reference value :  9.79450e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859195e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788181e+00 at=  8.023500e-09
+qmax                =  1.822320e+00 at=  6.004500e-09
+yhi                 =  1.981238e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.328989e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2.5E-10 qend=1.8 qb9end=-0.18592 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82232 yhi=1.98124 qb9hi=-1.32899E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  1.00000e-14 Reference value :  7.20280e-10 Reference value :  1.64228e-09 Reference value :  2.56050e-09 Reference value :  3.50750e-09 Reference value :  4.33750e-09 Reference value :  5.25050e-09 Reference value :  6.15550e-09 Reference value :  7.12150e-09 Reference value :  8.16050e-09 Reference value :  8.76050e-09 Reference value :  9.58350e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859171e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788182e+00 at=  8.023500e-09
+qmax                =  1.822321e+00 at=  6.004500e-09
+yhi                 =  1.981215e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.327980e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2.4E-10 qend=1.8 qb9end=-0.185917 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82232 yhi=1.98121 qb9hi=-1.32798E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.42280e-10 Reference value :  1.23328e-09 Reference value :  1.74228e-09 Reference value :  2.59050e-09 Reference value :  3.51550e-09 Reference value :  4.31550e-09 Reference value :  5.15150e-09 Reference value :  6.17250e-09 Reference value :  7.09850e-09 Reference value :  8.02150e-09 Reference value :  8.93450e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859139e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788182e+00 at=  8.023500e-09
+qmax                =  1.822322e+00 at=  6.004500e-09
+yhi                 =  1.981183e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.326606e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2.3E-10 qend=1.8 qb9end=-0.185914 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82232 yhi=1.98118 qb9hi=-1.32661E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  7.08280e-10 Reference value :  1.54028e-09 Reference value :  2.59850e-09 Reference value :  3.55050e-09 Reference value :  4.50350e-09 Reference value :  5.55750e-09 Reference value :  6.61650e-09 Reference value :  7.72950e-09 Reference value :  8.85350e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859094e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788182e+00 at=  8.023500e-09
+qmax                =  1.822324e+00 at=  6.004500e-09
+yhi                 =  1.981138e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.324673e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2.2E-10 qend=1.8 qb9end=-0.185909 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82232 yhi=1.98114 qb9hi=-1.32467E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.00000e-14 Reference value :  8.00000e-14 Reference value :  2.84280e-10 Reference value :  4.36280e-10 Reference value :  5.43280e-10 Reference value :  8.22280e-10 Reference value :  1.09228e-09 Reference value :  1.39528e-09 Reference value :  2.02150e-09 Reference value :  2.50150e-09 Reference value :  3.22850e-09 Reference value :  3.87850e-09 Reference value :  4.33850e-09 Reference value :  4.69450e-09 Reference value :  5.27950e-09 Reference value :  5.87150e-09 Reference value :  6.36950e-09 Reference value :  7.15150e-09 Reference value :  7.90650e-09 Reference value :  8.64150e-09 Reference value :  9.08850e-09 Reference value :  9.81150e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.859029e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788183e+00 at=  8.023500e-09
+qmax                =  1.822327e+00 at=  6.004500e-09
+yhi                 =  1.981074e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.321876e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2.1E-10 qend=1.8 qb9end=-0.185903 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82233 yhi=1.98107 qb9hi=-1.32188E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.32280e-10 Reference value :  7.65280e-10 Reference value :  1.00928e-09 Reference value :  1.69228e-09 Reference value :  2.25150e-09 Reference value :  2.95950e-09 Reference value :  3.73150e-09 Reference value :  4.58550e-09 Reference value :  5.32650e-09 Reference value :  5.80950e-09 Reference value :  6.62150e-09 Reference value :  7.57750e-09 Reference value :  8.41750e-09 Reference value :  9.34750e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.858932e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788184e+00 at=  8.023500e-09
+qmax                =  1.822331e+00 at=  6.004500e-09
+yhi                 =  1.980978e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.317724e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2E-10 qend=1.8 qb9end=-0.185893 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82233 yhi=1.98098 qb9hi=-1.31772E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.37280e-10 Reference value :  1.54828e-09 Reference value :  2.44550e-09 Reference value :  3.44950e-09 Reference value :  4.47350e-09 Reference value :  5.55650e-09 Reference value :  6.42150e-09 Reference value :  7.23150e-09 Reference value :  8.05050e-09 Reference value :  8.87650e-09 Reference value :  9.88450e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.858785e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788185e+00 at=  8.023500e-09
+qmax                =  1.822337e+00 at=  6.004500e-09
+yhi                 =  1.980832e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.311421e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1.9E-10 qend=1.8 qb9end=-0.185879 tcq=-1 fcap=0 pass=0 qmin=1.78818 qmax=1.82234 yhi=1.98083 qb9hi=-1.31142E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  2.42800e-11 Reference value :  7.02280e-10 Reference value :  1.64328e-09 Reference value :  2.49750e-09 Reference value :  3.33650e-09 Reference value :  3.95150e-09 Reference value :  4.79950e-09 Reference value :  5.67650e-09 Reference value :  6.45850e-09 Reference value :  7.36850e-09 Reference value :  8.14250e-09 Reference value :  8.88250e-09 Reference value :  9.62850e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.858557e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788187e+00 at=  8.023500e-09
+qmax                =  1.822347e+00 at=  6.004500e-09
+yhi                 =  1.980605e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.301706e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1.8E-10 qend=1.8 qb9end=-0.185856 tcq=-1 fcap=0 pass=0 qmin=1.78819 qmax=1.82235 yhi=1.9806 qb9hi=-1.30171E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.52280e-10 Reference value :  1.54128e-09 Reference value :  2.43350e-09 Reference value :  3.36350e-09 Reference value :  4.28750e-09 Reference value :  5.32450e-09 Reference value :  6.30150e-09 Reference value :  7.30350e-09 Reference value :  8.22650e-09 Reference value :  9.30850e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.858198e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788190e+00 at=  8.023500e-09
+qmax                =  1.822361e+00 at=  6.004500e-09
+yhi                 =  1.980248e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.286561e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1.7E-10 qend=1.8 qb9end=-0.18582 tcq=-1 fcap=0 pass=0 qmin=1.78819 qmax=1.82236 yhi=1.98025 qb9hi=-1.28656E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.90280e-10 Reference value :  9.49280e-10 Reference value :  1.80328e-09 Reference value :  2.71950e-09 Reference value :  3.70350e-09 Reference value :  4.72550e-09 Reference value :  5.75350e-09 Reference value :  6.69350e-09 Reference value :  7.66950e-09 Reference value :  8.44650e-09 Reference value :  9.49050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.857626e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788194e+00 at=  8.023500e-09
+qmax                =  1.822385e+00 at=  6.004500e-09
+yhi                 =  1.979679e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.262798e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1.6E-10 qend=1.8 qb9end=-0.185763 tcq=-1 fcap=0 pass=0 qmin=1.78819 qmax=1.82238 yhi=1.97968 qb9hi=-1.2628E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  9.51280e-10 Reference value :  1.90528e-09 Reference value :  2.71050e-09 Reference value :  3.57250e-09 Reference value :  4.50550e-09 Reference value :  5.34650e-09 Reference value :  6.26350e-09 Reference value :  7.20350e-09 Reference value :  8.05850e-09 Reference value :  8.98150e-09 Reference value :  9.88750e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.856709e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788200e+00 at=  8.023500e-09
+qmax                =  1.822420e+00 at=  6.004500e-09
+yhi                 =  1.978768e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.225618e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1.5E-10 qend=1.8 qb9end=-0.185671 tcq=-1 fcap=0 pass=0 qmin=1.7882 qmax=1.82242 yhi=1.97877 qb9hi=-1.22562E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  3.42800e-11 Reference value :  5.56280e-10 Reference value :  1.11828e-09 Reference value :  1.75528e-09 Reference value :  2.35650e-09 Reference value :  3.11850e-09 Reference value :  3.95850e-09 Reference value :  4.61750e-09 Reference value :  5.44650e-09 Reference value :  6.24250e-09 Reference value :  7.08850e-09 Reference value :  7.87850e-09 Reference value :  8.79850e-09 Reference value :  9.70750e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.855231e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788211e+00 at=  8.023500e-09
+qmax                =  1.822474e+00 at=  6.004500e-09
+yhi                 =  1.977300e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.167932e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1.4E-10 qend=1.8 qb9end=-0.185523 tcq=-1 fcap=0 pass=0 qmin=1.78821 qmax=1.82247 yhi=1.9773 qb9hi=-1.16793E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.25280e-10 Reference value :  1.07028e-09 Reference value :  1.84228e-09 Reference value :  2.59350e-09 Reference value :  3.45850e-09 Reference value :  4.37650e-09 Reference value :  4.77650e-09 Reference value :  5.60650e-09 Reference value :  6.40850e-09 Reference value :  7.28750e-09 Reference value :  8.02050e-09 Reference value :  8.69850e-09 Reference value :  9.46850e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.852845e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788229e+00 at=  8.023500e-09
+qmax                =  1.822554e+00 at=  6.004500e-09
+yhi                 =  1.974932e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.080517e-07 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1.3E-10 qend=1.8 qb9end=-0.185284 tcq=-1 fcap=0 pass=0 qmin=1.78823 qmax=1.82255 yhi=1.97493 qb9hi=-1.08052E-07
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.26280e-10 Reference value :  1.53428e-09 Reference value :  2.38250e-09 Reference value :  3.44950e-09 Reference value :  4.54950e-09 Reference value :  5.60950e-09 Reference value :  6.52750e-09 Reference value :  7.27550e-09 Reference value :  8.24350e-09 Reference value :  9.22950e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.849007e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788258e+00 at=  8.023500e-09
+qmax                =  1.822665e+00 at=  6.004500e-09
+yhi                 =  1.971129e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -9.534642e-08 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1.2E-10 qend=1.8 qb9end=-0.184901 tcq=-1 fcap=0 pass=0 qmin=1.78826 qmax=1.82266 yhi=1.97113 qb9hi=-9.53464E-08
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.44280e-10 Reference value :  1.34428e-09 Reference value :  2.13450e-09 Reference value :  2.69450e-09 Reference value :  3.55050e-09 Reference value :  4.35950e-09 Reference value :  4.93650e-09 Reference value :  5.78750e-09 Reference value :  6.67150e-09 Reference value :  7.50150e-09 Reference value :  8.32550e-09 Reference value :  9.21550e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.842902e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788304e+00 at=  8.023500e-09
+qmax                =  1.822807e+00 at=  6.004500e-09
+yhi                 =  1.965101e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -7.816622e-08 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1.1E-10 qend=1.8 qb9end=-0.18429 tcq=-1 fcap=0 pass=0 qmin=1.7883 qmax=1.82281 yhi=1.9651 qb9hi=-7.81662E-08
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.81280e-10 Reference value :  1.35128e-09 Reference value :  2.27350e-09 Reference value :  3.33750e-09 Reference value :  4.34650e-09 Reference value :  5.28350e-09 Reference value :  6.35050e-09 Reference value :  7.36350e-09 Reference value :  8.44550e-09 Reference value :  9.47550e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.833442e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788373e+00 at=  8.023500e-09
+qmax                =  1.822954e+00 at=  6.004500e-09
+yhi                 =  1.955818e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -5.752487e-08 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1E-10 qend=1.8 qb9end=-0.183344 tcq=-1 fcap=0 pass=0 qmin=1.78837 qmax=1.82295 yhi=1.95582 qb9hi=-5.75249E-08
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.06280e-10 Reference value :  1.47028e-09 Reference value :  2.53450e-09 Reference value :  3.64550e-09 Reference value :  4.73150e-09 Reference value :  5.83950e-09 Reference value :  6.65250e-09 Reference value :  7.63050e-09 Reference value :  8.36150e-09 Reference value :  9.39450e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.819436e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788464e+00 at=  8.023500e-09
+qmax                =  1.823031e+00 at=  6.004500e-09
+yhi                 =  1.942285e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -3.676109e-08 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-9E-11 qend=1.8 qb9end=-0.181944 tcq=-1 fcap=0 pass=0 qmin=1.78846 qmax=1.82303 yhi=1.94229 qb9hi=-3.67611E-08
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.00280e-10 Reference value :  1.32328e-09 Reference value :  2.27750e-09 Reference value :  3.33650e-09 Reference value :  4.26950e-09 Reference value :  5.11850e-09 Reference value :  5.86850e-09 Reference value :  6.75150e-09 Reference value :  7.53950e-09 Reference value :  8.38750e-09 Reference value :  9.23950e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.799993e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788571e+00 at=  8.024500e-09
+qmax                =  1.822949e+00 at=  6.005500e-09
+yhi                 =  1.924217e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -2.023259e-08 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-8E-11 qend=1.8 qb9end=-0.179999 tcq=-1 fcap=0 pass=0 qmin=1.78857 qmax=1.82295 yhi=1.92422 qb9hi=-2.02326E-08
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.21280e-10 Reference value :  1.49028e-09 Reference value :  2.38950e-09 Reference value :  3.27950e-09 Reference value :  4.20950e-09 Reference value :  5.02750e-09 Reference value :  5.91350e-09 Reference value :  6.89650e-09 Reference value :  7.89550e-09 Reference value :  8.92050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.776228e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788691e+00 at=  8.024500e-09
+qmax                =  1.822614e+00 at=  6.005500e-09
+yhi                 =  1.902991e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -1.004738e-08 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-7E-11 qend=1.8 qb9end=-0.177623 tcq=-1 fcap=0 pass=0 qmin=1.78869 qmax=1.82261 yhi=1.90299 qb9hi=-1.00474E-08
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.25280e-10 Reference value :  1.14528e-09 Reference value :  2.08950e-09 Reference value :  3.06950e-09 Reference value :  4.19650e-09 Reference value :  5.17850e-09 Reference value :  6.22050e-09 Reference value :  7.21850e-09 Reference value :  8.26950e-09 Reference value :  9.35350e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.752762e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788800e+00 at=  8.024500e-09
+qmax                =  1.822349e+00 at=  6.005500e-09
+yhi                 =  1.881222e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -4.794434e-09 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-6E-11 qend=1.8 qb9end=-0.175276 tcq=-1 fcap=0 pass=0 qmin=1.7888 qmax=1.82235 yhi=1.88122 qb9hi=-4.79443E-09
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.51280e-10 Reference value :  1.22828e-09 Reference value :  2.28650e-09 Reference value :  3.30150e-09 Reference value :  4.05350e-09 Reference value :  4.86850e-09 Reference value :  5.84150e-09 Reference value :  6.75550e-09 Reference value :  7.71050e-09 Reference value :  8.73450e-09 Reference value :  9.50050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9941
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.732930e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.788886e+00 at=  8.023500e-09
+qmax                =  1.822279e+00 at=  6.005500e-09
+yhi                 =  1.861124e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  -2.066956e-09 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-5E-11 qend=1.8 qb9end=-0.173293 tcq=-1 fcap=0 pass=0 qmin=1.78889 qmax=1.82228 yhi=1.86112 qb9hi=-2.06696E-09
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  7.71280e-10 Reference value :  1.65028e-09 Reference value :  2.48050e-09 Reference value :  3.35850e-09 Reference value :  4.19050e-09 Reference value :  5.03750e-09 Reference value :  5.87050e-09 Reference value :  6.47450e-09 Reference value :  7.40950e-09 Reference value :  8.22750e-09 Reference value :  9.15450e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.707091e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.789014e+00 at=  8.023500e-09
+qmax                =  1.822178e+00 at=  6.005500e-09
+yhi                 =  1.834400e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  5.737779e-10 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-4E-11 qend=1.8 qb9end=-0.170709 tcq=-1 fcap=0 pass=0 qmin=1.78901 qmax=1.82218 yhi=1.8344 qb9hi=5.73778E-10
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.23280e-10 Reference value :  1.27328e-09 Reference value :  2.22950e-09 Reference value :  3.11050e-09 Reference value :  4.08950e-09 Reference value :  5.04850e-09 Reference value :  6.12550e-09 Reference value :  7.13850e-09 Reference value :  8.23150e-09 Reference value :  9.16350e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.588293e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.789692e+00 at=  8.021500e-09
+qmax                =  1.821920e+00 at=  6.005500e-09
+yhi                 =  1.721846e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  4.712830e-08 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-3E-11 qend=1.8 qb9end=-0.158829 tcq=-1 fcap=0 pass=0 qmin=1.78969 qmax=1.82192 yhi=1.72185 qb9hi=4.71283E-08
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.30280e-10 Reference value :  1.56528e-09 Reference value :  2.57850e-09 Reference value :  3.47950e-09 Reference value :  4.36250e-09 Reference value :  5.33850e-09 Reference value :  6.05950e-09 Reference value :  6.88950e-09 Reference value :  7.93850e-09 Reference value :  8.99850e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.388392e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.790188e+00 at=  7.991500e-09
+qmax                =  1.821929e+00 at=  6.005000e-09
+yhi                 =  1.534433e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  6.044227e-06 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-2E-11 qend=1.8 qb9end=-0.138839 tcq=-1 fcap=0 pass=0 qmin=1.79019 qmax=1.82193 yhi=1.53443 qb9hi=6.04423E-06
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.01280e-10 Reference value :  1.04428e-09 Reference value :  1.83328e-09 Reference value :  2.55850e-09 Reference value :  3.01750e-09 Reference value :  3.83150e-09 Reference value :  4.62650e-09 Reference value :  5.51150e-09 Reference value :  6.37350e-09 Reference value :  7.13250e-09 Reference value :  7.90750e-09 Reference value :  8.68050e-09 Reference value :  9.49850e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.108358e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.789729e+00 at=  7.991500e-09
+qmax                =  1.822039e+00 at=  6.004500e-09
+yhi                 =  1.331522e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  7.312757e-04 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=-1E-11 qend=1.8 qb9end=-0.110836 tcq=-1 fcap=0 pass=0 qmin=1.78973 qmax=1.82204 yhi=1.33152 qb9hi=0.000731276
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.08280e-10 Reference value :  7.89280e-10 Reference value :  1.54028e-09 Reference value :  2.31350e-09 Reference value :  3.01550e-09 Reference value :  3.87050e-09 Reference value :  4.57550e-09 Reference value :  5.29150e-09 Reference value :  6.10450e-09 Reference value :  6.90350e-09 Reference value :  7.77550e-09 Reference value :  8.60850e-09 Reference value :  9.49450e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -3.828343e-02 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.789843e+00 at=  7.990500e-09
+qmax                =  1.822081e+00 at=  6.004500e-09
+yhi                 =  1.140072e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.601936e-02 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=0 qend=1.8 qb9end=-0.0382834 tcq=-1 fcap=0 pass=0 qmin=1.78984 qmax=1.82208 yhi=1.14007 qb9hi=0.0160194
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  9.80280e-10 Reference value :  1.88728e-09 Reference value :  2.69450e-09 Reference value :  3.48050e-09 Reference value :  4.33650e-09 Reference value :  5.22950e-09 Reference value :  5.91950e-09 Reference value :  6.67850e-09 Reference value :  7.50650e-09 Reference value :  8.39350e-09 Reference value :  9.38050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.273062e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  1.789075e+00 at=  7.991500e-09
+qmax                =  1.822277e+00 at=  6.004500e-09
+yhi                 =  9.335088e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  8.124148e-02 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=1E-11 qend=1.8 qb9end=0.127306 tcq=-1 fcap=0 pass=0 qmin=1.78907 qmax=1.82228 yhi=0.933509 qb9hi=0.0812415
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.85280e-10 Reference value :  1.32028e-09 Reference value :  2.18550e-09 Reference value :  3.06550e-09 Reference value :  3.91250e-09 Reference value :  4.75050e-09 Reference value :  5.60050e-09 Reference value :  6.30150e-09 Reference value :  7.07550e-09 Reference value :  7.85050e-09 Reference value :  8.62950e-09 Reference value :  9.39450e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9944
+qend                =  2.288221e-01 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  8.910412e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  2.288201e-01 at=  9.799500e-09
+qmax                =  1.822385e+00 at=  6.004500e-09
+yhi                 =  7.727229e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  7.703025e-01 from=  7.800000e-09 to=  7.950500e-09
+RES hold0 th=2E-11 qend=0.228822 qb9end=0.891041 tcq=-1 fcap=0 pass=0 qmin=0.22882 qmax=1.82238 yhi=0.772723 qb9hi=0.770303
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.13280e-10 Reference value :  1.23928e-09 Reference value :  2.11450e-09 Reference value :  3.05850e-09 Reference value :  3.96250e-09 Reference value :  4.89050e-09 Reference value :  5.86450e-09 Reference value :  6.88750e-09 Reference value :  7.82550e-09 Reference value :  8.75450e-09 Reference value :  9.63050e-09
+No. of Data Rows : 9944
+qend                =  -1.493644e-08 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.921892e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.254982e-03 at=  7.983500e-09
+qmax                =  1.851080e+00 at=  6.102500e-09
+yhi                 =  5.854976e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.764329e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.818753e-10 targ=  6.181875e-09 trig=  6.000000e-09
+RES hold0 th=3E-11 qend=-1.49364E-08 qb9end=1.92189 tcq=1.81875E-10 fcap=1 pass=0 qmin=-0.00325498 qmax=1.85108 yhi=0.585498 qb9hi=1.76433
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.72280e-10 Reference value :  1.33028e-09 Reference value :  2.31550e-09 Reference value :  3.15150e-09 Reference value :  4.09050e-09 Reference value :  5.06550e-09 Reference value :  6.08450e-09 Reference value :  6.99350e-09 Reference value :  7.95750e-09 Reference value :  8.93850e-09
+No. of Data Rows : 9944
+qend                =  -7.011501e-08 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.963299e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.730118e-03 at=  7.987500e-09
+qmax                =  1.867186e+00 at=  6.096500e-09
+yhi                 =  3.391047e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799795e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.560667e-10 targ=  6.156067e-09 trig=  6.000000e-09
+RES hold0 th=4E-11 qend=-7.0115E-08 qb9end=1.9633 tcq=1.56067E-10 fcap=1 pass=1 qmin=-0.00373012 qmax=1.86719 yhi=0.339105 qb9hi=1.7998
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.84280e-10 Reference value :  1.41928e-09 Reference value :  2.36350e-09 Reference value :  3.35550e-09 Reference value :  4.34850e-09 Reference value :  5.26150e-09 Reference value :  5.91650e-09 Reference value :  6.80650e-09 Reference value :  7.70750e-09 Reference value :  8.66850e-09 Reference value :  9.57250e-09
+No. of Data Rows : 9941
+qend                =  -1.113795e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.976801e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.609959e-03 at=  7.986500e-09
+qmax                =  1.871554e+00 at=  6.096500e-09
+yhi                 =  1.986276e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799903e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.508770e-10 targ=  6.150877e-09 trig=  6.000000e-09
+RES hold0 th=5E-11 qend=-1.1138E-07 qb9end=1.9768 tcq=1.50877E-10 fcap=1 pass=1 qmin=-0.00360996 qmax=1.87155 yhi=0.198628 qb9hi=1.7999
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.00280e-10 Reference value :  1.33828e-09 Reference value :  2.17850e-09 Reference value :  2.98750e-09 Reference value :  3.84050e-09 Reference value :  4.74150e-09 Reference value :  5.72350e-09 Reference value :  6.68350e-09 Reference value :  7.63350e-09 Reference value :  8.51550e-09 Reference value :  9.49450e-09
+No. of Data Rows : 9944
+qend                =  -1.367494e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.982892e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.546483e-03 at=  7.986500e-09
+qmax                =  1.870941e+00 at=  6.097500e-09
+yhi                 =  1.185265e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799909e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.503613e-10 targ=  6.150361e-09 trig=  6.000000e-09
+RES hold0 th=6E-11 qend=-1.36749E-07 qb9end=1.98289 tcq=1.50361E-10 fcap=1 pass=1 qmin=-0.00354648 qmax=1.87094 yhi=0.118527 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.59280e-10 Reference value :  1.68828e-09 Reference value :  2.64950e-09 Reference value :  3.67250e-09 Reference value :  4.71050e-09 Reference value :  5.77650e-09 Reference value :  6.77850e-09 Reference value :  7.65950e-09 Reference value :  8.72550e-09 Reference value :  9.79150e-09
+No. of Data Rows : 9944
+qend                =  -1.546618e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.986573e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.504754e-03 at=  7.986500e-09
+qmax                =  1.869280e+00 at=  6.098500e-09
+yhi                 =  6.239238e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799911e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.509935e-10 targ=  6.150993e-09 trig=  6.000000e-09
+RES hold0 th=7E-11 qend=-1.54662E-07 qb9end=1.98657 tcq=1.50994E-10 fcap=1 pass=1 qmin=-0.00350475 qmax=1.86928 yhi=0.0623924 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  2.52800e-11 Reference value :  9.78280e-10 Reference value :  1.89028e-09 Reference value :  2.84250e-09 Reference value :  3.85350e-09 Reference value :  4.83850e-09 Reference value :  5.77150e-09 Reference value :  6.68750e-09 Reference value :  7.72850e-09 Reference value :  8.62950e-09 Reference value :  9.69150e-09
+No. of Data Rows : 9944
+qend                =  -1.688218e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.989206e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.473168e-03 at=  7.986500e-09
+qmax                =  1.868233e+00 at=  6.098500e-09
+yhi                 =  1.751640e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799913e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.518443e-10 targ=  6.151844e-09 trig=  6.000000e-09
+RES hold0 th=8E-11 qend=-1.68822E-07 qb9end=1.98921 tcq=1.51844E-10 fcap=1 pass=1 qmin=-0.00347317 qmax=1.86823 yhi=0.0175164 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.74280e-10 Reference value :  1.22928e-09 Reference value :  2.04750e-09 Reference value :  2.85350e-09 Reference value :  3.76850e-09 Reference value :  4.68250e-09 Reference value :  5.35950e-09 Reference value :  6.21150e-09 Reference value :  6.95450e-09 Reference value :  7.82450e-09 Reference value :  8.68050e-09 Reference value :  9.60850e-09
+No. of Data Rows : 9944
+qend                =  -1.805288e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.991227e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.449023e-03 at=  7.985500e-09
+qmax                =  1.867517e+00 at=  6.098500e-09
+yhi                 =  -2.025167e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799914e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.525987e-10 targ=  6.152599e-09 trig=  6.000000e-09
+RES hold0 th=9E-11 qend=-1.80529E-07 qb9end=1.99123 tcq=1.52599E-10 fcap=1 pass=1 qmin=-0.00344902 qmax=1.86752 yhi=-0.0202517 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  7.98280e-10 Reference value :  1.78128e-09 Reference value :  2.62650e-09 Reference value :  3.53350e-09 Reference value :  4.06250e-09 Reference value :  5.02350e-09 Reference value :  6.00550e-09 Reference value :  6.70250e-09 Reference value :  7.37350e-09 Reference value :  8.04750e-09 Reference value :  9.01950e-09
+No. of Data Rows : 9944
+qend                =  -1.902144e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.992806e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.429810e-03 at=  7.985500e-09
+qmax                =  1.867569e+00 at=  6.097500e-09
+yhi                 =  -5.215856e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799915e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.531169e-10 targ=  6.153117e-09 trig=  6.000000e-09
+RES hold0 th=1E-10 qend=-1.90214E-07 qb9end=1.99281 tcq=1.53117E-10 fcap=1 pass=1 qmin=-0.00342981 qmax=1.86757 yhi=-0.0521586 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  7.51280e-10 Reference value :  1.79928e-09 Reference value :  2.76050e-09 Reference value :  3.78150e-09 Reference value :  4.88850e-09 Reference value :  5.93650e-09 Reference value :  6.91250e-09 Reference value :  7.99850e-09 Reference value :  9.00850e-09 Reference value :  9.34050e-09 Reference value :  9.58750e-09
+No. of Data Rows : 9944
+qend                =  -1.979887e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.994019e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.414439e-03 at=  7.985500e-09
+qmax                =  1.867811e+00 at=  6.097500e-09
+yhi                 =  -7.831928e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.533654e-10 targ=  6.153365e-09 trig=  6.000000e-09
+RES hold0 th=1.1E-10 qend=-1.97989E-07 qb9end=1.99402 tcq=1.53365E-10 fcap=1 pass=1 qmin=-0.00341444 qmax=1.86781 yhi=-0.0783193 qb9hi=1.79992
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  8.53280e-10 Reference value :  1.73428e-09 Reference value :  2.51550e-09 Reference value :  3.28650e-09 Reference value :  3.97510e-09 Reference value :  4.72850e-09 Reference value :  5.58250e-09 Reference value :  6.18850e-09 Reference value :  6.46250e-09 Reference value :  7.27450e-09 Reference value :  7.98650e-09 Reference value :  8.73950e-09 Reference value :  8.93350e-09 Reference value :  9.48250e-09
+No. of Data Rows : 9944
+qend                =  -2.039171e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.994914e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.402704e-03 at=  7.985500e-09
+qmax                =  1.867981e+00 at=  6.097500e-09
+yhi                 =  -9.866456e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.534188e-10 targ=  6.153419e-09 trig=  6.000000e-09
+RES hold0 th=1.2E-10 qend=-2.03917E-07 qb9end=1.99491 tcq=1.53419E-10 fcap=1 pass=1 qmin=-0.0034027 qmax=1.86798 yhi=-0.0986646 qb9hi=1.79992
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.69280e-10 Reference value :  1.36328e-09 Reference value :  2.14350e-09 Reference value :  2.96250e-09 Reference value :  3.70550e-09 Reference value :  4.41150e-09 Reference value :  5.19150e-09 Reference value :  5.83550e-09 Reference value :  6.51150e-09 Reference value :  7.17250e-09 Reference value :  7.73050e-09 Reference value :  8.39350e-09 Reference value :  9.10550e-09 Reference value :  9.76850e-09
+No. of Data Rows : 9944
+qend                =  -2.083063e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.995561e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.393994e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.139671e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.533757e-10 targ=  6.153376e-09 trig=  6.000000e-09
+RES hold0 th=1.3E-10 qend=-2.08306E-07 qb9end=1.99556 tcq=1.53376E-10 fcap=1 pass=1 qmin=-0.00339399 qmax=1.86784 yhi=-0.113967 qb9hi=1.79992
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  8.40280e-10 Reference value :  1.61128e-09 Reference value :  2.28350e-09 Reference value :  2.83650e-09 Reference value :  3.33150e-09 Reference value :  3.70250e-09 Reference value :  4.24750e-09 Reference value :  4.92450e-09 Reference value :  5.34350e-09 Reference value :  5.34450e-09 Reference value :  5.39050e-09 Reference value :  5.41350e-09 Reference value :  5.68250e-09 Reference value :  6.00150e-09 Reference value :  6.31750e-09 Reference value :  6.89950e-09 Reference value :  7.56350e-09 Reference value :  8.16850e-09 Reference value :  8.82350e-09 Reference value :  9.46050e-09
+No. of Data Rows : 9944
+qend                =  -2.115475e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.996030e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.387534e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.254221e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.533245e-10 targ=  6.153325e-09 trig=  6.000000e-09
+RES hold0 th=1.4E-10 qend=-2.11547E-07 qb9end=1.99603 tcq=1.53325E-10 fcap=1 pass=1 qmin=-0.00338753 qmax=1.86784 yhi=-0.125422 qb9hi=1.79992
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.93280e-10 Reference value :  1.13828e-09 Reference value :  1.81928e-09 Reference value :  2.51450e-09 Reference value :  3.21250e-09 Reference value :  3.74650e-09 Reference value :  4.40450e-09 Reference value :  5.13650e-09 Reference value :  5.72350e-09 Reference value :  6.32450e-09 Reference value :  7.07450e-09 Reference value :  7.90350e-09 Reference value :  8.65950e-09 Reference value :  9.31550e-09
+No. of Data Rows : 9944
+qend                =  -2.138293e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.996356e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.382968e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.335635e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532936e-10 targ=  6.153294e-09 trig=  6.000000e-09
+RES hold0 th=1.5E-10 qend=-2.13829E-07 qb9end=1.99636 tcq=1.53294E-10 fcap=1 pass=1 qmin=-0.00338297 qmax=1.86784 yhi=-0.133564 qb9hi=1.79992
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.52280e-10 Reference value :  1.40928e-09 Reference value :  2.21850e-09 Reference value :  2.90150e-09 Reference value :  3.65950e-09 Reference value :  4.37350e-09 Reference value :  4.98050e-09 Reference value :  5.73550e-09 Reference value :  6.28850e-09 Reference value :  6.89150e-09 Reference value :  7.74350e-09 Reference value :  8.53950e-09 Reference value :  9.35450e-09
+No. of Data Rows : 9944
+qend                =  -2.155313e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.996597e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.379549e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.396811e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532915e-10 targ=  6.153291e-09 trig=  6.000000e-09
+RES hold0 th=1.6E-10 qend=-2.15531E-07 qb9end=1.9966 tcq=1.53292E-10 fcap=1 pass=1 qmin=-0.00337955 qmax=1.86784 yhi=-0.139681 qb9hi=1.79992
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.55280e-10 Reference value :  1.14728e-09 Reference value :  1.95428e-09 Reference value :  2.76950e-09 Reference value :  3.41450e-09 Reference value :  4.17350e-09 Reference value :  4.97750e-09 Reference value :  5.69550e-09 Reference value :  6.36250e-09 Reference value :  6.98350e-09 Reference value :  7.50450e-09 Reference value :  8.22750e-09 Reference value :  8.94750e-09 Reference value :  9.65250e-09
+No. of Data Rows : 9944
+qend                =  -2.169118e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.996791e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.376767e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.446711e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532963e-10 targ=  6.153296e-09 trig=  6.000000e-09
+RES hold0 th=1.7E-10 qend=-2.16912E-07 qb9end=1.99679 tcq=1.53296E-10 fcap=1 pass=1 qmin=-0.00337677 qmax=1.86784 yhi=-0.144671 qb9hi=1.79992
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.62280e-10 Reference value :  1.39628e-09 Reference value :  2.19550e-09 Reference value :  2.91850e-09 Reference value :  3.78250e-09 Reference value :  4.51250e-09 Reference value :  5.22350e-09 Reference value :  5.92050e-09 Reference value :  6.76050e-09 Reference value :  7.53850e-09 Reference value :  8.26050e-09 Reference value :  9.08250e-09 Reference value :  9.78850e-09
+No. of Data Rows : 9944
+qend                =  -2.180145e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.996946e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.374536e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.486746e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799915e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=1.8E-10 qend=-2.18014E-07 qb9end=1.99695 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00337454 qmax=1.86784 yhi=-0.148675 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.49280e-10 Reference value :  1.07228e-09 Reference value :  1.77528e-09 Reference value :  2.60450e-09 Reference value :  3.44350e-09 Reference value :  4.24250e-09 Reference value :  5.09450e-09 Reference value :  5.92850e-09 Reference value :  6.64450e-09 Reference value :  7.17650e-09 Reference value :  7.87750e-09 Reference value :  8.64950e-09 Reference value :  9.37450e-09
+No. of Data Rows : 9944
+qend                =  -2.188468e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997062e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.372841e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.517074e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799915e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=1.9E-10 qend=-2.18847E-07 qb9end=1.99706 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00337284 qmax=1.86784 yhi=-0.151707 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.01280e-10 Reference value :  1.34428e-09 Reference value :  2.07450e-09 Reference value :  2.75050e-09 Reference value :  3.35750e-09 Reference value :  3.81750e-09 Reference value :  4.48150e-09 Reference value :  5.20850e-09 Reference value :  5.93650e-09 Reference value :  6.59350e-09 Reference value :  7.40750e-09 Reference value :  8.15450e-09 Reference value :  8.93150e-09 Reference value :  9.63650e-09
+No. of Data Rows : 9944
+qend                =  -2.194513e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997146e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.371608e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.538983e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799915e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2E-10 qend=-2.19451E-07 qb9end=1.99715 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00337161 qmax=1.86784 yhi=-0.153898 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.60280e-10 Reference value :  1.32228e-09 Reference value :  2.06050e-09 Reference value :  2.59550e-09 Reference value :  3.19550e-09 Reference value :  3.89850e-09 Reference value :  4.64050e-09 Reference value :  5.47150e-09 Reference value :  6.33450e-09 Reference value :  7.21550e-09 Reference value :  8.10550e-09 Reference value :  9.01950e-09 Reference value :  9.83150e-09
+No. of Data Rows : 9944
+qend                =  -2.198739e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997204e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.370727e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.554415e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799914e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2.1E-10 qend=-2.19874E-07 qb9end=1.9972 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00337073 qmax=1.86784 yhi=-0.155442 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.03280e-10 Reference value :  1.23228e-09 Reference value :  1.71128e-09 Reference value :  2.40150e-09 Reference value :  3.14550e-09 Reference value :  4.02510e-09 Reference value :  4.91050e-09 Reference value :  5.85050e-09 Reference value :  6.74250e-09 Reference value :  7.61150e-09 Reference value :  8.43150e-09 Reference value :  9.28450e-09
+No. of Data Rows : 9944
+qend                =  -2.201714e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997246e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.370095e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.565269e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799914e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2.2E-10 qend=-2.20171E-07 qb9end=1.99725 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.0033701 qmax=1.86784 yhi=-0.156527 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.77280e-10 Reference value :  1.41528e-09 Reference value :  2.29750e-09 Reference value :  3.22350e-09 Reference value :  4.08350e-09 Reference value :  4.98550e-09 Reference value :  5.85150e-09 Reference value :  6.64050e-09 Reference value :  7.48750e-09 Reference value :  8.30750e-09 Reference value :  9.13350e-09
+No. of Data Rows : 9944
+qend                =  -2.203841e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997275e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.369631e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.573018e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799914e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2.3E-10 qend=-2.20384E-07 qb9end=1.99727 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00336963 qmax=1.86784 yhi=-0.157302 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.53280e-10 Reference value :  1.45628e-09 Reference value :  2.11650e-09 Reference value :  2.65150e-09 Reference value :  3.20050e-09 Reference value :  3.83650e-09 Reference value :  4.50150e-09 Reference value :  5.09250e-09 Reference value :  5.64850e-09 Reference value :  6.25050e-09 Reference value :  7.11850e-09 Reference value :  7.92650e-09 Reference value :  8.49750e-09 Reference value :  9.27850e-09
+No. of Data Rows : 9944
+qend                =  -2.205410e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997297e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.369277e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.578731e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799913e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2.4E-10 qend=-2.20541E-07 qb9end=1.9973 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00336928 qmax=1.86784 yhi=-0.157873 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.79280e-10 Reference value :  1.15828e-09 Reference value :  1.87428e-09 Reference value :  2.49250e-09 Reference value :  3.02350e-09 Reference value :  3.53850e-09 Reference value :  4.15950e-09 Reference value :  4.59050e-09 Reference value :  5.08650e-09 Reference value :  5.87050e-09 Reference value :  6.49350e-09 Reference value :  7.27650e-09 Reference value :  8.14950e-09 Reference value :  8.97050e-09 Reference value :  9.74850e-09
+No. of Data Rows : 9944
+qend                =  -2.206628e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997314e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.368995e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.583131e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799913e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2.5E-10 qend=-2.20663E-07 qb9end=1.99731 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.003369 qmax=1.86784 yhi=-0.158313 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  3.66280e-10 Reference value :  9.63280e-10 Reference value :  1.68928e-09 Reference value :  2.08050e-09 Reference value :  2.55450e-09 Reference value :  3.34550e-09 Reference value :  4.17550e-09 Reference value :  4.95350e-09 Reference value :  5.76950e-09 Reference value :  6.53950e-09 Reference value :  7.36150e-09 Reference value :  8.05750e-09 Reference value :  8.84150e-09 Reference value :  9.66950e-09
+No. of Data Rows : 9944
+qend                =  -2.207608e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997327e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.368759e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.586656e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799912e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2.6E-10 qend=-2.20761E-07 qb9end=1.99733 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00336876 qmax=1.86784 yhi=-0.158666 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  5.18280e-10 Reference value :  1.40228e-09 Reference value :  2.26850e-09 Reference value :  3.10850e-09 Reference value :  3.84350e-09 Reference value :  4.65550e-09 Reference value :  5.62250e-09 Reference value :  6.59150e-09 Reference value :  7.45950e-09 Reference value :  8.33150e-09 Reference value :  9.29650e-09
+No. of Data Rows : 9944
+qend                =  -2.208428e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997339e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.368555e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.589598e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799912e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2.7E-10 qend=-2.20843E-07 qb9end=1.99734 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00336855 qmax=1.86784 yhi=-0.15896 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.65280e-10 Reference value :  1.41428e-09 Reference value :  2.27150e-09 Reference value :  3.13950e-09 Reference value :  4.09650e-09 Reference value :  5.06850e-09 Reference value :  6.02750e-09 Reference value :  6.96550e-09 Reference value :  7.95250e-09 Reference value :  8.86550e-09 Reference value :  9.85850e-09
+No. of Data Rows : 9944
+qend                =  -2.209143e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997349e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.368371e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.592148e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799912e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2.8E-10 qend=-2.20914E-07 qb9end=1.99735 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00336837 qmax=1.86784 yhi=-0.159215 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  7.85280e-10 Reference value :  1.79128e-09 Reference value :  2.77650e-09 Reference value :  3.73850e-09 Reference value :  4.60150e-09 Reference value :  5.45350e-09 Reference value :  6.31050e-09 Reference value :  7.19950e-09 Reference value :  8.06350e-09 Reference value :  8.92850e-09 Reference value :  9.78650e-09
+No. of Data Rows : 9944
+qend                =  -2.209782e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997357e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.368203e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.594419e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799911e+00 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=2.9E-10 qend=-2.20978E-07 qb9end=1.99736 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.0033682 qmax=1.86784 yhi=-0.159442 qb9hi=1.79991
+Reset re-loads circuit * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Circuit: * tspc_hold0_sweep.sp  --  step 4e d hold-time sweep, case hold0
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                          1.8
+xdut.x                             1.10227e-08
+xdut.s1                               0.429484
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                              0.0339177
+xdut.clk_mn2b                                0
+xdut.clk_mp2                                 0
+q                                      1.79919
+qb9                                   0.418877
+xdut.clk_mp1b                                0
+xdut.clk_mn3a                                0
+xdut.clk_pc                                  0
+xdut.clk_br4                                 0
+xdut.clk_br2                                 0
+ql                                 7.24968e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                        -1.0904e-11
+vdd#branch                        -5.27561e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.28280e-10 Reference value :  1.48928e-09 Reference value :  2.31250e-09 Reference value :  3.14950e-09 Reference value :  3.99350e-09 Reference value :  4.81050e-09 Reference value :  5.68050e-09 Reference value :  6.59350e-09 Reference value :  7.45850e-09 Reference value :  8.33250e-09 Reference value :  9.28150e-09
+No. of Data Rows : 9944
+qend                =  -2.210365e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.997366e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -3.368045e-03 at=  7.985500e-09
+qmax                =  1.867842e+00 at=  6.097500e-09
+yhi                 =  -1.596483e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799911e+00 from=  7.800000e-09 to=  7.950500e-09
+tcq                 =  1.532986e-10 targ=  6.153299e-09 trig=  6.000000e-09
+RES hold0 th=3E-10 qend=-2.21036E-07 qb9end=1.99737 tcq=1.53299E-10 fcap=1 pass=1 qmin=-0.00336805 qmax=1.86784 yhi=-0.159648 qb9hi=1.79991
+Note: Simulation executed from .control section 
+ngspice exit code: 0

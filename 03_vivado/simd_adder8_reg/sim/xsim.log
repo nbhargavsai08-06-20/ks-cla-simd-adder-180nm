@@ -1,0 +1,66 @@
+#-----------------------------------------------------------
+# xsim v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Nov  6 22:15:31 2026
+# Process ID         : 67128
+# Current directory  : C:/Sem 3/vlsi_pro/03_vivado/simd_adder8_reg/sim
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap_simd_adder8_reg/xsim_script.tcl}
+# Log file           : C:/Sem 3/vlsi_pro/03_vivado/simd_adder8_reg/sim/xsim.log
+# Journal file       : C:/Sem 3/vlsi_pro/03_vivado/simd_adder8_reg/sim\xsim.jou
+# Running On         : Bhargav08
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-14650HX
+# CPU Frequency      : 2419 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 16869 MB
+# Swap memory        : 23870 MB
+# Total Virtual      : 40740 MB
+# Available Virtual  : 4362 MB
+#-----------------------------------------------------------
+source xsim.dir/snap_simd_adder8_reg/xsim_script.tcl
+# xsim {snap_simd_adder8_reg} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Phase 0: t=116000 edge 12: Cout=0 cout0=0 Sum=00 (0+0+0 result, first check after GSR release at 100 ns)
+---- Phase 1: named vectors, each applied alone ----
+  mode=0 A=0f B=01 Cin=0 | captured edge 13, result Cout=0 cout0=1 Sum=10 at edge 14, latency=1  ok
+  mode=1 A=0f B=01 Cin=0 | captured edge 15, result Cout=0 cout0=1 Sum=00 at edge 16, latency=1  ok
+  mode=0 A=ff B=01 Cin=0 | captured edge 17, result Cout=1 cout0=1 Sum=00 at edge 18, latency=1  ok
+  mode=1 A=ff B=00 Cin=1 | captured edge 19, result Cout=0 cout0=1 Sum=f0 at edge 20, latency=1  ok
+  mode=0 A=ff B=00 Cin=1 | captured edge 21, result Cout=1 cout0=1 Sum=00 at edge 22, latency=1  ok
+  mode=0 A=55 B=aa Cin=0 | captured edge 23, result Cout=0 cout0=0 Sum=ff at edge 24, latency=1  ok
+  mode=1 A=ff B=11 Cin=0 | captured edge 25, result Cout=1 cout0=1 Sum=00 at edge 26, latency=1  ok
+  mode=0 A=ff B=11 Cin=0 | captured edge 27, result Cout=1 cout0=1 Sum=10 at edge 28, latency=1  ok
+---- Phase 2: back-to-back vectors, simd_mode changes every cycle ----
+  edge 30: shows mode=0 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=10 (exp 0 1 10)  ok
+  edge 31: shows mode=1 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=00 (exp 0 1 00)  ok
+  edge 32: shows mode=0 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=10 (exp 0 1 10)  ok
+  edge 33: shows mode=1 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=00 (exp 0 1 00)  ok
+  edge 34: shows mode=0 A=ff B=11 Cin=0 -> Cout=1 cout0=1 Sum=10 (exp 1 1 10)  ok
+  edge 35: shows mode=1 A=ff B=11 Cin=0 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  edge 36: shows mode=1 A=ff B=00 Cin=1 -> Cout=0 cout0=1 Sum=f0 (exp 0 1 f0)  ok
+---- Phase 3: exhaustive stream, 262,144 vectors, one per cycle ----
+  (first line = last toggle vector; named cases [1]-[8] and the mode 0->1 boundary [9] printed when checked)
+  edge 37: shows mode=0 A=ff B=00 Cin=1 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  [1] edge 3879: mode=0 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=10 (exp 0 1 10)  ok
+  [7] edge 21968: mode=0 A=55 B=aa Cin=0 -> Cout=0 cout0=0 Sum=ff (exp 0 0 ff)  ok
+  [3] edge 65319: mode=0 A=ff B=01 Cin=0 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  [5] edge 130854: mode=0 A=ff B=00 Cin=1 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  [4] edge 131109: mode=0 A=ff B=ff Cin=1 -> Cout=1 cout0=1 Sum=ff (exp 1 1 ff)  ok  [9] mode 0->1 boundary: vector captured at this edge is mode 1
+  [2] edge 134951: mode=1 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=00 (exp 0 1 00)  ok
+  [8] edge 196407: mode=1 A=ff B=11 Cin=0 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  [6] edge 261926: mode=1 A=ff B=00 Cin=1 -> Cout=0 cout0=1 Sum=f0 (exp 0 1 f0)  ok
+  flush edge 262181: last vector mode=1 A=ff B=ff Cin=1 -> Cout=1 cout0=1 Sum=ef (exp 1 1 ef)
+--------------------------------------------------------------------
+input vectors driven : 262161 (hold 1, latency 8, toggle 8, exhaustive 262144; flush dummy not counted)
+output checks        : 262169 = first 1 + not-early 8 + latency results 8 + toggle 8 + exhaustive 262144
+failing checks       : 0
+per-signal errors    : Sum 0, Cout 0, cout0 0
+PASS: simd_adder8_reg post-synthesis netlist, 262144/262144 exhaustive results correct, 262169/262169 checks in total, latency = 1 rising edge after input capture
+$finish called at time : 2621806 ns : File "C:/Sem 3/vlsi_pro/03_vivado/tb/tb_simd_adder8_reg_postsynth.v" Line 252
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov  6 22:15:34 2026...

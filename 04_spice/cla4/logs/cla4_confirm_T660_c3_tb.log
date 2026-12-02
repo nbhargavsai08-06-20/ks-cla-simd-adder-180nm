@@ -1,0 +1,311 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * cla4_confirm_t660_c3_tb.sp - step 4f registered cla, all 512 inputs, t = 660 ps (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                         1.8
+a1                                           0
+a2                                           0
+a3                                         1.8
+b0                                           0
+b1                                         1.8
+b2                                         1.8
+b3                                         1.8
+cin                                        1.8
+xdut.xra0.s1                          0.429502
+xdut.xra0.x                        1.17623e-08
+xdut.xra0.y                                1.8
+xdut.xra0.s2                          0.037844
+xdut.nqa0                             0.372201
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                               1.8
+xdut.xra1.x                                1.8
+xdut.xra1.y                                1.8
+xdut.xra1.s2                           1.41588
+xdut.nqa1                             0.372202
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                               1.8
+xdut.xra2.x                                1.8
+xdut.xra2.y                                1.8
+xdut.xra2.s2                           1.41588
+xdut.nqa2                             0.372202
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                          0.429502
+xdut.xrb1.x                        1.17623e-08
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                          0.037844
+xdut.nqb1                             0.372201
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                          0.429502
+xdut.xrb2.x                        1.17623e-08
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                          0.037844
+xdut.nqb2                             0.372201
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                          0.429502
+xdut.xrb3.x                        1.17623e-08
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                          0.037844
+xdut.nqb3                             0.372201
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                          0.429502
+xdut.xrci.x                        1.17623e-08
+xdut.xrci.y                                1.8
+xdut.xrci.s2                          0.037844
+xdut.nqcin                            0.372201
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.g10                             1.8
+xdut.xcore.xg10.n1                 6.66767e-09
+xdut.xcore.xg10.p1                         1.8
+xdut.xcore.g21                             1.8
+xdut.xcore.xg21.n1                 6.66767e-09
+xdut.xcore.xg21.p1                         1.8
+xdut.xcore.xp21.p1                      1.7563
+xdut.xcore.p21                     1.81156e-09
+xdut.xcore.g32                             1.8
+xdut.xcore.xg32.n1                 6.66767e-09
+xdut.xcore.xg32.p1                         1.8
+xdut.xcore.xp32.p1                      1.7563
+xdut.xcore.p32                     1.81155e-09
+xdut.xcore.g43                             1.8
+xdut.xcore.xg43.n1                 6.66767e-09
+xdut.xcore.xg43.p1                         1.8
+xdut.xcore.xp43.p1                      1.7563
+xdut.xcore.p43                     1.81155e-09
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xg20.n1                 9.99555e-16
+xdut.xcore.xg20.p1                         1.8
+xdut.xcore.c3b                     1.26606e-08
+xdut.xcore.xg30.n1                 1.26606e-08
+xdut.xcore.xg30.p1                         1.8
+xdut.xcore.g41b                    1.26606e-08
+xdut.xcore.xg41.n1                 1.26606e-08
+xdut.xcore.xg41.p1                         1.8
+xdut.xcore.p41b                            1.8
+xdut.xcore.xp41.n1                    0.037844
+xdut.c4                                    1.8
+xdut.xcore.xg40.n1                 6.66767e-09
+xdut.xcore.xg40.p1                         1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                      1.80001
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.z                   1.17623e-08
+xdut.xcore.xs3.q0                     0.429502
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  6.66767e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                                0.3722
+xdut.xrs0.s3                       2.69564e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15538e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10594e-06
+vddc#branch                       -5.22471e-10
+vddi#branch                        -1.3014e-06
+
+
+No. of Data Rows : 88469
+FAILCHK confirm_T660_c3 k=1 vec=165 core s3 expected=1 measured=0.845741
+FAILCHK confirm_T660_c3 k=2 vec=326 core s2 expected=0 measured=0.570642
+FAILCHK confirm_T660_c3 k=4 vec=219 core s2 expected=0 measured=0.433104
+FAILCHK confirm_T660_c3 k=4 vec=219 core s3 expected=1 measured=0.979335
+FAILCHK confirm_T660_c3 k=5 vec=485 core s2 expected=1 measured=1.41292
+FAILCHK confirm_T660_c3 k=6 vec=398 core s2 expected=1 measured=1.19985
+FAILCHK confirm_T660_c3 k=7 vec=242 core c4 expected=1 measured=1.45244
+FAILCHK confirm_T660_c3 k=9 vec=436 core s2 expected=0 measured=0.359847
+FAILCHK confirm_T660_c3 k=9 vec=436 core s3 expected=0 measured=0.739613
+FAILCHK confirm_T660_c3 k=9 vec=436 core c4 expected=1 measured=1.32758
+FAILCHK confirm_T660_c3 k=10 vec=435 core s3 expected=1 measured=0.825831
+FAILCHK confirm_T660_c3 k=10 vec=435 core c4 expected=0 measured=0.768265
+FAILCHK confirm_T660_c3 k=13 vec=125 core s2 expected=1 measured=1.26057
+FAILCHK confirm_T660_c3 k=17 vec=215 core s2 expected=1 measured=1.55611
+FAILCHK confirm_T660_c3 k=21 vec=429 core s2 expected=0 measured=0.441163
+FAILCHK confirm_T660_c3 k=22 vec=329 core s2 expected=1 measured=0.24689
+FAILCHK confirm_T660_c3 k=22 vec=329 core s3 expected=1 measured=0.301237
+FAILCHK confirm_T660_c3 k=26 vec=494 core s1 expected=0 measured=0.240255
+FAILCHK confirm_T660_c3 k=29 vec=317 core c4 expected=1 measured=1.35645
+FAILCHK confirm_T660_c3 k=33 vec=217 core s2 expected=1 measured=0.810481
+FAILCHK confirm_T660_c3 k=38 vec=99 core s3 expected=1 measured=0.747361
+FAILCHK confirm_T660_c3 k=40 vec=332 core s1 expected=0 measured=0.24276
+FAILCHK confirm_T660_c3 k=40 vec=332 core c4 expected=1 measured=1.58749
+FAILCHK confirm_T660_c3 k=41 vec=504 core s2 expected=0 measured=0.213952
+FAILCHK confirm_T660_c3 k=41 vec=504 core s3 expected=1 measured=0.770666
+FAILCHK confirm_T660_c3 k=44 vec=23 core s2 expected=0 measured=0.509346
+FAILCHK confirm_T660_c3 k=45 vec=412 core s1 expected=1 measured=1.39878
+FAILCHK confirm_T660_c3 k=45 vec=412 core s2 expected=1 measured=1.42523
+FAILCHK confirm_T660_c3 k=45 vec=412 core s3 expected=0 measured=0.4882
+FAILCHK confirm_T660_c3 k=56 vec=415 core s2 expected=0 measured=1.14376
+FAILCHK confirm_T660_c3 k=56 vec=415 core s3 expected=1 measured=0.6585
+FAILCHK confirm_T660_c3 k=57 vec=284 core s1 expected=1 measured=1.43856
+FAILCHK confirm_T660_c3 k=57 vec=284 core s2 expected=1 measured=1.33279
+FAILCHK confirm_T660_c3 k=57 vec=284 core s3 expected=1 measured=1.09715
+FAILCHK confirm_T660_c3 k=59 vec=406 core s3 expected=0 measured=0.810937
+FAILCHK confirm_T660_c3 k=61 vec=91 core s3 expected=0 measured=1.21701
+FAILCHK confirm_T660_c3 k=61 vec=91 core c4 expected=1 measured=0.845789
+FAILCHK confirm_T660_c3 k=63 vec=351 core s2 expected=1 measured=1.58962
+FAILCHK confirm_T660_c3 k=63 vec=351 core c4 expected=1 measured=1.59973
+CHKVEC k=64 vec=128 done
+FAILCHK confirm_T660_c3 k=70 vec=430 core s2 expected=0 measured=0.184319
+FAILCHK confirm_T660_c3 k=70 vec=430 core s3 expected=1 measured=0.652637
+FAILCHK confirm_T660_c3 k=71 vec=142 core s2 expected=1 measured=1.51075
+FAILCHK confirm_T660_c3 k=82 vec=286 core s2 expected=0 measured=0.254867
+FAILCHK confirm_T660_c3 k=82 vec=286 core s3 expected=0 measured=1.4037
+FAILCHK confirm_T660_c3 k=82 vec=286 core c4 expected=1 measured=0.650276
+FAILCHK confirm_T660_c3 k=83 vec=300 core s2 expected=1 measured=0.229255
+FAILCHK confirm_T660_c3 k=83 vec=300 core s3 expected=1 measured=0.445557
+FAILCHK confirm_T660_c3 k=83 vec=300 core c4 expected=0 measured=0.794224
+FAILCHK confirm_T660_c3 k=87 vec=93 core c4 expected=1 measured=1.58087
+FAILCHK confirm_T660_c3 k=90 vec=293 core s3 expected=1 measured=0.776091
+FAILCHK confirm_T660_c3 k=92 vec=341 core s2 expected=0 measured=0.418525
+FAILCHK confirm_T660_c3 k=93 vec=378 core s3 expected=0 measured=1.04949
+FAILCHK confirm_T660_c3 k=93 vec=378 core c4 expected=1 measured=0.830067
+FAILCHK confirm_T660_c3 k=95 vec=289 core s2 expected=1 measured=0.709406
+FAILCHK confirm_T660_c3 k=96 vec=384 core s2 expected=0 measured=0.333058
+FAILCHK confirm_T660_c3 k=98 vec=53 core s2 expected=0 measured=1.28201
+FAILCHK confirm_T660_c3 k=98 vec=53 core s3 expected=1 measured=0.585924
+FAILCHK confirm_T660_c3 k=100 vec=278 core s2 expected=0 measured=1.19923
+FAILCHK confirm_T660_c3 k=100 vec=278 core s3 expected=1 measured=0.932987
+FAILCHK confirm_T660_c3 k=101 vec=218 core s3 expected=0 measured=0.48623
+FAILCHK confirm_T660_c3 k=102 vec=244 core c4 expected=1 measured=1.59247
+FAILCHK confirm_T660_c3 k=105 vec=249 core s3 expected=1 measured=0.856751
+FAILCHK confirm_T660_c3 k=106 vec=306 core s1 expected=1 measured=1.40087
+FAILCHK confirm_T660_c3 k=116 vec=314 core c4 expected=0 measured=0.357681
+FAILCHK confirm_T660_c3 k=120 vec=372 core s2 expected=1 measured=0.645089
+FAILCHK confirm_T660_c3 k=122 vec=439 core c4 expected=1 measured=1.40797
+FAILCHK confirm_T660_c3 k=124 vec=364 core s2 expected=0 measured=0.544653
+FAILCHK confirm_T660_c3 k=127 vec=114 core s2 expected=0 measured=0.194327
+FAILCHK confirm_T660_c3 k=127 vec=114 core s3 expected=1 measured=0.716117
+CHKVEC k=128 vec=469 done
+FUNC_RESULT confirm_T660_c3 checks=1280 failures=69 registered_failures=0 core_window_failures=69
+Note: Simulation executed from .control section 

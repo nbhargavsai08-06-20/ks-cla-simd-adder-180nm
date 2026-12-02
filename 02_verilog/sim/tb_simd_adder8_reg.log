@@ -1,0 +1,39 @@
+VCD info: dumpfile tb_simd_adder8_reg.vcd opened for output.
+Phase 0 warm-up: after edge 1 Cout=x cout0=x Sum=xxxxxxxx (must be all x: output bank captured the core's X)
+Phase 0 warm-up: after edge 2 Cout=0 cout0=0 Sum=00 (first valid result, vector captured at edge 1)
+---- Phase 1: named vectors, each applied alone ----
+  mode=0 A=0f B=01 Cin=0 | captured edge 3, result Cout=0 cout0=1 Sum=10 at edge 4, latency=1  ok
+  mode=1 A=0f B=01 Cin=0 | captured edge 5, result Cout=0 cout0=1 Sum=00 at edge 6, latency=1  ok
+  mode=0 A=ff B=01 Cin=0 | captured edge 7, result Cout=1 cout0=1 Sum=00 at edge 8, latency=1  ok
+  mode=1 A=ff B=00 Cin=1 | captured edge 9, result Cout=0 cout0=1 Sum=f0 at edge 10, latency=1  ok
+  mode=0 A=ff B=00 Cin=1 | captured edge 11, result Cout=1 cout0=1 Sum=00 at edge 12, latency=1  ok
+  mode=0 A=55 B=aa Cin=0 | captured edge 13, result Cout=0 cout0=0 Sum=ff at edge 14, latency=1  ok
+  mode=1 A=ff B=11 Cin=0 | captured edge 15, result Cout=1 cout0=1 Sum=00 at edge 16, latency=1  ok
+  mode=0 A=ff B=11 Cin=0 | captured edge 17, result Cout=1 cout0=1 Sum=10 at edge 18, latency=1  ok
+---- Phase 2: back-to-back vectors, simd_mode changes every cycle ----
+  edge 20: shows mode=0 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=10 (exp 0 1 10)  ok
+  edge 21: shows mode=1 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=00 (exp 0 1 00)  ok
+  edge 22: shows mode=0 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=10 (exp 0 1 10)  ok
+  edge 23: shows mode=1 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=00 (exp 0 1 00)  ok
+  edge 24: shows mode=0 A=ff B=11 Cin=0 -> Cout=1 cout0=1 Sum=10 (exp 1 1 10)  ok
+  edge 25: shows mode=1 A=ff B=11 Cin=0 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  edge 26: shows mode=1 A=ff B=00 Cin=1 -> Cout=0 cout0=1 Sum=f0 (exp 0 1 f0)  ok
+---- Phase 3: exhaustive stream, 262,144 vectors, one per cycle ----
+  (first line = last toggle vector; named cases [1]-[8] and the mode 0->1 boundary [9] printed when checked)
+  edge 27: shows mode=0 A=ff B=00 Cin=1 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  [1] edge 3869: mode=0 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=10 (exp 0 1 10)  ok
+  [7] edge 21958: mode=0 A=55 B=aa Cin=0 -> Cout=0 cout0=0 Sum=ff (exp 0 0 ff)  ok
+  [3] edge 65309: mode=0 A=ff B=01 Cin=0 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  [5] edge 130844: mode=0 A=ff B=00 Cin=1 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  [4] edge 131099: mode=0 A=ff B=ff Cin=1 -> Cout=1 cout0=1 Sum=ff (exp 1 1 ff)  ok  [9] mode 0->1 boundary: vector captured at this edge is mode 1
+  [2] edge 134941: mode=1 A=0f B=01 Cin=0 -> Cout=0 cout0=1 Sum=00 (exp 0 1 00)  ok
+  [8] edge 196397: mode=1 A=ff B=11 Cin=0 -> Cout=1 cout0=1 Sum=00 (exp 1 1 00)  ok
+  [6] edge 261916: mode=1 A=ff B=00 Cin=1 -> Cout=0 cout0=1 Sum=f0 (exp 0 1 f0)  ok
+  flush edge 262171: last vector mode=1 A=ff B=ff Cin=1 -> Cout=1 cout0=1 Sum=ef (exp 1 1 ef)
+--------------------------------------------------------------------
+input vectors driven : 262161 (warm-up 1, latency 8, toggle 8, exhaustive 262144; flush dummy not counted)
+output checks        : 262170 = warm-up 2 + not-early 8 + latency results 8 + toggle 8 + exhaustive 262144
+failing checks       : 0
+per-signal errors    : Sum 0, Cout 0, cout0 0
+PASS: simd_adder8_reg, 262144/262144 exhaustive results correct, 262170/262170 checks in total, latency = 1 rising edge after input capture
+tb/tb_simd_adder8_reg.v:274: $finish called at 2621706000 (1ps)

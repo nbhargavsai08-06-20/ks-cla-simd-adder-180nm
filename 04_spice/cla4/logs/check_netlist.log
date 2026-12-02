@@ -1,0 +1,26 @@
+TRANSISTORS cla4_reg = 300 (core 146, registers 154); testbench load transistors (excluded) = 10
+LOADS (sum of gate widths on the node):
+  xdut.s0           50 lambda : xdut.xrs0.XMP1A/p40, xdut.xrs0.XMN1/n10
+  xdut.s1           50 lambda : xdut.xrs1.XMP1A/p40, xdut.xrs1.XMN1/n10
+  xdut.s2           50 lambda : xdut.xrs2.XMP1A/p40, xdut.xrs2.XMN1/n10
+  xdut.s3           50 lambda : xdut.xrs3.XMP1A/p40, xdut.xrs3.XMN1/n10
+  xdut.c4           50 lambda : xdut.xrco.XMP1A/p40, xdut.xrco.XMN1/n10
+  q0                30 lambda : xls0.XP/p20, xls0.XN/n10
+  q1                30 lambda : xls1.XP/p20, xls1.XN/n10
+  q2                30 lambda : xls2.XP/p20, xls2.XN/n10
+  q3                30 lambda : xls3.XP/p20, xls3.XN/n10
+  qc                30 lambda : xlco.XP/p20, xlco.XN/n10
+  xdut.qa0         100 lambda : xcore/p20, xcore/n20, xcore/n20, xcore/p40
+  xdut.qb0         100 lambda : xcore/p20, xcore/n20, xcore/n20, xcore/p40
+  xdut.qa3         100 lambda : xcore/p20, xcore/n20, xcore/n20, xcore/p40
+  xdut.qcin        190 lambda : xcore/p20, xcore/n10, xcore/n20, xcore/p40, xcore/n20, xcore/p20, xcore/n20, xcore/p40
+  xdut.xcore.cinb   120 lambda : xcore/n20, xcore/p40, xcore/n20, xcore/p40
+  xdut.xcore.pb1   210 lambda : xcore/n20, xcore/p40, xcore/p40, xcore/n10, xcore/n20, xcore/p20, xcore/n20, xcore/p40
+  xdut.xcore.pb2   260 lambda : xcore/n20, xcore/p40, xcore/p40, xcore/n10, xcore/p40, xcore/n10, xcore/n20, xcore/p20, xcore/n20, xcore/p40
+  xdut.xcore.pb3   270 lambda : xcore/n20, xcore/p40, xcore/p40, xcore/n10, xcore/p40, xcore/n10, xcore/n10, xcore/p40, xcore/n20, xcore/p40
+  xdut.xcore.pb4   220 lambda : xcore/n20, xcore/p40, xcore/p40, xcore/n10, xcore/n10, xcore/p40, xcore/n20, xcore/p40
+  xdut.xcore.gb1   140 lambda : xcore/n20, xcore/p20, xcore/n20, xcore/p20, xcore/n20, xcore/p40
+  xdut.xcore.gb4    80 lambda : xcore/n20, xcore/p20, xcore/n20, xcore/p20
+  xdut.xcore.g10   160 lambda : xcore/n20, xcore/p40, xcore/n20, xcore/p20, xcore/n20, xcore/p40
+  clk             1400 lambda : xdut.xra0.XMP1B/p40, xdut.xra0.XMP2/p20, xdut.xra0.XMN2B/n20, xdut.xra0.XMN3A/n20, xdut.xra1.XMP1B/p40, xdut.xra1.XMP2/p20, xdut.xra1.XMN2B/n20, xdut.xra1.XMN3A/n20, xdut.xra2.XMP1B/p40, xdut.xra2.XMP2/p20, xdut.xra2.XMN2B/n20, xdut.xra2.XMN3A/n20, xdut.xra3.XMP1B/p40, xdut.xra3.XMP2/p20, xdut.xra3.XMN2B/n20, xdut.xra3.XMN3A/n20, xdut.xrb0.XMP1B/p40, xdut.xrb0.XMP2/p20, xdut.xrb0.XMN2B/n20, xdut.xrb0.XMN3A/n20, xdut.xrb1.XMP1B/p40, xdut.xrb1.XMP2/p20, xdut.xrb1.XMN2B/n20, xdut.xrb1.XMN3A/n20, xdut.xrb2.XMP1B/p40, xdut.xrb2.XMP2/p20, xdut.xrb2.XMN2B/n20, xdut.xrb2.XMN3A/n20, xdut.xrb3.XMP1B/p40, xdut.xrb3.XMP2/p20, xdut.xrb3.XMN2B/n20, xdut.xrb3.XMN3A/n20, xdut.xrci.XMP1B/p40, xdut.xrci.XMP2/p20, xdut.xrci.XMN2B/n20, xdut.xrci.XMN3A/n20, xdut.xrs0.XMP1B/p40, xdut.xrs0.XMP2/p20, xdut.xrs0.XMN2B/n20, xdut.xrs0.XMN3A/n20, xdut.xrs1.XMP1B/p40, xdut.xrs1.XMP2/p20, xdut.xrs1.XMN2B/n20, xdut.xrs1.XMN3A/n20, xdut.xrs2.XMP1B/p40, xdut.xrs2.XMP2/p20, xdut.xrs2.XMN2B/n20, xdut.xrs2.XMN3A/n20, xdut.xrs3.XMP1B/p40, xdut.xrs3.XMP2/p20, xdut.xrs3.XMN2B/n20, xdut.xrs3.XMN3A/n20, xdut.xrco.XMP1B/p40, xdut.xrco.XMP2/p20, xdut.xrco.XMN2B/n20, xdut.xrco.XMN3A/n20
+GATE_LOGIC_CHECK 512 vectors, mismatches = 0 -> PASS

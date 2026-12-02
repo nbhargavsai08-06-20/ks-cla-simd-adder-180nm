@@ -1,0 +1,112 @@
+
+Magic 8.3 revision 105 - Compiled on Mon, 06 Dec 2021 22:32:27 +0200.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Input style lambda=0.09(p): scaleFactor=9, multiplier=1
+../../../../SCN6M_DEEP.09.tech27: line 13178: section drc:
+	OK types "space" in more than one plane.
+	Assuming same plane (active) as edge.
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Processing system .magicrc file
+Loading "../../scripts/build_5h.tcl" from command line.
+Version 8.3 revision 105.  Compiled on Mon, 06 Dec 2021 22:32:27 +0200.
+File s5h_drc_selftest.mag couldn't be read
+No such file or directory
+Creating new cell
+No errors found.
+"carry_gate" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Processing timestamp mismatches: nand2, inv.
+"cla4_blk" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Processing timestamp mismatches: aoi21, nor2, oai21, nand2, tspc11, inv.
+Moving label "c2b" from metal2 to m3contact in cell cla4_blk.
+Moving label "c3b" from metal2 to m3contact in cell cla4_blk.
+Moving label "g10" from metal2 to m3contact in cell cla4_blk.
+Moving label "gb1" from metal2 to m3contact in cell cla4_blk.
+Moving label "gb3" from metal2 to m3contact in cell cla4_blk.
+Moving label "gb4" from metal2 to m3contact in cell cla4_blk.
+"simd8_top" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Processing timestamp mismatches: tspc11, carry_gate, inv, cla4_blk.
+"base8_top" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Processing timestamp mismatches: tspc11, inv, cla4_blk.
+No errors found.
+No errors found.
+No errors found.
+No errors found.
+Extracting nand2 into ../lib/nand2.ext:
+Extracting inv into ../lib/inv.ext:
+Extracting carry_gate into carry_gate.ext:
+exttospice finished.
+exttospice finished.
+Extracting carry_gate into carry_gate.ext:
+Extracting nand2 into ../lib/nand2.ext:
+Extracting oai21 into ../lib/oai21.ext:
+Extracting nor2 into ../lib/nor2.ext:
+Extracting aoi21 into ../lib/aoi21.ext:
+Extracting tspc9 into ../lib/tspc9.ext:
+Extracting inv into ../lib/inv.ext:
+Extracting tspc11 into ../lib/tspc11.ext:
+Extracting cla4_blk into cla4_blk.ext:
+cla4_blk: 301 warnings
+Extracting simd8_top into simd8_top.ext:
+simd8_top: 98 warnings
+Total of 399 warnings.
+exttospice finished.
+exttospice finished.
+Extracting nand2 into ../lib/nand2.ext:
+Extracting oai21 into ../lib/oai21.ext:
+Extracting nor2 into ../lib/nor2.ext:
+Extracting aoi21 into ../lib/aoi21.ext:
+Extracting tspc9 into ../lib/tspc9.ext:
+Extracting inv into ../lib/inv.ext:
+Extracting tspc11 into ../lib/tspc11.ext:
+Extracting cla4_blk into cla4_blk.ext:
+cla4_blk: 301 warnings
+Extracting base8_top into base8_top.ext:
+base8_top: 84 warnings
+Total of 385 warnings.
+exttospice finished.
+exttospice finished.
+   Writing cell simd8_top
+   Writing cell cla4_blk
+   Writing cell tspc11
+   Writing cell inv
+   Writing cell tspc9
+   Writing cell aoi21
+   Writing cell nor2
+   Writing cell oai21
+   Writing cell nand2
+   Writing cell carry_gate
+   Writing cell base8_top
+   Writing cell cla4_blk
+   Writing cell tspc11
+   Writing cell inv
+   Writing cell tspc9
+   Writing cell aoi21
+   Writing cell nor2
+   Writing cell oai21
+   Writing cell nand2
+   Writing cell carry_gate
+   Writing cell inv
+   Writing cell nand2
+No errors found.
+Extracting carry_gate_flat into carry_gate_flat.ext:
+exttospice finished.
+exttospice finished.
+No errors found.
+Extracting simd8_top_flat into simd8_top_flat.ext:
+exttospice finished.
+exttospice finished.
+No errors found.
+Extracting base8_top_flat into base8_top_flat.ext:
+exttospice finished.
+exttospice finished.

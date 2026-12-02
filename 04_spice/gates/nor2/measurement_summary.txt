@@ -1,0 +1,35 @@
+Step 4B NOR2 measurement summary  (Bhargav Sai N, 2025102032)
+[Sim] ngspice-42 batch run, 6 Nov 2026, TEMP = TNOM = 27 C, ../../../TSMC_180nm.txt (CMOSN/CMOSP,
+BSIM3v3.2 LEVEL 8), VDD = 1.8 V. NMOS 2 in parallel, W = 10 lambda = 0.90 um; PMOS 2 in series,
+W = 40 lambda = 3.60 um; L = 0.18 um. A drives the PMOS next to Y, B the PMOS next to VDD.
+Load: one reference inverter (FO1). Inputs: ideal PWL, 50 ps edges, one input at a time.
+Source: logs/nor2_tb.log (.meas output). Window: cycle 2 (9-17 ns).
+
+Truth table (AVG v(y), mid-state)          result
+  AB=00  1.799999 V   expect 1             PASS
+  AB=01  2.33e-04 V   expect 0             PASS
+  AB=10  3.80e-07 V   expect 0             PASS
+  AB=11  8.05e-05 V   expect 0             PASS
+  TRUTH TABLE NOR2: PASS (4/4)
+VOH 1.799999 V (AB=00)   VOL 3.80e-07 V (AB=10)
+
+Output edge            cause (other input)     tp 50-50   transition 10-90
+  Y fall @9 ns         A rise  (B = 0)          35.23 ps   fall 39.86 ps
+  Y rise @12 ns        A fall  (B = 0)          37.82 ps   rise 56.92 ps
+  Y fall @13 ns        B rise  (A = 0)          46.68 ps   fall 54.39 ps
+  Y rise @16 ns        B fall  (A = 0)          44.07 ps   rise 56.07 ps
+
+Glitch check (y extreme on input edges that must not change y; expected y = 0 V)
+  B rise, 10->11 @10 ns   max 0.021 V
+  B fall, 11->10 @11 ns   max 0.00005 V
+  A rise, 01->11 @14 ns   max 0.071 V
+  A fall, 11->01 @15 ns   max 0.0001 V
+
+Power: avg i(VDD) = -7.338 uA over 9-25 ns (two 8 ns patterns) -> Pavg = 13.21 uW
+  (NOR2 supply only; load inverter on VDDL; each input toggles 4x and Y toggles 4x per 8 ns)
+
+Run 2, ESTIMATED diffusion (AS=AD=W*5 lambda, PS=PD=2W+10 lambda), delays only:
+  A rise -> Y fall 46.64 ps | A fall -> Y rise 46.85 ps | B rise -> Y fall 66.56 ps | B fall -> Y rise 61.14 ps
+
+Warnings: "Pd = 0 is less than W", "Ps = 0 is less than W" (no AD/AS/PD/PS in Run 1);
+          "plot not available during batch simulation". Errors: none.

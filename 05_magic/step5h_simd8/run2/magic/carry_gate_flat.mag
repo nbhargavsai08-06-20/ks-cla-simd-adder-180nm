@@ -1,0 +1,120 @@
+magic
+tech scmos
+timestamp 1795283644
+<< nwell >>
+rect 0 37 56 94
+<< pwell >>
+rect 0 0 56 37
+<< ntransistor >>
+rect 11 11 13 21
+rect 35 11 37 31
+rect 43 11 45 31
+<< ptransistor >>
+rect 11 43 13 63
+rect 35 43 37 63
+rect 43 43 45 63
+<< ndiffusion >>
+rect 10 11 11 21
+rect 13 11 14 21
+rect 34 11 35 31
+rect 37 11 43 31
+rect 45 11 46 31
+<< pdiffusion >>
+rect 10 43 11 63
+rect 13 43 14 63
+rect 34 43 35 63
+rect 37 43 38 63
+rect 42 43 43 63
+rect 45 43 46 63
+<< ndcontact >>
+rect 6 11 10 21
+rect 14 11 18 21
+rect 30 11 34 31
+rect 46 11 50 31
+<< pdcontact >>
+rect 6 43 10 63
+rect 14 43 18 63
+rect 30 43 34 63
+rect 38 43 42 63
+rect 46 43 50 63
+<< psubstratepcontact >>
+rect 6 3 10 7
+rect 30 3 34 7
+<< nsubstratencontact >>
+rect 6 87 10 91
+rect 30 87 34 91
+<< polysilicon >>
+rect 11 63 13 66
+rect 35 63 37 66
+rect 43 63 45 66
+rect 11 40 13 43
+rect 35 40 37 43
+rect 6 39 13 40
+rect 6 35 7 39
+rect 11 35 13 39
+rect 6 34 13 35
+rect 30 39 37 40
+rect 30 35 31 39
+rect 35 35 37 39
+rect 30 34 37 35
+rect 11 21 13 34
+rect 35 31 37 34
+rect 43 40 45 43
+rect 43 39 50 40
+rect 43 35 45 39
+rect 49 35 50 39
+rect 43 34 50 35
+rect 43 31 45 34
+rect 11 8 13 11
+rect 35 8 37 11
+rect 43 8 45 11
+<< polycontact >>
+rect 7 35 11 39
+rect 31 35 35 39
+rect 45 35 49 39
+<< metal1 >>
+rect 0 91 56 94
+rect 0 87 6 91
+rect 10 87 30 91
+rect 34 87 56 91
+rect 0 86 56 87
+rect 6 63 10 86
+rect 30 63 34 86
+rect 46 63 50 86
+rect 14 40 18 43
+rect 4 39 11 40
+rect 4 35 7 39
+rect 4 34 11 35
+rect 14 39 35 40
+rect 14 35 31 39
+rect 14 34 35 35
+rect 14 21 18 34
+rect 38 31 42 43
+rect 45 39 52 40
+rect 49 35 52 39
+rect 45 34 52 35
+rect 38 27 46 31
+rect 6 8 10 11
+rect 30 8 34 11
+rect 0 7 56 8
+rect 0 3 6 7
+rect 10 3 30 7
+rect 34 3 56 7
+rect 0 0 56 3
+<< labels >>
+rlabel metal1 4 34 11 40 0 mode
+rlabel metal1 45 34 52 40 0 cout0
+rlabel metal1 38 34 42 38 0 cin1b
+rlabel metal1 0 86 56 94 0 vdd
+rlabel metal1 0 0 56 8 0 gnd
+rlabel metal1 18 34 19 35 0 modeb
+rlabel metal1 4 34 11 40 0 XIM/in
+rlabel metal1 14 28 18 32 0 XIM/out
+rlabel metal1 0 86 24 94 0 XIM/vdd
+rlabel metal1 0 0 24 8 0 XIM/gnd
+rlabel metal1 45 34 52 40 0 XNG/a
+rlabel metal1 28 34 35 40 0 XNG/b
+rlabel metal1 38 34 42 38 0 XNG/y
+rlabel metal1 24 86 56 94 0 XNG/vdd
+rlabel metal1 24 0 56 8 0 XNG/gnd
+<< end >>

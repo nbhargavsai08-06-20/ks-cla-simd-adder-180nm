@@ -1,0 +1,1 @@
+CHECK_RESULT base8_post_confirm_m0_T1540_c2 checks=1280 failures=0

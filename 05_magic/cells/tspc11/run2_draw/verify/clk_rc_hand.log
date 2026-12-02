@@ -1,0 +1,11 @@
+tech (read in place): poly sheet 7.7 ohm/sq (line 13951), pc contact 10.8 ohm per cut (line 13962)
+Rpc       clk       -> clk_pc       10.80 ohm   pc cut, metal1 pad -> poly
+Rp_mp2    clk_pc    -> clk_mp2      73.15 ohm   poly 19 lambda / 2 = 9.5 sq
+Rp_mn3a   clk_pc    -> clk_mn3a    127.05 ohm   poly 33 lambda / 2 = 16.5 sq
+Rp_br4    clk_mn3a  -> clk_br4      65.45 ohm   poly 17 lambda / 2 = 8.5 sq
+Rp_br2    clk_br4   -> clk_br2     100.10 ohm   poly 26 lambda / 2 = 13 sq
+Rp_mn2b   clk_br2   -> clk_mn2b     65.45 ohm   poly 17 lambda / 2 = 8.5 sq
+Rp_mp1b   clk_mn2b  -> clk_mp1b    161.70 ohm   poly 42 lambda / 2 = 21 sq
+series R from the clk pin to each clk gate: clk_mp2 84.0 ohm, clk_mn3a 137.8 ohm, clk_mn2b 368.9 ohm, clk_mp1b 530.6 ohm
+gates moved: {'clk_mn2b': 'M1003', 'clk_mp2': 'M1004', 'clk_mp1b': 'M1006', 'clk_mn3a': 'M1010'}
+RESULT: OK, 7 resistors; clk pin -> MP1B gate 530.6 ohm, -> MN2B gate 368.9 ohm

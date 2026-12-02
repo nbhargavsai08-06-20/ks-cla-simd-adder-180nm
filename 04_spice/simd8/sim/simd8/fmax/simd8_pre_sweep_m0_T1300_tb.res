@@ -1,0 +1,1 @@
+CHECK_RESULT simd8_pre_sweep_m0_T1300 checks=740 failures=0

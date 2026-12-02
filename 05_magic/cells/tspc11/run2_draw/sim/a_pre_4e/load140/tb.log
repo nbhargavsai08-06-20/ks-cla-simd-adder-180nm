@@ -1,0 +1,118 @@
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * tspc_tcq_load140_tb.sp  --  step 4e b/e: clock-to-q, output transitions and power (load sensitivity: 50 ps clock, estimated 140 lambda register load)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+vddi0                                      1.8
+vddi1                                      1.8
+vddli                                      1.8
+hi                                         1.8
+lo                                           0
+clk                                          0
+clki0                                        0
+clki1                                        0
+d                                            0
+xdut.s1                                    1.8
+xdut.x                                     1.8
+xdut.y                                     1.8
+xdut.s2                                1.41588
+qb9                                   0.372202
+xdut.s3                            2.69565e-09
+q                                      1.79979
+gl                                  1.4539e-08
+xln.n0                             7.26927e-09
+xlx.x                               1.4539e-08
+xlx.n0                             7.26927e-09
+pl                                         1.8
+xlx.n1                             3.33394e-09
+xlx.p1                                     1.8
+xi0.s1                                     1.8
+xi0.x                                      1.8
+xi0.y                                      1.8
+xi0.s2                                 1.41588
+qbi0                                  0.372202
+xi0.s3                             2.69565e-09
+qi0                                    1.79979
+qli0                               7.09424e-09
+xi1.s1                                0.429502
+xi1.x                              1.17622e-08
+xi1.y                                      1.8
+xi1.s2                                0.037844
+qbi1                                  0.418877
+xi1.s3                             2.79393e-09
+qi1                                    1.79919
+qli1                               7.24968e-09
+vd#branch                                    0
+vclki1#branch                                0
+vclki0#branch                                0
+vclk#branch                                  0
+vlo#branch                                   0
+vhi#branch                                   0
+vddli#branch                      -2.09168e-11
+vddi1#branch                       -5.2756e-07
+vddi0#branch                      -1.44605e-07
+vddl#branch                       -6.01004e-11
+vdd#branch                        -1.44605e-07
+
+ Reference value :  0.00000e+00 Reference value :  4.34280e-10 Reference value :  8.26280e-10 Reference value :  1.19628e-09 Reference value :  1.56728e-09 Reference value :  1.96328e-09 Reference value :  2.17750e-09 Reference value :  2.46650e-09 Reference value :  2.46750e-09 Reference value :  2.46950e-09 Reference value :  2.65250e-09 Reference value :  2.65350e-09 Reference value :  2.65450e-09 Reference value :  2.72750e-09 Reference value :  3.16550e-09 Reference value :  3.55850e-09 Reference value :  3.89950e-09 Reference value :  4.01650e-09 Reference value :  4.44150e-09 Reference value :  4.85350e-09 Reference value :  5.28950e-09 Reference value :  5.73550e-09 Reference value :  6.12850e-09 Reference value :  6.49350e-09 Reference value :  6.92950e-09 Reference value :  7.35350e-09 Reference value :  7.72250e-09 Reference value :  8.14850e-09 Reference value :  8.57550e-09 Reference value :  8.98050e-09 Reference value :  9.44350e-09 Reference value :  9.85750e-09 Reference value :  1.01885e-08 Reference value :  1.05795e-08 Reference value :  1.09945e-08 Reference value :  1.13945e-08 Reference value :  1.17885e-08 Reference value :  1.21765e-08 Reference value :  1.26255e-08 Reference value :  1.30605e-08 Reference value :  1.34155e-08 Reference value :  1.38425e-08 Reference value :  1.42005e-08 Reference value :  1.45785e-08 Reference value :  1.48745e-08 Reference value :  1.51485e-08 Reference value :  1.55005e-08 Reference value :  1.58775e-08 Reference value :  1.62075e-08 Reference value :  1.65675e-08 Reference value :  1.69495e-08 Reference value :  1.73165e-08 Reference value :  1.77075e-08 Reference value :  1.80605e-08 Reference value :  1.83405e-08 Reference value :  1.86615e-08 Reference value :  1.90985e-08 Reference value :  1.94585e-08 Reference value :  1.98725e-08 Reference value :  2.00015e-08 Reference value :  2.03785e-08 Reference value :  2.07965e-08 Reference value :  2.12785e-08 Reference value :  2.17555e-08 Reference value :  2.21615e-08 Reference value :  2.25405e-08 Reference value :  2.29865e-08 Reference value :  2.34235e-08 Reference value :  2.38365e-08 Reference value :  2.42775e-08 Reference value :  2.47295e-08 Reference value :  2.51515e-08 Reference value :  2.56345e-08 Reference value :  2.60775e-08 Reference value :  2.64415e-08 Reference value :  2.69055e-08 Reference value :  2.72635e-08 Reference value :  2.76625e-08 Reference value :  2.80945e-08 Reference value :  2.85665e-08 Reference value :  2.90005e-08 Reference value :  2.94585e-08 Reference value :  2.99325e-08 Reference value :  3.02915e-08 Reference value :  3.07225e-08 Reference value :  3.11345e-08 Reference value :  3.14055e-08 Reference value :  3.16455e-08 Reference value :  3.20365e-08 Reference value :  3.23545e-08 Reference value :  3.25855e-08 Reference value :  3.27615e-08 Reference value :  3.29805e-08 Reference value :  3.32305e-08 Reference value :  3.34545e-08 Reference value :  3.37505e-08 Reference value :  3.39945e-08 Reference value :  3.41775e-08 Reference value :  3.43665e-08 Reference value :  3.45705e-08 Reference value :  3.47595e-08 Reference value :  3.49345e-08 Reference value :  3.51885e-08 Reference value :  3.54565e-08 Reference value :  3.57125e-08 Reference value :  3.59555e-08 Reference value :  3.62205e-08 Reference value :  3.64965e-08 Reference value :  3.67945e-08 Reference value :  3.70955e-08 Reference value :  3.74105e-08 Reference value :  3.76975e-08 Reference value :  3.80115e-08 Reference value :  3.82385e-08 Reference value :  3.84455e-08 Reference value :  3.88335e-08 Reference value :  3.92625e-08 Reference value :  3.95985e-08 Reference value :  4.00145e-08 Reference value :  4.04485e-08 Reference value :  4.09205e-08 Reference value :  4.13585e-08 Reference value :  4.17985e-08
+No. of Data Rows : 42131
+---- clock-to-Q (CLK 50 % -> Q 50 %) and clock-to-qb9 (9T internal output) ----
+tcq_22_qr           =  9.529645e-11 targ=  2.209530e-08 trig=  2.200000e-08
+tcqb_22_qbf         =  2.696498e-11 targ=  2.202696e-08 trig=  2.200000e-08
+tr_22               =  1.215057e-10 targ=  2.217283e-08 trig=  2.205132e-08
+tcq_26_qf           =  1.458700e-10 targ=  2.614587e-08 trig=  2.600000e-08
+tcqb_26_qbr         =  7.552841e-11 targ=  2.607553e-08 trig=  2.600000e-08
+tf_26               =  1.190270e-10 targ=  2.622019e-08 trig=  2.610116e-08
+tcq_30_qr           =  9.529645e-11 targ=  3.009530e-08 trig=  3.000000e-08
+tcqb_30_qbf         =  2.696498e-11 targ=  3.002696e-08 trig=  3.000000e-08
+tr_30               =  1.215057e-10 targ=  3.017283e-08 trig=  3.005132e-08
+tcq_34_qf           =  1.458700e-10 targ=  3.414587e-08 trig=  3.400000e-08
+tcqb_34_qbr         =  7.552841e-11 targ=  3.407553e-08 trig=  3.400000e-08
+tf_34               =  1.190270e-10 targ=  3.422019e-08 trig=  3.410116e-08
+---- clock edge (10-90 %) and output levels ----
+tclk_r              =  4.000000e-11 targ=  2.202000e-08 trig=  2.198000e-08
+voh                 =  1.799768e+00 from=  2.300000e-08 to=  2.550050e-08
+vol                 =  1.132461e-04 from=  2.700000e-08 to=  2.950050e-08
+---- average power, 8-40 ns (8 clock periods) ----
+idd_dut             =  -1.618297e-05 from=  8.000000e-09 to=  4.000050e-08
+p_dut = 2.912935e-05
+idd_load            =  -7.328451e-06 from=  8.000000e-09 to=  4.000050e-08
+p_load = 1.319121e-05
+p_clksrc            =  1.960078e-06 from=  8.000000e-09 to=  4.000050e-08
+p_dsrc              =  6.132462e-07 from=  8.000000e-09 to=  4.000050e-08
+idd_i0              =  -1.185947e-05 from=  8.000000e-09 to=  4.000050e-08
+p_dut_d0 = 2.134705e-05
+idd_i1              =  -5.256315e-08 from=  8.000000e-09 to=  4.000050e-08
+p_dut_d1 = 9.461367e-08
+p_clksrc_d0         =  2.699599e-06 from=  8.000000e-09 to=  4.000050e-08
+binary raw file "tspc_tcq_load140_tb.raw"
+Note: Simulation executed from .control section 
+ngspice exit code: 0

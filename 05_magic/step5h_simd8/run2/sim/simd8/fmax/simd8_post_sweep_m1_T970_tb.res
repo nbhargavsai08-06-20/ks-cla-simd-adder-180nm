@@ -1,0 +1,1 @@
+CHECK_RESULT simd8_post_sweep_m1_T970 checks=740 failures=0

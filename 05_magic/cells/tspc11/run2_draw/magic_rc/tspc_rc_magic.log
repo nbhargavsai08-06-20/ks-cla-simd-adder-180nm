@@ -1,0 +1,23 @@
+=== Step 5F-T case f (rev 1): RC extraction of tspc11_flat ===
+OK   | version | 
+OK   | extract style | 
+OK   | load tspc11_flat | 
+OK   | select top cell | Topmost cell in the window
+OK   | box values 0 0 90 94 | 
+OK   | extract warn all | 
+OK   | extract do resistance | 
+OK   | extract all | 
+OK   | ext2sim labels on | 
+OK   | ext2sim | 
+OK   | extresist tolerance 10 | 
+OK   | extresist | 
+ATTEMPT | extresist tolerance 10 ; extresist | resistors 38, on clk 5, res.ext size 3378
+RESULT | used: extresist tolerance 10 ; extresist
+OK   | ext2spice lvs | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice rthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice extresist on | 
+OK   | ext2spice -o tspc11_rc.spice | 
+=== end ===

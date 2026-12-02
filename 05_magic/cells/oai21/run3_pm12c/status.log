@@ -1,0 +1,52 @@
+=== Option C (pm12c variant) oai21 run3_pm12c ===
+copy of accepted cell: 436d1e6a446b6a404427c33cc8a3df6b (accepted 436d1e6a446b6a404427c33cc8a3df6b)
+magic exit code: 0
+SELFTEST1 | PASS | 1 error(s)
+SELFTEST2 | PASS | 2 error(s)
+BEFORE | accepted copy DRC errors = 0 (must be 0)
+  EDIT | pin a | erased pc 18,35,22,39 | painted pm12c 18,35,23,40
+  EDIT | pin c | erased pc 27,35,31,39 | painted pm12c 27,35,32,40
+DRC oai21 variant: drc list count total = 0
+magic log ERR lines: 0
+made: magic/oai21.mag
+made: magic/oai21.ext
+made: magic/oai21_lvs.spice
+made: magic/oai21_pex.spice
+made: magic/oai21.cif
+made: magic/oai21.gds
+variant vs accepted: RESULT: PASS, 0 failed check(s); variant differs from the accepted cell only by the approved edit
+reference netlist: RESULT: OK, 6 devices, ports a b c y vdd gnd
+model map (lvs netlist): RESULT: OK, 6 device line(s) changed, only field 6 (model name) differs
+model map (pex netlist): RESULT: OK, 6 device line(s) changed, only field 6 (model name) differs
+device / port / bulk / inner-input / junction checks: RESULT: PASS, 0 failed check(s); inner inputs: PASS
+cap totals: RESULT: OK, 16 coupling caps in .ext, 16 capacitors in the netlist; y total 0.9510 fF, a_6_11# total 0.9823 fF, a_13_43# total 0.0000 fF
+cap totals (accepted, for comparison): RESULT: OK, 16 coupling caps in .ext, 16 capacitors in the netlist; y total 0.9510 fF, a_6_11# total 0.9823 fF, a_13_43# total 0.0000 fF
+netgen exit code: 0
+netgen: Circuits match uniquely. Netlists match uniquely. Result: Circuits match uniquely. 
+testbenches: RESULT: OK, 5 testbenches written
+sim a_pre_4c: TRUTH TABLE OAI21: PASS (8/8) | ngspice exit code: 0
+sim c_post_devices: TRUTH TABLE OAI21: PASS (8/8) | ngspice exit code: 0
+sim d_post_pex: TRUTH TABLE OAI21: PASS (8/8) | ngspice exit code: 0
+sim e_post_pex_cw_p20: TRUTH TABLE OAI21: PASS (8/8) | ngspice exit code: 0
+sim e_post_pex_cw_m20: TRUTH TABLE OAI21: PASS (8/8) | ngspice exit code: 0
+summary (variant):  RESULT: OK, worst tp pre 60.13 ps, post 83.30 ps (+38.5 %); Pavg pre 18.807 uW, post 28.187 uW
+summary (accepted): RESULT: OK, worst tp pre 60.13 ps, post 83.30 ps (+38.5 %); Pavg pre 18.807 uW, post 28.187 uW
+k9 magic exit code: 0
+  K9 | CTRL | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why:
+  K9 | E | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why:
+  K9 | EW | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why:
+  K9 | W5 | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why:
+  K9 | V3 | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why:
+  K9 | H | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why:
+  K9 | NEG | instance bbox 0 0 42 94 | hier 1 | flat 1 | hier why: Metal2 spacing < 4 (Mosis #9.2) (1);  | flat why: Metal2 spacing < 4 (Mosis #9.2) (1);
+  EXTRACT | OK | k9_EW.spice
+K9: RESULT: FAIL, 5 failed check(s)
+  FAIL | CTRL: hier None / flat None (expect 0 / 0)
+  FAIL | E: hier None / flat None (expect 0 / 0)
+  FAIL | EW: hier None / flat None (expect 0 / 0)
+  FAIL | W5: hier None / flat None (expect 0 / 0)
+  FAIL | H: hier None / flat None (expect 0 / 0)
+  INFO | V3 partial 3-wide landing: hier None / flat None | None
+  INFO | EW instance port map: {'a': 'na', 'b': 'oai21_0/b', 'c': 'nc', 'y': 'oai21_0/y', 'vdd': 'oai21_0/vdd', 'gnd': 'oai21_0/gnd'}
+accepted oai21.mag after: 436d1e6a446b6a404427c33cc8a3df6b
+existing files: ALL 1761 UNCHANGED

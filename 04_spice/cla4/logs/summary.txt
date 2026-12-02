@@ -1,0 +1,16 @@
+func_250MHz : [[1280.0, 0.0, None, None], [1290.0, 0.0, None, None], [1290.0, 0.0, None, None], [1290.0, 0.0, None, None]]
+confirm : {'T655': {'checks': 5120.0, 'reg_fail': 1, 'core_fail': 290}, 'T660': {'checks': 5120.0, 'reg_fail': 0, 'core_fail': 269}, 'T670': {'checks': 5120.0, 'reg_fail': 0, 'core_fail': 239}, 'T680': {'checks': 5120.0, 'reg_fail': 0, 'core_fail': 221}, 'handout': {'checks': 5150.0, 'reg_fail': 75, 'core_fail': 818}}
+sweep_last_pass_ps : 650.0
+sweep_first_fail_ps : 649.0
+tpd_V1_max : 422.5700000000001
+tpd_max : 490.0199999999995
+clk_to_D_max : 622.1899999999999
+tcq_in_max : 163.0599999999988
+tcq_in_min : 82.79999999997742
+clk_to_first50_min : 171.35000000000107
+q_to_first50_min : 50.65000000000582
+T_handout_V1_ps : 490.5700000000001
+T_handout_ps : 558.0199999999995
+T_conv_path_ps : 668.1899999999999
+T_conv_sum_ps : 699.0799999999983
+power : {'P1_250M': {'p_vddi': 123.5736, 'p_vddc': 123.96919999999999, 'p_vddo': 99.96309, 'p_vddl': 4.865918000000001, 'p_clk': 26.53158, 'p_dat': 1.057661, 'p_dut': 347.5059, 'checks': 120.0, 'fail': 0.0, 'reg_fail': 0}, 'P1_fhandout': {'p_vddi': 871.4235, 'p_vddc': 887.8906, 'p_vddo': 747.3783999999999, 'p_vddl': 38.83035, 'p_clk': 175.5817, 'p_dat': 7.3036520000000005, 'p_dut': 2506.6929999999998, 'checks': 120.0, 'fail': 42.0, 'reg_fail': 12}, 'P1_fop': {'p_vddi': 738.3415, 'p_vddc': 748.674, 'p_vddo': 645.4844, 'p_vddl': 29.515530000000002, 'p_clk': 150.0205, 'p_dat': 6.214595, 'p_dut': 2132.5, 'checks': 120.0, 'fail': 12.0, 'reg_fail': 0}, 'P2_250M': {'p_vddi': 170.2862, 'p_vddc': 149.7612, 'p_vddo': 65.80247, 'p_vddl': 2.338394, 'p_clk': 23.988480000000003, 'p_dat': 4.3948849999999995, 'p_dut': 385.8499, 'checks': 120.0, 'fail': 0.0, 'reg_fail': 0}, 'P2_fhandout': {'p_vddi': 1206.056, 'p_vddc': 1066.808, 'p_vddo': 506.0577, 'p_vddl': 16.75645, 'p_clk': 165.2017, 'p_dat': 30.397889999999997, 'p_dut': 2778.922, 'checks': 120.0, 'fail': 9.0, 'reg_fail': 0}, 'P2_fop': {'p_vddi': 1021.4720000000001, 'p_vddc': 901.4789999999999, 'p_vddo': 421.3784, 'p_vddl': 14.16326, 'p_clk': 143.54579999999999, 'p_dat': 25.833589999999997, 'p_dut': 2344.33, 'checks': 120.0, 'fail': 1.0, 'reg_fail': 0}}

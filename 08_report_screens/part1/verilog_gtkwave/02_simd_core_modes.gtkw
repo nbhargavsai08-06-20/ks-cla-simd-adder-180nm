@@ -1,0 +1,35 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Bhargav Sai N, 2025102032 - saved GTKWave view
+[*]
+[dumpfile] "../../02_verilog/sim/tb_simd_adder8_core.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+*-14.210484 -1 5000 65000 75000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[markername] A8-bit: pass
+[markername] Bdual: block
+[markername] Cdual: 2 carries
+[signals_width] 518
+@200
+---- mode and inputs ---
+@28
+tb_simd_adder8_core.simd_mode
+tb_simd_adder8_core.Cin
+@22
+tb_simd_adder8_core.A[7:0]
+tb_simd_adder8_core.B[7:0]
+@200
+---- lane boundary: CLA0 carry-out and gated CLA1 carry-in ---
+@28
+tb_simd_adder8_core.dut.cout0
+tb_simd_adder8_core.dut.cin1
+@200
+---- outputs: Sum = {lane1, lane0} ---
+@22
+tb_simd_adder8_core.Sum[7:0]
+@28
+tb_simd_adder8_core.Cout
+tb_simd_adder8_core.cout0
+[pattern_trace] 1
+[pattern_trace] 0

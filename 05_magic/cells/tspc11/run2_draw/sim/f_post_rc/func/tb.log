@@ -1,0 +1,170 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * tspc_func_tb.sp  --  step 4e a: functional operation, state retention and start-up
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.gnd.t2                        8.45911e-08
+xdut.d.t0                                    0
+xdut.x.t0                                  1.8
+xdut.s1                                    1.8
+xdut.d.t1                                    0
+xdut.vdd.t2                                1.8
+xdut.gnd.t3                        3.05944e-07
+xdut.y.t2                                  1.8
+xdut.s3                            3.08579e-07
+xdut.s2                                1.41112
+xdut.clk.t0                                  0
+xdut.gnd.t1                        8.45865e-08
+xdut.vdd.t1                                1.8
+xdut.clk.t1                                  0
+xdut.y.t1                                  1.8
+xdut.q.t1                              1.79918
+xdut.qb9.t2                           0.418871
+xdut.gnd.t0                        4.69895e-06
+xdut.x.t1                                  1.8
+xdut.clk.t2                                  0
+xdut.q.t0                              1.79919
+xdut.qb9.t3                           0.418871
+xdut.vdd.t0                                1.8
+xdut.y.t0                                  1.8
+xdut.x.t2                                  1.8
+xdut.qb9.t1                           0.418871
+xdut.y.t3                                  1.8
+xdut.vdd.t3                                1.8
+xdut.clk.t3                                  0
+xdut.qb9.t0                           0.418871
+xdut.y                                     1.8
+xdut.x                                     1.8
+qb9                                   0.418871
+q                                      1.79918
+xdut.d.n0                                    0
+xdut.gnd.n1                        3.05888e-07
+xdut.gnd.n2                        8.43864e-08
+xdut.gnd.n0                        8.45682e-08
+xdut.vdd.n1                                1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n0                                1.8
+xdut.y.n0                                  1.8
+xdut.clk.n0                                  0
+xdut.qb9.n0                           0.418871
+xdut.qb9.n1                           0.418871
+ql                                 7.25129e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09059e-11
+vdd#branch                        -5.27424e-07
+
+ Reference value :  0.00000e+00 Reference value :  7.43280e-10 Reference value :  1.45050e-09 Reference value :  2.15950e-09 Reference value :  2.65850e-09 Reference value :  3.20250e-09 Reference value :  3.84350e-09 Reference value :  4.51750e-09 Reference value :  5.13350e-09 Reference value :  5.46650e-09 Reference value :  6.10750e-09 Reference value :  6.62250e-09 Reference value :  7.28550e-09 Reference value :  7.81450e-09 Reference value :  8.45750e-09 Reference value :  9.08150e-09 Reference value :  9.73850e-09 Reference value :  1.03235e-08 Reference value :  1.09675e-08 Reference value :  1.15725e-08 Reference value :  1.22075e-08 Reference value :  1.27565e-08 Reference value :  1.33895e-08 Reference value :  1.39815e-08 Reference value :  1.44475e-08 Reference value :  1.50355e-08 Reference value :  1.56815e-08 Reference value :  1.62015e-08 Reference value :  1.68035e-08 Reference value :  1.74595e-08 Reference value :  1.82085e-08 Reference value :  1.90435e-08 Reference value :  1.98955e-08 Reference value :  2.06925e-08 Reference value :  2.14485e-08 Reference value :  2.22915e-08 Reference value :  2.30375e-08 Reference value :  2.38205e-08 Reference value :  2.46005e-08 Reference value :  2.53295e-08 Reference value :  2.59085e-08 Reference value :  2.66045e-08 Reference value :  2.71195e-08 Reference value :  2.74745e-08 Reference value :  2.79035e-08 Reference value :  2.83485e-08 Reference value :  2.89675e-08 Reference value :  2.95435e-08 Reference value :  3.02075e-08 Reference value :  3.06475e-08 Reference value :  3.13615e-08 Reference value :  3.19735e-08 Reference value :  3.25165e-08 Reference value :  3.31515e-08 Reference value :  3.37055e-08
+No. of Data Rows : 34185
+---- start-up (no .ic, no reset): node values from the DC operating point and before the 1st edge ----
+q_t0                =  1.799183e+00
+qb9_t0              =  4.188710e-01
+x_t0                =  1.800000e+00
+y_t0                =  1.800000e+00
+q_pre               =  1.799183e+00
+qb9_pre             =  4.188696e-01
+---- capture / retention checks ----
+q_e2_hi             =  1.799999e+00 from=  2.500000e-09 to=  3.800500e-09
+qb_e2_hi            =  -9.968562e-09 from=  2.500000e-09 to=  3.800500e-09
+edge 2 ns, CLK hi: expected Q=1  PASS
+edge 2 ns, CLK hi: expected qb9=0  PASS
+q_e2_lo             =  1.799998e+00 from=  4.200000e-09 to=  5.800500e-09
+qb_e2_lo            =  -1.809230e-01 from=  4.200000e-09 to=  5.800500e-09
+edge 2 ns, CLK lo: expected Q=1  PASS
+edge 2 ns, CLK lo: expected qb9=0  PASS
+q_e6_hi             =  1.799999e+00 from=  6.500000e-09 to=  7.800500e-09
+qb_e6_hi            =  -1.439683e-05 from=  6.500000e-09 to=  7.800500e-09
+edge 6 ns, CLK hi: expected Q=1  PASS
+edge 6 ns, CLK hi: expected qb9=0  PASS
+q_e6_lo             =  1.800002e+00 from=  8.200000e-09 to=  9.800500e-09
+qb_e6_lo            =  -1.841105e-01 from=  8.200000e-09 to=  9.800500e-09
+edge 6 ns, CLK lo: expected Q=1  PASS
+edge 6 ns, CLK lo: expected qb9=0  PASS
+q_e10_hi            =  6.116520e-07 from=  1.050000e-08 to=  1.180050e-08
+qb_e10_hi           =  1.799787e+00 from=  1.050000e-08 to=  1.180050e-08
+edge 10 ns, CLK hi: expected Q=0  PASS
+edge 10 ns, CLK hi: expected qb9=1  PASS
+q_e10_lo            =  5.863992e-07 from=  1.220000e-08 to=  1.380050e-08
+qb_e10_lo           =  1.978819e+00 from=  1.220000e-08 to=  1.380050e-08
+edge 10 ns, CLK lo: expected Q=0  PASS
+edge 10 ns, CLK lo: expected qb9=1  PASS
+q_e14_hi            =  2.449181e-06 from=  1.450000e-08 to=  1.580050e-08
+qb_e14_hi           =  1.799290e+00 from=  1.450000e-08 to=  1.580050e-08
+edge 14 ns, CLK hi: expected Q=0  PASS
+edge 14 ns, CLK hi: expected qb9=1  PASS
+q_e14_lo            =  4.699206e-06 from=  1.620000e-08 to=  1.780050e-08
+qb_e14_lo           =  1.991860e+00 from=  1.620000e-08 to=  1.780050e-08
+edge 14 ns, CLK lo: expected Q=0  PASS
+edge 14 ns, CLK lo: expected qb9=1  PASS
+q_e18_hi            =  1.800000e+00 from=  1.850000e-08 to=  1.980050e-08
+qb_e18_hi           =  2.453648e-08 from=  1.850000e-08 to=  1.980050e-08
+edge 18 ns, CLK hi: expected Q=1  PASS
+edge 18 ns, CLK hi: expected qb9=0  PASS
+q_e18_lo            =  1.799998e+00 from=  2.020000e-08 to=  2.180050e-08
+qb_e18_lo           =  -1.618161e-01 from=  2.020000e-08 to=  2.180050e-08
+edge 18 ns, CLK lo: expected Q=1  PASS
+edge 18 ns, CLK lo: expected qb9=0  PASS
+q_e22_hi            =  6.103167e-07 from=  2.250000e-08 to=  2.380050e-08
+qb_e22_hi           =  1.799787e+00 from=  2.250000e-08 to=  2.380050e-08
+edge 22 ns, CLK hi: expected Q=0  PASS
+edge 22 ns, CLK hi: expected qb9=1  PASS
+q_e22_lo            =  4.738230e-06 from=  2.420000e-08 to=  2.580050e-08
+qb_e22_lo           =  1.978510e+00 from=  2.420000e-08 to=  2.580050e-08
+edge 22 ns, CLK lo: expected Q=0  PASS
+edge 22 ns, CLK lo: expected qb9=1  PASS
+q_e26_hi            =  1.800000e+00 from=  2.650000e-08 to=  2.780050e-08
+qb_e26_hi           =  2.289843e-08 from=  2.650000e-08 to=  2.780050e-08
+edge 26 ns, CLK hi: expected Q=1  PASS
+edge 26 ns, CLK hi: expected qb9=0  PASS
+q_e26_lo            =  1.799997e+00 from=  2.820000e-08 to=  2.980050e-08
+qb_e26_lo           =  -1.623003e-01 from=  2.820000e-08 to=  2.980050e-08
+edge 26 ns, CLK lo: expected Q=1  PASS
+edge 26 ns, CLK lo: expected qb9=0  PASS
+q_e30_hi            =  1.800000e+00 from=  3.050000e-08 to=  3.180050e-08
+qb_e30_hi           =  -1.299924e-07 from=  3.050000e-08 to=  3.180050e-08
+edge 30 ns, CLK hi: expected Q=1  PASS
+edge 30 ns, CLK hi: expected qb9=0  PASS
+q_e30_lo            =  1.800001e+00 from=  3.220000e-08 to=  3.380050e-08
+qb_e30_lo           =  -1.863637e-01 from=  3.220000e-08 to=  3.380050e-08
+edge 30 ns, CLK lo: expected Q=1  PASS
+edge 30 ns, CLK lo: expected qb9=0  PASS
+FUNCTIONAL TSPC: PASS (32/32 checks)
+---- extremes of Q while D pulses with CLK high (must stay put) ----
+qmin_p1             =  1.799818e+00 at=  3.430500e-09
+qmax_p2             =  3.804285e-04 at=  1.506750e-08
+qmin_p3             =  1.799308e+00 at=  5.070500e-09
+qmin_p4             =  1.799304e+00 at=  2.857150e-08
+binary raw file "tspc_func_tb.raw"
+Note: Simulation executed from .control section 
+ngspice exit code: 0

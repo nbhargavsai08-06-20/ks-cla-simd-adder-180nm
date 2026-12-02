@@ -1,0 +1,11 @@
+=== K9 parent-metal2-on-pm12c test, child aoi21 (variant) ===
+tech scmos, lambda 1 1
+K9 | CTRL | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why: 
+K9 | E | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why: 
+K9 | EW | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why: 
+K9 | W5 | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why: 
+K9 | V3 | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why: 
+K9 | H | instance bbox 0 0 42 94 | hier 0 | flat 0 | hier why:  | flat why: 
+K9 | NEG | instance bbox 0 0 42 94 | hier 1 | flat 1 | hier why: Metal2 spacing < 4 (Mosis #9.2) (1);  | flat why: Metal2 spacing < 4 (Mosis #9.2) (1); 
+--- connectivity: hierarchical extraction of EW (parent nets na, nc must land on child ports a, c) ---
+EXTRACT | OK | k9_EW.spice

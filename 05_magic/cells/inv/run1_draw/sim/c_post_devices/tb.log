@@ -1,0 +1,53 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * inverter_tb.sp  --  step 4: baseline cmos inverter, transient characterisation
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+in                                           0
+out                                        1.8
+out2                               7.12264e-09
+vin#branch                                   0
+vddl#branch                       -1.07155e-11
+vdd#branch                        -1.31674e-11
+
+ Reference value :  3.46750e-09 Reference value :  7.56650e-09 Reference value :  1.17925e-08 Reference value :  1.64915e-08 Reference value :  2.09125e-08
+No. of Data Rows : 21068
+==== inverter_tb measurements (3rd input period, 9 ns - 13 ns) ====
+vol                 =  1.004072e-08 from=  1.000000e-08 to=  1.090050e-08
+voh                 =  1.800000e+00 from=  1.200000e-08 to=  1.290050e-08
+trise               =  5.532220e-11 targ=  1.109901e-08 trig=  1.104369e-08
+tfall               =  4.423638e-11 targ=  9.085744e-09 trig=  9.041508e-09
+tphl                =  3.310480e-11 targ=  9.058105e-09 trig=  9.025000e-09
+tplh                =  3.732958e-11 targ=  1.106233e-08 trig=  1.102500e-08
+tpd = 3.521719e-11
+idd_avg             =  -6.051835e-06 from=  5.000000e-09 to=  2.100000e-08
+pavg = 1.089330e-05
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+tin_r               =  4.000000e-11 targ=  9.045000e-09 trig=  9.005000e-09
+iddl_avg            =  -1.099723e-06 from=  5.000000e-09 to=  2.100000e-08
+binary raw file "inverter_tb.raw"
+Note: Simulation executed from .control section 
+ngspice exit code: 0

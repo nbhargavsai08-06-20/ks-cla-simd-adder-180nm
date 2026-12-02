@@ -1,0 +1,9 @@
+VCD info: dumpfile tb_carry_gate.vcd opened for output.
+simd_mode cout0 | cin1 (exp) | mode
+    0       0   |  0   (0)  | 8-bit:      no carry
+    0       1   |  1   (1)  | 8-bit:      carry passed
+    1       0   |  0   (0)  | dual 4-bit: no carry
+    1       1   |  0   (0)  | dual 4-bit: carry blocked
+---------------------------------------
+PASS: carry_gate, 4/4 truth-table rows correct
+tb/tb_carry_gate.v:58: $finish called at 20000 (1ps)

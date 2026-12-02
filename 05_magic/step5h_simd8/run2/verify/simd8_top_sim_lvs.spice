@@ -1,0 +1,1257 @@
+* NGSPICE file created from simd8_top.ext - technology: scmos
+
+.subckt simd8_top a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 cin mode clk s0
++ s1 s2 s3 s4 s5 s6 s7 cout0 cout vddi vddc vddo vddl gnd
+M1000 XGATE/modeb qmode gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=118.017p ps=664.2u
+M1001 XGATE/modeb qmode vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=115.83p ps=589.5u
+M1002 XGATE/XNG/a_13_11# XGATE/modeb gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1003 cin1b XGATE/modeb vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1004 cin1b cout0c XGATE/XNG/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1005 vddc cout0c cin1b vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 gnd cinb0 XC0/XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1007 XC0/XG40/a_13_43# cinb0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1008 vddc XC0/g41b cout0c vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1009 XC0/XG40/a_6_11# XC0/p41b gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 cout0c XC0/p41b XC0/XG40/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1011 cout0c XC0/g41b XC0/XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1012 XC0/XG30/a_13_11# XC0/p32 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1013 vddc XC0/p32 XC0/XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1014 c3b_0 g10_0 XC0/XG30/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1015 XC0/XG30/a_6_43# g10_0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1016 gnd XC0/g32 c3b_0 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1017 c3b_0 XC0/g32 XC0/XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1018 XC0/XG41/a_13_11# XC0/p43 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1019 vddc XC0/p43 XC0/XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1020 XC0/g41b XC0/g21 XC0/XG41/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1021 XC0/XG41/a_6_43# XC0/g21 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1022 gnd XC0/g43 XC0/g41b gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1023 XC0/g41b XC0/g43 XC0/XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1024 gnd cinb0 XC0/XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1025 XC0/XG10/a_13_43# cinb0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1026 vddc gb1_0 g10_0 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1027 XC0/XG10/a_6_11# pb1_0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1028 g10_0 pb1_0 XC0/XG10/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1029 g10_0 gb1_0 XC0/XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1030 gnd gb1_0 XC0/XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1031 XC0/XG21/a_13_43# gb1_0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1032 vddc XC0/gb2 XC0/g21 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1033 XC0/XG21/a_6_11# XC0/pb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1034 XC0/g21 XC0/pb2 XC0/XG21/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1035 XC0/g21 XC0/gb2 XC0/XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1036 gnd XC0/gb2 XC0/XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1037 XC0/XG32/a_13_43# XC0/gb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1038 vddc XC0/gb3 XC0/g32 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1039 XC0/XG32/a_6_11# pb3_0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1040 XC0/g32 pb3_0 XC0/XG32/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1041 XC0/g32 XC0/gb3 XC0/XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1042 gnd XC0/gb3 XC0/XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1043 XC0/XG43/a_13_43# XC0/gb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1044 vddc XC0/gb4 XC0/g43 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1045 XC0/XG43/a_6_11# pb4_0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1046 XC0/g43 pb4_0 XC0/XG43/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1047 XC0/g43 XC0/gb4 XC0/XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1048 XC0/XG20/a_13_11# qcin0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1049 vddc qcin0 XC0/XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1050 c2b_0 XC0/p21 XC0/XG20/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1051 XC0/XG20/a_6_43# XC0/p21 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1052 gnd XC0/g21 c2b_0 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1053 c2b_0 XC0/g21 XC0/XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1054 gnd qb0 XC0/XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1055 XC0/XP1/a_13_43# qb0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1056 vddc gb1_0 pb1_0 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1057 XC0/XP1/a_6_11# qa0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1058 pb1_0 qa0 XC0/XP1/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1059 pb1_0 gb1_0 XC0/XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1060 XC0/XP41/a_13_11# XC0/p21 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1061 XC0/p41b XC0/p21 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1062 XC0/p41b XC0/p43 XC0/XP41/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1063 vddc XC0/p43 XC0/p41b vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1064 gnd qb1 XC0/XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1065 XC0/XP2/a_13_43# qb1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1066 vddc XC0/gb2 XC0/pb2 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1067 XC0/XP2/a_6_11# qa1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1068 XC0/pb2 qa1 XC0/XP2/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1069 XC0/pb2 XC0/gb2 XC0/XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1070 gnd qb2 XC0/XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1071 XC0/XP3/a_13_43# qb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1072 vddc XC0/gb3 pb3_0 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1073 XC0/XP3/a_6_11# qa2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1074 pb3_0 qa2 XC0/XP3/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1075 pb3_0 XC0/gb3 XC0/XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1076 gnd sc0 XC0/XRS0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1077 XC0/XRS0/tspc9_0/a_13_43# sc0 vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=34.02p ps=172.8u
+M1078 gnd XC0/XRS0/tspc9_0/a_29_11# XC0/XRS0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1079 XC0/XRS0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1080 vddo clk XC0/XRS0/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1081 XC0/XRS0/tspc9_0/a_6_11# clk XC0/XRS0/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1082 XC0/XRS0/tspc9_0/a_29_11# XC0/XRS0/tspc9_0/a_6_11# XC0/XRS0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1083 XC0/XRS0/inv_0/in XC0/XRS0/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1084 XC0/XRS0/tspc9_0/a_47_11# clk XC0/XRS0/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1085 s0 XC0/XRS0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1086 s0 XC0/XRS0/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1087 XC0/p21 pb1_0 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1088 XC0/XP21/a_13_43# pb1_0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1089 gnd XC0/pb2 XC0/p21 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1090 XC0/p21 XC0/pb2 XC0/XP21/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1091 XC0/p32 XC0/pb2 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1092 XC0/XP32/a_13_43# XC0/pb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1093 gnd pb3_0 XC0/p32 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1094 XC0/p32 pb3_0 XC0/XP32/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1095 XC0/p43 pb3_0 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1096 XC0/XP43/a_13_43# pb3_0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1097 gnd pb4_0 XC0/p43 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1098 XC0/p43 pb4_0 XC0/XP43/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1099 gnd qb3 XC0/XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1100 XC0/XP4/a_13_43# qb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1101 vddc XC0/gb4 pb4_0 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1102 XC0/XP4/a_6_11# qa3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1103 pb4_0 qa3 XC0/XP4/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1104 pb4_0 XC0/gb4 XC0/XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1105 gnd sc1 XC0/XRS1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1106 XC0/XRS1/tspc9_0/a_13_43# sc1 vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1107 gnd XC0/XRS1/tspc9_0/a_29_11# XC0/XRS1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1108 XC0/XRS1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1109 vddo clk XC0/XRS1/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1110 XC0/XRS1/tspc9_0/a_6_11# clk XC0/XRS1/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1111 XC0/XRS1/tspc9_0/a_29_11# XC0/XRS1/tspc9_0/a_6_11# XC0/XRS1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1112 XC0/XRS1/inv_0/in XC0/XRS1/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1113 XC0/XRS1/tspc9_0/a_47_11# clk XC0/XRS1/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1114 s1 XC0/XRS1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1115 s1 XC0/XRS1/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1116 gnd sc2 XC0/XRS2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1117 XC0/XRS2/tspc9_0/a_13_43# sc2 vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1118 gnd XC0/XRS2/tspc9_0/a_29_11# XC0/XRS2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1119 XC0/XRS2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1120 vddo clk XC0/XRS2/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1121 XC0/XRS2/tspc9_0/a_6_11# clk XC0/XRS2/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1122 XC0/XRS2/tspc9_0/a_29_11# XC0/XRS2/tspc9_0/a_6_11# XC0/XRS2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1123 XC0/XRS2/inv_0/in XC0/XRS2/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1124 XC0/XRS2/tspc9_0/a_47_11# clk XC0/XRS2/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1125 s2 XC0/XRS2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1126 s2 XC0/XRS2/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1127 gnd sc3 XC0/XRS3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1128 XC0/XRS3/tspc9_0/a_13_43# sc3 vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1129 gnd XC0/XRS3/tspc9_0/a_29_11# XC0/XRS3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1130 XC0/XRS3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1131 vddo clk XC0/XRS3/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1132 XC0/XRS3/tspc9_0/a_6_11# clk XC0/XRS3/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1133 XC0/XRS3/tspc9_0/a_29_11# XC0/XRS3/tspc9_0/a_6_11# XC0/XRS3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1134 XC0/XRS3/inv_0/in XC0/XRS3/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1135 XC0/XRS3/tspc9_0/a_47_11# clk XC0/XRS3/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1136 s3 XC0/XRS3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1137 s3 XC0/XRS3/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1138 XC0/z3 pb4_0 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1139 XC0/XS3n/a_13_43# pb4_0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1140 gnd c3b_0 XC0/z3 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1141 XC0/z3 c3b_0 XC0/XS3n/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1142 XC0/XS1n/a_13_11# XC0/pb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1143 XC0/x1 XC0/pb2 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1144 XC0/x1 g10_0 XC0/XS1n/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1145 vddc g10_0 XC0/x1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1146 XC0/z2 pb3_0 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1147 XC0/XS2n/a_13_43# pb3_0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1148 gnd c2b_0 XC0/z2 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1149 XC0/z2 c2b_0 XC0/XS2n/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1150 XC0/XS2o/a_13_11# pb3_0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1151 vddc pb3_0 XC0/XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1152 sc2 c2b_0 XC0/XS2o/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1153 XC0/XS2o/a_6_43# c2b_0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1154 gnd XC0/z2 sc2 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1155 sc2 XC0/z2 XC0/XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1156 XC0/XS3o/a_13_11# pb4_0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1157 vddc pb4_0 XC0/XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1158 sc3 c3b_0 XC0/XS3o/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1159 XC0/XS3o/a_6_43# c3b_0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1160 gnd XC0/z3 sc3 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1161 sc3 XC0/z3 XC0/XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1162 XC0/XS0n/a_13_11# pb1_0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1163 XC0/x0 pb1_0 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1164 XC0/x0 qcin0 XC0/XS0n/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1165 vddc qcin0 XC0/x0 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1166 gnd XC0/pb2 XC0/XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1167 XC0/XS1o/a_13_43# XC0/pb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1168 vddc XC0/x1 sc1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1169 XC0/XS1o/a_6_11# g10_0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1170 sc1 g10_0 XC0/XS1o/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1171 sc1 XC0/x1 XC0/XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1172 gnd pb1_0 XC0/XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1173 XC0/XS0o/a_13_43# pb1_0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1174 vddc XC0/x0 sc0 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1175 XC0/XS0o/a_6_11# qcin0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1176 sc0 qcin0 XC0/XS0o/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1177 sc0 XC0/x0 XC0/XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1178 XC0/XG1/a_13_11# qb0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1179 gb1_0 qb0 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1180 gb1_0 qa0 XC0/XG1/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1181 vddc qa0 gb1_0 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1182 XC0/XG2/a_13_11# qb1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1183 XC0/gb2 qb1 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1184 XC0/gb2 qa1 XC0/XG2/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1185 vddc qa1 XC0/gb2 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1186 XC0/XG3/a_13_11# qb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1187 XC0/gb3 qb2 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1188 XC0/gb3 qa2 XC0/XG3/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1189 vddc qa2 XC0/gb3 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1190 XC0/XLS0/out s0 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1191 XC0/XLS0/out s0 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=8.1p ps=45u
+M1192 XC0/XG4/a_13_11# qb3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1193 XC0/gb4 qb3 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1194 XC0/gb4 qa3 XC0/XG4/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1195 vddc qa3 XC0/gb4 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1196 XC0/XLS1/out s1 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1197 XC0/XLS1/out s1 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1198 gnd cout0c XC0/XRCO/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1199 XC0/XRCO/tspc9_0/a_13_43# cout0c vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1200 gnd XC0/XRCO/tspc9_0/a_29_11# XC0/XRCO/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1201 XC0/XRCO/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1202 vddo clk XC0/XRCO/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1203 XC0/XRCO/tspc9_0/a_6_11# clk XC0/XRCO/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1204 XC0/XRCO/tspc9_0/a_29_11# XC0/XRCO/tspc9_0/a_6_11# XC0/XRCO/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1205 XC0/XRCO/inv_0/in XC0/XRCO/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1206 XC0/XRCO/tspc9_0/a_47_11# clk XC0/XRCO/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1207 cout0 XC0/XRCO/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1208 cout0 XC0/XRCO/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1209 XC0/XLS2/out s2 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1210 XC0/XLS2/out s2 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1211 XC0/XLS3/out s3 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1212 XC0/XLS3/out s3 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1213 gnd b0 XC0/XRB0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1214 XC0/XRB0/tspc9_0/a_13_43# b0 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=61.236p ps=311.04u
+M1215 gnd XC0/XRB0/tspc9_0/a_29_11# XC0/XRB0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1216 XC0/XRB0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1217 vddi clk XC0/XRB0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1218 XC0/XRB0/tspc9_0/a_6_11# clk XC0/XRB0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1219 XC0/XRB0/tspc9_0/a_29_11# XC0/XRB0/tspc9_0/a_6_11# XC0/XRB0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1220 XC0/XRB0/inv_0/in XC0/XRB0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1221 XC0/XRB0/tspc9_0/a_47_11# clk XC0/XRB0/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1222 qb0 XC0/XRB0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1223 qb0 XC0/XRB0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1224 gnd a0 XC0/XRA0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1225 XC0/XRA0/tspc9_0/a_13_43# a0 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1226 gnd XC0/XRA0/tspc9_0/a_29_11# XC0/XRA0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1227 XC0/XRA0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1228 vddi clk XC0/XRA0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1229 XC0/XRA0/tspc9_0/a_6_11# clk XC0/XRA0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1230 XC0/XRA0/tspc9_0/a_29_11# XC0/XRA0/tspc9_0/a_6_11# XC0/XRA0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1231 XC0/XRA0/inv_0/in XC0/XRA0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1232 XC0/XRA0/tspc9_0/a_47_11# clk XC0/XRA0/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1233 qa0 XC0/XRA0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1234 qa0 XC0/XRA0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1235 gnd b1 XC0/XRB1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1236 XC0/XRB1/tspc9_0/a_13_43# b1 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1237 gnd XC0/XRB1/tspc9_0/a_29_11# XC0/XRB1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1238 XC0/XRB1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1239 vddi clk XC0/XRB1/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1240 XC0/XRB1/tspc9_0/a_6_11# clk XC0/XRB1/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1241 XC0/XRB1/tspc9_0/a_29_11# XC0/XRB1/tspc9_0/a_6_11# XC0/XRB1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1242 XC0/XRB1/inv_0/in XC0/XRB1/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1243 XC0/XRB1/tspc9_0/a_47_11# clk XC0/XRB1/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1244 qb1 XC0/XRB1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1245 qb1 XC0/XRB1/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1246 gnd a1 XC0/XRA1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1247 XC0/XRA1/tspc9_0/a_13_43# a1 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1248 gnd XC0/XRA1/tspc9_0/a_29_11# XC0/XRA1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1249 XC0/XRA1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1250 vddi clk XC0/XRA1/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1251 XC0/XRA1/tspc9_0/a_6_11# clk XC0/XRA1/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1252 XC0/XRA1/tspc9_0/a_29_11# XC0/XRA1/tspc9_0/a_6_11# XC0/XRA1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1253 XC0/XRA1/inv_0/in XC0/XRA1/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1254 XC0/XRA1/tspc9_0/a_47_11# clk XC0/XRA1/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1255 qa1 XC0/XRA1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1256 qa1 XC0/XRA1/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1257 gnd a2 XC0/XRA2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1258 XC0/XRA2/tspc9_0/a_13_43# a2 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1259 gnd XC0/XRA2/tspc9_0/a_29_11# XC0/XRA2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1260 XC0/XRA2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1261 vddi clk XC0/XRA2/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1262 XC0/XRA2/tspc9_0/a_6_11# clk XC0/XRA2/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1263 XC0/XRA2/tspc9_0/a_29_11# XC0/XRA2/tspc9_0/a_6_11# XC0/XRA2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1264 XC0/XRA2/inv_0/in XC0/XRA2/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1265 XC0/XRA2/tspc9_0/a_47_11# clk XC0/XRA2/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1266 qa2 XC0/XRA2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1267 qa2 XC0/XRA2/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1268 gnd b2 XC0/XRB2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1269 XC0/XRB2/tspc9_0/a_13_43# b2 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1270 gnd XC0/XRB2/tspc9_0/a_29_11# XC0/XRB2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1271 XC0/XRB2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1272 vddi clk XC0/XRB2/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1273 XC0/XRB2/tspc9_0/a_6_11# clk XC0/XRB2/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1274 XC0/XRB2/tspc9_0/a_29_11# XC0/XRB2/tspc9_0/a_6_11# XC0/XRB2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1275 XC0/XRB2/inv_0/in XC0/XRB2/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1276 XC0/XRB2/tspc9_0/a_47_11# clk XC0/XRB2/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1277 qb2 XC0/XRB2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1278 qb2 XC0/XRB2/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1279 gnd b3 XC0/XRB3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1280 XC0/XRB3/tspc9_0/a_13_43# b3 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1281 gnd XC0/XRB3/tspc9_0/a_29_11# XC0/XRB3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1282 XC0/XRB3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1283 vddi clk XC0/XRB3/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1284 XC0/XRB3/tspc9_0/a_6_11# clk XC0/XRB3/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1285 XC0/XRB3/tspc9_0/a_29_11# XC0/XRB3/tspc9_0/a_6_11# XC0/XRB3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1286 XC0/XRB3/inv_0/in XC0/XRB3/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1287 XC0/XRB3/tspc9_0/a_47_11# clk XC0/XRB3/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1288 qb3 XC0/XRB3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1289 qb3 XC0/XRB3/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1290 gnd a3 XC0/XRA3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1291 XC0/XRA3/tspc9_0/a_13_43# a3 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1292 gnd XC0/XRA3/tspc9_0/a_29_11# XC0/XRA3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1293 XC0/XRA3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1294 vddi clk XC0/XRA3/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1295 XC0/XRA3/tspc9_0/a_6_11# clk XC0/XRA3/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1296 XC0/XRA3/tspc9_0/a_29_11# XC0/XRA3/tspc9_0/a_6_11# XC0/XRA3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1297 XC0/XRA3/inv_0/in XC0/XRA3/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1298 XC0/XRA3/tspc9_0/a_47_11# clk XC0/XRA3/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1299 qa3 XC0/XRA3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1300 qa3 XC0/XRA3/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1301 XC0/XLCO/out cout0 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1302 XC0/XLCO/out cout0 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1303 gnd cin1b XC1/XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1304 XC1/XG40/a_13_43# cin1b vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1305 vddc XC1/g41b coutc vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1306 XC1/XG40/a_6_11# XC1/p41b gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1307 coutc XC1/p41b XC1/XG40/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1308 coutc XC1/g41b XC1/XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1309 XC1/XG30/a_13_11# XC1/p32 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1310 vddc XC1/p32 XC1/XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1311 c3b_1 g10_1 XC1/XG30/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1312 XC1/XG30/a_6_43# g10_1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1313 gnd XC1/g32 c3b_1 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1314 c3b_1 XC1/g32 XC1/XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1315 XC1/XG41/a_13_11# XC1/p43 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1316 vddc XC1/p43 XC1/XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1317 XC1/g41b XC1/g21 XC1/XG41/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1318 XC1/XG41/a_6_43# XC1/g21 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1319 gnd XC1/g43 XC1/g41b gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1320 XC1/g41b XC1/g43 XC1/XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1321 gnd cin1b XC1/XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1322 XC1/XG10/a_13_43# cin1b vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1323 vddc gb1_1 g10_1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1324 XC1/XG10/a_6_11# pb1_1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1325 g10_1 pb1_1 XC1/XG10/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1326 g10_1 gb1_1 XC1/XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1327 gnd gb1_1 XC1/XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1328 XC1/XG21/a_13_43# gb1_1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1329 vddc XC1/gb2 XC1/g21 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1330 XC1/XG21/a_6_11# XC1/pb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1331 XC1/g21 XC1/pb2 XC1/XG21/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1332 XC1/g21 XC1/gb2 XC1/XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1333 gnd XC1/gb2 XC1/XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1334 XC1/XG32/a_13_43# XC1/gb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1335 vddc XC1/gb3 XC1/g32 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1336 XC1/XG32/a_6_11# pb3_1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1337 XC1/g32 pb3_1 XC1/XG32/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1338 XC1/g32 XC1/gb3 XC1/XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1339 gnd XC1/gb3 XC1/XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1340 XC1/XG43/a_13_43# XC1/gb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1341 vddc XC1/gb4 XC1/g43 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1342 XC1/XG43/a_6_11# pb4_1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1343 XC1/g43 pb4_1 XC1/XG43/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1344 XC1/g43 XC1/gb4 XC1/XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1345 XC1/XG20/a_13_11# cin1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1346 vddc cin1 XC1/XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1347 c2b_1 XC1/p21 XC1/XG20/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1348 XC1/XG20/a_6_43# XC1/p21 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1349 gnd XC1/g21 c2b_1 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1350 c2b_1 XC1/g21 XC1/XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1351 gnd qb4 XC1/XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1352 XC1/XP1/a_13_43# qb4 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1353 vddc gb1_1 pb1_1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1354 XC1/XP1/a_6_11# qa4 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1355 pb1_1 qa4 XC1/XP1/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1356 pb1_1 gb1_1 XC1/XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1357 XC1/XP41/a_13_11# XC1/p21 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1358 XC1/p41b XC1/p21 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1359 XC1/p41b XC1/p43 XC1/XP41/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1360 vddc XC1/p43 XC1/p41b vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1361 gnd qb5 XC1/XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1362 XC1/XP2/a_13_43# qb5 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1363 vddc XC1/gb2 XC1/pb2 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1364 XC1/XP2/a_6_11# qa5 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1365 XC1/pb2 qa5 XC1/XP2/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1366 XC1/pb2 XC1/gb2 XC1/XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1367 gnd qb6 XC1/XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1368 XC1/XP3/a_13_43# qb6 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1369 vddc XC1/gb3 pb3_1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1370 XC1/XP3/a_6_11# qa6 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1371 pb3_1 qa6 XC1/XP3/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1372 pb3_1 XC1/gb3 XC1/XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1373 gnd sc4 XC1/XRS0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1374 XC1/XRS0/tspc9_0/a_13_43# sc4 vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1375 gnd XC1/XRS0/tspc9_0/a_29_11# XC1/XRS0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1376 XC1/XRS0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1377 vddo clk XC1/XRS0/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1378 XC1/XRS0/tspc9_0/a_6_11# clk XC1/XRS0/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1379 XC1/XRS0/tspc9_0/a_29_11# XC1/XRS0/tspc9_0/a_6_11# XC1/XRS0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1380 XC1/XRS0/inv_0/in XC1/XRS0/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1381 XC1/XRS0/tspc9_0/a_47_11# clk XC1/XRS0/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1382 s4 XC1/XRS0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1383 s4 XC1/XRS0/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1384 XC1/p21 pb1_1 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1385 XC1/XP21/a_13_43# pb1_1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1386 gnd XC1/pb2 XC1/p21 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1387 XC1/p21 XC1/pb2 XC1/XP21/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1388 XC1/p32 XC1/pb2 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1389 XC1/XP32/a_13_43# XC1/pb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1390 gnd pb3_1 XC1/p32 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1391 XC1/p32 pb3_1 XC1/XP32/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1392 XC1/p43 pb3_1 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1393 XC1/XP43/a_13_43# pb3_1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1394 gnd pb4_1 XC1/p43 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1395 XC1/p43 pb4_1 XC1/XP43/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1396 gnd qb7 XC1/XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1397 XC1/XP4/a_13_43# qb7 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1398 vddc XC1/gb4 pb4_1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1399 XC1/XP4/a_6_11# qa7 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1400 pb4_1 qa7 XC1/XP4/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1401 pb4_1 XC1/gb4 XC1/XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1402 gnd sc5 XC1/XRS1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1403 XC1/XRS1/tspc9_0/a_13_43# sc5 vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1404 gnd XC1/XRS1/tspc9_0/a_29_11# XC1/XRS1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1405 XC1/XRS1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1406 vddo clk XC1/XRS1/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1407 XC1/XRS1/tspc9_0/a_6_11# clk XC1/XRS1/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1408 XC1/XRS1/tspc9_0/a_29_11# XC1/XRS1/tspc9_0/a_6_11# XC1/XRS1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1409 XC1/XRS1/inv_0/in XC1/XRS1/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1410 XC1/XRS1/tspc9_0/a_47_11# clk XC1/XRS1/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1411 s5 XC1/XRS1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1412 s5 XC1/XRS1/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1413 gnd sc6 XC1/XRS2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1414 XC1/XRS2/tspc9_0/a_13_43# sc6 vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1415 gnd XC1/XRS2/tspc9_0/a_29_11# XC1/XRS2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1416 XC1/XRS2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1417 vddo clk XC1/XRS2/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1418 XC1/XRS2/tspc9_0/a_6_11# clk XC1/XRS2/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1419 XC1/XRS2/tspc9_0/a_29_11# XC1/XRS2/tspc9_0/a_6_11# XC1/XRS2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1420 XC1/XRS2/inv_0/in XC1/XRS2/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1421 XC1/XRS2/tspc9_0/a_47_11# clk XC1/XRS2/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1422 s6 XC1/XRS2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1423 s6 XC1/XRS2/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1424 gnd sc7 XC1/XRS3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1425 XC1/XRS3/tspc9_0/a_13_43# sc7 vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1426 gnd XC1/XRS3/tspc9_0/a_29_11# XC1/XRS3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1427 XC1/XRS3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1428 vddo clk XC1/XRS3/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1429 XC1/XRS3/tspc9_0/a_6_11# clk XC1/XRS3/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1430 XC1/XRS3/tspc9_0/a_29_11# XC1/XRS3/tspc9_0/a_6_11# XC1/XRS3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1431 XC1/XRS3/inv_0/in XC1/XRS3/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1432 XC1/XRS3/tspc9_0/a_47_11# clk XC1/XRS3/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1433 s7 XC1/XRS3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1434 s7 XC1/XRS3/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1435 XC1/z3 pb4_1 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1436 XC1/XS3n/a_13_43# pb4_1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1437 gnd c3b_1 XC1/z3 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1438 XC1/z3 c3b_1 XC1/XS3n/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1439 XC1/XS1n/a_13_11# XC1/pb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1440 XC1/x1 XC1/pb2 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1441 XC1/x1 g10_1 XC1/XS1n/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1442 vddc g10_1 XC1/x1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1443 XC1/z2 pb3_1 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1444 XC1/XS2n/a_13_43# pb3_1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1445 gnd c2b_1 XC1/z2 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1446 XC1/z2 c2b_1 XC1/XS2n/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1447 XC1/XS2o/a_13_11# pb3_1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1448 vddc pb3_1 XC1/XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1449 sc6 c2b_1 XC1/XS2o/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1450 XC1/XS2o/a_6_43# c2b_1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1451 gnd XC1/z2 sc6 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1452 sc6 XC1/z2 XC1/XS2o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1453 XC1/XS3o/a_13_11# pb4_1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1454 vddc pb4_1 XC1/XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1455 sc7 c3b_1 XC1/XS3o/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1456 XC1/XS3o/a_6_43# c3b_1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1457 gnd XC1/z3 sc7 gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1458 sc7 XC1/z3 XC1/XS3o/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1459 XC1/XS0n/a_13_11# pb1_1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1460 XC1/x0 pb1_1 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1461 XC1/x0 cin1 XC1/XS0n/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1462 vddc cin1 XC1/x0 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1463 gnd XC1/pb2 XC1/XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1464 XC1/XS1o/a_13_43# XC1/pb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1465 vddc XC1/x1 sc5 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1466 XC1/XS1o/a_6_11# g10_1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1467 sc5 g10_1 XC1/XS1o/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1468 sc5 XC1/x1 XC1/XS1o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1469 gnd pb1_1 XC1/XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1470 XC1/XS0o/a_13_43# pb1_1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1471 vddc XC1/x0 sc4 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1472 XC1/XS0o/a_6_11# cin1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1473 sc4 cin1 XC1/XS0o/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1474 sc4 XC1/x0 XC1/XS0o/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1475 XC1/XG1/a_13_11# qb4 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1476 gb1_1 qb4 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1477 gb1_1 qa4 XC1/XG1/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1478 vddc qa4 gb1_1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1479 XC1/XG2/a_13_11# qb5 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1480 XC1/gb2 qb5 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1481 XC1/gb2 qa5 XC1/XG2/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1482 vddc qa5 XC1/gb2 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1483 XC1/XG3/a_13_11# qb6 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1484 XC1/gb3 qb6 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1485 XC1/gb3 qa6 XC1/XG3/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1486 vddc qa6 XC1/gb3 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1487 XC1/XLS0/out s4 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1488 XC1/XLS0/out s4 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1489 XC1/XG4/a_13_11# qb7 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1490 XC1/gb4 qb7 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1491 XC1/gb4 qa7 XC1/XG4/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1492 vddc qa7 XC1/gb4 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1493 XC1/XLS1/out s5 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1494 XC1/XLS1/out s5 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1495 gnd coutc XC1/XRCO/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1496 XC1/XRCO/tspc9_0/a_13_43# coutc vddo vddo CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1497 gnd XC1/XRCO/tspc9_0/a_29_11# XC1/XRCO/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1498 XC1/XRCO/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1499 vddo clk XC1/XRCO/tspc9_0/a_29_11# vddo CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1500 XC1/XRCO/tspc9_0/a_6_11# clk XC1/XRCO/tspc9_0/a_13_43# vddo CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1501 XC1/XRCO/tspc9_0/a_29_11# XC1/XRCO/tspc9_0/a_6_11# XC1/XRCO/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1502 XC1/XRCO/inv_0/in XC1/XRCO/tspc9_0/a_29_11# vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1503 XC1/XRCO/tspc9_0/a_47_11# clk XC1/XRCO/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1504 cout XC1/XRCO/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1505 cout XC1/XRCO/inv_0/in vddo vddo CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1506 XC1/XLS2/out s6 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1507 XC1/XLS2/out s6 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1508 XC1/XLS3/out s7 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1509 XC1/XLS3/out s7 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1510 gnd b4 XC1/XRB0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1511 XC1/XRB0/tspc9_0/a_13_43# b4 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1512 gnd XC1/XRB0/tspc9_0/a_29_11# XC1/XRB0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1513 XC1/XRB0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1514 vddi clk XC1/XRB0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1515 XC1/XRB0/tspc9_0/a_6_11# clk XC1/XRB0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1516 XC1/XRB0/tspc9_0/a_29_11# XC1/XRB0/tspc9_0/a_6_11# XC1/XRB0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1517 XC1/XRB0/inv_0/in XC1/XRB0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1518 XC1/XRB0/tspc9_0/a_47_11# clk XC1/XRB0/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1519 qb4 XC1/XRB0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1520 qb4 XC1/XRB0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1521 gnd a4 XC1/XRA0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1522 XC1/XRA0/tspc9_0/a_13_43# a4 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1523 gnd XC1/XRA0/tspc9_0/a_29_11# XC1/XRA0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1524 XC1/XRA0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1525 vddi clk XC1/XRA0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1526 XC1/XRA0/tspc9_0/a_6_11# clk XC1/XRA0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1527 XC1/XRA0/tspc9_0/a_29_11# XC1/XRA0/tspc9_0/a_6_11# XC1/XRA0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1528 XC1/XRA0/inv_0/in XC1/XRA0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1529 XC1/XRA0/tspc9_0/a_47_11# clk XC1/XRA0/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1530 qa4 XC1/XRA0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1531 qa4 XC1/XRA0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1532 gnd b5 XC1/XRB1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1533 XC1/XRB1/tspc9_0/a_13_43# b5 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1534 gnd XC1/XRB1/tspc9_0/a_29_11# XC1/XRB1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1535 XC1/XRB1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1536 vddi clk XC1/XRB1/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1537 XC1/XRB1/tspc9_0/a_6_11# clk XC1/XRB1/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1538 XC1/XRB1/tspc9_0/a_29_11# XC1/XRB1/tspc9_0/a_6_11# XC1/XRB1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1539 XC1/XRB1/inv_0/in XC1/XRB1/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1540 XC1/XRB1/tspc9_0/a_47_11# clk XC1/XRB1/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1541 qb5 XC1/XRB1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1542 qb5 XC1/XRB1/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1543 gnd a5 XC1/XRA1/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1544 XC1/XRA1/tspc9_0/a_13_43# a5 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1545 gnd XC1/XRA1/tspc9_0/a_29_11# XC1/XRA1/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1546 XC1/XRA1/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1547 vddi clk XC1/XRA1/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1548 XC1/XRA1/tspc9_0/a_6_11# clk XC1/XRA1/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1549 XC1/XRA1/tspc9_0/a_29_11# XC1/XRA1/tspc9_0/a_6_11# XC1/XRA1/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1550 XC1/XRA1/inv_0/in XC1/XRA1/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1551 XC1/XRA1/tspc9_0/a_47_11# clk XC1/XRA1/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1552 qa5 XC1/XRA1/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1553 qa5 XC1/XRA1/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1554 gnd a6 XC1/XRA2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1555 XC1/XRA2/tspc9_0/a_13_43# a6 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1556 gnd XC1/XRA2/tspc9_0/a_29_11# XC1/XRA2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1557 XC1/XRA2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1558 vddi clk XC1/XRA2/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1559 XC1/XRA2/tspc9_0/a_6_11# clk XC1/XRA2/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1560 XC1/XRA2/tspc9_0/a_29_11# XC1/XRA2/tspc9_0/a_6_11# XC1/XRA2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1561 XC1/XRA2/inv_0/in XC1/XRA2/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1562 XC1/XRA2/tspc9_0/a_47_11# clk XC1/XRA2/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1563 qa6 XC1/XRA2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1564 qa6 XC1/XRA2/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1565 gnd b6 XC1/XRB2/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1566 XC1/XRB2/tspc9_0/a_13_43# b6 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1567 gnd XC1/XRB2/tspc9_0/a_29_11# XC1/XRB2/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1568 XC1/XRB2/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1569 vddi clk XC1/XRB2/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1570 XC1/XRB2/tspc9_0/a_6_11# clk XC1/XRB2/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1571 XC1/XRB2/tspc9_0/a_29_11# XC1/XRB2/tspc9_0/a_6_11# XC1/XRB2/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1572 XC1/XRB2/inv_0/in XC1/XRB2/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1573 XC1/XRB2/tspc9_0/a_47_11# clk XC1/XRB2/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1574 qb6 XC1/XRB2/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1575 qb6 XC1/XRB2/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1576 gnd b7 XC1/XRB3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1577 XC1/XRB3/tspc9_0/a_13_43# b7 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1578 gnd XC1/XRB3/tspc9_0/a_29_11# XC1/XRB3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1579 XC1/XRB3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1580 vddi clk XC1/XRB3/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1581 XC1/XRB3/tspc9_0/a_6_11# clk XC1/XRB3/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1582 XC1/XRB3/tspc9_0/a_29_11# XC1/XRB3/tspc9_0/a_6_11# XC1/XRB3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1583 XC1/XRB3/inv_0/in XC1/XRB3/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1584 XC1/XRB3/tspc9_0/a_47_11# clk XC1/XRB3/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1585 qb7 XC1/XRB3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1586 qb7 XC1/XRB3/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1587 gnd a7 XC1/XRA3/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1588 XC1/XRA3/tspc9_0/a_13_43# a7 vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1589 gnd XC1/XRA3/tspc9_0/a_29_11# XC1/XRA3/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1590 XC1/XRA3/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1591 vddi clk XC1/XRA3/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1592 XC1/XRA3/tspc9_0/a_6_11# clk XC1/XRA3/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1593 XC1/XRA3/tspc9_0/a_29_11# XC1/XRA3/tspc9_0/a_6_11# XC1/XRA3/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1594 XC1/XRA3/inv_0/in XC1/XRA3/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1595 XC1/XRA3/tspc9_0/a_47_11# clk XC1/XRA3/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1596 qa7 XC1/XRA3/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1597 qa7 XC1/XRA3/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1598 XC1/XLCO/out cout gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1599 XC1/XLCO/out cout vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1600 gnd cin XRCI0/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1601 XRCI0/tspc9_0/a_13_43# cin vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1602 gnd XRCI0/tspc9_0/a_29_11# XRCI0/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1603 XRCI0/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1604 vddi clk XRCI0/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1605 XRCI0/tspc9_0/a_6_11# clk XRCI0/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1606 XRCI0/tspc9_0/a_29_11# XRCI0/tspc9_0/a_6_11# XRCI0/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1607 XRCI0/inv_0/in XRCI0/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1608 XRCI0/tspc9_0/a_47_11# clk XRCI0/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1609 qcin0 XRCI0/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1610 qcin0 XRCI0/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1611 cinb0 qcin0 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1612 cinb0 qcin0 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1613 cin1 cin1b gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1614 cin1 cin1b vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1615 gnd mode XRM/tspc9_0/a_6_11# gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1616 XRM/tspc9_0/a_13_43# mode vddi vddi CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1617 gnd XRM/tspc9_0/a_29_11# XRM/tspc9_0/a_47_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1618 XRM/tspc9_0/a_21_11# clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1619 vddi clk XRM/tspc9_0/a_29_11# vddi CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1620 XRM/tspc9_0/a_6_11# clk XRM/tspc9_0/a_13_43# vddi CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1621 XRM/tspc9_0/a_29_11# XRM/tspc9_0/a_6_11# XRM/tspc9_0/a_21_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1622 XRM/inv_0/in XRM/tspc9_0/a_29_11# vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1623 XRM/tspc9_0/a_47_11# clk XRM/inv_0/in gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1624 qmode XRM/inv_0/in gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1625 qmode XRM/inv_0/in vddi vddi CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+.ends

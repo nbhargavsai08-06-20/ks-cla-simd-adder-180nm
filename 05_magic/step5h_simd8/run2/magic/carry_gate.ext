@@ -1,0 +1,39 @@
+timestamp 1795283642
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use inv XIM 1 0 0 0 1 0
+use nand2 XNG 1 0 24 0 1 0
+port "gnd" 5 0 0 56 8 m1
+port "cout0" 2 45 34 52 40 m1
+port "cin1b" 3 38 34 42 38 m1
+port "mode" 1 4 34 11 40 m1
+port "vdd" 4 0 86 56 94 m1
+node "gnd" 1 269.779 0 0 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 448 128 0 0 0 0 0 0 0 0 0 0
+node "cout0" 0 39.3198 45 34 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 42 26 0 0 0 0 0 0 0 0 0 0
+node "cin1b" 0 21.0864 38 34 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0 0 0 0 0 0 0
+node "modeb" 0 51.018 18 34 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 60 32 0 0 0 0 0 0 0 0 0 0
+node "mode" 0 39.3198 4 34 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 42 26 0 0 0 0 0 0 0 0 0 0
+node "vdd" 1 269.779 0 86 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 448 128 0 0 0 0 0 0 0 0 0 0
+cap "mode" "modeb" 35.3469
+cap "cin1b" "cout0" 54.984
+subcap "gnd" -197.635
+subcap "cout0" -39.3198
+subcap "cin1b" -21.0864
+subcap "modeb" -51.018
+subcap "mode" -39.3198
+cap "XIM/in" "XIM/out" -35.3469
+cap "XIM/vdd" "XIM/out" 13.485
+cap "XNG/a" "XNG/y" -54.984
+cap "XIM/gnd" "XIM/out" 13.485
+merge "XIM/in" "mode" -39.3198 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42 -26 0 0 0 0 0 0 0 0 0 0
+merge "XNG/a" "cout0" -39.3198 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -42 -26 0 0 0 0 0 0 0 0 0 0
+merge "XNG/b" "XIM/out" -51.018 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 0 0 0 0 0 0 0 0 0 0
+merge "XIM/out" "modeb"
+merge "XNG/gnd" "XIM/gnd" -285.811 0 0 0 0 0 0 0 0 0 -74 0 0 0 0 -448 -144 0 0 0 0 0 0 0 0 0 0
+merge "XIM/gnd" "gnd"
+merge "XNG/vdd" "XIM/vdd" -285.811 0 0 0 0 0 -114 0 0 0 0 0 0 0 0 -448 -144 0 0 0 0 0 0 0 0 0 0
+merge "XIM/vdd" "vdd"
+merge "XNG/y" "cin1b" -21.0864 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 0 0 0 0 0 0 0 0 0 0

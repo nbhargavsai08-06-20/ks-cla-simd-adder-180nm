@@ -1,0 +1,619 @@
+<section class="title">
+  <div class="inst">International Institute of Information Technology, Hyderabad<br>VLSI Design, Monsoon 2026 &middot; Course Project</div>
+  <h1>4-bit Kogge-Stone Carry Look-Ahead Adder,<br>SIMD-Reconfigurable 8-bit Adder<br>and FPGA Implementation</h1>
+  <div class="who">Bhargav Sai N<br>Roll No. 2025102032</div>
+  <div class="inst2">Instructor: Prof. Abhishek Srivastava (CVEST)<br>December 2026</div>
+  <div class="repo">All netlists, layouts, Verilog, scripts and results:<br><a href="https://github.com/nbhargavsai08-06-20/ks-cla-simd-adder-180nm">https://github.com/nbhargavsai08-06-20/ks-cla-simd-adder-180nm</a></div>
+  <div class="abstract">
+    <h3>Abstract</h3>
+    <p>This report answers the course project handout in its own order. Part I designs a registered 4-bit carry look-ahead adder in TSMC 180 nm at V<sub>DD</sub> = 1.8 V. The adder is a static CMOS Kogge-Stone prefix tree that treats the carry-in as a fifth prefix element, and its inputs and outputs are held in 11-transistor TSPC flip-flops. Every cell, block and the full circuit were simulated in NGSPICE, laid out in MAGIC, extracted and simulated again. Post-layout, the worst-case adder delay is 666.6 ps. The circuit works up to 1.099 GHz in simulation; the handout formula gives 1.304 GHz. Part II joins two of these CLA blocks with a NAND2-based carry-gating cell to build a SIMD-reconfigurable 8-bit adder and compares it with a direct 8-bit baseline. Part III gives behavioural and structural Verilog for both adders, verifies them exhaustively, and runs both on a Spartan-7 FPGA board, with the results shown on the 7-segment display, the LEDs and an HDMI monitor.</p>
+  </div>
+</section>
+
+<section class="toc">
+  <h2 class="nonum">Contents</h2>
+  {{TOC}}
+</section>
+
+<section>
+<h2 class="nonum">Summary of results</h2>
+<p>All values are from NGSPICE simulation of the circuits described in this report, except the Part III rows, which are from Vivado and from the board. "Pre" means the schematic netlist, and "post" means the netlist extracted from the MAGIC layout.</p>
+<table id="t-summary">
+<caption>Main results, in handout order.</caption>
+<tr><th>Item</th><th>Pre-layout</th><th>Post-layout</th></tr>
+<tr><td>I.4 TSPC flip-flop: setup / hold time</td><td>46 / 22 ps</td><td>67 / 33 ps</td></tr>
+<tr><td>I.4 TSPC flip-flop: t<sub>CQ</sub> rise / fall (FO1)</td><td>56.9 / 106.0 ps</td><td>78.1 / 153.2 ps</td></tr>
+<tr><td>I.6, I.8 Function of the registered CLA4</td><td>all vectors correct</td><td>5150 checks, 0 failures</td></tr>
+<tr><td>I.6, I.9 Worst-case adder delay t<sub>pd,max</sub></td><td>490.0 ps</td><td><b>666.6 ps</b></td></tr>
+<tr><td>I.9 Handout vector (A = 1111, B = 0000, C<sub>0</sub> 0&rarr;1)</td><td>422.6 ps</td><td>595.3 ps</td></tr>
+<tr><td>I.6, I.10 f<sub>max</sub>, handout formula 1/(t<sub>pd,max</sub> + t<sub>setup</sub> + t<sub>hold</sub>)</td><td>1.792 GHz</td><td><b>1.304 GHz</b></td></tr>
+<tr><td>I.6, I.10 f<sub>max</sub>, own simulation (all vectors correct)</td><td>1.515 GHz</td><td><b>1.099 GHz</b></td></tr>
+<tr><td>I.11 Average power at f<sub>max</sub> and PDP</td><td>2132.5 &micro;W, 1.045 pJ</td><td><b>2331.1 &micro;W, 1.554 pJ</b></td></tr>
+<tr><td>I.7 Layout area of the full circuit</td><td>&ndash;</td><td>788 &times; 470 &lambda; = 2999.9 &micro;m&sup2;</td></tr>
+<tr><td>II.3 Worst t<sub>pd</sub>, SIMD mode 0 / mode 1</td><td>907.4 / 539.4 ps</td><td><b>1272.2 / 739.7 ps</b></td></tr>
+<tr><td>II.4(a) Delay penalty, C<sub>in,0</sub> &rarr; S<sub>7</sub></td><td>&minus;89.2 ps (&minus;12.9 %)</td><td><b>&minus;96.8 ps (&minus;10.3 %)</b></td></tr>
+<tr><td>II.4(b) Power penalty, mode 0 vs baseline (own f<sub>max</sub> / same clock)</td><td>&ndash;</td><td><b>+11.2 % / +4.19 %</b></td></tr>
+<tr><td>II.4(c) EDP, baseline / SIMD mode 0</td><td>2.451 / 2.294 pJ&middot;ns</td><td><b>5.071 / 4.808 pJ&middot;ns</b></td></tr>
+<tr><td>III.1 Verilog, behavioural = structural = A+B+C<sub>in</sub></td><td colspan="2">512 (CLA4) and 262,144 (SIMD8) input combinations, 0 errors</td></tr>
+<tr><td>III.2 FPGA (XC7S50), timing at 100 MHz</td><td colspan="2">met in all 4 projects (worst slack +4.738 ns); both adders correct on the board</td></tr>
+</table>
+</section>
+
+<section>
+<h2 class="nonum">Design conditions</h2>
+<ul>
+<li><b>Technology:</b> the given TSMC 180 nm BSIM3 model file (models CMOSN and CMOSP), included in place in every netlist. V<sub>DD</sub> = 1.8 V. &lambda; = 0.09 &micro;m and L<sub>n</sub> = L<sub>p</sub> = 2&lambda; = 0.18 &micro;m for every transistor.</li>
+<li><b>Tools:</b> NGSPICE 42 and 45.2, MAGIC 8.3.105 with the given SCN6M_DEEP.09.tech27 technology file, Icarus Verilog 12 and GTKWave, Vivado for synthesis and the FPGA.</li>
+<li><b>Load:</b> as the handout asks, every sum bit and the carry-out drive an inverter with W<sub>p</sub>/W<sub>n</sub> = 20&lambda;/10&lambda;. These load inverters have their own supply, so their power is not counted in the adder power.</li>
+<li><b>Measurement:</b> delays are taken from the 50 % V<sub>DD</sub> point of the input to the 50 % V<sub>DD</sub> point of the output. Power is the average supply current times V<sub>DD</sub> over a whole number of clock periods. An output counts as correct if it is below 0.1 V<sub>DD</sub> or above 0.9 V<sub>DD</sub> when it is sampled.</li>
+<li><b>Plot titles:</b> every NGSPICE plot carries the title "Bhargav-2025102032-&lt;question&gt;", set with <code>set curplottitle</code> as the handout asks.</li>
+</ul>
+</section>
+
+<!-- ============================ PART I ============================ -->
+<section>
+<h1 class="part">Part I: 4-bit Carry Look-Ahead Adder</h1>
+
+<h2>Proposed structure of the adder (Q1)</h2>
+<p>The adder follows handout Fig. 1: an input register, three combinational modules (P/G, carry look-ahead, sum) and an output register, as in [[f-block]]. The inputs a, b and c<sub>in</sub> are captured on one rising clock edge, and sum and c<sub>out</sub> are captured on the next.</p>
+<figure id="f-block"><img src="fig/block.svg" style="width:96%"><figcaption>Block diagram of the registered 4-bit CLA. 9 flip-flops hold a[3:0], b[3:0] and c<sub>in</sub>; 5 flip-flops hold sum[3:0] and c<sub>out</sub>.</figcaption></figure>
+
+<h3>Choices and the reasons for them</h3>
+<ul>
+<li><b>Logic style: static CMOS.</b> Static CMOS is robust to noise and to slow clock edges, has no precharge phase and needs no keepers. Zimmermann and Fichtner [P11] found complementary static CMOS better than pass-transistor logic in almost every respect, and Zlatanovici et al. [P5] showed that static CMOS uses less energy than domino at delay targets like ours. Only inverting gates (INV, NAND2, NOR2, AOI21, OAI21) are used, because each one is a single CMOS stage.</li>
+<li><b>Carry look-ahead: a Kogge-Stone parallel-prefix tree</b> [B1 &sect;11.2.2, P2]. The carry is a prefix problem with the operator (G, P) &#8728; (G&prime;, P&prime;) = (G + P&middot;G&prime;, P&middot;P&prime;). Kogge-Stone needs log<sub>2</sub>N levels and every node drives only two others, which makes it the fastest prefix tree.</li>
+<li><b>c<sub>in</sub> as prefix element 0.</b> The tree has five elements: c<sub>in</sub> at index 0 and bits 0 to 3 at indices 1 to 4. Then c<sub>i</sub> = G<sub>i:0</sub> for every i, so all four carries come out of the tree directly and no extra stage is needed to add c<sub>in</sub> at the end. Five elements need &lceil;log<sub>2</sub>5&rceil; = 3 levels ([[f-prefix]]).</li>
+<li><b>Alternating polarity.</b> Each level of the tree takes inputs of one polarity and gives the other, so no inverters are needed between levels (see Q2). The gate-level diagram of all 25 gates is in [[f-gate]].</li>
+<li><b>Flip-flop: TSPC</b> (true single-phase clock) [P18, B1 &sect;10.3.11]. It needs only one clock wire and no inverted clock, so there is no skew between clk and clk&#773;. Its clock-to-Q delay is low, which matters because the flip-flop delay is a large part of the clock period.</li>
+</ul>
+<p><b>Is the look-ahead worth it?</b> A 4-bit ripple-carry adder built from the same cells and the same registers was simulated for comparison ([[f-rca]]). The Kogge-Stone adder has a 13.5 % lower worst-case delay (490.0 ps against 566.6 ps). The clock rises by only 7.6 %, from 1.408 to 1.515 GHz, because the flip-flop overhead (t<sub>CQ</sub> + t<sub>setup</sub>, about 200 ps) does not shrink with the adder.</p>
+<figure id="f-prefix"><img src="fig/prefix.svg" style="width:80%"><figcaption>The 5-element Kogge-Stone prefix graph. A filled dot is a (G, P) combining node, an open dot passes its value down. The carries are c<sub>1</sub> = G<sub>1:0</sub>, c<sub>2</sub> = G<sub>2:0</sub>, c<sub>3</sub> = G<sub>3:0</sub> and c<sub>4</sub> = G<sub>4:0</sub> = c<sub>out</sub>.</figcaption></figure>
+<figure id="f-rca"><img src="src/06_rca_baseline/plots/rca_vs_ks_bars.png" style="width:72%"><figcaption>Pre-layout comparison of the Kogge-Stone CLA with a ripple-carry adder built from the same cells.</figcaption></figure>
+
+<h2>Design details: topology and sizing of each block (Q2)</h2>
+<h3>Adder modules</h3>
+<p>With p<sub>i</sub> = a<sub>i</sub> &oplus; b<sub>i</sub> and g<sub>i</sub> = a<sub>i</sub>b<sub>i</sub> from the handout, and the prefix operator above, the gates of the three modules are listed below. In the netlist, bit i is index i+1 (so g1 is g<sub>0</sub>), and a bar means an active-low signal.</p>
+<table id="t-levels">
+<caption>Gates of the CLA4 core, level by level (25 gates, 146 transistors).</caption>
+<tr><th>Module / level</th><th>Gates</th><th>Function</th><th>Output polarity</th></tr>
+<tr><td>P/G (level 0)</td><td>4 &times; NAND2, 4 &times; XNOR2</td><td>g&#773;<sub>i</sub> = (a<sub>i</sub>b<sub>i</sub>)&prime;, p&#773;<sub>i</sub> = (a<sub>i</sub> &oplus; b<sub>i</sub>)&prime;</td><td>complemented</td></tr>
+<tr><td>Carry, level 1</td><td>4 &times; OAI21, 3 &times; NOR2, 1 INV (c&#773;<sub>in</sub>)</td><td>G<sub>i:i-1</sub> = ((p&#773;<sub>i</sub> + g&#773;<sub>i-1</sub>)&middot;g&#773;<sub>i</sub>)&prime;, P<sub>i:i-1</sub> = (p&#773;<sub>i</sub> + p&#773;<sub>i-1</sub>)&prime;</td><td>true</td></tr>
+<tr><td>Carry, level 2</td><td>3 &times; AOI21, 1 &times; NAND2</td><td>G&#773;<sub>i:j</sub> = (P&middot;G&prime; + G)&prime;, P&#773;<sub>4:1</sub> = (P<sub>4:3</sub>P<sub>2:1</sub>)&prime;</td><td>complemented</td></tr>
+<tr><td>Carry, level 3</td><td>1 &times; OAI21</td><td>c<sub>4</sub> = ((P&#773;<sub>4:1</sub> + c&#773;<sub>in</sub>)&middot;G&#773;<sub>4:1</sub>)&prime;</td><td>true</td></tr>
+<tr><td>Sum</td><td>2 &times; XNOR2, 2 &times; XOR2</td><td>s<sub>i</sub> = p<sub>i</sub> &oplus; c<sub>i</sub>, using whichever polarity of c<sub>i</sub> is available</td><td>true</td></tr>
+</table>
+<p>The level-1 gate works on complemented inputs: ((p&#773;<sub>2</sub> + g&#773;<sub>1</sub>)&middot;g&#773;<sub>2</sub>)&prime; = p<sub>2</sub>g<sub>1</sub> + g<sub>2</sub> = G<sub>2:1</sub>, which is the prefix operator in one OAI21. The sum gates use the same trick: s<sub>0</sub> = XNOR(c<sub>in</sub>, p&#773;<sub>1</sub>) = c<sub>in</sub> &oplus; p<sub>1</sub>, and s<sub>2</sub> = XOR(c&#773;<sub>2</sub>, p&#773;<sub>3</sub>) = c<sub>2</sub> &oplus; p<sub>3</sub>.</p>
+<p>XOR2 and XNOR2 are not single CMOS gates, so they are built from two gates each, 10 transistors in all [B1 Fig. 11.59(b)], as in [[f-xor]]: XNOR2 = OAI21(A, B; NAND2(A, B)) and XOR2 = AOI21(A, B; NOR2(A, B)). In level 0 the NAND2 that gives g&#773;<sub>i</sub> is also the NAND2 inside the XNOR2, so the P/G block costs only 10 transistors per bit. In the sum gates, the late carry signal goes on the input next to the output (the fastest input of a series stack).</p>
+
+<figure id="f-xor"><img src="fig/xor.svg" style="width:72%"><figcaption>Gate-level XNOR2 and XOR2. Each is a NAND2 or NOR2 followed by an OAI21 or AOI21 (10 transistors).</figcaption></figure>
+
+<h3>Sizing</h3>
+<p>The gates are sized so that the worst-case pull-up and pull-down of every gate have about the same resistance as the unit inverter [B1 &sect;4.4]. The unit inverter is W<sub>n</sub>/W<sub>p</sub> = 10&lambda;/20&lambda; (0.9/1.8 &micro;m), because a PMOS has about half the mobility of an NMOS. Two transistors in series are made twice as wide, and transistors in parallel keep the unit width. Nagendra et al. [P6, P7] showed that sizing each gate only as much as needed gives most of the speed without wasting power, so no gate is upsized beyond this.</p>
+<table id="t-sizes">
+<caption>Transistor widths (L = 2&lambda; for all). "Series" and "parallel" describe the network.</caption>
+<tr><th>Cell</th><th>Pull-down (NMOS)</th><th>Pull-up (PMOS)</th><th>Transistors</th></tr>
+<tr><td>INV (unit)</td><td>10&lambda;</td><td>20&lambda;</td><td>2</td></tr>
+<tr><td>NAND2</td><td>2 series, 20&lambda; each</td><td>2 parallel, 20&lambda; each</td><td>4</td></tr>
+<tr><td>NOR2</td><td>2 parallel, 10&lambda; each</td><td>2 series, 40&lambda; each</td><td>4</td></tr>
+<tr><td>AOI21: y = (ab + c)&prime;</td><td>a, b series 20&lambda;; c 10&lambda;</td><td>a &#8741; b 40&lambda;, in series with c 40&lambda;</td><td>6</td></tr>
+<tr><td>OAI21: y = ((a + b)c)&prime;</td><td>a &#8741; b 20&lambda;, in series with c 20&lambda;</td><td>a, b series 40&lambda;; c 20&lambda;</td><td>6</td></tr>
+<tr><td>XNOR2 / XOR2</td><td colspan="2">NAND2 + OAI21 / NOR2 + AOI21, sizes as above</td><td>10</td></tr>
+<tr><td>TSPC11 flip-flop</td><td colspan="2">see [[t-tspc]]</td><td>11</td></tr>
+<tr><td>Load inverter (handout)</td><td>10&lambda;</td><td>20&lambda;</td><td>2</td></tr>
+</table>
+<p>The registered CLA4 has 146 transistors in the core and 14 &times; 11 = 154 in the flip-flops, 300 in total, plus 10 in the five handout load inverters.</p>
+<figure id="f-gate" class="fullpage"><img src="fig/cla4_gate_level_rot.png" style="height:232mm;width:auto"><figcaption>Gate-level diagram of the CLA4 core, drawn from the netlist cla4_core.sp. The inputs qa, qb and qcin are the outputs of the input flip-flops.</figcaption></figure>
+
+<h3>D flip-flop</h3>
+<p>The flip-flop is the positive-edge TSPC circuit of Yuan and Svensson [P18, Fig. 13(a)], with an output inverter added, shown in [[f-tspc]]. The 9-transistor core gives an inverted output (qb9) that is dynamic, so the inverter gives a true Q and a static drive for the adder. While clk is low, the first stage passes x = D&#773; and node y is precharged high. When clk rises, the second stage evaluates y = x&#773; = D and the third stage gives qb9 = D&#773;, so Q = D. While clk is high, stage 1 can only pull x low (MP1B is off), and a low x cannot change y, so the output holds until the next rising edge.</p>
+<figure id="f-tspc"><img src="fig/tspc.svg" style="width:88%"><figcaption>Transistor-level schematic of the TSPC11 flip-flop with its transistor widths.</figcaption></figure>
+<table id="t-tspc">
+<caption>TSPC11 transistor widths.</caption>
+<tr><th>Stage</th><th>Devices (gate signal, width)</th></tr>
+<tr><td>1 (input)</td><td>MP1A (D, 40&lambda;) in series with MP1B (clk, 40&lambda;); MN1 (D, 10&lambda;)</td></tr>
+<tr><td>2</td><td>MP2 (clk, 20&lambda;); MN2A (x, 20&lambda;) in series with MN2B (clk, 20&lambda;)</td></tr>
+<tr><td>3</td><td>MP3 (y, 20&lambda;); MN3A (clk, 20&lambda;) in series with MN3B (y, 20&lambda;)</td></tr>
+<tr><td>Output inverter</td><td>MPO (qb9, 20&lambda;); MNO (qb9, 10&lambda;)</td></tr>
+</table>
+
+<h2>Simulation of each block in NGSPICE (Q3)</h2>
+<p>Each gate was simulated alone with one gate of the same size as its load (fan-out of 1). The input pattern steps through every input combination, so the plots below are complete truth tables. Every cell gave the expected output in all cases.</p>
+<div class="grid2">
+<figure id="f-inv-fo1"><img src="src/08_report_screens/part1/spice_prelayout/01_inv_fo1.png"><figcaption>Unit inverter, FO1.</figcaption></figure>
+<figure id="f-inv-fo4"><img src="src/08_report_screens/part1/spice_prelayout/02_inv_fo4.png"><figcaption>Unit inverter driving four copies of itself (FO4): 95.3 ps.</figcaption></figure>
+<figure id="f-nand"><img src="src/08_report_screens/part1/spice_prelayout/03_nand2_tt.png"><figcaption>NAND2 truth table.</figcaption></figure>
+<figure id="f-nor"><img src="src/08_report_screens/part1/spice_prelayout/03_nor2_tt.png"><figcaption>NOR2 truth table.</figcaption></figure>
+<figure id="f-aoi"><img src="src/08_report_screens/part1/spice_prelayout/03_aoi21_tt.png"><figcaption>AOI21 truth table (8 input states).</figcaption></figure>
+<figure id="f-oai"><img src="src/08_report_screens/part1/spice_prelayout/03_oai21_tt.png"><figcaption>OAI21 truth table (8 input states).</figcaption></figure>
+<figure id="f-xnor-tt"><img src="src/08_report_screens/part1/spice_prelayout/04_xnor2_tt.png"><figcaption>XNOR2 truth table.</figcaption></figure>
+<figure id="f-xor-tt"><img src="src/08_report_screens/part1/spice_prelayout/04_xor2_tt.png"><figcaption>XOR2 truth table.</figcaption></figure>
+</div>
+<table id="t-gates-pre">
+<caption>Pre-layout results of each gate (FO1). The worst input is given for multi-input gates.</caption>
+<tr><th>Cell</th><th>t<sub>pHL</sub> (ps)</th><th>t<sub>pLH</sub> (ps)</th><th>Average power at 250 MHz (&micro;W)</th><th>Truth table</th></tr>
+<tr><td>INV</td><td>27.4</td><td>31.3</td><td>8.48</td><td>PASS</td></tr>
+<tr><td>NAND2</td><td>30.1</td><td>47.2</td><td>12.06</td><td>4/4 PASS</td></tr>
+<tr><td>NOR2</td><td>46.7</td><td>44.1</td><td>13.21</td><td>4/4 PASS</td></tr>
+<tr><td>AOI21</td><td>45.9</td><td>59.3</td><td>18.7</td><td>8/8 PASS</td></tr>
+<tr><td>OAI21</td><td>46.2</td><td>60.1</td><td>18.8</td><td>8/8 PASS</td></tr>
+<tr><td>XNOR2</td><td>83.3</td><td>75.5</td><td>45.0</td><td>4/4 PASS</td></tr>
+<tr><td>XOR2</td><td>93.3</td><td>96.3</td><td>48.9</td><td>4/4 PASS</td></tr>
+</table>
+<p>The three adder modules were then simulated as blocks, each with its real load: the P/G block (4 NAND2 + 4 XNOR2, 42 transistors), the carry block (the 3-level prefix tree, 64 transistors) and the sum block (4 XOR/XNOR, 40 transistors). Each block gave the right output for every input applied. Their worst-case delays are 102.4 ps (P/G), 219.9 ps (carry) and 96.8 ps (sum); the plots are shown with the post-layout results in Q5. The flip-flop is simulated in Q4, and the full circuit in Q6.</p>
+
+<h2>D flip-flop: setup time, hold time and clock-to-Q delay (Q4)</h2>
+<p>The flip-flop was first checked with a data pattern that has every transition (0&rarr;0, 0&rarr;1, 1&rarr;0, 1&rarr;1) at a 250 MHz clock with 50 ps clock edges: all 32 sampled outputs were correct ([[f-tspc-func]]).</p>
+<p><b>Method.</b> The setup and hold times follow Weste and Harris [B1 &sect;10.4.2]. The data edge is moved closer and closer to the clock edge in 1 ps steps. The setup time is the smallest data-to-clock time for which the clock-to-Q delay is still within 10 % of its normal value. The hold time is found the same way with the data changing after the clock edge. Both are measured for D rising and D falling, and the larger value is the one quoted.</p>
+<div class="grid2">
+<figure id="f-tspc-func"><img src="src/08_report_screens/part1/spice_prelayout/06_tspc_func.png"><figcaption>TSPC11 function (pre-layout).</figcaption></figure>
+<figure id="f-tspc-tcq"><img src="src/08_report_screens/part1/spice_prelayout/07_tspc_tcq.png"><figcaption>TSPC11 clock-to-Q delay (pre-layout).</figcaption></figure>
+</div>
+<figure id="f-tspc-sweep"><img src="src/04_spice/flipflop/tspc/plots/tspc_setup_hold_sweeps.png" style="width:82%"><figcaption>Clock-to-Q delay against the data-to-clock time. The setup and hold times are where t<sub>CQ</sub> has grown by 10 %.</figcaption></figure>
+<figure id="f-tspc-setup0"><img src="src/04_spice/flipflop/tspc/plots/tspc_setup0_boundary.png" style="width:100%"><figcaption>Setup boundary for D falling (1 &rarr; 0): setup time 46 ps.</figcaption></figure>
+<figure id="f-tspc-hold0"><img src="src/04_spice/flipflop/tspc/plots/tspc_hold0_boundary.png" style="width:100%"><figcaption>Hold boundary for D falling: hold time 22 ps.</figcaption></figure>
+<table id="t-tspc-res">
+<caption>TSPC11 timing (FO1 load, 50 ps clock edges).</caption>
+<tr><th>Quantity</th><th>D rising</th><th>D falling</th><th>Quoted (pre)</th><th>Quoted (post, Q5)</th></tr>
+<tr><td>Setup time</td><td>5 ps</td><td>46 ps</td><td><b>46 ps</b></td><td><b>67 ps</b></td></tr>
+<tr><td>Hold time</td><td>&minus;27 ps</td><td>22 ps</td><td><b>22 ps</b></td><td><b>33 ps</b></td></tr>
+<tr><td>Clock-to-Q delay</td><td>56.9 ps (Q rising)</td><td>106.0 ps (Q falling)</td><td><b>106.0 ps</b></td><td><b>153.2 ps</b></td></tr>
+<tr><td>Average power at 250 MHz</td><td colspan="2"></td><td>20.87 &micro;W</td><td>&ndash;</td></tr>
+</table>
+<p>The setup time for D falling is the longer one because a falling D has to charge node x through the two series PMOS of stage 1 before the clock edge closes it. A negative hold time means the data may change slightly before the clock edge and still be captured correctly. Q falling is slower than Q rising because node y has to be discharged first (stage 2) before qb9 can rise; for Q rising, y is already precharged high and only stage 3 switches. The worst clock-to-Q in the adder is larger than these FO1 numbers, because the input flip-flops drive several gates (up to 163 ps pre-layout).</p>
+
+<h2>Layout of each block and post-layout comparison (Q5)</h2>
+<p>Every cell was drawn in MAGIC from a stick diagram, using the given SCN6M_DEEP.09.tech27 file. All cells have the same height of 94&lambda; with shared V<sub>DD</sub> and GND rails in metal1, so they abut in rows. All transistor gates run vertically in poly, NMOS at the bottom and PMOS at the top in an n-well. Each cell passed DRC with 0 errors (the "DRC=0" mark in the Magic toolbar of each screenshot). It was then extracted (with source/drain areas and perimeters and all parasitic capacitances) and simulated with the same testbench as the schematic. In the stick diagrams, green is n-diffusion, yellow is p-diffusion, red is poly, blue is metal1 and the black crosses are contacts [B1].</p>
+
+<h3>Inverter</h3>
+<div class="pair"><figure><img src="fig/inv_stick.png"><figcaption>INV stick diagram.</figcaption></figure><figure><img src="gui/01_inv_gui.png"><figcaption>INV layout, 24 &times; 94&lambda;.</figcaption></figure><figure class="wide"><img src="src/08_report_screens/part1/spice_postlayout/01_inv_pre_vs_post.png"><figcaption>INV, pre- vs post-layout (FO1).</figcaption></figure></div>
+
+<h3>NAND2 and NOR2</h3>
+<div class="pair"><figure><img src="fig/nand2_stick.png"><figcaption>NAND2 stick diagram.</figcaption></figure><figure><img src="gui/02_nand2_gui.png"><figcaption>NAND2 layout, 32 &times; 94&lambda;.</figcaption></figure><figure class="wide"><img src="src/08_report_screens/part1/spice_postlayout/02_nand2_pre_vs_post.png"><figcaption>NAND2, pre- vs post-layout.</figcaption></figure></div>
+<div class="pair"><figure><img src="fig/nor2_stick.png"><figcaption>NOR2 stick diagram.</figcaption></figure><figure><img src="gui/03_nor2_gui.png"><figcaption>NOR2 layout, 32 &times; 94&lambda;.</figcaption></figure><figure class="wide"><img src="src/08_report_screens/part1/spice_postlayout/02_nor2_pre_vs_post.png"><figcaption>NOR2, pre- vs post-layout.</figcaption></figure></div>
+
+<h3>AOI21 and OAI21</h3>
+<div class="pair"><figure><img src="fig/aoi21_stick.png"><figcaption>AOI21 stick diagram.</figcaption></figure><figure><img src="gui/04_aoi21_gui.png"><figcaption>AOI21 layout, 42 &times; 94&lambda;.</figcaption></figure><figure class="wide"><img src="src/08_report_screens/part1/spice_postlayout/02_aoi21_pre_vs_post.png"><figcaption>AOI21, pre- vs post-layout.</figcaption></figure></div>
+<div class="pair"><figure><img src="fig/oai21_stick.png"><figcaption>OAI21 stick diagram.</figcaption></figure><figure><img src="gui/05_oai21_gui.png"><figcaption>OAI21 layout, 42 &times; 94&lambda;.</figcaption></figure><figure class="wide"><img src="src/08_report_screens/part1/spice_postlayout/02_oai21_pre_vs_post.png"><figcaption>OAI21, pre- vs post-layout.</figcaption></figure></div>
+
+<h3>XNOR2 and XOR2</h3>
+<p>XNOR2 and XOR2 are not separate layout cells. In the layout each one is a NAND2 or NOR2 cell placed next to an OAI21 or AOI21 cell. Their stick diagrams below show this composite, in the order used in the layout.</p>
+<div class="grid2">
+<figure><img src="fig/xnor2_stick.png"><figcaption>XNOR2 = NAND2 + OAI21, stick diagram.</figcaption></figure>
+<figure><img src="fig/xor2_stick.png"><figcaption>XOR2 = NOR2 + AOI21, stick diagram.</figcaption></figure>
+</div>
+
+<h3>TSPC11 flip-flop</h3>
+<figure id="f-tspc-stick"><img src="fig/tspc11_stick.png" style="width:100%"><figcaption>TSPC11 stick diagram, drawn stage by stage (devices as in [[f-tspc]]).</figcaption></figure>
+<div class="grid2">
+<figure><img src="gui/06_tspc11_gui.png"><figcaption>TSPC11 layout, 90 &times; 94&lambda;.</figcaption></figure>
+<figure><img src="src/08_report_screens/part1/spice_postlayout/03_tspc_tcq_pre_vs_post.png"><figcaption>TSPC11 clock-to-Q, pre- vs post-layout.</figcaption></figure>
+</div>
+<figure><img src="src/08_report_screens/part1/spice_postlayout/04_tspc_func_post.png" style="width:60%"><figcaption>TSPC11 function, post-layout.</figcaption></figure>
+
+<table id="t-cells-post">
+<caption>Cells: schematic (pre) against extracted layout (post), FO1. tp is the worst of t<sub>pHL</sub> and t<sub>pLH</sub> (the average for the INV).</caption>
+<tr><th>Cell</th><th>Area</th><th>tp pre (ps)</th><th>tp post (ps)</th><th>Change</th><th>Power pre (&micro;W)</th><th>Power post (&micro;W)</th></tr>
+<tr><td>INV</td><td>24 &times; 94&lambda; = 18.27 &micro;m&sup2;</td><td>29.34</td><td>36.55</td><td>+24.6 %</td><td>8.479</td><td>11.387</td></tr>
+<tr><td>NAND2</td><td>32 &times; 94&lambda; = 24.36 &micro;m&sup2;</td><td>47.21</td><td>60.92</td><td>+29.0 %</td><td>12.06</td><td>17.30</td></tr>
+<tr><td>NOR2</td><td>32 &times; 94&lambda; = 24.36 &micro;m&sup2;</td><td>46.68</td><td>62.97</td><td>+34.9 %</td><td>13.21</td><td>18.88</td></tr>
+<tr><td>AOI21</td><td>42 &times; 94&lambda; = 31.98 &micro;m&sup2;</td><td>59.29</td><td>82.27</td><td>+38.8 %</td><td>18.69</td><td>28.48</td></tr>
+<tr><td>OAI21</td><td>42 &times; 94&lambda; = 31.98 &micro;m&sup2;</td><td>60.13</td><td>83.30</td><td>+38.5 %</td><td>18.81</td><td>28.19</td></tr>
+<tr><td>TSPC11 (t<sub>CQ</sub>, setup, hold)</td><td>90 &times; 94&lambda; = 68.53 &micro;m&sup2;</td><td>106.0 / 46 / 22</td><td>153.2 / 67 / 33</td><td>+44.6 % (t<sub>CQ</sub>)</td><td>20.87</td><td>&ndash;</td></tr>
+</table>
+
+<h3>Adder modules (P/G, carry and sum blocks)</h3>
+<p>The three modules were also laid out as separate blocks from the same cells and simulated pre- and post-layout with the worst input transition found for each block.</p>
+<figure><img src="gui/08_pg_top_gui.png" style="width:82%"><figcaption>P/G block layout (4 NAND2 + 4 XNOR2).</figcaption></figure>
+<figure><img src="gui/09_carry_top_gui.png" style="width:82%"><figcaption>Carry block layout (Kogge-Stone prefix, 3 levels).</figcaption></figure>
+<figure><img src="gui/10_sum_top_gui.png" style="width:82%"><figcaption>Sum block layout (2 XNOR2 + 2 XOR2).</figcaption></figure>
+<div class="grid3">
+<figure><img src="src/08_report_screens/part1/spice_blocks/pg_worst_pre_vs_post.png"><figcaption>P/G block, worst case.</figcaption></figure>
+<figure><img src="src/08_report_screens/part1/spice_blocks/carry_worst_pre_vs_post_annotated.png"><figcaption>Carry block, worst case.</figcaption></figure>
+<figure><img src="src/08_report_screens/part1/spice_blocks/sum_worst_pre_vs_post.png"><figcaption>Sum block, worst case.</figcaption></figure>
+</div>
+<table id="t-blocks">
+<caption>Adder modules, pre- against post-layout.</caption>
+<tr><th>Block</th><th>Transistors</th><th>Area (&micro;m&sup2;)</th><th>Worst tp pre (ps)</th><th>Worst tp post (ps)</th><th>Power pre (&micro;W)</th><th>Power post (&micro;W)</th></tr>
+<tr><td>P/G</td><td>42</td><td>458.4</td><td>102.4</td><td>149.2</td><td>139.6</td><td>216.8</td></tr>
+<tr><td>Carry</td><td>64</td><td>960.9</td><td>219.9</td><td>318.3</td><td>199.8</td><td>306.1</td></tr>
+<tr><td>Sum</td><td>40</td><td>664.3</td><td>96.8</td><td>133.3</td><td>115.7</td><td>180.6</td></tr>
+</table>
+<p><b>Why post-layout is slower.</b> The schematic has no source/drain junction capacitance and no wire capacitance. The extracted netlist adds both. In the inverter, the junction capacitance accounts for about 82 % of the increase in delay, and changing the wire capacitance by &plusmn;20 % changes the delay by only &plusmn;0.7 %. Gates with more diffusion on the output node (AOI21, OAI21, the flip-flop) slow down the most, by 35&ndash;45 %. The power rises by about the same fraction, because the extra capacitance is charged and discharged every cycle.</p>
+
+<h2>Full circuit netlist and simulation (Q6)</h2>
+<p>The full circuit of handout Fig. 1(i) is the netlist cla4_reg.sp, listed below with the CLA4 core it instantiates (the cell subcircuits are in <code>04_spice/cla4/lib/cells_4f.sp</code> in the GitHub repository): 9 input TSPC11 flip-flops, the CLA4 core (cla4_core.sp) and 5 output flip-flops, with a 20&lambda;/10&lambda; inverter on each output. The input and output registers and the core have separate supplies (vddi, vddc, vddo), so the power of each part can be measured.</p>
+<div class="code"><div class="codetitle">Netlist of the full circuit: cla4_core and cla4_reg</div><pre>* Full circuit of handout Fig. 1(i): registered 4-bit Kogge-Stone CLA
+* Bhargav Sai N, 2025102032. Cells (inv, nand2, nor2, aoi21, oai21, xor2, xnor2, tspc11) are in cells_4f.sp.
+
+.subckt cla4_core qa0 qa1 qa2 qa3 qb0 qb1 qb2 qb3 qcin s0 s1 s2 s3 c4 vdd gnd
+* ---- L0: shared NAND2 / OAI21 pair per bit
+XG1 qa0 qb0 gb1 vdd gnd nand2
+XP1 qa0 qb0 gb1 pb1 vdd gnd oai21
+XG2 qa1 qb1 gb2 vdd gnd nand2
+XP2 qa1 qb1 gb2 pb2 vdd gnd oai21
+XG3 qa2 qb2 gb3 vdd gnd nand2
+XP3 qa2 qb2 gb3 pb3 vdd gnd oai21
+XG4 qa3 qb3 gb4 vdd gnd nand2
+XP4 qa3 qb3 gb4 pb4 vdd gnd oai21
+* ---- Cin_bar
+XCI qcin cinb vdd gnd inv
+* ---- L1: G = OAI21, P = NOR2
+XG10 pb1 cinb gb1 g10 vdd gnd oai21
+XG21 pb2 gb1  gb2 g21 vdd gnd oai21
+XP21 pb2 pb1  p21 vdd gnd nor2
+XG32 pb3 gb2  gb3 g32 vdd gnd oai21
+XP32 pb3 pb2  p32 vdd gnd nor2
+XG43 pb4 gb3  gb4 g43 vdd gnd oai21
+XP43 pb4 pb3  p43 vdd gnd nor2
+* ---- L2: G_bar = AOI21, P_bar = NAND2
+XG20 p21 qcin g21 c2b  vdd gnd aoi21
+XG30 g10 p32  g32 c3b  vdd gnd aoi21
+XG41 g21 p43  g43 g41b vdd gnd aoi21
+XP41 p43 p21  p41b vdd gnd nand2
+* ---- L3: c4 = OAI21
+XG40 p41b cinb g41b c4 vdd gnd oai21
+* ---- sum gates
+XS0 qcin pb1 s0 vdd gnd xnor2c
+XS1 g10  pb2 s1 vdd gnd xnor2c
+XS2 c2b  pb3 s2 vdd gnd xor2c
+XS3 c3b  pb4 s3 vdd gnd xor2c
+.ends cla4_core
+
+.subckt cla4_reg a0 a1 a2 a3 b0 b1 b2 b3 cin clk q0 q1 q2 q3 qc vddi vddc vddo gnd
+XRA0 a0  clk qa0  nqa0  vddi gnd tspc11
+XRA1 a1  clk qa1  nqa1  vddi gnd tspc11
+XRA2 a2  clk qa2  nqa2  vddi gnd tspc11
+XRA3 a3  clk qa3  nqa3  vddi gnd tspc11
+XRB0 b0  clk qb0  nqb0  vddi gnd tspc11
+XRB1 b1  clk qb1  nqb1  vddi gnd tspc11
+XRB2 b2  clk qb2  nqb2  vddi gnd tspc11
+XRB3 b3  clk qb3  nqb3  vddi gnd tspc11
+XRCI cin clk qcin nqcin vddi gnd tspc11
+XCORE qa0 qa1 qa2 qa3 qb0 qb1 qb2 qb3 qcin s0 s1 s2 s3 c4 vddc gnd cla4_core
+XRS0 s0  clk q0   nq0   vddo gnd tspc11
+XRS1 s1  clk q1   nq1   vddo gnd tspc11
+XRS2 s2  clk q2   nq2   vddo gnd tspc11
+XRS3 s3  clk q3   nq3   vddo gnd tspc11
+XRCO c4  clk qc   nqc   vddo gnd tspc11
+.ends cla4_reg</pre></div>
+<h3>Function</h3>
+<p>All 512 input combinations (a, b, c<sub>in</sub>) were applied one per clock at 250 MHz, and each registered sum and c<sub>out</sub> was compared with a + b + c<sub>in</sub> from the Verilog model. All were correct. [[f-func]] shows part of this run with the expected values marked.</p>
+<figure id="f-func"><img src="src/04_spice/cla4/plots/cla4_func_excerpt.png" style="width:90%"><figcaption>Part of the 512-vector functional run of the registered CLA4 (pre-layout).</figcaption></figure>
+<h3>Worst-case delay</h3>
+<p>The adder delay t<sub>pd</sub> is measured from the input flip-flop output that switches (Q, 50 %) to the last 50 % crossing of the slowest sum or carry output. Directed carry-chain vectors and a screen of random input transitions were simulated, and every output was checked for both rising and falling edges ([[f-tpdvec]]). The worst transition found is a = 1110, b = 1111, c<sub>in</sub> = 0 &rarr; a = 0111, b = 1001, c<sub>in</sub> = 0, launched by b<sub>2</sub>, with s<sub>3</sub> falling: <b>t<sub>pd,max</sub> = 490.0 ps</b> ([[f-worst]]). For the handout vector (a = 1111, b = 0000, c<sub>in</sub> 0 &rarr; 1) the delay is 422.6 ps, to s<sub>3</sub> falling ([[f-v1]]).</p>
+<figure id="f-tpdvec"><img src="src/08_report_screens/part1/spice_prelayout/08_cla4_tpd_vectors.png" style="width:72%"><figcaption>Delay vectors of the full circuit (pre-layout).</figcaption></figure>
+<div class="grid2">
+<figure id="f-worst"><img src="src/04_spice/cla4/plots/cla4_worst_transition.png"><figcaption>Worst transition found, 490.0 ps (pre-layout).</figcaption></figure>
+<figure id="f-v1"><img src="src/04_spice/cla4/plots/cla4_V1_handout.png"><figcaption>Handout vector, c<sub>in</sub> 0&rarr;1, 422.6 ps to s<sub>3</sub> (pre-layout).</figcaption></figure>
+</div>
+<h3>Maximum clock speed</h3>
+<p>Two values are given, as the handout formula and the simulation answer slightly different questions.</p>
+<ul>
+<li><b>Handout formula:</b> f<sub>max</sub> = 1 / (t<sub>pd,max</sub> + t<sub>setup</sub> + t<sub>hold</sub>) = 1 / (490.0 + 46 + 22 ps) = 1 / 558.0 ps = <b>1.792 GHz</b>.</li>
+<li><b>Own simulation:</b> the clock period was swept downwards and all 512 vectors were run at each period ([[f-sweep]]). Every output is correct down to T = 660 ps, and at 655 ps a glitch on s<sub>2</sub> is captured. So the circuit works up to <b>f<sub>max</sub> = 1.515 GHz</b>.</li>
+</ul>
+<p>The simulated value is lower because the formula leaves out the clock-to-Q delay of the input flip-flops (83 to 163 ps in the circuit). The data only starts to move through the adder after t<sub>CQ</sub>, so the period must cover t<sub>CQ</sub> + t<sub>pd</sub> + t<sub>setup</sub>. That bound is 668.2 ps, close to the 660 ps found. The hold time does not limit the period; it is checked separately: the shortest path (c<sub>in</sub> &rarr; s<sub>0</sub>, one XNOR2) gives a contamination delay of 50.65 ps, longer than the 22 ps hold time, so there is no hold violation.</p>
+<figure id="f-sweep"><img src="src/04_spice/cla4/plots/cla4_period_sweep.png" style="width:85%"><figcaption>Clock-period sweep of the registered CLA4 (pre-layout): number of wrong outputs against the period.</figcaption></figure>
+
+<h2>Floor plan and pitches (Q7)</h2>
+<p>The layout is a five-row, bit-sliced floor plan ([[f-floor]]). Data flows from top to bottom: the input registers are in rows R1 and R2, the P/G gates and the first prefix level in R3, the rest of the prefix tree and the sum gates in R4, and the output registers with the load inverters in R5. Bit 0 is on the right and bit 3 on the left in every row, so each bit's register, P/G gates, sum gate and output register line up in one vertical slice. The carries move from right to left, the same direction in which the prefix tree combines bits. Rows R1, R3 and R5 are mirrored, so each pair of neighbouring rows shares one supply rail.</p>
+<figure id="f-floor"><img src="fig/floorplan.png" style="width:100%"><figcaption>Floor plan of the registered CLA4, drawn from the placement used to build the layout.</figcaption></figure>
+<table id="t-pitch">
+<caption>Pitches in the regular structures.</caption>
+<tr><th>Pitch</th><th>Value</th><th>Where it comes from</th></tr>
+<tr><td><b>Vertical: row pitch</b> (cell height)</td><td><b>94&lambda; = 8.46 &micro;m</b></td><td>every cell is 94&lambda; from rail to rail, so the rows abut</td></tr>
+<tr><td><b>Horizontal: bit-slice pitch</b></td><td><b>150&lambda; = 13.5 &micro;m</b></td><td>the registers, NAND2s, sum gates and output registers of each bit repeat every 150&lambda;</td></tr>
+<tr><td>Horizontal: cell widths</td><td>INV 24, NAND2/NOR2 32, AOI21/OAI21 42, TSPC11 90&lambda;</td><td>cells abut inside a bit slice</td></tr>
+<tr><td>Routing tracks</td><td>9&lambda; pitch</td><td>metal2 vertical, metal3 horizontal, between the cells</td></tr>
+<tr><td>Poly gate pitch inside a cell</td><td>8&lambda;</td><td>2&lambda; gate + 6&lambda; between gates on one diffusion</td></tr>
+</table>
+<p>The total area is 788 &times; 470&lambda; = 70.92 &times; 42.30 &micro;m = 2999.9 &micro;m&sup2;. Metal1 is used inside the cells and for the rails, and metal2 and metal3 for the routing between cells.</p>
+
+<h2>Layout of the complete circuit and post-layout simulation (Q8)</h2>
+<p>The full layout ([[f-top]]) was built from the cells above in the floor plan of Q7. It has 0 DRC errors. The SPICE netlist was extracted from it and all the Q6 simulations were repeated on the extracted netlist.</p>
+<figure id="f-top"><img src="gui/07_cla4_top_gui.png" style="width:100%"><figcaption>MAGIC layout of the complete registered CLA4 (788 &times; 470&lambda;).</figcaption></figure>
+<figure id="f-postfunc"><img src="src/08_report_screens/part1/spice_postlayout/05_cla4_post_func.png" style="width:72%"><figcaption>Post-layout functional simulation of the complete circuit.</figcaption></figure>
+<p>The post-layout functional runs (all 512 vectors, 5150 output checks) gave 0 wrong outputs ([[f-postfunc]]). [[t-prepost]] compares the schematic and post-layout results.</p>
+<table id="t-prepost">
+<caption>Full circuit: schematic against post-layout simulation.</caption>
+<tr><th>Quantity</th><th>Schematic (pre)</th><th>Post-layout</th><th>Change</th></tr>
+<tr><td>Function (all 512 input combinations)</td><td>all correct</td><td>all correct (5150 checks)</td><td>&ndash;</td></tr>
+<tr><td>Worst-case delay t<sub>pd,max</sub></td><td>490.0 ps</td><td>666.6 ps</td><td>+36.0 %</td></tr>
+<tr><td>Handout vector delay (c<sub>in</sub> 0&rarr;1 &rarr; s<sub>3</sub>)</td><td>422.6 ps</td><td>595.3 ps</td><td>+40.9 %</td></tr>
+<tr><td>Flip-flop setup / hold</td><td>46 / 22 ps</td><td>67 / 33 ps</td><td>&ndash;</td></tr>
+<tr><td>Largest in-circuit t<sub>CQ</sub></td><td>163.1 ps</td><td>224.7 ps</td><td>+37.8 %</td></tr>
+<tr><td>f<sub>max</sub>, handout formula</td><td>1.792 GHz (558.0 ps)</td><td>1.304 GHz (766.6 ps)</td><td>&minus;27.2 %</td></tr>
+<tr><td>f<sub>max</sub>, own simulation</td><td>1.515 GHz (660 ps)</td><td>1.099 GHz (910 ps)</td><td>&minus;27.5 %</td></tr>
+<tr><td>Hold check (shortest path vs hold time)</td><td>50.65 ps &gt; 22 ps, PASS</td><td>margin 76.4 ps, PASS</td><td>&ndash;</td></tr>
+<tr><td>Average power at 250 MHz, handout vector</td><td>347.5 &micro;W</td><td>525.7 &micro;W</td><td>+51.3 %</td></tr>
+<tr><td>Average power at 250 MHz, random vectors</td><td>385.8 &micro;W</td><td>574.5 &micro;W</td><td>+48.9 %</td></tr>
+<tr><td>Average power at f<sub>max</sub> (simulated), handout vector</td><td>2132.5 &micro;W</td><td>2331.1 &micro;W</td><td>+9.3 %</td></tr>
+<tr><td>Transistors</td><td>300 (+10 in the loads)</td><td>310 devices (with the loads)</td><td>&ndash;</td></tr>
+<tr><td>Area</td><td>&ndash;</td><td>2999.9 &micro;m&sup2;</td><td>&ndash;</td></tr>
+</table>
+<p>The reason for the slowdown is the one found for the cells in Q5: the extracted junction and wire capacitance. The power at f<sub>max</sub> rises less than the power at 250 MHz because the post-layout f<sub>max</sub> is lower.</p>
+
+<h2>Critical path delay, post-layout (Q9)</h2>
+<p><b>Handout vector.</b> With a = 1111 and b = 0000, every p<sub>i</sub> = 1 and every g<sub>i</sub> = 0 stay constant while c<sub>0</sub> rises. The change has to go through every level of the prefix tree and the sum gates: the sum goes from 1111 to 0000 and c<sub>4</sub> goes to 1. Measured with <code>.meas</code> from the 50 % point of c<sub>0</sub> rising, the slowest output is s<sub>3</sub> falling at <b>595.3 ps</b>. c<sub>4</sub> rises after 246.1 ps, because it comes straight out of the tree through one OAI21 and needs no sum gate ([[f-v1post]]).</p>
+<figure id="f-v1post"><img src="src/08_report_screens/part1/spice_postlayout/07_cla4_handout_vector_post_annotated.png" style="width:78%"><figcaption>Post-layout, handout vector a = 1111, b = 0000, c<sub>0</sub> 0&rarr;1: slowest output s<sub>3</sub> at 595.3 ps.</figcaption></figure>
+<p><b>Own worst-case vector.</b> As the TA advised, the worst vector was searched for rather than copied from the handout. Every output (s<sub>0</sub> to s<sub>3</sub> and c<sub>4</sub>) was checked for t<sub>pLH</sub> and t<sub>pHL</sub> over the directed carry-chain vectors and a screen of random transitions on the extracted netlist. The slowest is</p>
+<p class="center">a = 1101, b = 0001, c<sub>in</sub> = 1 &nbsp;&rarr;&nbsp; a = 1001, b = 0110, c<sub>in</sub> = 1, launched by b<sub>0</sub>, s<sub>2</sub> falling: <b>t<sub>pd,max</sub> = 666.6 ps</b></p>
+<p>This path is longer than the handout path because the inputs change too, not only the carry. b<sub>0</sub> changes g<sub>0</sub> and p<sub>0</sub>, so the change starts in the level-0 XNOR2 (two gates, the slowest cell), then goes through the prefix levels into c&#773;<sub>2</sub>, and ends in the s<sub>2</sub> XOR2. On the handout vector p and g never change, so that path never uses the level-0 gates. The same transition takes 485.2 ps in the schematic ([[f-crit]]).</p>
+<figure id="f-crit"><img src="src/08_report_screens/part1/spice_postlayout/06_cla4_critical_pre_vs_post_annotated.png" style="width:78%"><figcaption>Own worst-case vector, pre- against post-layout: b<sub>0</sub> &rarr; s<sub>2</sub> falling, 666.6 ps post-layout.</figcaption></figure>
+
+<h2>Maximum clock frequency, post-layout (Q10)</h2>
+<p><b>Handout formula.</b> With the post-layout t<sub>pd,max</sub> from Q9 and the post-layout flip-flop times from Q5:</p>
+<p class="center">f<sub>max</sub> = 1 / (t<sub>pd,max</sub> + t<sub>setup</sub> + t<sub>hold</sub>) = 1 / (666.6 + 67 + 33 ps) = 1 / 766.6 ps = <b>1.304 GHz</b></p>
+<p><b>Own simulation.</b> The extracted circuit was run with a 41-cycle set of the hardest transitions while the clock period was lowered, in 50 ps steps and then 10 ps steps ([[f-postsweep]]). Every registered output is correct down to T = 910 ps, and 3 are wrong at 900 ps. All 512 vectors were then run at 910 ps with no registered failures. So the circuit operates reliably up to <b>f<sub>max</sub> = 1.099 GHz</b>.</p>
+<figure id="f-postsweep"><img src="src/05_magic/step5g_cla4/run2/plots/cla4_post_period_sweep.png" style="width:88%"><figcaption>Post-layout clock-period sweep of the registered CLA4: number of wrong registered outputs against the period, with the formula and register-to-register bounds marked.</figcaption></figure>
+<table id="t-fmax">
+<caption>Post-layout clock limits.</caption>
+<tr><th>Method</th><th>Period</th><th>Frequency</th></tr>
+<tr><td>Handout formula t<sub>pd,max</sub> + t<sub>setup</sub> + t<sub>hold</sub></td><td>766.6 ps</td><td>1.304 GHz</td></tr>
+<tr><td>Register-to-register bound t<sub>CQ</sub> + t<sub>pd</sub> + t<sub>setup</sub> (worst path)</td><td>918.7 ps</td><td>1.089 GHz</td></tr>
+<tr><td><b>Simulated, all 512 vectors correct</b></td><td><b>910 ps</b></td><td><b>1.099 GHz</b></td></tr>
+</table>
+<p><b>Why the two differ.</b> The formula counts only the adder and the two flip-flop windows. In the circuit the data leaves the input register only t<sub>CQ</sub> after the clock edge, up to 224.7 ps post-layout, and this delay is not in the formula. The hold time, on the other hand, does not add to the period: it is a race between two flip-flops on the same clock edge, and it was checked separately in Q8. The simulated period of 910 ps lies close to the register-to-register bound of 918.7 ps, so the measurement and the calculation agree. 1.099 GHz is the frequency at which the circuit was shown to work; the formula value is 19 % higher.</p>
+
+<h2>Power analysis, post-layout (Q11)</h2>
+<div style="break-inside:avoid"><p>The average power was measured on the extracted netlist at f<sub>max</sub> = 1.099 GHz (T = 910 ps) over 10 clock periods, with the handout vector (c<sub>in</sub> toggling every cycle, a = 1111, b = 0000), using</p>
+<p class="center">P<sub>avg</sub> = (V<sub>DD</sub> / T) &int;<sub>T1</sub><sup>T2</sup> I<sub>VDD</sub>(t) dt</p>
+<p>with <code>.meas avg</code> over the supply currents of the input registers, the core and the output registers (the load inverters and the ideal sources are not included).</p></div>
+<table id="t-power">
+<caption>Average power and power-delay product at f<sub>max</sub>.</caption>
+<tr><th>Quantity</th><th>Schematic (at 1.515 GHz)</th><th>Post-layout (at 1.099 GHz)</th></tr>
+<tr><td>P<sub>avg</sub>, handout vector</td><td>2132.5 &micro;W</td><td><b>2331.1 &micro;W</b></td></tr>
+<tr><td>P<sub>avg</sub>, random vectors</td><td>2344.3 &micro;W</td><td>2532.4 &micro;W</td></tr>
+<tr><td>t<sub>pd,max</sub></td><td>490.0 ps</td><td>666.6 ps</td></tr>
+<tr><td><b>PDP = P<sub>avg</sub> &times; t<sub>pd,max</sub></b></td><td>1.045 pJ</td><td><b>2331.1 &micro;W &times; 666.6 ps = 1.554 pJ</b></td></tr>
+<tr><td>Energy per cycle, P<sub>avg</sub> &times; T</td><td>1.407 pJ</td><td>2.121 pJ</td></tr>
+</table>
+<p>The power is mostly dynamic power C&middot;V<sub>DD</sub><sup>2</sup>&middot;f. The flip-flops toggle their internal nodes every cycle, so they take a large share. The PDP grows by 49 % post-layout: the delay is 36 % longer and the switched capacitance is larger.</p>
+</section>
+
+<!-- ============================ PART II ============================ -->
+<section>
+<h1 class="part">Part II: SIMD-Reconfigurable 8-bit Adder</h1>
+
+<h2>8-bit SIMD adder from two CLA4 blocks: netlist and layout (Q1)</h2>
+<p>The SIMD adder uses two copies of the Part I CLA4 core, CLA0 for bits 3:0 and CLA1 for bits 7:4 ([[f-simd]]). A carry-gating cell sits between them. In 8-bit mode (SIMD_MODE = 0) the carry-out of CLA0 passes into the carry-in of CLA1, so the two blocks form one 8-bit adder. In dual 4-bit mode (SIMD_MODE = 1) the gate forces the carry into CLA1 to 0, so the blocks do two separate 4-bit additions. The circuit is registered like Part I: 18 input flip-flops (A, B, C<sub>in</sub> and SIMD_MODE) and 10 output flip-flops (S[7:0], cout0 and C<sub>out</sub>). cout0, the carry-out of CLA0, is brought out so that the lower lane's carry is visible in SIMD mode. The netlist is simd8_lib.sp (<code>04_spice/simd8/lib/</code> in the GitHub repository).</p>
+<p>The baseline for Q4 is the same 8-bit adder with C<sub>out</sub> of CLA0 wired straight into CLA1 and no gating cell. CLA1 uses both carry-in polarities (c<sub>in</sub> and c&#773;<sub>in</sub>), so the baseline also has one inverter on that line.</p>
+<figure id="f-simd"><img src="fig/simd.svg" style="width:90%"><figcaption>Block diagram of the SIMD-reconfigurable 8-bit adder.</figcaption></figure>
+<figure id="f-simd-lay"><img src="gui/11_simd8_top_gui.png" style="width:100%"><figcaption>MAGIC layout of the SIMD-reconfigurable 8-bit adder (1640 &times; 470&lambda;, 626 transistors). The gating cell is in the channel between CLA0 and CLA1.</figcaption></figure>
+<figure id="f-base-lay"><img src="gui/12_base8_top_gui.png" style="width:100%"><figcaption>MAGIC layout of the baseline direct 8-bit adder (same floor plan, 609 transistors).</figcaption></figure>
+<p>Both layouts pass DRC with 0 errors and use the same 1640 &times; 470&lambda; = 6243.5 &micro;m&sup2; floor plan, so the SIMD option costs 17 transistors (+2.8 %) and no extra area. Both were checked with the functional vectors in each mode (mode 0, mode 1, and the mode switching every cycle) before and after layout: 0 wrong outputs in every run.</p>
+
+<h2>Carry-gating cell: netlist and layout (Q2)</h2>
+<p>The gate needs c<sub>in1</sub> = cout0 &middot; SIMD_MODE&#773;. It is built as cin1b = NAND2(cout0, SIMD_MODE&#773;), with an inverter making SIMD_MODE&#773; from the registered SIMD_MODE ([[f-cg]]). This is 6 transistors. CLA1 needs both carry polarities, so the active-low cin1b goes straight to it, and CLA1's carry-rail inverter makes c<sub>in1</sub>. The late signal cout0 is on the NAND2 input next to the output, which is the faster input. The NAND2 and the inverter have the Part I sizes.</p>
+<div class="code"><div class="codetitle">Netlist of the carry-gating cell and the SIMD 8-bit core (from simd8_lib.sp)</div><pre>* Part II: carry-gating cell and SIMD-reconfigurable 8-bit core (Bhargav Sai N, 2025102032)
+* cla4_core_dr = the Part I CLA4 core with cin and cin_bar as separate inputs.
+
+* ---- carry-gating cell: cin1b = NAND2(cout0, modeb), modeb = INV(mode). 6 transistors.
+.subckt carry_gate mode cout0 cin1b vdd gnd
+XIM mode  modeb vdd gnd inv
+XNG cout0 modeb cin1b vdd gnd nand2
+.ends carry_gate
+
+* ---- SIMD-reconfigurable 8-bit core: CLA0 + carry_gate + CLA1-carry-rail inverter + CLA1
+.subckt simd8_core qa0 qa1 qa2 qa3 qa4 qa5 qa6 qa7 qb0 qb1 qb2 qb3 qb4 qb5 qb6 qb7 qcin qmode
++ s0 s1 s2 s3 s4 s5 s6 s7 cout0 cout vdd gnd
+XCI0 qcin cinb0 vdd gnd inv
+XC0 qa0 qa1 qa2 qa3 qb0 qb1 qb2 qb3 qcin cinb0 s0 s1 s2 s3 cout0 vdd gnd cla4_core_dr
+XGATE qmode cout0 cin1b vdd gnd carry_gate
+XCI1 cin1b cin1 vdd gnd inv
+XC1 qa4 qa5 qa6 qa7 qb4 qb5 qb6 qb7 cin1 cin1b s4 s5 s6 s7 cout vdd gnd cla4_core_dr
+.ends simd8_core</pre></div>
+<figure id="f-cg"><img src="fig/carrygate.svg" style="width:82%"><figcaption>Gate-level diagram of the carry-gating cell.</figcaption></figure>
+<div class="pair">
+<figure><img src="fig/carry_gate_stick.png"><figcaption>Carry-gating cell, stick diagram.</figcaption></figure>
+<figure><img src="gui/13_carry_gate_gui.png"><figcaption>Carry-gating cell layout, 56 &times; 94&lambda;.</figcaption></figure>
+</div>
+<table id="t-cg">
+<caption>Carry-gating cell, pre- and post-layout.</caption>
+<tr><th>Measurement</th><th>Pre</th><th>Post</th></tr>
+<tr><td>Truth table (8-step input pattern covering every input change)</td><td>PASS</td><td>PASS</td></tr>
+<tr><td>tp cout0 &rarr; cin1b, HL / LH</td><td>30.1 / 39.4 ps</td><td>39.4 / 50.7 ps</td></tr>
+<tr><td>tp SIMD_MODE &rarr; cin1b, HL / LH</td><td>67.3 / 82.1 ps</td><td>88.1 / 106.6 ps</td></tr>
+<tr><td>Average power</td><td>10.60 &micro;W</td><td>15.36 &micro;W</td></tr>
+</table>
+<p>The SIMD_MODE path is slower, as it goes through the extra inverter and the outer NAND2 input. This does not matter: SIMD_MODE is registered and only changes on a clock edge, so it is never on the critical path.</p>
+
+<h2>Worst-case propagation delay in both modes, post-layout (Q3)</h2>
+<p>With the 20&lambda;/10&lambda; inverter on every output, the worst-case delay was searched in each mode over directed carry-chain vectors and 2180 screened random transitions, measured from the launching flip-flop output to the last crossing of the slowest output.</p>
+<table id="t-p2tpd">
+<caption>Worst-case propagation delay.</caption>
+<tr><th>Case</th><th>Pre (ps)</th><th>Post (ps)</th><th>Worst path (post)</th></tr>
+<tr><td>SIMD8, SIMD_MODE = 0 (8-bit)</td><td>907.43</td><td><b>1272.17</b></td><td>through the lane boundary &rarr; S<sub>7</sub></td></tr>
+<tr><td>SIMD8, SIMD_MODE = 1 (dual 4-bit)</td><td>539.40</td><td><b>739.70</b></td><td>&rarr; S<sub>3</sub> (lower lane)</td></tr>
+<tr><td>Baseline direct 8-bit</td><td>1002.61</td><td>1377.95</td><td>through the lane boundary &rarr; S<sub>7</sub></td></tr>
+</table>
+<figure id="f-p2bars"><img src="src/05_magic/step5h_simd8/report/part2_tpd_bars.png" style="width:66%"><figcaption>Worst-case delay of the baseline and of the SIMD adder in both modes, pre- and post-layout.</figcaption></figure>
+<p>Mode 1 is about 1.7 times faster than mode 0, because the carry chain stops at 4 bits. Its delay (739.7 ps) is close to that of the single CLA4 in Part I (666.6 ps).</p>
+
+<h2>Power and delay penalty against a direct 8-bit CLA (Q4)</h2>
+<h3>(a) Delay penalty</h3>
+<p>Vector: A = 0xFF, B = 0x00, SIMD_MODE = 0, C<sub>in,0</sub> 0 &rarr; 1, measured from C<sub>in,0</sub> to S<sub>7</sub>.</p>
+<table id="t-dpen">
+<caption>Delay penalty on the handout vector.</caption>
+<tr><th></th><th>SIMD8, mode 0</th><th>Baseline</th><th>&Delta;t<sub>pd</sub></th><th>Delay penalty</th></tr>
+<tr><td><b>Post-layout</b></td><td>843.98 ps</td><td>940.79 ps</td><td><b>&minus;96.81 ps</b></td><td><b>&minus;10.3 %</b></td></tr>
+<tr><td>Pre-layout</td><td>601.52 ps</td><td>690.68 ps</td><td>&minus;89.16 ps</td><td>&minus;12.9 %</td></tr>
+</table>
+<p class="center">Delay penalty = (843.98 &minus; 940.79) / 940.79 &times; 100 % = &minus;10.3 %</p>
+<figure id="f-p2handout"><img src="src/05_magic/step5h_simd8/report/part2_handout_post.png" style="width:78%"><figcaption>Post-layout handout vector, SIMD mode 0 against the baseline. The baseline cout0 (dashed) rises more slowly than the SIMD cout0 (solid).</figcaption></figure>
+<div class="grid2">
+<figure><img src="src/08_report_screens/part2/spice_postlayout/simd8_handout_wave.png"><figcaption>SIMD8 mode 0, C<sub>in,0</sub> &rarr; S<sub>7</sub> (post-layout).</figcaption></figure>
+<figure><img src="src/08_report_screens/part2/spice_postlayout/base8_handout_wave.png"><figcaption>Baseline 8-bit, C<sub>in,0</sub> &rarr; S<sub>7</sub> (post-layout).</figcaption></figure>
+</div>
+<p><b>Why the penalty is negative.</b> In the baseline, cout0 of CLA0 drives the whole carry-in load of CLA1 directly: every gate of CLA1's prefix tree that uses c<sub>in</sub>, plus the carry-rail inverter. That is a large load, so cout0 rises slowly (dashed trace above). In the SIMD adder, cout0 drives only one NAND2 input, and the NAND2 and inverter then drive CLA1's carry-in with a sharp edge. The gating cell adds two gate delays, but it also works as a buffer, and splitting a large load with a buffer stage lowers the total delay [B1 Ch. 4]. Here the saving is larger than the two added gate delays. The penalty the handout expects would appear if the gating were added without this buffering, for example as a pass gate on the carry line.</p>
+
+<h3>(b) Power penalty</h3>
+<p>The average power over 10 clock cycles was simulated post-layout, with the same input activity for every design (the handout vector with C<sub>in,0</sub> toggling every cycle). Each design was run at its own f<sub>max</sub>, found by sweeping the period and confirming it with all functional vectors ([[f-p2fmax]]). Because the designs have different f<sub>max</sub>, they were also run at a common clock (the baseline's, T = 1540 ps).</p>
+<figure id="f-p2fmax"><img src="src/05_magic/step5h_simd8/report/part2_fmax_sweep.png" style="width:85%"><figcaption>Clock-period sweeps used to find f<sub>max</sub> of each design (post-layout).</figcaption></figure>
+<table id="t-ppen">
+<caption>Post-layout average power over 10 cycles (input registers + both CLA cores + gating cell + output registers).</caption>
+<tr><th>Design</th><th>f<sub>max</sub> (period)</th><th>P<sub>avg</sub> at own f<sub>max</sub></th><th>P<sub>avg</sub> at T = 1540 ps</th></tr>
+<tr><td>Baseline 8-bit</td><td>649.4 MHz (1540 ps)</td><td>2670.5 &micro;W</td><td>2670.5 &micro;W</td></tr>
+<tr><td>SIMD8, mode 0</td><td>694.4 MHz (1440 ps)</td><td>2970.5 &micro;W</td><td>2782.5 &micro;W</td></tr>
+<tr><td>SIMD8, mode 1</td><td>1087.0 MHz (920 ps)</td><td>3018.4 &micro;W</td><td>1792.5 &micro;W</td></tr>
+</table>
+<p class="center">Power penalty (mode 0, own f<sub>max</sub>) = (2970.5 &minus; 2670.5) / 2670.5 &times; 100 % = <b>+11.2 %</b><br>Power penalty (mode 0, same clock) = (2782.5 &minus; 2670.5) / 2670.5 &times; 100 % = <b>+4.19 %</b></p>
+<p>The same-clock value, +4.19 %, is the cost of the gating hardware itself: the 17 extra transistors and the switching of the cin1b/cin1 line. At each design's own f<sub>max</sub> the penalty is larger, +11.2 %, because the SIMD adder also runs 6.9 % faster and dynamic power grows with frequency. In mode 1 at the common clock, the power drops to 1792.5 &micro;W (&minus;33 %), because CLA1's carry-in is held at 0, so the toggling C<sub>in,0</sub> no longer ripples into the upper four bits.</p>
+
+<h3>(c) Energy-delay product</h3>
+<p>EDP = P<sub>avg</sub> &times; t<sub>pd</sub><sup>2</sup>, with P<sub>avg</sub> at each design's own f<sub>max</sub> and the worst-case post-layout t<sub>pd</sub> from Q3.</p>
+<table id="t-edp">
+<caption>Energy-delay product (1 pJ&middot;ns = 10<sup>&minus;21</sup> J&middot;s).</caption>
+<tr><th>Design</th><th>P<sub>avg</sub></th><th>Worst t<sub>pd</sub></th><th>EDP post</th><th>EDP pre</th></tr>
+<tr><td>Baseline 8-bit</td><td>2670.5 &micro;W</td><td>1377.95 ps</td><td><b>5.071 pJ&middot;ns</b></td><td>2.451 pJ&middot;ns</td></tr>
+<tr><td>SIMD8, mode 0</td><td>2970.5 &micro;W</td><td>1272.17 ps</td><td><b>4.808 pJ&middot;ns</b></td><td>2.294 pJ&middot;ns</td></tr>
+<tr><td>SIMD8, mode 1</td><td>3018.4 &micro;W</td><td>739.70 ps</td><td><b>1.652 pJ&middot;ns</b></td><td>0.813 pJ&middot;ns</td></tr>
+</table>
+<p>In 8-bit mode the SIMD adder has a 5.2 % lower EDP than the baseline, even though it uses more power: the delay enters the EDP squared, and the 7.7 % shorter worst-case delay outweighs the 11 % higher power. In dual 4-bit mode the EDP is 3.1 times lower, because each lane has only a 4-bit carry path. <b>Overall,</b> making the adder reconfigurable costs about 4 % in power at the same clock and 17 transistors, nothing in area, and nothing in delay, because the gating cell also buffers the carry between the blocks.</p>
+</section>
+
+<!-- ============================ PART III ============================ -->
+<section>
+<h1 class="part">Part III: Verilog and FPGA Implementation</h1>
+
+<h2>Behavioural Verilog and simulation (Q1)</h2>
+<p><b>Behavioural descriptions.</b> cla4_behav.v describes the 4-bit CLA directly with the handout equations, in a procedural loop: p = a &oplus; b, g = a&middot;b, c<sub>i+1</sub> = g<sub>i</sub> + p<sub>i</sub>c<sub>i</sub>, s = p &oplus; c. simd_adder8_behav.v describes the SIMD adder as two 4-bit additions, where the carry into the upper lane is lo[4] &amp; ~SIMD_MODE. Both have the same input and output registers as handout Fig. 1(i), so a result appears one clock edge after its inputs are captured. The Verilog source is in <code>02_verilog/</code> of the GitHub repository.</p>
+<p><b>Structural descriptions.</b> The FPGA and the transistor design use a second, gate-mapped description (cla4_reg.v built from pg_block4, prefix_ks4 and sum_block4, and simd_adder8_reg.v built from two cla4_core and carry_gate). Each gate in it maps to one gate of the transistor netlist.</p>
+<p><b>Test bench and test vectors.</b> On every clock, the testbench compares three values: the behavioural model, the structural design and a golden A + B + C<sub>in</sub> (per lane in SIMD mode). First, 10 directed vectors per design are applied, each chosen for a reason ([[t-vec4]], [[t-vec8]]). Then every input combination is applied: 2<sup>9</sup> = 512 for the CLA4 and 2<sup>18</sup> = 262,144 for the SIMD adder (both modes, every C<sub>in</sub>).</p>
+<table id="t-vec4">
+<caption>Directed test vectors, 4-bit CLA (hexadecimal).</caption>
+<tr><th>#</th><th>A + B + C<sub>in</sub></th><th>Why</th><th>Expected {C<sub>out</sub>, S}</th></tr>
+<tr><td>v0</td><td>0 + 0 + 0</td><td>all zero</td><td>0, 0</td></tr>
+<tr><td>v1</td><td>F + 0 + 0</td><td>handout worst vector, before C<sub>0</sub> rises</td><td>0, F</td></tr>
+<tr><td>v2</td><td>F + 0 + 1</td><td>C<sub>0</sub> 0&rarr;1: carry through every bit, S 1111 &rarr; 0000</td><td>1, 0</td></tr>
+<tr><td>v3</td><td>D + 1 + 1</td><td>own worst vector (Part I Q9), before</td><td>0, F</td></tr>
+<tr><td>v4</td><td>9 + 6 + 1</td><td>own worst vector, after (b<sub>0</sub> &rarr; s<sub>2</sub> path)</td><td>1, 0</td></tr>
+<tr><td>v5</td><td>F + F + 1</td><td>largest result (31)</td><td>1, F</td></tr>
+<tr><td>v6</td><td>A + 5 + 0</td><td>alternating bits: every p = 1, no generate</td><td>0, F</td></tr>
+<tr><td>v7</td><td>8 + 8 + 0</td><td>only the MSB generates</td><td>1, 0</td></tr>
+<tr><td>v8</td><td>7 + 1 + 0</td><td>carry ripples from bit 0 to bit 3, no carry-out</td><td>0, 8</td></tr>
+<tr><td>v9</td><td>0 + 0 + 1</td><td>carry-in only</td><td>0, 1</td></tr>
+</table>
+<table id="t-vec8">
+<caption>Directed test vectors, SIMD 8-bit adder (m = SIMD_MODE).</caption>
+<tr><th>#</th><th>m, A + B + C<sub>in</sub></th><th>Why</th><th>Expected C<sub>out</sub> / cout0 / S</th></tr>
+<tr><td>v0</td><td>0, 00 + 00 + 0</td><td>all zero</td><td>0 / 0 / 00</td></tr>
+<tr><td>v1</td><td>0, FF + 00 + 0</td><td>handout Part II vector, before C<sub>in,0</sub> rises</td><td>0 / 0 / FF</td></tr>
+<tr><td>v2</td><td>0, FF + 00 + 1</td><td>C<sub>in,0</sub> 0&rarr;1: carry crosses both CLAs</td><td>1 / 1 / 00</td></tr>
+<tr><td>v3</td><td>1, FF + 00 + 1</td><td>same inputs in SIMD mode: carry blocked at the lane boundary</td><td>0 / 1 / F0</td></tr>
+<tr><td>v4</td><td>0, FF + 01 + 0</td><td>8-bit sum 0x100</td><td>1 / 1 / 00</td></tr>
+<tr><td>v5</td><td>1, FF + 01 + 0</td><td>lanes F + 1 = 10 and F + 0 = F</td><td>0 / 1 / F0</td></tr>
+<tr><td>v6</td><td>0, 0F + 01 + 0</td><td>carry crosses into the upper lane</td><td>0 / 1 / 10</td></tr>
+<tr><td>v7</td><td>1, 0F + 01 + 0</td><td>same in SIMD mode: upper lane untouched</td><td>0 / 1 / 00</td></tr>
+<tr><td>v8</td><td>0, FF + FF + 1</td><td>largest 8-bit result (511)</td><td>1 / 1 / FF</td></tr>
+<tr><td>v9</td><td>1, FF + FF + 1</td><td>largest SIMD result, lanes 1F and 1E</td><td>1 / 1 / EF</td></tr>
+</table>
+<p><b>Result.</b> All 20 directed results matched the tables, in both models. Over the full runs (262,158 cycle checks for each design, covering all 512 and all 262,144 inputs) there were <b>0 errors</b>: behavioural = structural = golden. [[f-behav4]] and [[f-behav8]] show the directed vectors. The vector name is at the top where the inputs change, and the "result vk" arrows at the bottom mark where that result appears on the outputs. Behavioural outputs are green and structural outputs red. The hatched area at the start is the expected unknown value before the first register load (there is no reset).</p>
+<figure id="f-behav4"><img src="fig/partIII_q1_cla4_behav_vs_struct.png" style="width:100%"><figcaption>4-bit CLA, behavioural against structural, directed vectors v0&ndash;v9.</figcaption></figure>
+<figure id="f-behav8"><img src="fig/partIII_q1_simd8_behav_vs_struct.png" style="width:100%"><figcaption>SIMD 8-bit adder, behavioural against structural, directed vectors in both modes.</figcaption></figure>
+<p>The structural designs were also simulated alone in GTKWave to show the register latency, the SIMD modes and the gating cell ([[f-gtk]]).</p>
+<div class="grid2" id="f-gtk-grid">
+<figure id="f-gtk"><img src="src/08_report_screens/part1/verilog_gtkwave/01_cla4_reg_latency.png"><figcaption>cla4_reg: result one clock after the inputs are captured.</figcaption></figure>
+<figure><img src="src/08_report_screens/part1/verilog_gtkwave/02_simd_core_modes.png"><figcaption>simd_adder8_core in both modes.</figcaption></figure>
+<figure><img src="src/08_report_screens/part1/verilog_gtkwave/03_simd_reg_pipeline.png"><figcaption>simd_adder8_reg: registered pipeline.</figcaption></figure>
+<figure><img src="src/08_report_screens/part1/verilog_gtkwave/04_carry_gate_truth_table.png"><figcaption>carry_gate truth table.</figcaption></figure>
+</div>
+
+<h2>Synthesis and FPGA implementation (Q2)</h2>
+<h3>Synthesis</h3>
+<p>Both structural designs were synthesised in Vivado for the allocated board, a RealDigital Boolean board with an AMD Spartan-7 XC7S50-CSGA324-1. Synthesised alone at a 10 ns clock, cla4_reg uses 14 flip-flops and 4 LUTs (worst slack +7.664 ns) and simd_adder8_reg uses 28 flip-flops and 14 LUTs (+6.469 ns). The post-synthesis simulation in XSim matched the RTL.</p>
+<div class="grid2">
+<figure><img src="src/03_vivado/screenshots/cla4_reg_synth_schematic.png" style="max-height:110mm;width:auto"><figcaption>cla4_reg, synthesised schematic.</figcaption></figure>
+<figure><img src="src/03_vivado/screenshots/simd_adder8_reg_synth_schematic.png" style="max-height:110mm;width:auto"><figcaption>simd_adder8_reg, synthesised schematic.</figcaption></figure>
+<figure><img src="src/03_vivado/screenshots/cla4_reg_utilization.png"><figcaption>cla4_reg utilisation.</figcaption></figure>
+<figure><img src="src/03_vivado/screenshots/simd_adder8_reg_utilization.png"><figcaption>simd_adder8_reg utilisation.</figcaption></figure>
+<figure><img src="src/03_vivado/screenshots/cla4_reg_timing.png"><figcaption>cla4_reg timing summary.</figcaption></figure>
+<figure><img src="src/03_vivado/screenshots/simd_adder8_reg_timing.png"><figcaption>simd_adder8_reg timing summary.</figcaption></figure>
+<figure><img src="src/03_vivado/screenshots/cla4_reg_postsynth_xsim_wave.png"><figcaption>cla4_reg post-synthesis simulation.</figcaption></figure>
+<figure><img src="src/03_vivado/screenshots/simd_adder8_reg_postsynth_xsim_wave.png"><figcaption>simd_adder8_reg post-synthesis simulation.</figcaption></figure>
+</div>
+
+<h3>Implementation on the board</h3>
+<p>The adders on the board are the unchanged structural modules cla4_reg and simd_adder8_reg, marked DONT_TOUCH so that synthesis cannot merge them into the test logic around them ([[f-fpga]]). The test logic gives the inputs, either from the switches or from a stimulus generator, and shows the result. The adder clock is divided from the 100 MHz board clock to 1 MHz (FAST) or about 3 Hz (SLOW, slow enough to follow each addition by eye). Four Vivado projects were built: board-only and board + HDMI for each adder. Timing is met in all four ([[t-v5]]).</p>
+<figure id="f-fpga"><img src="fig/fpga.svg" style="width:92%"><figcaption>Test system on the FPGA.</figcaption></figure>
+<table id="t-v5">
+<caption>Implemented FPGA projects (100 MHz system clock).</caption>
+<tr><th>Project</th><th>Worst slack (WNS)</th><th>LUTs</th><th>Flip-flops</th></tr>
+<tr><td>CLA4, board only</td><td>+5.539 ns</td><td>102</td><td>226</td></tr>
+<tr><td>CLA4, board + HDMI</td><td>+5.011 ns</td><td>787</td><td>423</td></tr>
+<tr><td>SIMD8, board only</td><td>+5.210 ns</td><td>140</td><td>320</td></tr>
+<tr><td>SIMD8, board + HDMI</td><td>+4.738 ns</td><td>1119</td><td>537</td></tr>
+</table>
+<p>The adder's own register-to-register path is 2.904 ns for the CLA4 and 4.933 ns for the SIMD adder in the FPGA.</p>
+
+<h3>How the hardware result is observed</h3>
+<p>No oscilloscope or logic analyser was used. The same information is shown on the board and on a monitor:</p>
+<ul>
+<li><b>7-segment display:</b> the operands on the left, and C<sub>out</sub> and the sum on the right. The operands are delayed so they line up with their own result.</li>
+<li><b>LEDs:</b> the sum, C<sub>out</sub>, the mode indicators, and an error flag ERR on LD15.</li>
+<li><b>HDMI monitor (640 &times; 480):</b> the FPGA draws a rolling timing diagram, like a scope screen, of CLK, A, B, C<sub>IN</sub>, (SIMD, CIN1, COUT0), SUM and C<sub>OUT</sub> over 16 adder clocks. An input column and its result column are shaded, which shows the register latency.</li>
+<li><b>Self-check:</b> an independent golden adder, delayed by the same latency, is compared with the adder on every clock. Any mismatch sets ERR and keeps it set. In simulation, a deliberately wrong sum bit sets ERR, which shows that the checker can fail.</li>
+</ul>
+
+<h3>Test scenarios and results</h3>
+<table id="t-hw">
+<caption>Hardware test scenarios. Each display value was checked against a hand calculation.</caption>
+<tr><th>Test</th><th>Design, setting</th><th>What it checks</th><th>Seen on the board</th></tr>
+<tr><td>C0</td><td>CLA4, switches: 0+0, 4+4</td><td>basic addition</td><td>4 4 | 0 8</td></tr>
+<tr><td>C1</td><td>CLA4, switches: 8+8</td><td>MSB generate, carry-out</td><td>8 8 | 1 0</td></tr>
+<tr><td>C2</td><td>CLA4, F+0, then F+0+1</td><td>full carry chain (handout worst vector)</td><td>F 0 | 0 F, then F 0 | 1 0</td></tr>
+<tr><td>C3</td><td>CLA4, directed loop, FAST</td><td>16 directed vectors at 1 MHz</td><td>OK, ERR off</td></tr>
+<tr><td>C4</td><td>CLA4, directed loop, SLOW</td><td>rolling timing diagram, latency</td><td>3+3 = 06, 6+9+1 = 10</td></tr>
+<tr><td>S1</td><td>SIMD8, FF+01, SIMD off</td><td>8-bit carry across both CLAs</td><td>FF 01 | 1 1 00</td></tr>
+<tr><td>S2</td><td>SIMD8, FF+01, SIMD on</td><td>lane carry blocked</td><td>FF 01 | 0 1 F0</td></tr>
+<tr><td>S3</td><td>SIMD8, directed loop</td><td>both modes in one loop</td><td>OK</td></tr>
+<tr><td>S4</td><td>SIMD8, directed loop, SLOW</td><td>rolling timing diagram</td><td>F+F+1 = 1F, F+F = 1E, 0F+01 = 010</td></tr>
+<tr><td>S5</td><td>SIMD8, exhaustive (2<sup>18</sup> inputs in about 0.26 s)</td><td>every input, both modes</td><td>OK throughout, ERR off</td></tr>
+</table>
+<p>Every value on the display and the screen matched the hand calculation, and ERR stayed off in every test. The photos below are in the order of the table.</p>
+<div class="grid2 photos">
+<figure><img src="src/09_part3_fpga/photos/c0b_board_manual_4p4.jpg"><figcaption>C0: CLA4 board, 4 + 4 = 08.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/c0b_monitor_manual_4p4.jpg"><figcaption>C0: monitor, 4 + 4.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/c1_board_manual_8p8.jpg"><figcaption>C1: board, 8 + 8 = 1 0.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/c1_monitor_manual_8p8.jpg"><figcaption>C1: monitor, 8 + 8.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/c2a_board_manual_FplusO.jpg"><figcaption>C2: board, F + 0 = 0 F.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/c2_board_manual_F0_cin1.jpg"><figcaption>C2: board, F + 0 + 1 = 1 0.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/c2_monitor_manual_F0_cin1.jpg"><figcaption>C2: monitor, F + 0 + 1.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/c3_monitor_directed_still.jpg"><figcaption>C3: directed loop, OK.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/c4_monitor_rolling_1.jpg"><figcaption>C4: rolling timing diagram (CLA4).</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/c4_monitor_rolling_2.jpg"><figcaption>C4: rolling timing diagram, later frame.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/s1_board_manual_8bit_FFp01.jpg"><figcaption>S1: SIMD8 board, FF + 01 in 8-bit mode = 1 00.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/s1_monitor_manual_8bit_FFp01.jpg"><figcaption>S1: monitor, 8-bit mode.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/s2_board_manual_simd_FFp01.jpg"><figcaption>S2: board, FF + 01 in SIMD mode = F0.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/s2_monitor_manual_simd_FFp01.jpg"><figcaption>S2: monitor, SIMD mode, lane carry blocked.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/s3_monitor_directed_still.jpg"><figcaption>S3: directed loop in both modes, OK.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/s4_monitor_rolling_1.jpg"><figcaption>S4: rolling timing diagram (SIMD8).</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/s5_board_exhaustive_fast.jpg"><figcaption>S5: exhaustive run, ERR (LD15) off.</figcaption></figure>
+<figure><img src="src/09_part3_fpga/photos/s5_monitor_exhaustive_1.jpg"><figcaption>S5: monitor during the exhaustive run.</figcaption></figure>
+</div>
+<p>The CLA4 exhaustive run (all 512 inputs) was also run on the board with ERR off; it is not photographed. The board UI and screen layout follow the style of a classmate's public repository [C1]; all the Verilog is my own.</p>
+</section>
+
+<section>
+<h2 class="nonum">Conclusion</h2>
+<p>A registered 4-bit Kogge-Stone CLA was designed in static CMOS with TSPC flip-flops, verified, laid out and verified again after extraction. Post-layout it has a worst-case delay of 666.6 ps and works up to 1.099 GHz in simulation (1.304 GHz by the handout formula, which leaves out the flip-flop clock-to-Q delay), with a PDP of 1.554 pJ at f<sub>max</sub>. The extracted capacitances make every result about 36&ndash;45 % slower than the schematic, mostly through the junction capacitance. Two of these blocks with a 6-transistor NAND2 carry-gating cell make a SIMD-reconfigurable 8-bit adder. It costs about 4 % in power at the same clock and no area, and because the gating cell also buffers the inter-block carry, it is 10.3 % faster than the direct 8-bit adder on the handout vector and has a 5.2 % lower EDP. Both adders were described in behavioural and structural Verilog, checked against each other on every input, and shown to work on the Spartan-7 board.</p>
+</section>
+
+<section>
+<h2 class="nonum">References</h2>
+<ol class="refs">
+<li id="r-B1">[B1] N. H. E. Weste and D. M. Harris, <i>CMOS VLSI Design: A Circuits and Systems Perspective</i>, 4th ed., Addison-Wesley, 2011.</li>
+<li>[B2] J. L. Hennessy and D. A. Patterson, <i>Computer Architecture: A Quantitative Approach</i>, 5th ed., Morgan Kaufmann.</li>
+<li>[B3] M. M. Mano and M. D. Ciletti, <i>Digital Design</i>, Pearson.</li>
+<li>[B4] S. Brown and Z. Vranesic, <i>Fundamentals of Digital Logic with Verilog Design</i>, 3rd ed., McGraw-Hill.</li>
+<li>[P2] R. P. Brent and H. T. Kung, "A regular layout for parallel adders," <i>IEEE Trans. Computers</i>, vol. C-31, no. 3, 1982.</li>
+<li>[P5] R. Zlatanovici, S. Kao and B. Nikoli&#263;, "Energy-delay optimization of 64-bit carry-lookahead adders with a 240 ps 90 nm CMOS design example," <i>IEEE JSSC</i>, 2009.</li>
+<li>[P6] C. Nagendra, M. J. Irwin and R. M. Owens, "Area-time-power tradeoffs in parallel adders," <i>IEEE TCAS-II</i>, 1996.</li>
+<li>[P7] C. Nagendra, R. M. Owens and M. J. Irwin, "Power-delay characteristics of CMOS adders," <i>IEEE TVLSI</i>, vol. 2, no. 3, 1994.</li>
+<li>[P11] R. Zimmermann and W. Fichtner, "Low-power logic styles: CMOS versus pass-transistor logic," <i>IEEE JSSC</i>, vol. 32, no. 7, 1997.</li>
+<li>[P18] J. Yuan and C. Svensson, "High-speed CMOS circuit technique," <i>IEEE JSSC</i>, vol. 24, no. 1, 1989.</li>
+<li>[C1] Analytic-Areis, "simd-cla-adder," GitHub (FPGA-Implementation), accessed December 2026. Used only as a style reference for the board UI.</li>
+</ol>
+</section>
+
+

@@ -1,0 +1,226 @@
+* NGSPICE file created from pg_top.ext - technology: scmos
+
+.subckt pg_top cinb gb1 gb2 gb3 gb4 pb1 pb2 pb3 pb4 qa0 qa1 qa2 qa3 qb0 qb1 qb2 qb3
++ qcin vddc gnd
+M1000 gnd qb0 XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=7.533p pd=39.42u as=1.782p ps=9.18u
+M1001 XP1/a_13_43# qb0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=17.01p ps=90.9u
+M1002 vddc gb1 pb1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1003 XP1/a_6_11# qa0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 pb1 qa0 XP1/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 pb1 gb1 XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1006 cinb qcin gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1007 cinb qcin vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1008 gnd qb2 XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1009 XP3/a_13_43# qb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1010 vddc gb3 pb3 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1011 XP3/a_6_11# qa2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1012 pb3 qa2 XP3/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1013 pb3 gb3 XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1014 gnd qb1 XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1015 XP2/a_13_43# qb1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1016 vddc gb2 pb2 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1017 XP2/a_6_11# qa1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1018 pb2 qa1 XP2/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1019 pb2 gb2 XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1020 gnd qb3 XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1021 XP4/a_13_43# qb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1022 vddc gb4 pb4 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1023 XP4/a_6_11# qa3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1024 pb4 qa3 XP4/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1025 pb4 gb4 XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1026 XG2/a_13_11# qb1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1027 gb2 qb1 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1028 gb2 qa1 XG2/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1029 vddc qa1 gb2 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1030 XG1/a_13_11# qb0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1031 gb1 qb0 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1032 gb1 qa0 XG1/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1033 vddc qa0 gb1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1034 XG3/a_13_11# qb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1035 gb3 qb2 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1036 gb3 qa2 XG3/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1037 vddc qa2 gb3 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1038 XG4/a_13_11# qb3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1039 gb4 qb3 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1040 gb4 qa3 XG4/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1041 vddc qa3 gb4 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 vddc gb3 0.82fF
+C1 vddc qa3 0.35fF
+C2 pb3 vddc 2.94fF
+C3 XG4/a_13_11# qb3 0.00fF
+C4 qa1 qb1 0.47fF
+C5 vddc pb2 2.85fF
+C6 qb2 gb3 0.46fF
+C7 vddc qcin 1.02fF
+C8 qa2 gnd 0.84fF
+C9 pb4 qb3 0.01fF
+C10 pb3 qb2 0.01fF
+C11 XP2/a_13_43# pb2 0.00fF
+C12 qa2 cinb 0.00fF
+C13 XG3/a_13_11# gb3 0.05fF
+C14 vddc qa0 0.35fF
+C15 XP3/a_6_11# gb3 0.07fF
+C16 XP1/a_13_43# pb1 0.00fF
+C17 pb3 XP3/a_6_11# 0.21fF
+C18 qb0 pb1 0.00fF
+C19 qa1 gnd 0.72fF
+C20 qb1 gnd 1.16fF
+C21 qa3 pb4 0.02fF
+C22 pb3 XP3/a_13_43# 0.00fF
+C23 gnd pb1 0.22fF
+C24 pb3 pb4 0.16fF
+C25 qa1 cinb 0.00fF
+C26 cinb qb1 0.00fF
+C27 gb4 gnd 0.37fF
+C28 XP4/a_13_43# gb4 0.00fF
+C29 cinb pb1 0.51fF
+C30 cinb gb4 0.00fF
+C31 gb1 pb1 0.37fF
+C32 qa0 XP1/a_6_11# 0.37fF
+C33 qa1 XP2/a_6_11# 0.32fF
+C34 XP2/a_6_11# qb1 0.43fF
+C35 vddc qb2 0.38fF
+C36 qb0 gnd 1.16fF
+C37 XP1/a_13_43# cinb 0.00fF
+C38 cinb qb0 0.00fF
+C39 qb0 gb1 0.46fF
+C40 qa2 gb3 0.69fF
+C41 cinb gnd 0.27fF
+C42 XP4/a_6_11# gnd 0.51fF
+C43 XP4/a_13_43# cinb 0.00fF
+C44 qa2 pb3 0.02fF
+C45 gb1 gnd 0.96fF
+C46 gb2 qa1 0.60fF
+C47 gb2 qb1 0.34fF
+C48 gb4 qb3 0.13fF
+C49 qb1 XG2/a_13_11# 0.00fF
+C50 cinb gb1 0.00fF
+C51 vddc pb4 2.60fF
+C52 gnd m2_668_188# 0.44fF
+C53 XP2/a_6_11# gnd 0.51fF
+C54 cinb m2_668_188# 0.03fF
+C55 qb2 XP3/a_6_11# 0.43fF
+C56 pb3 qb1 0.06fF
+C57 gb4 qa3 0.41fF
+C58 qb2 pb4 0.06fF
+C59 gnd qb3 0.97fF
+C60 pb2 qb1 0.03fF
+C61 qa1 pb2 0.02fF
+C62 gb2 gnd 0.99fF
+C63 cinb qb3 0.00fF
+C64 XP4/a_6_11# qb3 0.44fF
+C65 pb2 pb1 0.07fF
+C66 gb2 cinb 0.00fF
+C67 qa2 vddc 0.35fF
+C68 gb2 gb1 0.12fF
+C69 gb3 gnd 0.96fF
+C70 qa3 gnd 0.72fF
+C71 qa0 pb1 0.02fF
+C72 pb3 gnd 0.28fF
+C73 cinb gb3 0.00fF
+C74 cinb qa3 0.00fF
+C75 XP4/a_6_11# qa3 0.32fF
+C76 gb2 XP2/a_6_11# 0.07fF
+C77 pb2 qb0 0.06fF
+C78 pb3 cinb 0.20fF
+C79 qa2 qb2 0.48fF
+C80 pb2 gnd 0.28fF
+C81 qa1 vddc 0.35fF
+C82 vddc qb1 0.38fF
+C83 qcin gnd 0.21fF
+C84 cinb pb2 0.20fF
+C85 vddc pb1 2.59fF
+C86 qb0 qa0 0.48fF
+C87 vddc gb4 1.13fF
+C88 cinb qcin 0.22fF
+C89 qa2 XP3/a_6_11# 0.37fF
+C90 qa0 gnd 0.84fF
+C91 gb2 XG2/a_13_11# 0.04fF
+C92 cinb qa0 0.00fF
+C93 qa3 qb3 0.49fF
+C94 pb2 XP2/a_6_11# 0.21fF
+C95 vddc qb0 0.38fF
+C96 qa0 gb1 0.69fF
+C97 gb2 gb3 0.12fF
+C98 cinb vddc 2.19fF
+C99 XG4/a_13_11# gb4 0.02fF
+C100 XP1/a_6_11# pb1 0.21fF
+C101 vddc gb1 0.82fF
+C102 gb2 pb2 0.53fF
+C103 pb3 gb3 0.39fF
+C104 XP2/a_13_43# cinb 0.00fF
+C105 qb2 gnd 1.16fF
+C106 vddc m2_668_188# 0.67fF
+C107 gb4 pb4 0.41fF
+C108 cinb qb2 0.00fF
+C109 qb0 XP1/a_6_11# 0.43fF
+C110 pb3 pb2 0.16fF
+C111 XP1/a_6_11# gnd 0.51fF
+C112 XP3/a_6_11# gnd 0.51fF
+C113 vddc qb3 0.38fF
+C114 gb2 vddc 0.82fF
+C115 pb4 gnd 0.22fF
+C116 XP4/a_13_43# pb4 0.00fF
+C117 XP1/a_6_11# gb1 0.07fF
+C118 XG1/a_13_11# gb1 0.05fF
+C119 cinb XP3/a_13_43# 0.00fF
+C120 cinb pb4 0.44fF
+C121 XP4/a_6_11# pb4 0.21fF
+C122 vddc 0 25.24fF
+C123 gnd 0 0.57fF
+C124 qa3 0 0.03fF
+C125 qb3 0 0.02fF
+C126 qa1 0 0.03fF
+C127 qb1 0 0.02fF
+C128 pb4 0 0.05fF
+C129 XP4/a_6_11# 0 0.00fF
+C130 XP2/a_6_11# 0 0.00fF
+C131 pb3 0 0.05fF
+C132 XP3/a_6_11# 0 0.00fF
+C133 cinb 0 0.00fF
+C134 qcin 0 0.03fF
+C135 pb1 0 0.05fF
+C136 XP1/a_6_11# 0 0.00fF
+.ends

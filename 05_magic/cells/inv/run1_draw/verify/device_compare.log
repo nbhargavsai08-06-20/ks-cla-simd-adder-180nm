@@ -1,0 +1,43 @@
+Step 5C INV device-list comparison
+reference     : .subckt inv in out vdd gnd | 2 MOSFETs | nodes ['gnd', 'in', 'out', 'vdd'] | .global []
+extracted lvs : .subckt inv in out vdd gnd | 2 MOSFETs | nodes ['gnd', 'in', 'out', 'vdd'] | .global ['Vdd', 'Gnd']
+extracted pex : .subckt inv in out vdd gnd | 2 MOSFETs | nodes ['gnd', 'in', 'out', 'vdd'] | .global ['Vdd', 'Gnd']
+PASS | reference port order is ['in', 'out', 'vdd', 'gnd'] (cells_4f.sp)
+PASS | lvs: extracted subckt name is inv
+PASS | lvs: extracted port order ['in', 'out', 'vdd', 'gnd'] == ['in', 'out', 'vdd', 'gnd'] (E0-3)
+PASS | lvs: no internal or floating nodes besides the 4 ports (found [])
+PASS | pex: extracted subckt name is inv
+PASS | pex: extracted port order ['in', 'out', 'vdd', 'gnd'] == ['in', 'out', 'vdd', 'gnd'] (E0-3)
+PASS | pex: no internal or floating nodes besides the 4 ports (found [])
+PASS | lvs: device count 2 == reference 2
+PASS | lvs: M1000 nfet d=out g=in s=gnd b=gnd w=9e-07 l=1.8e-07 has a reference device with the same type, gate, source/drain pair and bulk
+PASS | lvs: M1000 w = 0.9000 um, reference 0.9000 um
+PASS | lvs: M1000 l = 0.1800 um, reference 0.1800 um
+PASS | lvs: M1001 pfet d=out g=in s=vdd b=vdd w=1.8e-06 l=1.8e-07 has a reference device with the same type, gate, source/drain pair and bulk
+PASS | lvs: M1001 w = 1.8000 um, reference 1.8000 um
+PASS | lvs: M1001 l = 0.1800 um, reference 0.1800 um
+PASS | pex: device count 2 == reference 2
+PASS | pex: M1000 nfet d=out g=in s=gnd b=gnd w=9e-07 l=1.8e-07 has a reference device with the same type, gate, source/drain pair and bulk
+PASS | pex: M1000 w = 0.9000 um, reference 0.9000 um
+PASS | pex: M1000 l = 0.1800 um, reference 0.1800 um
+PASS | pex: M1001 pfet d=out g=in s=vdd b=vdd w=1.8e-06 l=1.8e-07 has a reference device with the same type, gate, source/drain pair and bulk
+PASS | pex: M1001 w = 1.8000 um, reference 1.8000 um
+PASS | pex: M1001 l = 0.1800 um, reference 0.1800 um
+
+Junction geometry, extracted (pex netlist) vs plan hand calculation [Meas vs Derived]:
+device   type     W um   AS um2   AD um2   PS um   PD um | hand AS=AD, PS=PD
+M1000    nfet    0.900   0.4050   0.4050   2.700   2.700 | 0.4050 um2, 2.700 um
+PASS | pex: M1000 as = 4.0500000000000004e-13 vs hand 4.05e-13 (0.5 % tolerance)
+PASS | pex: M1000 ad = 4.0500000000000004e-13 vs hand 4.05e-13 (0.5 % tolerance)
+PASS | pex: M1000 ps = 2.7e-06 vs hand 2.7e-06 (0.5 % tolerance)
+PASS | pex: M1000 pd = 2.7e-06 vs hand 2.7e-06 (0.5 % tolerance)
+M1001    pfet    1.800   0.8100   0.8100   4.500   4.500 | 0.8100 um2, 4.500 um
+PASS | pex: M1001 as = 8.100000000000001e-13 vs hand 8.1e-13 (0.5 % tolerance)
+PASS | pex: M1001 ad = 8.100000000000001e-13 vs hand 8.1e-13 (0.5 % tolerance)
+PASS | pex: M1001 ps = 4.5e-06 vs hand 4.5e-06 (0.5 % tolerance)
+PASS | pex: M1001 pd = 4.5e-06 vs hand 4.5e-06 (0.5 % tolerance)
+
+Raw fet lines in inv.ext (Magic internal units: lambda, lambda^2):
+    fet nfet 11 11 12 12 20 24 "gnd" "in" 4 0 "gnd" 10 0 "out" 10 0
+    fet pfet 11 43 12 44 40 44 "vdd" "in" 4 0 "vdd" 20 0 "out" 20 0
+RESULT: PASS, 0 failed check(s)

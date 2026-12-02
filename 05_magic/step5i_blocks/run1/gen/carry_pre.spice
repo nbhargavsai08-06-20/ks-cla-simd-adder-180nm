@@ -1,0 +1,15 @@
+* carry_pre.spice - pre-layout carry block from 04_spice/cla4/lib/cells_4f.sp (Bhargav Sai N, 2025102032)
+.subckt carry_top c2b c3b c4 cinb g10 gb1 gb2 gb3 gb4 pb1 pb2 pb3 pb4 qcin vddc gnd
+XG10 pb1 cinb gb1 g10 vddc gnd oai21
+XG21 pb2 gb1 gb2 g21 vddc gnd oai21
+XP21 pb2 pb1 p21 vddc gnd nor2
+XG32 pb3 gb2 gb3 g32 vddc gnd oai21
+XP32 pb3 pb2 p32 vddc gnd nor2
+XG43 pb4 gb3 gb4 g43 vddc gnd oai21
+XP43 pb4 pb3 p43 vddc gnd nor2
+XG20 p21 qcin g21 c2b vddc gnd aoi21
+XG30 g10 p32 g32 c3b vddc gnd aoi21
+XG41 g21 p43 g43 g41b vddc gnd aoi21
+XP41 p43 p21 p41b vddc gnd nand2
+XG40 p41b cinb g41b c4 vddc gnd oai21
+.ends carry_top

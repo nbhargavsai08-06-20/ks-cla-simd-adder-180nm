@@ -1,0 +1,130 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * tspc_func_tb.sp  --  step 4e a: functional operation, state retention and start-up
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.s1                                    1.8
+xdut.x                                     1.8
+xdut.y                                     1.8
+xdut.s2                                1.41588
+qb9                                   0.418877
+xdut.s3                            2.79393e-09
+q                                      1.79919
+ql                                 7.24986e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                         -5.2757e-07
+
+
+No. of Data Rows : 34185
+---- start-up (no .ic, no reset): node values from the DC operating point and before the 1st edge ----
+q_t0                =  1.799192e+00
+qb9_t0              =  4.188773e-01
+x_t0                =  1.800000e+00
+y_t0                =  1.800000e+00
+q_pre               =  1.799192e+00
+qb9_pre             =  4.188774e-01
+---- capture / retention checks ----
+q_e2_hi             =  1.800000e+00 from=  2.500000e-09 to=  3.800500e-09
+qb_e2_hi            =  6.732145e-09 from=  2.500000e-09 to=  3.800500e-09
+edge 2 ns, CLK hi: expected Q=1  PASS
+edge 2 ns, CLK hi: expected qb9=0  PASS
+q_e2_lo             =  1.800004e+00 from=  4.200000e-09 to=  5.800500e-09
+qb_e2_lo            =  -2.210113e-01 from=  4.200000e-09 to=  5.800500e-09
+edge 2 ns, CLK lo: expected Q=1  PASS
+edge 2 ns, CLK lo: expected qb9=0  PASS
+q_e6_hi             =  1.800000e+00 from=  6.500000e-09 to=  7.800500e-09
+qb_e6_hi            =  -2.271703e-05 from=  6.500000e-09 to=  7.800500e-09
+edge 6 ns, CLK hi: expected Q=1  PASS
+edge 6 ns, CLK hi: expected qb9=0  PASS
+q_e6_lo             =  1.800004e+00 from=  8.200000e-09 to=  9.800500e-09
+qb_e6_lo            =  -2.229164e-01 from=  8.200000e-09 to=  9.800500e-09
+edge 6 ns, CLK lo: expected Q=1  PASS
+edge 6 ns, CLK lo: expected qb9=0  PASS
+q_e10_hi            =  4.507629e-07 from=  1.050000e-08 to=  1.180050e-08
+qb_e10_hi           =  1.799891e+00 from=  1.050000e-08 to=  1.180050e-08
+edge 10 ns, CLK hi: expected Q=0  PASS
+edge 10 ns, CLK hi: expected qb9=1  PASS
+q_e10_lo            =  -6.009167e-07 from=  1.220000e-08 to=  1.380050e-08
+qb_e10_lo           =  2.017239e+00 from=  1.220000e-08 to=  1.380050e-08
+edge 10 ns, CLK lo: expected Q=0  PASS
+edge 10 ns, CLK lo: expected qb9=1  PASS
+q_e14_hi            =  2.228621e-07 from=  1.450000e-08 to=  1.580050e-08
+qb_e14_hi           =  1.799304e+00 from=  1.450000e-08 to=  1.580050e-08
+edge 14 ns, CLK hi: expected Q=0  PASS
+edge 14 ns, CLK hi: expected qb9=1  PASS
+q_e14_lo            =  -1.529469e-06 from=  1.620000e-08 to=  1.780050e-08
+qb_e14_lo           =  2.041482e+00 from=  1.620000e-08 to=  1.780050e-08
+edge 14 ns, CLK lo: expected Q=0  PASS
+edge 14 ns, CLK lo: expected qb9=1  PASS
+q_e18_hi            =  1.800000e+00 from=  1.850000e-08 to=  1.980050e-08
+qb_e18_hi           =  3.313051e-08 from=  1.850000e-08 to=  1.980050e-08
+edge 18 ns, CLK hi: expected Q=1  PASS
+edge 18 ns, CLK hi: expected qb9=0  PASS
+q_e18_lo            =  1.800002e+00 from=  2.020000e-08 to=  2.180050e-08
+qb_e18_lo           =  -2.018554e-01 from=  2.020000e-08 to=  2.180050e-08
+edge 18 ns, CLK lo: expected Q=1  PASS
+edge 18 ns, CLK lo: expected qb9=0  PASS
+q_e22_hi            =  4.907830e-07 from=  2.250000e-08 to=  2.380050e-08
+qb_e22_hi           =  1.799891e+00 from=  2.250000e-08 to=  2.380050e-08
+edge 22 ns, CLK hi: expected Q=0  PASS
+edge 22 ns, CLK hi: expected qb9=1  PASS
+q_e22_lo            =  -6.334767e-07 from=  2.420000e-08 to=  2.580050e-08
+qb_e22_lo           =  2.016957e+00 from=  2.420000e-08 to=  2.580050e-08
+edge 22 ns, CLK lo: expected Q=0  PASS
+edge 22 ns, CLK lo: expected qb9=1  PASS
+q_e26_hi            =  1.800000e+00 from=  2.650000e-08 to=  2.780050e-08
+qb_e26_hi           =  4.250374e-08 from=  2.650000e-08 to=  2.780050e-08
+edge 26 ns, CLK hi: expected Q=1  PASS
+edge 26 ns, CLK hi: expected qb9=0  PASS
+q_e26_lo            =  1.800002e+00 from=  2.820000e-08 to=  2.980050e-08
+qb_e26_lo           =  -2.024235e-01 from=  2.820000e-08 to=  2.980050e-08
+edge 26 ns, CLK lo: expected Q=1  PASS
+edge 26 ns, CLK lo: expected qb9=0  PASS
+q_e30_hi            =  1.800000e+00 from=  3.050000e-08 to=  3.180050e-08
+qb_e30_hi           =  -2.602739e-07 from=  3.050000e-08 to=  3.180050e-08
+edge 30 ns, CLK hi: expected Q=1  PASS
+edge 30 ns, CLK hi: expected qb9=0  PASS
+q_e30_lo            =  1.800004e+00 from=  3.220000e-08 to=  3.380050e-08
+qb_e30_lo           =  -2.264892e-01 from=  3.220000e-08 to=  3.380050e-08
+edge 30 ns, CLK lo: expected Q=1  PASS
+edge 30 ns, CLK lo: expected qb9=0  PASS
+FUNCTIONAL TSPC: PASS (32/32 checks)
+---- extremes of Q while D pulses with CLK high (must stay put) ----
+qmin_p1             =  1.799831e+00 at=  3.426500e-09
+qmax_p2             =  8.318030e-04 at=  1.504450e-08
+qmin_p3             =  1.799061e+00 at=  5.054500e-09
+qmin_p4             =  1.799068e+00 at=  2.855350e-08
+binary raw file "tspc_func_tb.raw"
+Note: Simulation executed from .control section 

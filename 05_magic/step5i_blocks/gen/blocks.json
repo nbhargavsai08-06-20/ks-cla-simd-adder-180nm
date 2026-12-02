@@ -1,0 +1,202 @@
+{
+ "pg": {
+  "cells": [
+   "XG1",
+   "XG2",
+   "XG3",
+   "XG4",
+   "XP1",
+   "XP2",
+   "XP3",
+   "XP4",
+   "XCI"
+  ],
+  "bbox": [
+   74,
+   188,
+   676,
+   282
+  ],
+  "ports": [
+   "cinb",
+   "gb1",
+   "gb2",
+   "gb3",
+   "gb4",
+   "pb1",
+   "pb2",
+   "pb3",
+   "pb4",
+   "qa0",
+   "qa1",
+   "qa2",
+   "qa3",
+   "qb0",
+   "qb1",
+   "qb2",
+   "qb3",
+   "qcin"
+  ],
+  "inputs": [
+   "qa0",
+   "qa1",
+   "qa2",
+   "qa3",
+   "qb0",
+   "qb1",
+   "qb2",
+   "qb3",
+   "qcin"
+  ],
+  "outputs": [
+   "cinb",
+   "gb1",
+   "gb2",
+   "gb3",
+   "gb4",
+   "pb1",
+   "pb2",
+   "pb3",
+   "pb4"
+  ],
+  "internal": [],
+  "shapes": 210,
+  "kept": 206,
+  "dropped": 53,
+  "missing_labels": [],
+  "devices": 42,
+  "nfet": 21
+ },
+ "carry": {
+  "cells": [
+   "XG10",
+   "XG21",
+   "XP21",
+   "XG32",
+   "XP32",
+   "XG43",
+   "XP43",
+   "XG20",
+   "XG30",
+   "XG41",
+   "XP41",
+   "XG40"
+  ],
+  "bbox": [
+   29,
+   94,
+   652,
+   282
+  ],
+  "ports": [
+   "c2b",
+   "c3b",
+   "c4",
+   "cinb",
+   "g10",
+   "gb1",
+   "gb2",
+   "gb3",
+   "gb4",
+   "pb1",
+   "pb2",
+   "pb3",
+   "pb4",
+   "qcin"
+  ],
+  "inputs": [
+   "cinb",
+   "gb1",
+   "gb2",
+   "gb3",
+   "gb4",
+   "pb1",
+   "pb2",
+   "pb3",
+   "pb4",
+   "qcin"
+  ],
+  "outputs": [
+   "c2b",
+   "c3b",
+   "c4",
+   "g10"
+  ],
+  "internal": [
+   "g21",
+   "g32",
+   "g41b",
+   "g43",
+   "p21",
+   "p32",
+   "p41b",
+   "p43"
+  ],
+  "shapes": 279,
+  "kept": 271,
+  "dropped": 25,
+  "missing_labels": [],
+  "devices": 64,
+  "nfet": 32
+ },
+ "sum": {
+  "cells": [
+   "XS0n",
+   "XS0o",
+   "XS1n",
+   "XS1o",
+   "XS2n",
+   "XS2o",
+   "XS3n",
+   "XS3o"
+  ],
+  "bbox": [
+   74,
+   94,
+   610,
+   188
+  ],
+  "ports": [
+   "c2b",
+   "c3b",
+   "g10",
+   "pb1",
+   "pb2",
+   "pb3",
+   "pb4",
+   "qcin",
+   "s0",
+   "s1",
+   "s2",
+   "s3"
+  ],
+  "inputs": [
+   "c2b",
+   "c3b",
+   "g10",
+   "pb1",
+   "pb2",
+   "pb3",
+   "pb4",
+   "qcin"
+  ],
+  "outputs": [
+   "s0",
+   "s1",
+   "s2",
+   "s3"
+  ],
+  "internal": [
+   "x0",
+   "x1",
+   "z2",
+   "z3"
+  ],
+  "shapes": 113,
+  "kept": 109,
+  "dropped": 104,
+  "missing_labels": [],
+  "devices": 40,
+  "nfet": 20
+ }
+}

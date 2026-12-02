@@ -1,0 +1,13 @@
+VCD info: dumpfile tb_cla4_core.vcd opened for output.
+---- sample vectors ----
+A=0000( 0) B=0000( 0) Cin=0 : Cout=0 Sum=0000  exp 0 0000        ok
+A=0101( 5) B=0011( 3) Cin=0 : Cout=0 Sum=1000  exp 0 1000        ok
+A=1111(15) B=0001( 1) Cin=0 : Cout=1 Sum=0000  exp 1 0000        ok
+A=1111(15) B=0000( 0) Cin=0 : Cout=0 Sum=1111  exp 0 1111        ok
+A=1111(15) B=0000( 0) Cin=1 : Cout=1 Sum=0000  exp 1 0000        ok
+A=0000( 0) B=0000( 0) Cin=1 : Cout=0 Sum=0001  exp 0 0001        ok
+A=1000( 8) B=1000( 8) Cin=0 : Cout=1 Sum=0000  exp 1 0000        ok
+A=1111(15) B=1111(15) Cin=1 : Cout=1 Sum=1111  exp 1 1111        ok
+------------------------
+PASS: cla4_core, 520/520 vectors correct (512 exhaustive + 8 named), Sum and Cout checked
+tb/tb_cla4_core.v:78: $finish called at 520000 (1ps)

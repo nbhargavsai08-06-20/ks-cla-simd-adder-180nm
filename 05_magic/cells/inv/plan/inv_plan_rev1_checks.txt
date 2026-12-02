@@ -1,0 +1,83 @@
+INV plan rev 1: geometry self-check of the PLAN (not a Magic DRC run)
+Chebyshev edge gap is used for spacing (conservative).
+
+OK   | contact #5 lies inside continuous diffusion #3 | value 1 | need == 1 | CAA = union of diff and ndc/pdc (L641)
+OK   | contact #6 lies inside continuous diffusion #3 | value 1 | need == 1 | CAA = union of diff and ndc/pdc (L641)
+OK   | contact #7 lies inside continuous diffusion #4 | value 1 | need == 1 | CAA = union of diff and ndc/pdc (L641)
+OK   | contact #8 lies inside continuous diffusion #4 | value 1 | need == 1 | CAA = union of diff and ndc/pdc (L641)
+OK   | contact #5: number of 2x2 cuts generated | value 2 | need >= 1 | squares 09 18 36 (L650/L654)
+OK   | contact #5: diffusion enclosure of every cut | value 1.0 | need >= 1 | squares border 1 lambda (L650/L654); MOSIS #6.2 analogue L13291-13292
+OK   | contact #5: metal1 enclosure of every cut | value 1.0 | need >= 1 | contact tile carries metal1 (contact section L151-L152)
+OK   | contact #6: number of 2x2 cuts generated | value 2 | need >= 1 | squares 09 18 36 (L650/L654)
+OK   | contact #6: diffusion enclosure of every cut | value 1.0 | need >= 1 | squares border 1 lambda (L650/L654); MOSIS #6.2 analogue L13291-13292
+OK   | contact #6: metal1 enclosure of every cut | value 1.0 | need >= 1 | contact tile carries metal1 (contact section L151-L152)
+OK   | contact #7: number of 2x2 cuts generated | value 3 | need >= 1 | squares 09 18 36 (L650/L654)
+OK   | contact #7: diffusion enclosure of every cut | value 1.0 | need >= 1 | squares border 1 lambda (L650/L654); MOSIS #6.2 analogue L13291-13292
+OK   | contact #7: metal1 enclosure of every cut | value 1.0 | need >= 1 | contact tile carries metal1 (contact section L151-L152)
+OK   | contact #8: number of 2x2 cuts generated | value 3 | need >= 1 | squares 09 18 36 (L650/L654)
+OK   | contact #8: diffusion enclosure of every cut | value 1.0 | need >= 1 | squares border 1 lambda (L650/L654); MOSIS #6.2 analogue L13291-13292
+OK   | contact #8: metal1 enclosure of every cut | value 1.0 | need >= 1 | contact tile carries metal1 (contact section L151-L152)
+OK   | contact #9: number of 2x2 cuts generated | value 1 | need >= 1 | squares 09 18 36 (L650/L654)
+OK   | contact #9: diffusion enclosure of every cut | value 1.0 | need >= 1 | squares border 1 lambda (L650/L654); MOSIS #6.2 analogue L13291-13292
+OK   | contact #9: metal1 enclosure of every cut | value 1.0 | need >= 1 | contact tile carries metal1 (contact section L151-L152)
+OK   | contact #10: number of 2x2 cuts generated | value 1 | need >= 1 | squares 09 18 36 (L650/L654)
+OK   | contact #10: diffusion enclosure of every cut | value 1.0 | need >= 1 | squares border 1 lambda (L650/L654); MOSIS #6.2 analogue L13291-13292
+OK   | contact #10: metal1 enclosure of every cut | value 1.0 | need >= 1 | contact tile carries metal1 (contact section L151-L152)
+OK   | ndc tile width | value 4 | need >= 4 | L12946-12947
+OK   | pdc tile width | value 4 | need >= 4 | L12946-12947 (pdc entries)
+OK   | pc #13 fully overlaps poly (inside pad #12) | value 1 | need == 1 | pc = poly+metal1 (L148); connect L492
+OK   | poly pad #12 enclosure of pc #13 | value 1 | need >= 1 | design margin (>= cut border)
+OK   | poly enclosure of the pc cut (pad + gate) | value 2.0 | need >= 1 | CCP squares 09 18 36 (L661-662)
+OK   | pad #12 overlaps the gate column #11 (x 11..13) | value 2 | need >= 2 | pad is the same poly net, merged (touching_ok, L13318)
+OK   | pc tile size | value 4 | need >= 4 | Poly contact width >= 4 (L12925-12926)
+OK   | pc #13 to diffusion/contact #3 | value 14 | need >= 1 | pc to diff contact >= 2 (L13405-13406); pc to diffusion >= 1 (L13399-13400)
+OK   | pc #13 to diffusion/contact #4 | value 4 | need >= 1 | pc to diff contact >= 2 (L13405-13406); pc to diffusion >= 1 (L13399-13400)
+OK   | pc #13 to diffusion/contact #5 | value 14 | need >= 2 | pc to diff contact >= 2 (L13405-13406); pc to diffusion >= 1 (L13399-13400)
+OK   | pc #13 to diffusion/contact #6 | value 14 | need >= 2 | pc to diff contact >= 2 (L13405-13406); pc to diffusion >= 1 (L13399-13400)
+OK   | pc #13 to diffusion/contact #7 | value 4 | need >= 2 | pc to diff contact >= 2 (L13405-13406); pc to diffusion >= 1 (L13399-13400)
+OK   | pc #13 to diffusion/contact #8 | value 4 | need >= 2 | pc to diff contact >= 2 (L13405-13406); pc to diffusion >= 1 (L13399-13400)
+OK   | poly pad #12 to diffusion #3 | value 13 | need >= 1 | Poly spacing to Diffusion >= 1 (L13177-13178)
+OK   | poly pad #12 to diffusion #4 | value 3 | need >= 1 | Poly spacing to Diffusion >= 1 (L13177-13178)
+OK   | poly pad #12 to diffusion #5 | value 13 | need >= 1 | Poly spacing to Diffusion >= 1 (L13177-13178)
+OK   | poly pad #12 to diffusion #6 | value 13 | need >= 1 | Poly spacing to Diffusion >= 1 (L13177-13178)
+OK   | poly pad #12 to diffusion #7 | value 3 | need >= 1 | Poly spacing to Diffusion >= 1 (L13177-13178)
+OK   | poly pad #12 to diffusion #8 | value 3 | need >= 1 | Poly spacing to Diffusion >= 1 (L13177-13178)
+OK   | poly pad #12 to diffusion #9 | value 27 | need >= 1 | Poly spacing to Diffusion >= 1 (L13177-13178)
+OK   | poly pad #12 to diffusion #10 | value 47 | need >= 1 | Poly spacing to Diffusion >= 1 (L13177-13178)
+OK   | m1 pad #19 covers pc #13 metal | value 1 | need == 1 | metal1 landing pad
+OK   | m1 pad #19 enclosure of pc cut | value 1.0 | need >= 1 | Metal1 overlap of contact >= 1 (pc tile)
+OK   | m1 pad #19 width (min side) | value 6 | need >= 3 | Metal1 width >= 3 (L12980)
+OK   | m1 pad #19 to metal1 #18 | value 3 | need >= 3 | Metal1 spacing >= 3 (L13409)
+OK   | m1 pad #19 to metal1 #7 | value 3 | need >= 3 | Metal1 spacing >= 3 (L13409)
+OK   | m1 pad #19 to metal1 #8 | value 3 | need >= 3 | Metal1 spacing >= 3 (L13409)
+OK   | m1 pad #19 to metal1 #5 | value 13 | need >= 3 | Metal1 spacing >= 3 (L13409)
+OK   | m1 pad #19 to metal1 #6 | value 13 | need >= 3 | Metal1 spacing >= 3 (L13409)
+OK   | m1 pad #19 to metal1 #16 | value 23 | need >= 3 | Metal1 spacing >= 3 (L13409)
+OK   | m1 pad #19 to metal1 #17 | value 23 | need >= 3 | Metal1 spacing >= 3 (L13409)
+OK   | m1 pad #19 to metal1 #14 | value 26 | need >= 3 | Metal1 spacing >= 3 (L13409)
+OK   | m1 pad #19 to metal1 #15 | value 46 | need >= 3 | Metal1 spacing >= 3 (L13409)
+OK   | gate end-cap below nMOS | value 3 | need >= 3 | Poly overhang of transistor >= 3 (L13172)
+OK   | gate end-cap above pMOS | value 3 | need >= 3 | L13172
+OK   | S/D extension left of gate | value 5 | need >= 4 | Diffusion overhang of transistor >= 4 (L13175)
+OK   | S/D extension right of gate | value 5 | need >= 4 | L13175
+OK   | gate #11 to contact #5 | value 1 | need >= 1 | Transistor to diffusion contact >= 1 (L13393-13394)
+OK   | gate #11 to contact #6 | value 1 | need >= 1 | Transistor to diffusion contact >= 1 (L13393-13394)
+OK   | gate #11 to contact #7 | value 1 | need >= 1 | Transistor to diffusion contact >= 1 (L13393-13394)
+OK   | gate #11 to contact #8 | value 1 | need >= 1 | Transistor to diffusion contact >= 1 (L13393-13394)
+OK   | Wn | value 10 | need == 10 | approved size
+OK   | Wp | value 20 | need == 20 | approved size
+OK   | L | value 2 | need == 2 | approved size
+OK   | output strap #18 width | value 4 | need >= 3 | L12980
+OK   | psc tie to ndiff | value 4 | need >= 4 | Diffusion to diffusion contact >= 4 (L13402-13403)
+OK   | nsc tie to pdiff | value 24 | need >= 4 | L13402-13403; P-diff to N-ohmic >= 4 (L13157)
+
+69 checks, 0 FAIL
+
+Generated cuts (lambda):
+  #5 ndc: [(7.0, 12.0, 9.0, 14.0), (7.0, 18.0, 9.0, 20.0)]
+  #6 ndc: [(15.0, 12.0, 17.0, 14.0), (15.0, 18.0, 17.0, 20.0)]
+  #7 pdc: [(7.0, 46.0, 9.0, 48.0), (7.0, 52.0, 9.0, 54.0), (7.0, 58.0, 9.0, 60.0)]
+  #8 pdc: [(15.0, 46.0, 17.0, 48.0), (15.0, 52.0, 17.0, 54.0), (15.0, 58.0, 17.0, 60.0)]
+  #9 psc: [(7.0, 4.0, 9.0, 6.0)]
+  #10 nsc: [(7.0, 88.0, 9.0, 90.0)]
+  #13 pc: [(8.0, 36.0, 10.0, 38.0)]

@@ -1,0 +1,89 @@
+* NGSPICE file created from pg_top.ext - technology: scmos
+
+.subckt pg_top cinb gb1 gb2 gb3 gb4 pb1 pb2 pb3 pb4 qa0 qa1 qa2 qa3 qb0 qb1 qb2 qb3
++ qcin vddc gnd
+M1000 gnd qb0 XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=7.533p pd=39.42u as=1.782p ps=9.18u
+M1001 XP1/a_13_43# qb0 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=17.01p ps=90.9u
+M1002 vddc gb1 pb1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1003 XP1/a_6_11# qa0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 pb1 qa0 XP1/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 pb1 gb1 XP1/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1006 cinb qcin gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1007 cinb qcin vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1008 gnd qb2 XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1009 XP3/a_13_43# qb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1010 vddc gb3 pb3 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1011 XP3/a_6_11# qa2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1012 pb3 qa2 XP3/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1013 pb3 gb3 XP3/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1014 gnd qb1 XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1015 XP2/a_13_43# qb1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1016 vddc gb2 pb2 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1017 XP2/a_6_11# qa1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1018 pb2 qa1 XP2/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1019 pb2 gb2 XP2/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1020 gnd qb3 XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1021 XP4/a_13_43# qb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1022 vddc gb4 pb4 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1023 XP4/a_6_11# qa3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1024 pb4 qa3 XP4/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1025 pb4 gb4 XP4/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1026 XG2/a_13_11# qb1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1027 gb2 qb1 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1028 gb2 qa1 XG2/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1029 vddc qa1 gb2 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1030 XG1/a_13_11# qb0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1031 gb1 qb0 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1032 gb1 qa0 XG1/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1033 vddc qa0 gb1 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1034 XG3/a_13_11# qb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1035 gb3 qb2 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1036 gb3 qa2 XG3/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1037 vddc qa2 gb3 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1038 XG4/a_13_11# qb3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1039 gb4 qb3 vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1040 gb4 qa3 XG4/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1041 vddc qa3 gb4 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+.ends

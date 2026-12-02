@@ -1,0 +1,9 @@
+* carry_gate_ref.spice - GENERATED: flat LVS reference of the carry-gating cell (Bhargav Sai N, 2025102032)
+.subckt carry_gate mode cout0 cin1b vdd gnd
+MXIM_XP modeb mode vdd vdd pfet w=1.80u l=0.18u
+MXIM_XN modeb mode gnd gnd nfet w=0.90u l=0.18u
+MXNG_XPA cin1b cout0 vdd vdd pfet w=1.80u l=0.18u
+MXNG_XPB cin1b modeb vdd vdd pfet w=1.80u l=0.18u
+MXNG_XNA cin1b cout0 XNG/n1 gnd nfet w=1.80u l=0.18u
+MXNG_XNB XNG/n1 modeb gnd gnd nfet w=1.80u l=0.18u
+.ends carry_gate

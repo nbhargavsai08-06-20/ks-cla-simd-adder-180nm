@@ -1,0 +1,36 @@
+Step 4 measurement summary  (Bhargav Sai N, 2025102032)
+All values: [Sim] NGSPICE ngspice-42 batch run, 6 Nov 2026, TEMP = TNOM = 27 C,
+models CMOSN/CMOSP from ../../TSMC_180nm.txt (BSIM3v3.2, LEVEL 8), VDD = 1.8 V,
+Wn = 0.90 um (10 lambda), Wp = 1.80 um (20 lambda), L = 0.18 um (2 lambda).
+Source: logs/inverter_tb.log and logs/fo4_tb.log (.meas output, copied verbatim below).
+
+inverter_tb.sp  (DUT drives one identical inverter = FO1; input PULSE 50 ps edges, 4 ns period;
+                 measured on the 3rd period; no diffusion capacitance)
+  VOL                     1.14e-08 V   (AVG 10.0-10.9 ns)
+  VOH                     1.800    V   (AVG 12.0-12.9 ns)
+  trise (10-90 %)         45.75 ps
+  tfall (90-10 %)         37.20 ps
+  tpHL  (50 %-50 %)       27.36 ps
+  tpLH  (50 %-50 %)       31.31 ps
+  tpd = (tpHL+tpLH)/2     29.34 ps
+  I(VDD) average          -4.711 uA    (5-21 ns = 4 whole periods at 250 MHz)
+  Pavg = -I*1.8 V          8.479 uW    (DUT only; load inverter is on a separate supply VDDL)
+  input 10-90 % edge      40.00 ps     (check of the source)
+
+fo4_tb.sp  (unit DUT drives four unit inverters L1..L4, each loaded by four more;
+            DUT input shaped by two FO4 stages; measured on the 3rd period)
+  Run 1, no diffusion capacitance (primary):
+  tpdf (y falling)        90.43 ps
+  tpdr (y rising)        100.26 ps
+  FO4 = (tpdf+tpdr)/2     95.34 ps
+  DUT input a2: 10-90 % rise 151.47 ps, 90-10 % fall 132.85 ps
+  DUT output y: 10-90 % rise 152.81 ps, 90-10 % fall 120.79 ps
+  y levels: VOL 7.76e-09 V, VOH 1.800 V
+  Run 2, ESTIMATED diffusion AS=AD=W*5 lambda, PS=PD=2W+10 lambda (W&H Fig. 8.10 convention):
+  tpdf                    97.49 ps
+  tpdr                   106.45 ps
+  FO4                    101.97 ps
+
+Warnings: "Pd = 0 is less than W" / "Ps = 0 is less than W" (BSIM3 parameter check, both models,
+          because AD/AS/PD/PS are not given pre-layout); "plot not available during batch simulation".
+Errors: none.

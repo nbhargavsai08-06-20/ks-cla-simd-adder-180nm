@@ -1,0 +1,19 @@
+timestamp 1794228279
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use aoi21 aoi21_0 1 0 0 0 1 0
+node "nc" 1 544.316 27 35 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 145 100 0 0 0 0 0 0 0 0
+node "na" 1 544.316 18 35 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 145 100 0 0 0 0 0 0 0 0
+cap "nc" "na" 82.65
+subcap "nc" -540.156
+subcap "na" -544.316
+cap "aoi21_0/c" "aoi21_0/vdd" 6.1434
+cap "aoi21_0/a" "aoi21_0/vdd" 39.3457
+cap "aoi21_0/a" "aoi21_0/a_6_43#" 411.509
+cap "aoi21_0/c" "aoi21_0/y" 400.203
+cap "aoi21_0/a" "aoi21_0/c" -13.05
+merge "aoi21_0/a" "na" -544.316 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0
+merge "aoi21_0/c" "nc" -544.316 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25 -20 0 0 0 0 0 0 0 0

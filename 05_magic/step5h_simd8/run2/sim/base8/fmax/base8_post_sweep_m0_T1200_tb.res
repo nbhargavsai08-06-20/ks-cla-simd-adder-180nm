@@ -1,0 +1,27 @@
+FAILCHK base8_post_sweep_m0_T1200 reg k=4 sc7 expect=0 got=1.800017
+FAILCHK base8_post_sweep_m0_T1200 reg k=5 sc7 expect=1 got=-1.026578e-07
+FAILCHK base8_post_sweep_m0_T1200 reg k=7 sc7 expect=0 got=1.800017
+FAILCHK base8_post_sweep_m0_T1200 reg k=8 sc7 expect=1 got=-7.302947e-08
+FAILCHK base8_post_sweep_m0_T1200 reg k=10 sc7 expect=0 got=1.800005
+FAILCHK base8_post_sweep_m0_T1200 reg k=13 sc7 expect=0 got=1.799992
+FAILCHK base8_post_sweep_m0_T1200 reg k=16 sc7 expect=0 got=1.799937
+FAILCHK base8_post_sweep_m0_T1200 reg k=19 sc7 expect=0 got=1.799928
+FAILCHK base8_post_sweep_m0_T1200 reg k=52 sc5 expect=0 got=1.800001
+FAILCHK base8_post_sweep_m0_T1200 reg k=52 sc7 expect=0 got=1.800001
+FAILCHK base8_post_sweep_m0_T1200 reg k=55 sc5 expect=0 got=1.799875
+FAILCHK base8_post_sweep_m0_T1200 reg k=55 sc7 expect=0 got=1.800033
+FAILCHK base8_post_sweep_m0_T1200 reg k=56 sc7 expect=1 got=-1.644903e-07
+FAILCHK base8_post_sweep_m0_T1200 reg k=64 sc5 expect=1 got=0.3458752
+FAILCHK base8_post_sweep_m0_T1200 reg k=64 sc7 expect=1 got=-1.446879e-06
+FAILCHK base8_post_sweep_m0_T1200 reg k=65 sc7 expect=0 got=1.800023
+FAILCHK base8_post_sweep_m0_T1200 reg k=66 sc7 expect=1 got=-0.0002196342
+FAILCHK base8_post_sweep_m0_T1200 reg k=67 sc5 expect=0 got=1.799827
+FAILCHK base8_post_sweep_m0_T1200 reg k=67 sc6 expect=0 got=1.800192
+FAILCHK base8_post_sweep_m0_T1200 reg k=67 sc7 expect=0 got=1.800024
+FAILCHK base8_post_sweep_m0_T1200 reg k=68 sc7 expect=1 got=-0.0002075679
+FAILCHK base8_post_sweep_m0_T1200 reg k=69 sc5 expect=0 got=1.799878
+FAILCHK base8_post_sweep_m0_T1200 reg k=69 sc6 expect=0 got=1.800351
+FAILCHK base8_post_sweep_m0_T1200 reg k=69 sc7 expect=0 got=1.800034
+FAILCHK base8_post_sweep_m0_T1200 reg k=70 sc7 expect=1 got=-3.055807e-07
+FAILCHK base8_post_sweep_m0_T1200 reg k=71 sc7 expect=0 got=1.800001
+CHECK_RESULT base8_post_sweep_m0_T1200 checks=740 failures=26

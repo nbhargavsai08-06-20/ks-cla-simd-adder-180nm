@@ -1,0 +1,98 @@
+scale 1000 1 9
+rnode "q.t0" 0 0 79 53 0
+rnode "q.t1" 0 0 79 16 0
+rnode "q" 0 0 80 28 0
+resist "q" "q.t0" 7.875
+resist "q" "q.t1" 8.25
+rnode "qb9.t1" 0 0 55 73 0
+rnode "qb9.t0" 0 0 45 21 0
+rnode "qb9.t3" 0 0 78 53 0
+rnode "qb9.t2" 0 0 78 16 0
+rnode "qb9.n0" 0 0 75 37 0
+rnode "qb9.n1" 0 0 59 39 0
+rnode "qb9" 0 0 59 48 0
+resist "qb9" "qb9.n1" 0.24
+resist "qb9.n1" "qb9.n0" 5.705
+resist "qb9.n1" "qb9.t0" 7.765
+resist "qb9" "qb9.t1" 7.955
+resist "qb9.n0" "qb9.t3" 53.35
+resist "qb9.n0" "qb9.t2" 72.6
+rnode "clk.t1" 0 0 46 73 0
+rnode "clk.t2" 0 0 20 63 0
+rnode "clk.t0" 0 0 20 21 0
+rnode "clk.t3" 0 0 46 21 0
+rnode "clk.n0" 0 0 46 54 0
+rnode "clk" 0 0 44 51 0
+resist "clk" "clk.n0" 5.448
+resist "clk.n0" "clk.t1" 69.3
+resist "clk.n0" "clk.t3" 123.2
+resist "clk.t0" "clk.t2" 161.7
+resist "clk.t3" "clk.t0" 223.3
+killnode "a_29_11#"
+rnode "a_29_11.t0" 0 0 29 21 0
+rnode "a_29_11.t3" 0 0 54 73 0
+rnode "a_29_11.t2" 0 0 54 21 0
+rnode "a_29_11.n0" 0 0 54 46 0
+rnode "a_29_11.n1" 0 0 35 48 0
+rnode "a_29_11.t1" 0 0 45 73 0
+resist "a_29_11.n1" "a_29_11.n0" 5.893
+resist "a_29_11.n1" "a_29_11.t0" 7.591
+resist "a_29_11.t1" "a_29_11.n1" 8.088
+resist "a_29_11.n0" "a_29_11.t2" 92.4
+resist "a_29_11.n0" "a_29_11.t3" 100.1
+rnode "vdd.t2" 0 671.64 11 63 0
+rnode "vdd.t3" 0 102.202 53 73 0
+rnode "vdd.t1" 0 102.202 47 73 0
+rnode "vdd.n0" 0 213.384 50 73 0
+rnode "vdd.t0" 0 374.601 77 53 0
+rnode "vdd.n1" 0 2464.45 50 86 0
+rnode "vdd.n2" 0 1222.5 8 89 0
+rnode "vdd" 0 109.016 0 86 0
+resist "vdd" "vdd.n2" 0.08
+resist "vdd.n2" "vdd.n1" 0.42
+resist "vdd.n0" "vdd.t1" 1.125
+resist "vdd.n0" "vdd.t3" 1.125
+resist "vdd.n1" "vdd.n0" 6.51
+resist "vdd.n2" "vdd.t2" 7.272
+resist "vdd.n1" "vdd.t0" 8.275
+rnode "gnd.t1" 0 0 19 21 0
+rnode "gnd.t2" 0 0 13 16 0
+rnode "gnd.n0" 0 0 16 16 0
+rnode "gnd.t3" 0 0 55 21 0
+rnode "gnd.t0" 0 0 77 16 0
+rnode "gnd.n1" 0 0 58 8 0
+rnode "gnd.n2" 0 0 16 8 0
+rnode "gnd" 0 0 0 0 0
+resist "gnd" "gnd.n2" 0.16
+resist "gnd.n2" "gnd.n1" 0.42
+resist "gnd.n0" "gnd.t1" 1.005
+resist "gnd.n0" "gnd.t2" 2.01
+resist "gnd.n2" "gnd.n0" 6.16
+resist "gnd.n1" "gnd.t3" 7.265
+resist "gnd.n1" "gnd.t0" 8.33
+killnode "a_6_11#"
+rnode "a_6_11.t2" 0 0 28 21 0
+rnode "a_6_11.t0" 0 0 11 16 0
+rnode "a_6_11.n0" 0 0 27 36 0
+rnode "a_6_11.t1" 0 0 21 63 0
+resist "a_6_11.t1" "a_6_11.n0" 7.326
+resist "a_6_11.n0" "a_6_11.t0" 8.712
+resist "a_6_11.n0" "a_6_11.t2" 59.3
+rnode "d.t1" 0 0 12 63 0
+rnode "d.t0" 0 0 12 16 0
+rnode "d.n0" 0 0 12 37 0
+rnode "d" 0 0 9 34 0
+resist "d" "d.n0" 5.44
+resist "d.n0" "d.t0" 77
+resist "d.n0" "d.t1" 96.25
+fet nfet 45 11 46 12  40 44 "Gnd!" "clk.t3" 4 0 "qb9.t0" 20 0 "a_47_11#" 20 0
+fet pfet 53 63 54 64  40 44 "Vdd!" "a_29_11.t3" 4 0 "vdd.t3" 20 0 "qb9.t1" 20 0
+fet nfet 27 11 28 12  40 44 "Gnd!" "a_6_11.t2" 4 0 "a_21_11#" 20 0 "a_29_11.t0" 20 0
+fet pfet 77 43 78 44  40 44 "Vdd!" "qb9.t3" 4 0 "vdd.t0" 20 0 "q.t0" 20 0
+fet pfet 19 43 20 44  80 84 "Vdd!" "clk.t2" 4 0 "a_13_43#" 40 0 "a_6_11.t1" 40 0
+fet nfet 77 11 78 12  20 24 "Gnd!" "qb9.t2" 4 0 "gnd.t0" 10 0 "q.t1" 10 0
+fet pfet 45 63 46 64  40 44 "Vdd!" "clk.t1" 4 0 "a_29_11.t1" 20 0 "vdd.t1" 20 0
+fet nfet 19 11 20 12  40 44 "Gnd!" "clk.t0" 4 0 "gnd.t1" 20 0 "a_21_11#" 20 0
+fet nfet 53 11 54 12  40 44 "Gnd!" "a_29_11.t2" 4 0 "a_47_11#" 20 0 "gnd.t3" 20 0
+fet pfet 11 43 12 44  80 84 "Vdd!" "d.t1" 4 0 "vdd.t2" 40 0 "a_13_43#" 40 0
+fet nfet 11 11 12 12  20 24 "Gnd!" "d.t0" 4 0 "a_6_11.t0" 10 0 "gnd.t2" 10 0

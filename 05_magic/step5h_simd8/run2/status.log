@@ -1,0 +1,41 @@
+=== Step 5H Part II layouts, run2, Sat Nov 21 17:53:51 UTC 2026 ===
+generator: RESULT: OK
+  cla4_blk: 46 cells, 708 parent shapes (7 carry-in stubs removed), 23 ports
+  carry_gate: 2 cells, 6 devices
+  simd8_top: 1640 x 470 lambda = 147.60 x 42.30 um = 6243.5 um2; 49 parent shapes, 34 ports, 45 probe labels; reference 626 devices (327 nfet, 299 pfet)
+  base8_top: 1640 x 470 lambda = 147.60 x 42.30 um = 6243.5 um2; 42 parent shapes, 33 ports, 43 probe labels; reference 609 devices (318 nfet, 291 pfet)
+plan check simd8_top: RESULT: PASS, 0 failed check group(s)
+plan check base8_top: RESULT: PASS, 0 failed check group(s)
+child cell copies: 7 (md5 = accepted/verified sources)
+magic exit code: 0
+SELFTEST | PASS | 1 error(s)
+magic ERR lines: 0
+BBOX | carry_gate | 0 0 56 94
+BBOX | cla4_blk | 0 0 788 470
+BBOX | simd8_top | 0 0 1640 470
+BBOX | base8_top | 0 0 1640 470
+DRC carry_gate: drc list count total = 0
+DRC cla4_blk: drc list count total = 0
+DRC simd8_top: drc list count total = 0
+DRC base8_top: drc list count total = 0
+DRC carry_gate_flat: drc list count total = 0
+DRC simd8_top_flat: drc list count total = 0
+DRC base8_top_flat: drc list count total = 0
+  FEEDBACK | carry_gate | count 0
+  FEEDBACK | simd8_top | count 399
+  FEEDBACK | base8_top | count 385
+netgen binary: /usr/lib/netgen/bin/netgen
+netlist carry_gate: magic/carry_gate_{lvs,pex}.spice (M lines 6, X lines 0, C lines 19)
+  model map carry_gate: RESULT: OK, 6 device line(s) changed, only field 6 (model name) differs
+  netgen carry_gate: Netlists match uniquely. Result: Circuits match uniquely. 
+  LVS + netlist checks carry_gate: RESULT: PASS, 0 failed check(s)
+netlist simd8_top: magic/simd8_top_{lvs,pex}.spice (M lines 626, X lines 0, C lines 1602)
+  model map simd8_top: RESULT: OK, 626 device line(s) changed, only field 6 (model name) differs
+  netgen simd8_top: Netlists match uniquely. Result: Circuits match uniquely. 
+  LVS + netlist checks simd8_top: RESULT: PASS, 0 failed check(s)
+netlist base8_top: magic/base8_top_{lvs,pex}.spice (M lines 609, X lines 0, C lines 1569)
+  model map base8_top: RESULT: OK, 609 device line(s) changed, only field 6 (model name) differs
+  netgen base8_top: Netlists match uniquely. Result: Circuits match uniquely. 
+  LVS + netlist checks base8_top: RESULT: PASS, 0 failed check(s)
+existing files: ALL 4075 UNCHANGED
+BUILD: PASS (DRC 0 on all 7 cells, LVS match x3, plan check PASS, K2 provisional)

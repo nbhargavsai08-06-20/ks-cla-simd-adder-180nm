@@ -1,0 +1,102 @@
+=== Step 5F-T TSPC11 run2_draw layout (scripts rev 1, plan rev 1: fix G1 joiner #120 = 59 37 70 40) ===
+plan corner check tspc9: RESULT: PASS, tspc9 plan has no concave-corner width error
+plan corner check tspc11: RESULT: PASS, tspc11 plan has no concave-corner width error
+INV copy in the run folder: ee2d7da176a5fc067a2bf66c89c11ea9 (accepted ee2d7da176a5fc067a2bf66c89c11ea9)
+plan tables: RESULT: OK, tspc9 49 rectangles / 5 ports (d clk qb9 vdd gnd), 66 x 94; tspc11 2 instances + 1 parent rectangle(s) / 6 ports (d clk q qb9 vdd gnd), 90 x 94
+magic exit code: 0
+SELFTEST | PASS | DRC engine flagged 1 error(s) on the deliberate violation
+DRC tspc9: drc list count total = 0
+DRC tspc11: drc list count total = 0
+DRC tspc11_flat: drc list count total = 0
+magic log ERR lines: 0 
+made: magic/tspc9.mag
+made: magic/tspc11.mag
+made: magic/tspc11_flat.mag
+made: magic/tspc9.ext
+made: magic/tspc11_flat.ext
+made: magic/tspc9_lvs.spice
+made: magic/tspc9_pex.spice
+made: magic/tspc11_flat_lvs.spice
+made: magic/tspc11_flat_pex.spice
+made: magic/tspc9.cif
+made: magic/tspc11_flat.cif
+made: magic/tspc11.gds
+INV copy after Magic: ee2d7da176a5fc067a2bf66c89c11ea9 (must equal ee2d7da176a5fc067a2bf66c89c11ea9)
+magic (RC) exit code: 0 | ERR lines: 0 
+  RC ATTEMPT | extresist tolerance 10 ; extresist | resistors 38, on clk 5, res.ext size 3378
+  RC RESULT | used: extresist tolerance 10 ; extresist
+made: magic_rc/tspc11_rc.spice, 38 resistor line(s), 5 on clk
+mag vs plan, tspc9: RESULT: PASS, tspc9 equals the approved plan
+mag vs plan, tspc11 parent: RESULT: PASS, tspc11 equals the approved plan
+mag vs plan, tspc11_flat: RESULT: PASS, tspc11_flat equals the approved plan
+cuts tspc9: RESULT: PASS, cuts equal the plan (38 active, 4 poly)
+cuts tspc11_flat: RESULT: PASS, cuts equal the plan (50 active, 5 poly)
+reference netlists: RESULT: OK, tspc11 11 devices (ports d clk q qb9 vdd gnd), tspc9 9 devices
+device/port/bulk/stack/junction checks tspc9: RESULT: PASS, 0 failed check(s); stack order: PASS
+device/port/bulk/stack/junction checks tspc11: RESULT: PASS, 0 failed check(s); stack order: PASS
+  STACK | PASS | pex: MP1A pfet gate d terminals ['s1', 'vdd']: found M1001 (stage 1: d gate at VDD)
+  STACK | PASS | pex: MP1B pfet gate clk terminals ['s1', 'x']: found M1006 (stage 1: clk gate next to x)
+  STACK | PASS | pex: MN1 nfet gate d terminals ['gnd', 'x']: found M1000 (stage 1 nMOS)
+  STACK | PASS | pex: MP2 pfet gate clk terminals ['vdd', 'y']: found M1004 (stage 2 precharge)
+  STACK | PASS | pex: MN2A nfet gate x terminals ['s2', 'y']: found M1008 (stage 2: x gate next to y)
+  STACK | PASS | pex: MN2B nfet gate clk terminals ['gnd', 's2']: found M1003 (stage 2: clk gate at GND)
+  STACK | PASS | pex: MP3 pfet gate y terminals ['qb9', 'vdd']: found M1009 (stage 3 pMOS)
+  STACK | PASS | pex: MN3A nfet gate clk terminals ['qb9', 's3']: found M1010 (stage 3: clk gate next to qb9)
+  STACK | PASS | pex: MN3B nfet gate y terminals ['gnd', 's3']: found M1002 (stage 3: y gate at GND)
+  STACK | PASS | pex: MPO pfet gate qb9 terminals ['q', 'vdd']: found M1007 (output INV pMOS (accepted cell))
+  STACK | PASS | pex: MNO nfet gate qb9 terminals ['gnd', 'q']: found M1005 (output INV nMOS (accepted cell))
+sim netlist (lvs): RESULT: OK, 11 model names, 13 net names, 1 subckt name, 1 .global line(s) removed; no other change
+sim netlist (pex): RESULT: OK, 11 model names, 25 net names, 1 subckt name, 1 .global line(s) removed; no other change
+sim netlist (rc): RESULT: OK, 11 model names, 6 net names, 1 subckt name, 1 .global line(s) removed; no other change
+hand clk R: RESULT: OK, 7 resistors; clk pin -> MP1B gate 530.6 ohm, -> MN2B gate 368.9 ohm
+cap totals: RESULT: OK, s3 0.000 fF, s2 0.031 fF, q 0.557 fF, qb9 1.631 fF, x 0.887 fF, s1 0.000 fF, y 1.864 fF, clk 1.701 fF, d 0.450 fF
+  RC: clk-net resistors: 5, total of their values 582.95 ohm
+netgen tspc9 exit code: 0
+netgen tspc9: Circuits match uniquely. Netlists match uniquely. Result: Circuits match uniquely. 
+netgen tspc11 exit code: 0
+netgen tspc11: Circuits match uniquely. Netlists match uniquely. Result: Circuits match uniquely. 
+existing files: ALL 1111 UNCHANGED
+=== Step 5F-T TSPC11 run2_draw char, Sun Nov  8 23:41:36 UTC 2026, ngspice: ** ngspice-45.2 : Circuit level simulation program ===
+testbenches a_pre_4e: RESULT: OK, 18 testbenches written for case a_pre_4e
+testbenches c_post_devices: RESULT: OK, 2 testbenches written for case c_post_devices
+testbenches d_post_pex: RESULT: OK, 10 testbenches written for case d_post_pex
+testbenches e_pex_cw_p20: RESULT: OK, 5 testbenches written for case e_pex_cw_p20
+testbenches e_pex_cw_m20: RESULT: OK, 5 testbenches written for case e_pex_cw_m20
+f_post_rc DUT (C extraction + Magic extresist R): RESULT: OK, 11 devices + 38 R + all C of the C extraction, 0 failed check(s)
+  clk pin -> gate R [Meas, Magic extresist]: M1003 (clk.t0) 351.9 ohm, M1004 (clk.t1) 74.7 ohm, M1006 (clk.t2) 513.6 ohm, M1010 (clk.t3) 128.6 ohm
+testbenches f_post_rc: RESULT: OK, 10 testbenches written for case f_post_rc
+testbenches f_hand_clkR: RESULT: OK, 10 testbenches written for case f_hand_clkR
+sim a_pre_4e: func 32/32 PASS | ngspice runs: 18, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim c_post_devices: func 32/32 PASS | ngspice runs: 2, non-zero exits: 0
+sim d_post_pex: func 32/32 PASS | ngspice runs: 18, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim e_pex_cw_m20: func n/a or FAIL | ngspice runs: 13, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim e_pex_cw_p20: func n/a or FAIL | ngspice runs: 13, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim f_hand_clkR: func 32/32 PASS | ngspice runs: 18, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+sim f_post_rc: func 32/32 PASS | ngspice runs: 18, non-zero exits: 0
+   setup1: 
+   setup0: 
+   hold0: 
+   hold1: 
+summary: RESULT: summary of 7 case(s): a_pre_4e func PASS, c_post_devices func PASS, d_post_pex func PASS, e_pex_cw_p20 func n/a, e_pex_cw_m20 func n/a, f_post_rc func PASS, f_hand_clkR func PASS
+case a vs Step 4E logs: 14 of 16 test logs identical (every .meas value, RES/NOMINAL and PASS/FAIL line)
+existing files (char): ALL 1114 UNCHANGED

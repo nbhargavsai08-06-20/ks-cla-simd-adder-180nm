@@ -1,0 +1,49 @@
+* NGSPICE file created from tspc11_flat.ext - technology: scmos
+
+
+.subckt tspc11 d clk q qb9 vdd gnd
+M1000 gnd d x gnd CMOSN w=0.9u l=0.18u
++  ad=2.106p pd=11.88u as=0.405p ps=2.7u
+M1001 s1 d vdd vdd CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=3.402p ps=17.28u
+M1002 gnd y s3 gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+M1003 s2 clk gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1004 vdd clk y vdd CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+M1005 q qb9 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1006 x clk s1 vdd CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1007 q qb9 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1008 y x s2 gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1009 qb9 y vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1010 s3 clk qb9 gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0.81p ps=4.5u
+C0 y gnd 0.16fF
+C1 d x 0.072fF
+C2 qb9 q 0.064fF
+C3 clk qb9 0.048fF
+C4 d clk 0.056fF
+C5 clk x 0.096fF
+C6 y qb9 0.472fF
+C7 y x 0.088fF
+C8 y clk 0.256fF
+C9 x s2 0.024fF
+C10 vdd qb9 0.464fF
+C11 d vdd 0.096fF
+C12 vdd x 0.112fF
+C13 vdd q 0.2fF
+C14 clk vdd 0.272fF
+C15 gnd qb9 0.256fF
+C16 gnd d 0.136fF
+C17 gnd x 0.312fF
+C18 gnd q 0.176fF
+C19 y vdd 0.52fF
+C20 gnd clk 0.632fF
+.ends
+

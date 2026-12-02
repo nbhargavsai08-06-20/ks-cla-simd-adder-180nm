@@ -1,0 +1,143 @@
+=== Step 5H build ===
+OK   | version | 
+OK   | tech name | scmos
+OK   | tech filename | ../../../../SCN6M_DEEP.09.tech27
+OK   | tech lambda | 1 1
+OK   | drc on | 
+OK   | addpath ../lib | 
+--- DRC self-test: 1-lambda poly line must be flagged ---
+DRC  | s5h_drc_selftest | box 0 0 1 10 | errors 1
+SELFTEST | PASS | 1 error(s)
+OK   | load carry_gate | 
+OK   | cellname list children carry_gate | inv nand2
+PAINT | carry_gate_paint.tcl sourced
+OK   | save carry_gate | 
+BBOX | carry_gate | 0 0 56 94
+OK   | load cla4_blk | 
+OK   | cellname list children cla4_blk | tspc11 inv nor2 oai21 aoi21 nand2
+PAINT | cla4_blk_paint.tcl sourced
+OK   | save cla4_blk | 
+BBOX | cla4_blk | 0 0 788 470
+OK   | load simd8_top | 
+OK   | cellname list children simd8_top | tspc11 inv carry_gate cla4_blk
+PAINT | simd8_top_paint.tcl sourced
+OK   | save simd8_top | 
+BBOX | simd8_top | 0 0 1640 470
+OK   | load base8_top | 
+OK   | cellname list children base8_top | tspc11 inv cla4_blk
+PAINT | base8_top_paint.tcl sourced
+OK   | save base8_top | 
+BBOX | base8_top | 0 0 1640 470
+DRC  | carry_gate | box 0 0 56 94 | errors 0
+DRC  | cla4_blk | box 0 0 788 470 | errors 0
+DRC  | simd8_top | box 0 0 1640 470 | errors 0
+DRC  | base8_top | box 0 0 1640 470 | errors 0
+--- extraction ---
+OK   | extract warn all | 
+OK   | extract all | 
+FEEDBACK | carry_gate | count 0
+OK   | ext2spice lvs | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o carry_gate_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o carry_gate_pex.spice | 
+OK   | extract warn all | 
+OK   | extract all | 
+FEEDBACK | simd8_top | count 399
+OK   | ext2spice lvs | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o simd8_top_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o simd8_top_pex.spice | 
+OK   | extract warn all | 
+OK   | extract all | 
+FEEDBACK | base8_top | count 385
+OK   | ext2spice lvs | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o base8_top_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o base8_top_pex.spice | 
+OK   | load simd8_top | 
+OK   | cif write simd8_top | 
+OK   | gds write simd8_top | 
+OK   | load base8_top | 
+OK   | gds write base8_top | 
+OK   | load carry_gate | 
+OK   | gds write carry_gate | 
+--- flattened copies: DRC again (n-well check, fallback netlists) ---
+OK   | flatten carry_gate_flat | 
+OK   | load carry_gate_flat | 
+OK   | save carry_gate_flat | 
+DRC  | carry_gate_flat | box 0 0 56 94 | errors 0
+OK   | extract warn all | 
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o carry_gate_flat_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o carry_gate_flat_pex.spice | 
+OK   | flatten simd8_top_flat | 
+OK   | load simd8_top_flat | 
+OK   | save simd8_top_flat | 
+DRC  | simd8_top_flat | box 0 0 1640 470 | errors 0
+OK   | extract warn all | 
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o simd8_top_flat_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o simd8_top_flat_pex.spice | 
+OK   | flatten base8_top_flat | 
+OK   | load base8_top_flat | 
+OK   | save base8_top_flat | 
+DRC  | base8_top_flat | box 0 0 1640 470 | errors 0
+OK   | extract warn all | 
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o base8_top_flat_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice hierarchy off | 
+OK   | ext2spice subcircuit off | 
+OK   | ext2spice subcircuit top on | 
+OK   | ext2spice -o base8_top_flat_pex.spice | 
+=== end ===

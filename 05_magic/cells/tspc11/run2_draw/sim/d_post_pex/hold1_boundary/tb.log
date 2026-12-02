@@ -1,0 +1,178 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * tspc_hold1_sweep.sp  --  step 4e d hold-time sweep, case hold1
+
+Reset re-loads circuit * tspc_hold1_sweep.sp  --  step 4e d hold-time sweep, case hold1
+
+Circuit: * tspc_hold1_sweep.sp  --  step 4e d hold-time sweep, case hold1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  6.80280e-10 Reference value :  1.47828e-09 Reference value :  2.25250e-09 Reference value :  3.09250e-09 Reference value :  4.18850e-09 Reference value :  5.32050e-09 Reference value :  6.49250e-09 Reference value :  7.70650e-09 Reference value :  8.81550e-09 Reference value :  9.75650e-09
+No. of Data Rows : 9944
+qend                =  1.800001e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.622492e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.490871e-02 at=  6.033500e-09
+qmax                =  1.800651e+00 at=  8.539500e-09
+yhi                 =  1.747723e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.348776e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.668550e-11 targ=  6.076685e-09 trig=  6.000000e-09
+NOMINAL hold1 th=2.5E-09 tcq_nom=7.66855E-11 limit=8.4354E-11
+Reset re-loads circuit * tspc_hold1_sweep.sp  --  step 4e d hold-time sweep, case hold1
+
+Circuit: * tspc_hold1_sweep.sp  --  step 4e d hold-time sweep, case hold1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  4.02800e-11 Reference value :  6.77280e-10 Reference value :  1.38828e-09 Reference value :  2.37250e-09 Reference value :  3.27350e-09 Reference value :  4.13050e-09 Reference value :  4.95650e-09 Reference value :  5.81250e-09 Reference value :  6.71850e-09 Reference value :  7.51850e-09 Reference value :  8.38950e-09 Reference value :  9.25050e-09
+No. of Data Rows : 9944
+qend                =  1.799964e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.943294e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.580689e-02 at=  6.033500e-09
+qmax                =  1.816904e+00 at=  8.031500e-09
+yhi                 =  8.505962e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.382719e-01 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.649095e-11 targ=  6.076491e-09 trig=  6.000000e-09
+RES hold1 th=-4.3E-11 qend=1.79996 qb9end=0.294329 tcq=7.64909E-11 fcap=1 pass=1 qmin=-0.0958069 qmax=1.8169 yhi=0.850596 qb9hi=0.138272
+Reset re-loads circuit * tspc_hold1_sweep.sp  --  step 4e d hold-time sweep, case hold1
+
+Circuit: * tspc_hold1_sweep.sp  --  step 4e d hold-time sweep, case hold1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  8.99280e-10 Reference value :  1.87128e-09 Reference value :  2.86150e-09 Reference value :  3.90950e-09 Reference value :  5.00150e-09 Reference value :  5.87350e-09 Reference value :  6.89350e-09 Reference value :  7.83750e-09 Reference value :  8.84050e-09 Reference value :  9.80050e-09
+No. of Data Rows : 9944
+qend                =  1.844544e-04 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.395781e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.599719e-02 at=  6.033500e-09
+qmax                =  1.804274e+00 at=  7.489500e-09
+yhi                 =  7.344945e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  9.045049e-01 from=  7.800000e-09 to=  7.950500e-09
+RES hold1 th=-4.4E-11 qend=0.000184454 qb9end=1.39578 tcq=-1 fcap=0 pass=0 qmin=-0.0959972 qmax=1.80427 yhi=0.734495 qb9hi=0.904505
+Note: Simulation executed from .control section 
+ngspice exit code: 0

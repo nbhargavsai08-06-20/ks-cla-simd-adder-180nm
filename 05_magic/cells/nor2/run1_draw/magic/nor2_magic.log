@@ -1,0 +1,75 @@
+=== Step 5D nor2, mode = draw ===
+OK   | version | 
+OK   | tech name | scmos
+OK   | tech filename | ../../../../../SCN6M_DEEP.09.tech27
+OK   | tech version | 2001a {SCMOS: Submit as technology.lambda: SCN6M_DEEP.09 [to process: TSMC18]}
+OK   | tech lambda | 1 1
+OK   | cif ostyle | 
+OK   | extract style | 
+OK   | drc style | 
+OK   | drc on | 
+--- DRC self-test: a 1-lambda-wide poly line must be flagged (Poly width < 2, L12911) ---
+OK   | load nor2_drc_selftest | 
+DRC  | nor2_drc_selftest | box checked = 0 0 1 10
+DRC  | nor2_drc_selftest | errors = 1
+SELFTEST | PASS | DRC engine flagged 1 error(s) on the deliberate violation
+--- draw nor2 from the approved plan table ---
+OK   | load nor2 | 
+PAINT| #1 | pwell | 0 0 32 37 | p-well
+PAINT| #2 | nwell | 0 37 32 94 | n-well
+PAINT| #3 | ndiff | 6 11 26 21 | nMOS diffusion, one rectangle (gnd | B | y | A | gnd)
+PAINT| #4 | pdiff | 6 43 26 83 | pMOS diffusion, one rectangle (series stack vdd | B | p1 | A | y)
+PAINT| #5 | ndc | 6 11 10 21 | nMOS source contact (gnd), B side
+PAINT| #6 | ndc | 14 11 18 21 | nMOS shared drain contact (y)
+PAINT| #7 | ndc | 22 11 26 21 | nMOS source contact (gnd), A side
+PAINT| #8 | pdc | 6 43 10 83 | pMOS source contact (vdd)
+PAINT| #9 | pdc | 22 43 26 83 | pMOS drain contact (y), next to gate A
+PAINT| #10 | psc | 6 3 10 7 | p-substrate tie
+PAINT| #11 | nsc | 6 87 10 91 | n-well tie
+PAINT| #12 | poly | 11 8 13 86 | gate B (outer: next to vdd)
+PAINT| #13 | poly | 19 8 21 86 | gate A (inner: next to y)
+PAINT| #14 | poly | 6 34 13 40 | B poly pad
+PAINT| #15 | pc | 7 35 11 39 | B poly contact
+PAINT| #16 | poly | 19 34 26 40 | A poly pad
+PAINT| #17 | pc | 21 35 25 39 | A poly contact
+PAINT| #18 | m1 | 0 0 32 8 | GND rail
+PAINT| #19 | m1 | 0 86 32 94 | VDD rail
+PAINT| #20 | m1 | 6 8 10 11 | nMOS source (B side) to GND
+PAINT| #21 | m1 | 22 8 26 11 | nMOS source (A side) to GND
+PAINT| #22 | m1 | 6 83 10 86 | pMOS source to VDD
+PAINT| #23 | m1 | 14 21 18 47 | output: vertical from the nMOS drain
+PAINT| #24 | m1 | 14 43 26 47 | output: over the pMOS to its drain contact #9
+PAINT| #25 | m1 | 4 34 11 40 | B metal1 pin pad
+PAINT| #26 | m1 | 21 34 28 40 | A metal1 pin pad
+OK   | label a center m1 | 
+OK   | port make | 
+PORT | expected index 1 | a | 21 34 28 40
+OK   | label b center m1 | 
+OK   | port make | 
+PORT | expected index 2 | b | 4 34 11 40
+OK   | label y center m1 | 
+OK   | port make | 
+PORT | expected index 3 | y | 14 26 18 30
+OK   | label vdd center m1 | 
+OK   | port make | 
+PORT | expected index 4 | vdd | 0 86 32 94
+OK   | label gnd center m1 | 
+OK   | port make | 
+PORT | expected index 5 | gnd | 0 0 32 8
+OK   | save nor2 | 
+BBOX | nor2 | 0 0 32 94
+--- DRC on nor2 ---
+DRC  | nor2 | box checked = 0 0 32 94
+DRC  | nor2 | errors = 0
+--- extraction ---
+OK   | extract warn all | 
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice -o nor2_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice -o nor2_pex.spice | 
+OK   | cif write nor2 | 
+OK   | gds write nor2 | 
+=== end: nor2 DRC errors = 0 ===

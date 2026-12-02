@@ -1,0 +1,460 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * cla4_confirm_handout_c1_tb.sp - step 4f registered cla, all 512 inputs, t = 558 ps (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                           0
+a1                                         1.8
+a2                                           0
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                         1.8
+b3                                           0
+cin                                          0
+xdut.xra0.s1                               1.8
+xdut.xra0.x                                1.8
+xdut.xra0.y                                1.8
+xdut.xra0.s2                           1.41588
+xdut.nqa0                             0.372202
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                               1.8
+xdut.xra2.x                                1.8
+xdut.xra2.y                                1.8
+xdut.xra2.s2                           1.41588
+xdut.nqa2                             0.372202
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xrb0.s1                               1.8
+xdut.xrb0.x                                1.8
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                           1.41588
+xdut.nqb0                             0.372202
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                          0.429502
+xdut.xrb2.x                        1.17623e-08
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                          0.037844
+xdut.nqb2                             0.372201
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xcore.gb1                     1.45718e-08
+xdut.xcore.xg1.n1                  7.28589e-09
+xdut.xcore.pb1                             1.8
+xdut.xcore.xp1.n1                  3.33404e-09
+xdut.xcore.xp1.p1                          1.8
+xdut.xcore.gb2                     1.45718e-08
+xdut.xcore.xg2.n1                  7.28589e-09
+xdut.xcore.pb2                             1.8
+xdut.xcore.xp2.n1                  3.33404e-09
+xdut.xcore.xp2.p1                          1.8
+xdut.xcore.gb3                     1.45718e-08
+xdut.xcore.xg3.n1                  7.28589e-09
+xdut.xcore.pb3                             1.8
+xdut.xcore.xp3.n1                  3.33404e-09
+xdut.xcore.xp3.p1                          1.8
+xdut.xcore.gb4                     1.45718e-08
+xdut.xcore.xg4.n1                  7.28589e-09
+xdut.xcore.pb4                             1.8
+xdut.xcore.xp4.n1                  3.33404e-09
+xdut.xcore.xp4.p1                          1.8
+xdut.xcore.cinb                    7.09424e-09
+xdut.xcore.g10                             1.8
+xdut.xcore.xg10.n1                 6.66767e-09
+xdut.xcore.xg10.p1                         1.8
+xdut.xcore.g21                             1.8
+xdut.xcore.xg21.n1                 6.66767e-09
+xdut.xcore.xg21.p1                         1.8
+xdut.xcore.xp21.p1                      1.7563
+xdut.xcore.p21                     1.81155e-09
+xdut.xcore.g32                             1.8
+xdut.xcore.xg32.n1                 6.66767e-09
+xdut.xcore.xg32.p1                         1.8
+xdut.xcore.xp32.p1                      1.7563
+xdut.xcore.p32                     1.81155e-09
+xdut.xcore.g43                             1.8
+xdut.xcore.xg43.n1                 6.66767e-09
+xdut.xcore.xg43.p1                         1.8
+xdut.xcore.xp43.p1                      1.7563
+xdut.xcore.p43                     1.81156e-09
+xdut.xcore.c2b                     1.26606e-08
+xdut.xcore.xg20.n1                 9.99555e-16
+xdut.xcore.xg20.p1                         1.8
+xdut.xcore.c3b                     1.26606e-08
+xdut.xcore.xg30.n1                 1.26606e-08
+xdut.xcore.xg30.p1                         1.8
+xdut.xcore.g41b                    1.26606e-08
+xdut.xcore.xg41.n1                 1.26606e-08
+xdut.xcore.xg41.p1                         1.8
+xdut.xcore.p41b                            1.8
+xdut.xcore.xp41.n1                    0.037844
+xdut.c4                                    1.8
+xdut.xcore.xg40.n1                 6.66767e-09
+xdut.xcore.xg40.p1                         1.8
+xdut.xcore.xs0.x                    1.4539e-08
+xdut.xcore.xs0.n0                  7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xs0.n1                  3.33394e-09
+xdut.xcore.xs0.p1                          1.8
+xdut.xcore.xs1.x                   1.45062e-08
+xdut.xcore.xs1.n0                   7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xs1.n1                  3.33384e-09
+xdut.xcore.xs1.p1                          1.8
+xdut.xcore.xs2.z                   1.17623e-08
+xdut.xcore.xs2.q0                     0.429502
+xdut.s2                                    1.8
+xdut.xcore.xs2.n1                  6.66767e-09
+xdut.xcore.xs2.p1                          1.8
+xdut.xcore.xs3.z                   1.17623e-08
+xdut.xcore.xs3.q0                     0.429502
+xdut.s3                                    1.8
+xdut.xcore.xs3.n1                  6.66767e-09
+xdut.xcore.xs3.p1                          1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                                0.3722
+xdut.xrs0.s3                       2.69564e-09
+q0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+q1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+q2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+q3                                     1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+qc                                     1.79919
+l0                                 7.15538e-09
+l1                                 7.15538e-09
+l2                                 7.15562e-09
+l3                                 7.15538e-09
+lc                                 7.24968e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.39606e-11
+vddo#branch                       -1.10594e-06
+vddc#branch                       -5.22472e-10
+vddi#branch                       -1.30142e-06
+
+
+No. of Data Rows : 38618
+binary raw file "cla4_confirm_handout_c1_tb.raw"
+CHKVEC k=0 vec=74 done
+FAILCHK confirm_handout_c1 k=1 vec=299 core s1 expected=1 measured=1.24292
+FAILCHK confirm_handout_c1 k=1 vec=299 core c4 expected=0 measured=1.48995
+FAILCHK confirm_handout_c1 k=2 vec=174 core s1 expected=0 measured=0.410126
+FAILCHK confirm_handout_c1 k=2 vec=174 core s3 expected=1 measured=1.5533
+FAILCHK confirm_handout_c1 k=3 vec=388 core s2 expected=1 measured=1.12819
+FAILCHK confirm_handout_c1 k=5 vec=379 core s3 expected=0 measured=1.33402
+FAILCHK confirm_handout_c1 k=5 vec=379 core c4 expected=1 measured=1.47602
+FAILCHK confirm_handout_c1 k=6 vec=112 core s0 expected=1 measured=1.48914
+FAILCHK confirm_handout_c1 k=6 vec=112 core s2 expected=1 measured=0.695676
+FAILCHK confirm_handout_c1 k=7 vec=335 core s1 expected=0 measured=0.186394
+FAILCHK confirm_handout_c1 k=7 vec=335 core s3 expected=0 measured=0.223692
+FAILCHK confirm_handout_c1 k=8 vec=204 core s3 expected=1 measured=1.57003
+FAILCHK confirm_handout_c1 k=9 vec=257 core s1 expected=1 measured=1.37305
+FAILCHK confirm_handout_c1 k=10 vec=256 core s1 expected=0 measured=0.891178
+FAILCHK confirm_handout_c1 k=12 vec=408 core s1 expected=1 measured=1.19208
+FAILCHK confirm_handout_c1 k=12 vec=408 core s2 expected=0 measured=1.58082
+FAILCHK confirm_handout_c1 k=13 vec=270 core s1 expected=1 measured=1.1406
+FAILCHK confirm_handout_c1 k=13 vec=270 core s3 expected=1 measured=1.61375
+FAILCHK confirm_handout_c1 k=14 vec=272 core s1 expected=1 measured=1.23715
+FAILCHK confirm_handout_c1 k=15 vec=189 core s2 expected=0 measured=1.62034
+FAILCHK confirm_handout_c1 k=15 vec=189 core s3 expected=1 measured=1.22629
+FAILCHK confirm_handout_c1 k=16 vec=147 core s2 expected=1 measured=1.21798
+FAILCHK confirm_handout_c1 k=16 vec=147 core s3 expected=1 measured=0.320707
+FAILCHK confirm_handout_c1 k=16 vec=147 reg s3 expected=1 measured=0.000398943
+FAILCHK confirm_handout_c1 k=17 vec=176 core s0 expected=1 measured=1.34684
+FAILCHK confirm_handout_c1 k=17 vec=176 core s2 expected=0 measured=0.521187
+FAILCHK confirm_handout_c1 k=18 vec=279 core s3 expected=1 measured=1.58996
+FAILCHK confirm_handout_c1 k=19 vec=283 core s2 expected=1 measured=1.20035
+FAILCHK confirm_handout_c1 k=19 vec=283 core s3 expected=1 measured=0.0125312
+FAILCHK confirm_handout_c1 k=19 vec=283 reg s3 expected=1 measured=9.00964E-06
+FAILCHK confirm_handout_c1 k=20 vec=134 core s2 expected=1 measured=1.25082
+FAILCHK confirm_handout_c1 k=22 vec=113 core s1 expected=0 measured=0.29433
+FAILCHK confirm_handout_c1 k=22 vec=113 core s2 expected=0 measured=1.77853
+FAILCHK confirm_handout_c1 k=22 vec=113 reg s2 expected=0 measured=1.79992
+FAILCHK confirm_handout_c1 k=22 vec=113 core s3 expected=1 measured=0.0171215
+FAILCHK confirm_handout_c1 k=22 vec=113 reg s3 expected=1 measured=1.11208E-05
+FAILCHK confirm_handout_c1 k=23 vec=65 core s0 expected=1 measured=1.32439
+FAILCHK confirm_handout_c1 k=23 vec=65 core s2 expected=1 measured=0.593723
+FAILCHK confirm_handout_c1 k=23 vec=65 core s3 expected=0 measured=0.830936
+FAILCHK confirm_handout_c1 k=26 vec=167 core s2 expected=0 measured=0.617743
+FAILCHK confirm_handout_c1 k=26 vec=167 core s3 expected=0 measured=0.947859
+FAILCHK confirm_handout_c1 k=26 vec=167 core c4 expected=1 measured=0.473759
+FAILCHK confirm_handout_c1 k=27 vec=117 core s1 expected=0 measured=0.640579
+FAILCHK confirm_handout_c1 k=27 vec=117 core s2 expected=1 measured=0.492568
+FAILCHK confirm_handout_c1 k=27 vec=117 core s3 expected=1 measured=1.45708
+FAILCHK confirm_handout_c1 k=27 vec=117 core c4 expected=0 measured=0.188707
+FAILCHK confirm_handout_c1 k=28 vec=318 core s0 expected=0 measured=0.899289
+FAILCHK confirm_handout_c1 k=28 vec=318 core s1 expected=1 measured=0.437452
+FAILCHK confirm_handout_c1 k=28 vec=318 core s2 expected=0 measured=1.09765
+FAILCHK confirm_handout_c1 k=28 vec=318 core s3 expected=0 measured=0.676788
+FAILCHK confirm_handout_c1 k=28 vec=318 reg s3 expected=0 measured=1.80001
+FAILCHK confirm_handout_c1 k=28 vec=318 core c4 expected=1 measured=0.00140505
+FAILCHK confirm_handout_c1 k=30 vec=88 core s0 expected=1 measured=1.48676
+FAILCHK confirm_handout_c1 k=30 vec=88 core s1 expected=0 measured=0.278129
+FAILCHK confirm_handout_c1 k=30 vec=88 core s3 expected=1 measured=1.61944
+FAILCHK confirm_handout_c1 k=31 vec=178 core c4 expected=0 measured=1.13559
+FAILCHK confirm_handout_c1 k=32 vec=190 core s3 expected=1 measured=1.43609
+FAILCHK confirm_handout_c1 k=33 vec=19 core s1 expected=0 measured=0.887759
+FAILCHK confirm_handout_c1 k=33 vec=19 core s2 expected=1 measured=0.781199
+FAILCHK confirm_handout_c1 k=33 vec=19 core s3 expected=0 measured=0.404158
+FAILCHK confirm_handout_c1 k=34 vec=431 core s0 expected=0 measured=0.967304
+FAILCHK confirm_handout_c1 k=34 vec=431 core s1 expected=1 measured=0.190951
+FAILCHK confirm_handout_c1 k=34 vec=431 core s3 expected=1 measured=1.37864
+FAILCHK confirm_handout_c1 k=35 vec=411 core s1 expected=0 measured=1.10792
+FAILCHK confirm_handout_c1 k=35 vec=411 core s2 expected=1 measured=0.827597
+FAILCHK confirm_handout_c1 k=35 vec=411 core s3 expected=0 measured=0.508686
+FAILCHK confirm_handout_c1 k=36 vec=109 core s0 expected=1 measured=1.38318
+FAILCHK confirm_handout_c1 k=36 vec=109 core s1 expected=1 measured=1.60596
+FAILCHK confirm_handout_c1 k=36 vec=109 core s2 expected=0 measured=0.725204
+FAILCHK confirm_handout_c1 k=36 vec=109 core c4 expected=1 measured=0.868819
+FAILCHK confirm_handout_c1 k=37 vec=417 core s3 expected=1 measured=1.54744
+FAILCHK confirm_handout_c1 k=40 vec=394 core s2 expected=0 measured=0.462162
+FAILCHK confirm_handout_c1 k=42 vec=442 core s1 expected=1 measured=1.3439
+FAILCHK confirm_handout_c1 k=43 vec=267 core s1 expected=0 measured=1.00696
+FAILCHK confirm_handout_c1 k=43 vec=267 core s2 expected=1 measured=0.61589
+FAILCHK confirm_handout_c1 k=45 vec=419 core s1 expected=1 measured=1.52917
+FAILCHK confirm_handout_c1 k=45 vec=419 core s2 expected=1 measured=1.24369
+FAILCHK confirm_handout_c1 k=45 vec=419 core s3 expected=1 measured=0.0636836
+FAILCHK confirm_handout_c1 k=46 vec=184 core s2 expected=0 measured=0.201441
+FAILCHK confirm_handout_c1 k=47 vec=239 core s2 expected=1 measured=1.61308
+FAILCHK confirm_handout_c1 k=48 vec=236 core s1 expected=1 measured=1.28904
+FAILCHK confirm_handout_c1 k=48 vec=236 core s2 expected=0 measured=0.283124
+FAILCHK confirm_handout_c1 k=50 vec=123 core s3 expected=0 measured=1.27896
+FAILCHK confirm_handout_c1 k=50 vec=123 core c4 expected=1 measured=1.38029
+FAILCHK confirm_handout_c1 k=51 vec=261 core s0 expected=0 measured=0.852899
+FAILCHK confirm_handout_c1 k=51 vec=261 core s2 expected=1 measured=1.01211
+FAILCHK confirm_handout_c1 k=52 vec=136 core s1 expected=0 measured=0.427385
+FAILCHK confirm_handout_c1 k=54 vec=321 core s1 expected=1 measured=1.13592
+FAILCHK confirm_handout_c1 k=54 vec=321 core s2 expected=1 measured=0.0223434
+FAILCHK confirm_handout_c1 k=54 vec=321 reg s2 expected=1 measured=-4.46125E-05
+FAILCHK confirm_handout_c1 k=55 vec=198 core c4 expected=1 measured=1.60405
+FAILCHK confirm_handout_c1 k=56 vec=422 core s2 expected=0 measured=0.427392
+FAILCHK confirm_handout_c1 k=56 vec=422 core s3 expected=0 measured=0.807839
+FAILCHK confirm_handout_c1 k=56 vec=422 reg s3 expected=0 measured=1.80001
+FAILCHK confirm_handout_c1 k=56 vec=422 core c4 expected=1 measured=0.211174
+FAILCHK confirm_handout_c1 k=57 vec=381 core s1 expected=0 measured=0.441158
+FAILCHK confirm_handout_c1 k=57 vec=381 core s2 expected=1 measured=0.560929
+FAILCHK confirm_handout_c1 k=58 vec=446 core s0 expected=0 measured=0.885702
+FAILCHK confirm_handout_c1 k=58 vec=446 core s1 expected=1 measured=0.484629
+FAILCHK confirm_handout_c1 k=58 vec=446 core s2 expected=0 measured=1.12828
+FAILCHK confirm_handout_c1 k=58 vec=446 core s3 expected=1 measured=0.0870693
+FAILCHK confirm_handout_c1 k=59 vec=72 core s1 expected=0 measured=0.561069
+FAILCHK confirm_handout_c1 k=59 vec=72 core s2 expected=1 measured=1.31858
+FAILCHK confirm_handout_c1 k=60 vec=228 core s3 expected=0 measured=0.185049
+FAILCHK confirm_handout_c1 k=61 vec=200 core s2 expected=1 measured=1.21439
+FAILCHK confirm_handout_c1 k=63 vec=447 core s2 expected=0 measured=0.253622
+FAILCHK confirm_handout_c1 k=63 vec=447 core s3 expected=1 measured=1.22329
+FAILCHK confirm_handout_c1 k=64 vec=259 core s0 expected=0 measured=0.853993
+FAILCHK confirm_handout_c1 k=64 vec=259 core s1 expected=0 measured=0.874139
+FAILCHK confirm_handout_c1 k=64 vec=259 core s2 expected=1 measured=0.0494724
+FAILCHK confirm_handout_c1 k=64 vec=259 reg s2 expected=1 measured=1.0707E-05
+FAILCHK confirm_handout_c1 k=64 vec=259 core s3 expected=0 measured=0.444506
+CHKVEC k=64 vec=259 done
+FAILCHK confirm_handout_c1 k=65 vec=291 core s1 expected=1 measured=1.57916
+FAILCHK confirm_handout_c1 k=66 vec=195 core s2 expected=1 measured=0.845843
+FAILCHK confirm_handout_c1 k=67 vec=159 core s2 expected=0 measured=0.927833
+FAILCHK confirm_handout_c1 k=67 vec=159 core s3 expected=1 measured=1.54901
+FAILCHK confirm_handout_c1 k=68 vec=323 core s0 expected=0 measured=0.942286
+FAILCHK confirm_handout_c1 k=69 vec=471 core s0 expected=1 measured=1.61321
+FAILCHK confirm_handout_c1 k=69 vec=471 core s2 expected=1 measured=1.11832
+FAILCHK confirm_handout_c1 k=69 vec=471 core c4 expected=1 measured=1.58444
+FAILCHK confirm_handout_c1 k=70 vec=405 core s3 expected=1 measured=0.613604
+FAILCHK confirm_handout_c1 k=70 vec=405 core c4 expected=0 measured=0.250285
+FAILCHK confirm_handout_c1 k=71 vec=308 core s0 expected=0 measured=0.84151
+FAILCHK confirm_handout_c1 k=71 vec=308 core s1 expected=0 measured=0.272902
+FAILCHK confirm_handout_c1 k=71 vec=308 core s2 expected=0 measured=1.77977
+FAILCHK confirm_handout_c1 k=71 vec=308 reg s2 expected=0 measured=1.79993
+FAILCHK confirm_handout_c1 k=71 vec=308 core s3 expected=1 measured=0.308917
+FAILCHK confirm_handout_c1 k=72 vec=29 core s2 expected=1 measured=0.579382
+FAILCHK confirm_handout_c1 k=72 vec=29 core s3 expected=1 measured=0.0148041
+FAILCHK confirm_handout_c1 k=72 vec=29 reg s3 expected=1 measured=1.58697E-05
+FAILCHK confirm_handout_c1 k=75 vec=355 core s0 expected=0 measured=0.846877
+FAILCHK confirm_handout_c1 k=75 vec=355 core s2 expected=0 measured=0.971725
+FAILCHK confirm_handout_c1 k=75 vec=355 core s3 expected=1 measured=0.414995
+FAILCHK confirm_handout_c1 k=76 vec=38 core s1 expected=0 measured=0.469397
+FAILCHK confirm_handout_c1 k=77 vec=35 core s2 expected=1 measured=1.20897
+FAILCHK confirm_handout_c1 k=77 vec=35 core s3 expected=0 measured=0.816086
+FAILCHK confirm_handout_c1 k=78 vec=499 core s3 expected=0 measured=1.268
+FAILCHK confirm_handout_c1 k=78 vec=499 core c4 expected=1 measured=1.34229
+FAILCHK confirm_handout_c1 k=79 vec=64 core s2 expected=1 measured=1.29811
+FAILCHK confirm_handout_c1 k=81 vec=331 core s2 expected=0 measured=0.972932
+FAILCHK confirm_handout_c1 k=81 vec=331 core s3 expected=0 measured=1.58743
+FAILCHK confirm_handout_c1 k=81 vec=331 reg s3 expected=0 measured=1.80001
+FAILCHK confirm_handout_c1 k=81 vec=331 core c4 expected=1 measured=0.355019
+FAILCHK confirm_handout_c1 k=82 vec=104 core s1 expected=1 measured=1.50149
+FAILCHK confirm_handout_c1 k=82 vec=104 core s2 expected=1 measured=1.59699
+FAILCHK confirm_handout_c1 k=82 vec=104 core s3 expected=1 measured=0.123857
+FAILCHK confirm_handout_c1 k=84 vec=214 core s3 expected=0 measured=0.290336
+FAILCHK confirm_handout_c1 k=85 vec=170 core s2 expected=1 measured=1.56203
+FAILCHK confirm_handout_c1 k=86 vec=391 core s2 expected=0 measured=0.425459
+FAILCHK confirm_handout_c1 k=86 vec=391 reg s2 expected=0 measured=1.80001
+FAILCHK confirm_handout_c1 k=86 vec=391 core s3 expected=0 measured=1.62727
+FAILCHK confirm_handout_c1 k=86 vec=391 reg s3 expected=0 measured=1.80001
+FAILCHK confirm_handout_c1 k=86 vec=391 core c4 expected=1 measured=0.041151
+FAILCHK confirm_handout_c1 k=88 vec=363 core s1 expected=1 measured=1.60829
+FAILCHK confirm_handout_c1 k=89 vec=164 core s2 expected=1 measured=0.72411
+FAILCHK confirm_handout_c1 k=89 vec=164 core s3 expected=1 measured=0.539235
+FAILCHK confirm_handout_c1 k=90 vec=344 core s1 expected=1 measured=0.996234
+FAILCHK confirm_handout_c1 k=91 vec=46 core s1 expected=0 measured=0.460933
+FAILCHK confirm_handout_c1 k=91 vec=46 core s2 expected=0 measured=0.785675
+FAILCHK confirm_handout_c1 k=91 vec=46 core s3 expected=0 measured=0.373435
+FAILCHK confirm_handout_c1 k=92 vec=15 core s1 expected=1 measured=1.11437
+FAILCHK confirm_handout_c1 k=92 vec=15 core s2 expected=1 measured=0.633226
+FAILCHK confirm_handout_c1 k=92 vec=15 core s3 expected=1 measured=0.681251
+FAILCHK confirm_handout_c1 k=93 vec=349 core s2 expected=0 measured=0.737484
+FAILCHK confirm_handout_c1 k=94 vec=162 core s2 expected=1 measured=1.57621
+FAILCHK confirm_handout_c1 k=94 vec=162 core s3 expected=1 measured=1.28113
+FAILCHK confirm_handout_c1 k=95 vec=251 core s3 expected=1 measured=1.16209
+FAILCHK confirm_handout_c1 k=96 vec=425 core s0 expected=0 measured=0.842685
+FAILCHK confirm_handout_c1 k=96 vec=425 core s1 expected=0 measured=0.835959
+FAILCHK confirm_handout_c1 k=96 vec=425 core s2 expected=1 measured=0.0199989
+FAILCHK confirm_handout_c1 k=96 vec=425 reg s2 expected=1 measured=9.14986E-07
+FAILCHK confirm_handout_c1 k=96 vec=425 core s3 expected=0 measured=0.416596
+FAILCHK confirm_handout_c1 k=97 vec=131 core s1 expected=1 measured=1.25244
+FAILCHK confirm_handout_c1 k=98 vec=503 core s3 expected=0 measured=0.354613
+FAILCHK confirm_handout_c1 k=99 vec=393 core s0 expected=0 measured=0.815341
+FAILCHK confirm_handout_c1 k=102 vec=247 core c4 expected=1 measured=0.762623
+FAILCHK confirm_handout_c1 k=103 vec=183 core s2 expected=0 measured=1.15649
+FAILCHK confirm_handout_c1 k=103 vec=183 core s3 expected=0 measured=0.370274
+FAILCHK confirm_handout_c1 k=103 vec=183 core c4 expected=1 measured=0.186973
+FAILCHK confirm_handout_c1 k=104 vec=497 core s1 expected=0 measured=1.07
+FAILCHK confirm_handout_c1 k=104 vec=497 core c4 expected=1 measured=0.634915
+FAILCHK confirm_handout_c1 k=105 vec=474 core s0 expected=0 measured=0.89962
+FAILCHK confirm_handout_c1 k=106 vec=343 core s2 expected=1 measured=1.15834
+FAILCHK confirm_handout_c1 k=107 vec=140 core s3 expected=0 measured=0.214466
+FAILCHK confirm_handout_c1 k=109 vec=181 core s2 expected=0 measured=1.02308
+FAILCHK confirm_handout_c1 k=109 vec=181 core s3 expected=0 measured=1.2075
+FAILCHK confirm_handout_c1 k=109 vec=181 core c4 expected=1 measured=1.46724
+FAILCHK confirm_handout_c1 k=111 vec=203 core s2 expected=1 measured=1.2436
+FAILCHK confirm_handout_c1 k=113 vec=280 core s1 expected=1 measured=1.0676
+FAILCHK confirm_handout_c1 k=113 vec=280 core s2 expected=0 measured=1.61949
+FAILCHK confirm_handout_c1 k=113 vec=280 reg s2 expected=0 measured=1.80001
+FAILCHK confirm_handout_c1 k=113 vec=280 core c4 expected=0 measured=1.30723
+FAILCHK confirm_handout_c1 k=114 vec=201 core s1 expected=0 measured=0.828559
+FAILCHK confirm_handout_c1 k=115 vec=350 core s2 expected=1 measured=1.60305
+FAILCHK confirm_handout_c1 k=115 vec=350 core c4 expected=1 measured=0.700742
+FAILCHK confirm_handout_c1 k=116 vec=33 core s1 expected=1 measured=1.15197
+FAILCHK confirm_handout_c1 k=117 vec=269 core s1 expected=1 measured=1.22246
+FAILCHK confirm_handout_c1 k=117 vec=269 core s2 expected=1 measured=0.0131245
+FAILCHK confirm_handout_c1 k=117 vec=269 reg s2 expected=1 measured=1.73292E-05
+FAILCHK confirm_handout_c1 k=117 vec=269 core c4 expected=0 measured=0.741245
+FAILCHK confirm_handout_c1 k=118 vec=111 core s1 expected=0 measured=0.772554
+FAILCHK confirm_handout_c1 k=119 vec=373 core s1 expected=0 measured=0.674586
+FAILCHK confirm_handout_c1 k=119 vec=373 core s2 expected=1 measured=1.45564
+FAILCHK confirm_handout_c1 k=119 vec=373 core s3 expected=1 measured=1.4737
+FAILCHK confirm_handout_c1 k=119 vec=373 core c4 expected=0 measured=0.205779
+FAILCHK confirm_handout_c1 k=120 vec=330 core s3 expected=1 measured=1.06875
+FAILCHK confirm_handout_c1 k=122 vec=108 core s3 expected=0 measured=0.205911
+FAILCHK confirm_handout_c1 k=123 vec=404 core s1 expected=1 measured=1.07266
+FAILCHK confirm_handout_c1 k=123 vec=404 core s2 expected=1 measured=1.1329
+FAILCHK confirm_handout_c1 k=123 vec=404 core s3 expected=1 measured=0.911828
+FAILCHK confirm_handout_c1 k=124 vec=208 core s1 expected=0 measured=0.81707
+FAILCHK confirm_handout_c1 k=125 vec=185 core s2 expected=1 measured=0.694065
+FAILCHK confirm_handout_c1 k=126 vec=428 core s2 expected=1 measured=0.910058
+FAILCHK confirm_handout_c1 k=127 vec=438 core s1 expected=1 measured=1.1806
+FAILCHK confirm_handout_c1 k=127 vec=438 core s2 expected=0 measured=0.472654
+FAILCHK confirm_handout_c1 k=127 vec=438 core c4 expected=1 measured=0.529366
+CHKVEC k=128 vec=423 done
+FUNC_RESULT confirm_handout_c1 checks=1290 failures=216
+Note: Simulation executed from .control section 

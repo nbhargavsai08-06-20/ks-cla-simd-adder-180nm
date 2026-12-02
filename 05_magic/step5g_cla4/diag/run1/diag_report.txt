@@ -1,0 +1,72 @@
+=== k = 5 S2_fwd 1101/0001/1 -> 1001/0110/1, switching Qs: qa2 qb0 qb1 qb2 ; launch (latest) = qb0
+
+variant            s0       s1       s2       s3       c4   tCQ(b0)
+bare           324.20   208.35   485.17   429.96   408.56    132.29
+full           432.54   276.08   666.62   587.03   553.72    185.11
+junc           379.42   243.68   576.58   513.35   478.04    164.08
+pre            324.20   208.35   485.17   429.96   408.56    132.29
+wire           377.20   240.97   575.42   503.53   484.57    153.47
+ko_c2b         432.54   275.14   635.59   587.01   552.04    185.11
+ko_coreint     420.23   252.35   641.57   546.58   531.24    183.60
+ko_g21         432.31   274.96   664.15   587.23   553.01    185.11
+ko_gb1         401.13   301.85   636.64   562.22   523.73    184.25
+ko_gb2         432.22   270.91   666.23   586.04   553.33    185.11
+ko_p21         432.10   273.13   624.63   584.31   520.25    185.11
+ko_pb1         398.90   269.07   637.14   528.87   524.75    185.09
+ko_pb2         432.00   225.70   663.94   577.54   551.36    185.04
+ko_pb3         432.55   274.55   665.52   586.15   553.68    185.11
+ko_qa0         430.18   281.72   664.36   585.77   551.46    184.05
+ko_qb0         415.60   310.04   650.26   576.53   537.31    171.09
+ko_qcin        430.21   275.98   664.79   585.44   552.44    185.11
+ko_s2          432.54   276.08   645.05   586.87   553.33    185.11
+ko_z2          432.54   276.08   641.14   587.03   553.60    185.11
+
+CHECK full s2 tpd = 666.62 ps (Step 5G run2 table: 666.62 ps) -> PASS
+CHECK bare vs pre s2 = 485.17 vs 485.17 ps (diff -0.00)
+
+=== critical chain to s2 (full, back-traced by latest-switching input)
+node   cell                   group    dir | pre                       bare                      junc                      wire                      full                    
+                                           | stage ps / slew ps / #x   stage ps / slew ps / #x   stage ps / slew ps / #x   stage ps / slew ps / #x   stage ps / slew ps / #x 
+qb0    input reg Q            reg        F |    0.00 /  58.35 / 1         0.00 /  58.35 / 1         0.00 /  67.31 / 1         0.00 /  68.20 / 1         0.00 /  77.30 / 1    
+gb1    NAND2 XG1              L0         R |  107.02 / 109.20 / 1       107.02 / 109.20 / 1       121.43 / 122.11 / 1       123.04 / 124.79 / 1       137.53 / 137.85 / 1    
+pb1    OAI21 XP1              L0         F |   98.72 / 110.30 / 1        98.72 / 110.30 / 1       110.24 / 119.52 / 1       117.00 / 128.71 / 1       128.41 / 138.13 / 1    
+p21    NOR2 XP21              prefix     R |   90.28 /  92.24 / 1        90.28 /  92.24 / 1       103.04 / 103.21 / 1       110.39 / 117.76 / 1       123.06 / 128.41 / 1    
+c2b    AOI21 XG20             prefix     F |   82.05 /  76.94 / 1        82.05 /  76.94 / 1       104.04 /  95.01 / 1        99.15 /  92.50 / 1       121.30 / 110.54 / 1    
+z2     XOR2 s2: NOR2          sum        R |   57.10 /  55.94 / 1        57.10 /  55.94 / 1        70.64 /  68.88 / 1        66.92 /  63.72 / 1        80.37 /  77.12 / 1    
+s2     XOR2 s2: AOI21         sum        F |   50.00 /  45.08 / 1        50.00 /  45.08 / 1        67.20 /  59.84 / 1        58.92 /  52.71 / 1        75.94 /  67.71 / 1    
+(first stage = node 50 % minus latest launch qb0 50 %; it is negative/zero when the chain starts on an earlier Q)
+
+=== critical chain to s2 (pre, back-traced by latest-switching input)
+node   cell                   group    dir | pre                       bare                      junc                      wire                      full                    
+                                           | stage ps / slew ps / #x   stage ps / slew ps / #x   stage ps / slew ps / #x   stage ps / slew ps / #x   stage ps / slew ps / #x 
+qb0    input reg Q            reg        F |    0.00 /  58.35 / 1         0.00 /  58.35 / 1         0.00 /  67.31 / 1         0.00 /  68.20 / 1         0.00 /  77.30 / 1    
+gb1    NAND2 XG1              L0         R |  107.02 / 109.20 / 1       107.02 / 109.20 / 1       121.43 / 122.11 / 1       123.04 / 124.79 / 1       137.53 / 137.85 / 1    
+pb1    OAI21 XP1              L0         F |   98.72 / 110.30 / 1        98.72 / 110.30 / 1       110.24 / 119.52 / 1       117.00 / 128.71 / 1       128.41 / 138.13 / 1    
+p21    NOR2 XP21              prefix     R |   90.28 /  92.24 / 1        90.28 /  92.24 / 1       103.04 / 103.21 / 1       110.39 / 117.76 / 1       123.06 / 128.41 / 1    
+c2b    AOI21 XG20             prefix     F |   82.05 /  76.94 / 1        82.05 /  76.94 / 1       104.04 /  95.01 / 1        99.15 /  92.50 / 1       121.30 / 110.54 / 1    
+z2     XOR2 s2: NOR2          sum        R |   57.10 /  55.94 / 1        57.10 /  55.94 / 1        70.64 /  68.88 / 1        66.92 /  63.72 / 1        80.37 /  77.12 / 1    
+s2     XOR2 s2: AOI21         sum        F |   50.00 /  45.08 / 1        50.00 /  45.08 / 1        67.20 /  59.84 / 1        58.92 /  52.71 / 1        75.94 /  67.71 / 1    
+(first stage = node 50 % minus latest launch qb0 50 %; it is negative/zero when the chain starts on an earlier Q)
+
+=== stage-group totals along the full-variant chain (ps): pre L0 205.74, prefix 172.33, sum 107.10; full L0 265.95, prefix 244.36, sum 156.31
+
+=== attribution, s2 tpd (ps)
+pre 485.17 | bare 485.17 | +junction only 91.42 | +wiring only 90.25 | interaction -0.22 | full 666.62 | total 181.45 (+37.4 %)
+
+=== knock-outs: full minus the parasitics (junction + every C) of one net; delta = full - ko
+ko_p21       s2   624.63  delta   41.99 ps  (23.1 % of full-bare)
+ko_c2b       s2   635.59  delta   31.03 ps  (17.1 % of full-bare)
+ko_gb1       s2   636.64  delta   29.97 ps  (16.5 % of full-bare)
+ko_pb1       s2   637.14  delta   29.47 ps  (16.2 % of full-bare)
+ko_z2        s2   641.14  delta   25.48 ps  (14.0 % of full-bare)
+ko_coreint   s2   641.57  delta   25.04 ps  (13.8 % of full-bare)
+ko_s2        s2   645.05  delta   21.57 ps  (11.9 % of full-bare)
+ko_qb0       s2   650.26  delta   16.35 ps  ( 9.0 % of full-bare)
+ko_pb2       s2   663.94  delta    2.67 ps  ( 1.5 % of full-bare)
+ko_g21       s2   664.15  delta    2.47 ps  ( 1.4 % of full-bare)
+ko_qa0       s2   664.36  delta    2.26 ps  ( 1.2 % of full-bare)
+ko_qcin      s2   664.79  delta    1.83 ps  ( 1.0 % of full-bare)
+ko_pb3       s2   665.52  delta    1.10 ps  ( 0.6 % of full-bare)
+ko_gb2       s2   666.23  delta    0.39 ps  ( 0.2 % of full-bare)
+
+RESULT: diag analysis written

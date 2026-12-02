@@ -1,0 +1,21 @@
+FAILCHK base8_pre_sweep_m0_T900 reg k=4 sc7 expect=0 got=1.799938
+FAILCHK base8_pre_sweep_m0_T900 reg k=7 sc7 expect=0 got=1.799863
+FAILCHK base8_pre_sweep_m0_T900 reg k=10 sc7 expect=0 got=1.799737
+FAILCHK base8_pre_sweep_m0_T900 reg k=13 sc7 expect=0 got=1.799625
+FAILCHK base8_pre_sweep_m0_T900 reg k=52 sc5 expect=0 got=1.800002
+FAILCHK base8_pre_sweep_m0_T900 reg k=52 sc7 expect=0 got=1.800002
+FAILCHK base8_pre_sweep_m0_T900 reg k=55 sc5 expect=0 got=1.799572
+FAILCHK base8_pre_sweep_m0_T900 reg k=55 sc7 expect=0 got=1.800009
+FAILCHK base8_pre_sweep_m0_T900 reg k=56 sc7 expect=1 got=-7.458394e-07
+FAILCHK base8_pre_sweep_m0_T900 reg k=61 sc7 expect=0 got=1.800002
+FAILCHK base8_pre_sweep_m0_T900 reg k=64 sc7 expect=1 got=-6.407649e-06
+FAILCHK base8_pre_sweep_m0_T900 reg k=65 sc7 expect=0 got=1.800019
+FAILCHK base8_pre_sweep_m0_T900 reg k=66 sc7 expect=1 got=-2.087525e-07
+FAILCHK base8_pre_sweep_m0_T900 reg k=67 sc5 expect=0 got=1.800474
+FAILCHK base8_pre_sweep_m0_T900 reg k=67 sc7 expect=0 got=1.800031
+FAILCHK base8_pre_sweep_m0_T900 reg k=68 sc7 expect=1 got=1.271674
+FAILCHK base8_pre_sweep_m0_T900 reg k=69 sc5 expect=0 got=1.799886
+FAILCHK base8_pre_sweep_m0_T900 reg k=69 sc7 expect=0 got=1.800011
+FAILCHK base8_pre_sweep_m0_T900 reg k=70 sc7 expect=1 got=-4.186578e-06
+FAILCHK base8_pre_sweep_m0_T900 reg k=71 sc7 expect=0 got=1.800002
+CHECK_RESULT base8_pre_sweep_m0_T900 checks=740 failures=20

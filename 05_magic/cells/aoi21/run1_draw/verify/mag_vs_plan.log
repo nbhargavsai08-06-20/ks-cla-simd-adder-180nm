@@ -1,0 +1,16 @@
+Step 5E aoi21: aoi21.mag vs the approved plan table (1-lambda raster per plane)
+plan: ../../plan/make_aoi21_plan.py | drawn: ../magic/aoi21.mag
+mag header: magic | tech scmos | timestamp 1794163305
+plane well  : drawn area by type (lambda^2) {'nwell': 2394, 'pwell': 1554}; differing squares: 0
+plane active: drawn area by type (lambda^2) {'ndc': 184, 'ndiff': 196, 'nfet': 100, 'nsc': 16, 'pc': 48, 'pdc': 616, 'pdiff': 264, 'pfet': 240, 'poly': 104, 'psc': 16}; differing squares: 0
+plane metal : drawn area by type (lambda^2) {'m1': 863, 'ndc': 184, 'nsc': 16, 'pc': 48, 'pdc': 616, 'psc': 16}; differing squares: 0
+labels in the .mag (name, layer, x1, y1, x2, y2, port index):
+   ('a', 'metal1', 18, 34, 23, 40, 1)
+   ('b', 'metal1', 9, 34, 14, 40, 2)
+   ('c', 'metal1', 27, 34, 32, 40, 3)
+   ('y', 'metal1', 35, 30, 38, 36, 4)
+   ('vdd', 'metal1', 0, 86, 42, 94, 5)
+   ('gnd', 'metal1', 0, 0, 42, 8, 6)
+port order from the .mag indices: a b c y vdd gnd | expected a b c y vdd gnd
+painted extent (lambda): x 0..42, y 0..94 (plan cell 42 x 94 = 31.98 um^2)
+RESULT: PASS, drawn geometry and ports equal the approved aoi21 plan

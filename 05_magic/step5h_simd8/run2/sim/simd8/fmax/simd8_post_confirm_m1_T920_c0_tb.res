@@ -1,0 +1,1 @@
+CHECK_RESULT simd8_post_confirm_m1_T920_c0 checks=1280 failures=0

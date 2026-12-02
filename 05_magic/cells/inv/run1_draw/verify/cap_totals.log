@@ -1,0 +1,24 @@
+Step 5C INV capacitance totals [Meas, Magic extraction, style TSMC0.18um(tsmc18)from:t11b]
+
+Coupling capacitors (.ext aF | ext2spice fF as printed):
+   vdd  - in  :   154.444 aF | 0.15 fF
+   in   - out :    82.476 aF | 0.08 fF
+   gnd  - out :   224.389 aF | 0.22 fF
+   gnd  - in  :   181.680 aF | 0.18 fF
+   vdd  - out :   249.844 aF | 0.25 fF
+
+Node capacitance to substrate (.ext node field), and subcap lines:
+   out :    2.842e-14 aF
+   in  :    5.729e-14 aF
+   gnd :        40.08 aF
+   vdd :         1414 aF
+
+Coupling capacitance attached to each net (.ext aF vs the rounded netlist), plus substrate capacitance:
+   net   .ext coupling aF  netlist fF  rounding diff aF  substrate aF (.ext)
+   out            556.709       0.550            -6.709            2.842e-14
+   in             418.600       0.410            -8.600            5.729e-14
+   gnd            406.069       0.400            -6.069                40.08
+   vdd            404.288       0.400            -4.288                 1414
+
+Output net wiring load seen by the DUT (all caps on "out", .ext): 556.709 aF = 0.5567 fF
+RESULT: OK, 5 coupling caps in .ext, 5 capacitors in the netlist; out total 0.5567 fF

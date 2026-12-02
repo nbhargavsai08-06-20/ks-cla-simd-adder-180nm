@@ -1,0 +1,1568 @@
+timestamp 1794236169
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+node "a_645_11#" 50 0 645 11 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XLS0/out" 44 -7.10543e-15 753 31 pdif 50 30 100 50 0 0 0 0 0 0 0 0 0 0 208 112 0 0 0 0 0 0 0 0 0 0
+node "a_679_63#" 22 0 679 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_653_63#" 22 0 653 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_495_11#" 50 0 495 11 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XLS1/out" 44 -7.10543e-15 603 31 pdif 50 30 100 50 0 0 0 0 0 0 0 0 0 0 208 112 0 0 0 0 0 0 0 0 0 0
+node "a_529_63#" 22 0 529 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_503_63#" 22 0 503 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_345_11#" 50 0 345 11 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XLS2/out" 44 -7.10543e-15 453 31 pdif 50 30 100 50 0 0 0 0 0 0 0 0 0 0 208 112 0 0 0 0 0 0 0 0 0 0
+node "a_379_63#" 22 0 379 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_353_63#" 22 0 353 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_195_11#" 50 0 195 11 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XLS3/out" 44 -7.10543e-15 303 31 pdif 50 30 100 50 0 0 0 0 0 0 0 0 0 0 208 112 0 0 0 0 0 0 0 0 0 0
+node "a_229_63#" 22 0 229 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_203_63#" 22 0 203 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_45_11#" 50 0 45 11 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XLCO/out" 44 -7.10543e-15 153 31 pdif 50 30 100 50 0 0 0 0 0 0 0 0 0 0 208 112 0 0 0 0 0 0 0 0 0 0
+node "a_79_63#" 22 0 79 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_53_63#" 22 0 53 63 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XLS0/in" 253 61.1946 711 31 pdif 50 30 100 50 0 0 0 0 0 0 146 130 0 0 519 224 80 42 0 0 0 0 0 0 0 0
+equiv "XLS0/in" "XRS0/inv_0/out"
+equiv "XLS0/in" "q0"
+node "XRS0/tspc9_0/qb9" 267 -1.37224e-13 672 63 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRS0/tspc9_0/qb9" "XRS0/inv_0/in"
+node "a_661_63#" 359 -8.52651e-14 661 63 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "a_638_73#" 190 -7.10543e-14 638 73 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "XLS1/in" 253 61.1946 561 31 pdif 50 30 100 50 0 0 0 0 0 0 146 130 0 0 519 224 80 42 0 0 0 0 0 0 0 0
+equiv "XLS1/in" "XRS1/inv_0/out"
+equiv "XLS1/in" "q1"
+node "XRS1/tspc9_0/qb9" 267 -1.37224e-13 522 63 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRS1/tspc9_0/qb9" "XRS1/inv_0/in"
+node "a_511_63#" 359 -8.52651e-14 511 63 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "a_488_73#" 190 -7.10543e-14 488 73 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "XLS2/in" 253 61.1946 411 31 pdif 50 30 100 50 0 0 0 0 0 0 146 130 0 0 519 224 80 42 0 0 0 0 0 0 0 0
+equiv "XLS2/in" "XRS2/inv_0/out"
+equiv "XLS2/in" "q2"
+node "XRS2/tspc9_0/qb9" 267 -1.37224e-13 372 63 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRS2/tspc9_0/qb9" "XRS2/inv_0/in"
+node "a_361_63#" 359 -8.52651e-14 361 63 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "a_338_73#" 190 -7.10543e-14 338 73 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "XLS3/in" 253 61.1946 261 31 pdif 50 30 100 50 0 0 0 0 0 0 146 130 0 0 519 224 80 42 0 0 0 0 0 0 0 0
+equiv "XLS3/in" "XRS3/inv_0/out"
+equiv "XLS3/in" "q3"
+node "XRS3/tspc9_0/qb9" 267 -1.37224e-13 222 63 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRS3/tspc9_0/qb9" "XRS3/inv_0/in"
+node "a_211_63#" 359 -8.52651e-14 211 63 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "a_188_73#" 190 -7.10543e-14 188 73 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "XLCO/in" 253 61.1946 111 31 pdif 50 30 100 50 0 0 0 0 0 0 146 130 0 0 519 224 80 42 0 0 0 0 0 0 0 0
+equiv "XLCO/in" "XRCO/inv_0/out"
+equiv "XLCO/in" "qc"
+node "XRCO/tspc9_0/qb9" 267 -1.37224e-13 72 63 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRCO/tspc9_0/qb9" "XRCO/inv_0/in"
+node "a_61_63#" 359 -8.52651e-14 61 63 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "a_38_73#" 190 -7.10543e-14 38 73 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "a_568_105#" 66 2.13163e-14 568 105 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_543_105#" 22 0 543 105 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_467_105#" 22 0 467 105 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_418_105#" 66 2.13163e-14 418 105 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_393_105#" 22 0 393 105 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRS0/tspc9_0/d" 388 -0.6156 583 137 pdif 100 50 220 92 0 0 0 0 0 0 164 164 0 0 519 276 280 132 134 90 0 0 0 0 0 0
+equiv "XRS0/tspc9_0/d" "XS0o/y"
+equiv "XRS0/tspc9_0/d" "s0"
+node "a_575_137#" 50 0 575 137 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_460_137#" 128 -2.84217e-14 460 137 pdc 0 0 440 182 0 0 0 0 0 0 0 0 0 0 356 194 0 0 0 0 0 0 0 0 0 0
+node "a_317_105#" 22 0 317 105 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_275_105#" 22 0 275 105 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_209_105#" 22 0 209 105 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_167_105#" 22 0 167 105 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_125_105#" 22 0 125 105 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_41_105#" 66 2.13163e-14 41 105 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "XRS1/tspc9_0/d" 388 -0.6156 433 137 pdif 100 50 220 92 0 0 0 0 0 0 164 164 0 0 519 276 280 132 134 90 0 0 0 0 0 0
+equiv "XRS1/tspc9_0/d" "XS1o/y"
+equiv "XRS1/tspc9_0/d" "s1"
+node "a_425_137#" 50 0 425 137 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_310_137#" 128 -5.68434e-14 310 137 pdc 0 0 440 182 0 0 0 0 0 0 0 0 0 0 356 194 0 0 0 0 0 0 0 0 0 0
+node "XRS2/tspc9_0/d" 391 -0.6156 283 105 ndif 110 52 200 90 0 0 0 0 0 0 164 164 0 0 507 270 280 132 134 90 0 0 0 0 0 0
+equiv "XRS2/tspc9_0/d" "XS2o/y"
+equiv "XRS2/tspc9_0/d" "s2"
+node "a_268_137#" 128 -2.84217e-14 268 137 pdc 0 0 440 182 0 0 0 0 0 0 0 0 0 0 356 194 0 0 0 0 0 0 0 0 0 0
+node "a_243_137#" 50 0 243 137 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_160_137#" 128 -5.68434e-14 160 137 pdc 0 0 440 182 0 0 0 0 0 0 0 0 0 0 356 194 0 0 0 0 0 0 0 0 0 0
+node "XRS3/tspc9_0/d" 391 -0.6156 133 105 ndif 110 52 200 90 0 0 0 0 0 0 164 164 0 0 507 270 280 132 134 90 0 0 0 0 0 0
+equiv "XRS3/tspc9_0/d" "XS3o/y"
+equiv "XRS3/tspc9_0/d" "s3"
+node "a_118_137#" 128 -2.84217e-14 118 137 pdc 0 0 440 182 0 0 0 0 0 0 0 0 0 0 356 194 0 0 0 0 0 0 0 0 0 0
+node "a_93_137#" 50 0 93 137 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRCO/tspc9_0/d" 388 -8.07132e-13 42 55 pc 100 50 220 92 0 0 0 0 0 0 164 164 0 0 494 266 280 132 140 94 0 0 0 0 0 0
+equiv "XRCO/tspc9_0/d" "XG40/y"
+equiv "XRCO/tspc9_0/d" "c4"
+node "a_48_137#" 50 0 48 137 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XS0n/y" 350 3.11751e-13 543 137 pdif 100 50 120 52 0 0 0 0 0 0 171 166 0 0 300 162 170 88 131 88 0 0 0 0 0 0
+equiv "XS0n/y" "XS0o/c"
+equiv "XS0n/y" "x0"
+node "XS1o/c" 350 6.21725e-14 393 137 pdif 100 50 120 52 0 0 0 0 0 0 171 166 0 0 275 152 145 78 170 114 0 0 0 0 0 0
+equiv "XS1o/c" "XS1n/y"
+equiv "XS1o/c" "x1"
+node "XS2n/y" 370 1.42941e-13 243 105 ndif 60 32 200 90 0 0 0 0 0 0 171 166 0 0 365 196 150 80 164 110 0 0 0 0 0 0
+equiv "XS2n/y" "XS2o/c"
+equiv "XS2n/y" "z2"
+node "XG20/y" 690 -1.56852e-12 249 102 p 110 52 200 90 0 0 0 0 0 0 357 336 0 0 455 256 215 116 750 498 0 0 0 0 0 0
+equiv "XG20/y" "XS2n/a"
+equiv "XG20/y" "XS2o/a"
+equiv "XG20/y" "c2b"
+node "XS3n/y" 370 -1.83187e-15 93 105 ndif 60 32 200 90 0 0 0 0 0 0 171 166 0 0 375 200 145 78 158 106 0 0 0 0 0 0
+equiv "XS3n/y" "XS3o/c"
+equiv "XS3n/y" "z3"
+node "XG30/y" 690 -5.0544 99 102 p 110 52 200 90 0 0 0 0 0 0 357 336 0 0 521 282 365 176 675 448 0 0 0 0 0 0
+equiv "XG30/y" "XS3n/a"
+equiv "XG30/y" "XS3o/a"
+equiv "XG30/y" "c3b"
+node "XG41/y" 387 9.68114e-14 62 102 p 110 52 200 90 0 0 0 0 0 0 171 166 0 0 418 232 225 110 350 234 0 0 0 0 0 0
+equiv "XG41/y" "XG40/c"
+equiv "XG41/y" "g41b"
+node "XP41/y" 353 1.11466e-13 53 129 pm12c 100 50 120 52 0 0 0 0 0 0 171 166 0 0 315 168 170 88 503 336 0 0 0 0 0 0
+equiv "XP41/y" "XG40/a"
+equiv "XP41/y" "p41b"
+node "a_617_199#" 50 0 617 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_575_199#" 50 0 575 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_509_199#" 50 0 509 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XG10/y" 923 5.01554e-12 322 129 pm12c 100 50 220 92 0 0 0 0 0 0 488 462 0 0 553 306 680 312 940 622 0 0 0 0 0 0
+equiv "XG10/y" "XS1o/a"
+equiv "XG10/y" "XS1n/a"
+equiv "XG10/y" "XG30/a"
+equiv "XG10/y" "g10"
+node "a_610_251#" 66 3.55271e-14 610 251 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_568_251#" 66 2.13163e-14 568 251 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_543_251#" 22 0 543 251 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_467_199#" 50 0 467 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_425_199#" 50 0 425 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_359_199#" 50 0 359 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XP21/y" 601 5.78471e-12 202 128 p 60 32 200 90 0 0 0 0 0 0 317 296 0 0 452 240 750 330 981 652 0 0 0 0 0 0
+equiv "XP21/y" "XG20/a"
+equiv "XP21/y" "XP41/b"
+equiv "XP21/y" "p21"
+node "XG21/y" 701 3.1064e-12 172 129 pm12c 100 50 220 92 0 0 0 0 0 0 342 332 0 0 481 268 585 264 972 646 0 0 0 0 0 0
+equiv "XG21/y" "XG20/c"
+equiv "XG21/y" "XG41/a"
+equiv "XG21/y" "g21"
+node "a_460_251#" 66 3.55271e-14 460 251 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_418_251#" 66 2.13163e-14 418 251 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_393_251#" 22 0 393 251 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_317_199#" 50 0 317 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_275_199#" 50 0 275 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_209_199#" 50 0 209 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XP32/y" 376 -1.112e-12 314 129 pc 60 32 200 90 0 0 0 0 0 0 164 164 0 0 420 218 400 180 188 126 0 0 0 0 0 0
+equiv "XP32/y" "XG30/b"
+equiv "XP32/y" "p32"
+node "XG32/y" 382 -1.65645e-12 325 199 pdif 100 50 220 92 0 0 0 0 0 0 171 166 0 0 549 288 400 180 65 44 0 0 0 0 0 0
+equiv "XG32/y" "XG30/c"
+equiv "XG32/y" "g32"
+node "a_310_251#" 66 3.55271e-14 310 251 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_268_251#" 66 2.13163e-14 268 251 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_243_251#" 22 0 243 251 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_167_199#" 50 0 167 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_125_199#" 50 0 125 199 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XP43/y" 599 -3.19123e-12 164 129 pc 60 32 200 90 0 0 0 0 0 0 310 294 0 0 477 250 450 210 237 156 0 0 0 0 0 0
+equiv "XP43/y" "XP41/a"
+equiv "XP43/y" "XG41/b"
+equiv "XP43/y" "p43"
+node "XG43/y" 382 -5.2669e-13 175 199 pdif 100 50 220 92 0 0 0 0 0 0 171 166 0 0 549 288 400 180 65 44 0 0 0 0 0 0
+equiv "XG43/y" "XG41/c"
+equiv "XG43/y" "g43"
+node "a_160_251#" 66 3.55271e-14 160 251 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_118_251#" 66 2.13163e-14 118 251 ndc 220 102 0 0 0 0 0 0 0 0 0 0 0 0 196 114 0 0 0 0 0 0 0 0 0 0
+node "a_93_251#" 22 0 93 251 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XCI/out" 681 -1.8468 45 129 pc 50 30 100 50 0 0 0 0 0 0 328 328 0 0 419 218 675 300 1905 1268 0 0 0 0 0 0
+equiv "XCI/out" "XG10/b"
+equiv "XCI/out" "XG40/b"
+equiv "XCI/out" "cinb"
+node "XG10/a" 1225 -3.6936 502 242 p 100 50 220 92 0 0 0 0 0 0 667 630 0 0 600 334 1290 566 440 286 0 0 0 0 0 0
+equiv "XG10/a" "XP1/y"
+equiv "XG10/a" "XP21/b"
+equiv "XG10/a" "XS0n/b"
+equiv "XG10/a" "XS0o/b"
+equiv "XG10/a" "pb1"
+node "XG10/c" 981 -1.59206e-12 464 243 pc 100 50 120 52 0 0 0 0 0 0 506 496 0 0 400 222 305 162 574 378 0 0 0 0 0 0
+equiv "XG10/c" "XG1/y"
+equiv "XG10/c" "XP1/c"
+equiv "XG10/c" "XG21/b"
+equiv "XG10/c" "gb1"
+node "XP21/a" 1526 -3.6936 352 242 p 100 50 220 92 0 0 0 0 0 0 853 800 0 0 677 362 1360 604 600 390 0 0 0 0 0 0
+equiv "XP21/a" "XG21/a"
+equiv "XP21/a" "XP2/y"
+equiv "XP21/a" "XP32/b"
+equiv "XP21/a" "XS1o/b"
+equiv "XP21/a" "XS1n/b"
+equiv "XP21/a" "pb2"
+node "XG21/c" 981 -2.57527e-12 314 243 pc 100 50 120 52 0 0 0 0 0 0 506 496 0 0 390 204 390 196 574 378 0 0 0 0 0 0
+equiv "XG21/c" "XP2/c"
+equiv "XG21/c" "XG2/y"
+equiv "XG21/c" "XG32/b"
+equiv "XG21/c" "gb2"
+node "XP32/a" 1603 -3.6936 202 242 p 100 50 220 92 0 0 0 0 0 0 893 840 0 0 662 368 1435 634 600 390 0 0 0 0 0 0
+equiv "XP32/a" "XG32/a"
+equiv "XP32/a" "XP3/y"
+equiv "XP32/a" "XP43/b"
+equiv "XP32/a" "XS2n/b"
+equiv "XP32/a" "XS2o/b"
+equiv "XP32/a" "pb3"
+node "XG43/a" 1302 -3.6936 86 128 p 100 50 220 92 0 0 0 0 0 0 707 670 0 0 600 334 1290 566 488 318 0 0 0 0 0 0
+equiv "XG43/a" "XP43/a"
+equiv "XG43/a" "XP4/y"
+equiv "XG43/a" "XS3n/b"
+equiv "XG43/a" "XS3o/b"
+equiv "XG43/a" "pb4"
+node "XG3/y" 981 -1.73817e-12 164 243 pc 100 50 120 52 0 0 0 0 0 0 506 496 0 0 400 222 305 162 574 378 0 0 0 0 0 0
+equiv "XG3/y" "XG32/c"
+equiv "XG3/y" "XP3/c"
+equiv "XG3/y" "XG43/b"
+equiv "XG3/y" "gb3"
+node "XG43/c" 662 -2.85993e-13 93 219 pdif 100 50 120 52 0 0 0 0 0 0 342 332 0 0 305 174 255 132 306 202 0 0 0 0 0 0
+equiv "XG43/c" "XG4/y"
+equiv "XG43/c" "XP4/c"
+equiv "XG43/c" "gb4"
+node "a_643_293#" 22 0 643 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_617_293#" 22 0 617 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRCI/inv_0/out" 1111 -2.4624 464 129 pc 50 30 100 50 0 0 0 0 0 0 627 590 0 0 447 246 1600 690 695 456 0 0 0 0 0 0
+equiv "XRCI/inv_0/out" "XCI/in"
+equiv "XRCI/inv_0/out" "XS0n/a"
+equiv "XRCI/inv_0/out" "XS0o/a"
+equiv "XRCI/inv_0/out" "XG20/b"
+equiv "XRCI/inv_0/out" "qcin"
+node "a_533_293#" 22 0 533 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_507_293#" 22 0 507 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRCI/tspc9_0/qb9" 267 1.42109e-14 636 293 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRCI/tspc9_0/qb9" "XRCI/inv_0/in"
+node "a_602_293#" 190 -4.61853e-14 602 293 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "a_609_325#" 50 0 609 325 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRB0/inv_0/out" 569 -1.8468 536 242 p 50 30 100 50 0 0 0 0 0 0 310 294 0 0 325 178 485 214 140 94 0 0 0 0 0 0
+equiv "XRB0/inv_0/out" "XG1/b"
+equiv "XRB0/inv_0/out" "XP1/b"
+equiv "XRB0/inv_0/out" "qb0"
+node "a_383_293#" 22 0 383 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_357_293#" 22 0 357 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRB0/tspc9_0/qb9" 267 1.42109e-14 526 293 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRB0/tspc9_0/qb9" "XRB0/inv_0/in"
+node "a_492_293#" 190 -1.77636e-14 492 293 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "a_499_325#" 50 0 499 325 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRB1/inv_0/out" 569 -1.8468 386 242 p 50 30 100 50 0 0 0 0 0 0 310 294 0 0 325 178 485 214 140 94 0 0 0 0 0 0
+equiv "XRB1/inv_0/out" "XP2/b"
+equiv "XRB1/inv_0/out" "XG2/b"
+equiv "XRB1/inv_0/out" "qb1"
+node "a_233_293#" 22 0 233 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_207_293#" 22 0 207 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRB1/tspc9_0/qb9" 267 1.42109e-14 376 293 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRB1/tspc9_0/qb9" "XRB1/inv_0/in"
+node "a_342_293#" 190 -1.77636e-14 342 293 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "a_349_325#" 50 0 349 325 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRB2/inv_0/out" 569 -1.8468 236 242 p 50 30 100 50 0 0 0 0 0 0 310 294 0 0 325 178 485 214 140 94 0 0 0 0 0 0
+equiv "XRB2/inv_0/out" "XG3/b"
+equiv "XRB2/inv_0/out" "XP3/b"
+equiv "XRB2/inv_0/out" "qb2"
+node "a_83_293#" 22 0 83 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_57_293#" 22 0 57 293 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRB2/tspc9_0/qb9" 267 1.42109e-14 226 293 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRB2/tspc9_0/qb9" "XRB2/inv_0/in"
+node "a_192_293#" 190 -1.77636e-14 192 293 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "a_199_325#" 50 0 199 325 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRB3/inv_0/out" 569 -1.8468 86 242 p 50 30 100 50 0 0 0 0 0 0 310 294 0 0 325 178 440 196 140 94 0 0 0 0 0 0
+equiv "XRB3/inv_0/out" "XG4/b"
+equiv "XRB3/inv_0/out" "XP4/b"
+equiv "XRB3/inv_0/out" "qb3"
+node "XRB3/tspc9_0/qb9" 267 1.42109e-14 76 293 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRB3/tspc9_0/qb9" "XRB3/inv_0/in"
+node "a_42_293#" 190 -1.3145e-13 42 293 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "a_49_325#" 50 0 49 325 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_625_293#" 359 -6.57252e-14 625 293 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "XRCI/tspc9_0/d" 303 26.1 606 317 pc 0 0 0 0 0 0 0 0 0 0 164 164 0 0 208 98 595 248 0 0 0 0 0 0 0 0
+equiv "XRCI/tspc9_0/d" "cin"
+node "a_515_293#" 359 -6.57252e-14 515 293 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "XRB0/tspc9_0/d" 303 24.2532 496 317 pc 0 0 0 0 0 0 0 0 0 0 164 164 0 0 55 32 765 316 0 0 0 0 0 0 0 0
+equiv "XRB0/tspc9_0/d" "b0"
+node "a_365_293#" 359 -6.57252e-14 365 293 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "XRB1/tspc9_0/d" 303 24.2532 346 317 pc 0 0 0 0 0 0 0 0 0 0 164 164 0 0 55 32 765 316 0 0 0 0 0 0 0 0
+equiv "XRB1/tspc9_0/d" "b1"
+node "a_215_293#" 359 -6.57252e-14 215 293 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "XRB2/tspc9_0/d" 303 24.2532 196 317 pc 0 0 0 0 0 0 0 0 0 0 164 164 0 0 55 32 765 316 0 0 0 0 0 0 0 0
+equiv "XRB2/tspc9_0/d" "b2"
+node "a_65_293#" 359 -6.57252e-14 65 293 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "XRB3/tspc9_0/d" 303 24.2532 46 317 pc 0 0 0 0 0 0 0 0 0 0 164 164 0 0 55 32 765 316 0 0 0 0 0 0 0 0
+equiv "XRB3/tspc9_0/d" "b3"
+node "a_508_387#" 50 0 508 387 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRA0/inv_0/out" 566 -1.03428e-12 549 216 p 50 30 100 50 0 0 0 0 0 0 317 296 0 0 401 210 885 374 114 70 0 0 0 0 0 0
+equiv "XRA0/inv_0/out" "XG1/a"
+equiv "XRA0/inv_0/out" "XP1/a"
+equiv "XRA0/inv_0/out" "qa0"
+node "a_542_439#" 22 0 542 439 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_516_439#" 22 0 516 439 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_358_387#" 50 0 358 387 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRA1/inv_0/out" 566 -8.07354e-13 399 216 p 50 30 100 50 0 0 0 0 0 0 317 296 0 0 401 210 840 356 114 70 0 0 0 0 0 0
+equiv "XRA1/inv_0/out" "XP2/a"
+equiv "XRA1/inv_0/out" "XG2/a"
+equiv "XRA1/inv_0/out" "qa1"
+node "a_392_439#" 22 0 392 439 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_366_439#" 22 0 366 439 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_208_387#" 50 0 208 387 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRA2/inv_0/out" 566 -2.38476e-13 249 216 p 50 30 100 50 0 0 0 0 0 0 317 296 0 0 401 210 885 374 114 70 0 0 0 0 0 0
+equiv "XRA2/inv_0/out" "XG3/a"
+equiv "XRA2/inv_0/out" "XP3/a"
+equiv "XRA2/inv_0/out" "qa2"
+node "a_242_439#" 22 0 242 439 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_216_439#" 22 0 216 439 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_58_387#" 50 0 58 387 pdif 0 0 240 92 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRA3/inv_0/out" 566 -1.03473e-12 99 216 p 50 30 100 50 0 0 0 0 0 0 317 296 0 0 401 210 840 356 114 70 0 0 0 0 0 0
+equiv "XRA3/inv_0/out" "XG4/a"
+equiv "XRA3/inv_0/out" "XP4/a"
+equiv "XRA3/inv_0/out" "qa3"
+node "a_92_439#" 22 0 92 439 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_66_439#" 22 0 66 439 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "XRA0/tspc9_0/qb9" 267 -1.37224e-13 535 439 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRA0/tspc9_0/qb9" "XRA0/inv_0/in"
+node "a_524_439#" 359 -8.52651e-14 524 439 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "a_501_449#" 190 -7.10543e-14 501 449 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "XRA0/tspc9_0/d" 301 24.2532 505 431 pc 0 0 0 0 0 0 0 0 0 0 164 164 0 0 68 40 175 80 0 0 0 0 0 0 0 0
+equiv "XRA0/tspc9_0/d" "a0"
+node "XRA1/tspc9_0/qb9" 267 -1.37224e-13 385 439 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRA1/tspc9_0/qb9" "XRA1/inv_0/in"
+node "a_374_439#" 359 -8.52651e-14 374 439 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "a_351_449#" 190 -7.10543e-14 351 449 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "XRA1/tspc9_0/d" 301 24.2532 355 431 pc 0 0 0 0 0 0 0 0 0 0 164 164 0 0 68 40 175 80 0 0 0 0 0 0 0 0
+equiv "XRA1/tspc9_0/d" "a1"
+node "XRA2/tspc9_0/qb9" 267 -1.37224e-13 235 439 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRA2/tspc9_0/qb9" "XRA2/inv_0/in"
+node "a_224_439#" 359 -8.52651e-14 224 439 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "a_201_449#" 190 -7.10543e-14 201 449 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "XRA2/tspc9_0/d" 301 24.2532 205 431 pc 0 0 0 0 0 0 0 0 0 0 164 164 0 0 68 40 175 80 0 0 0 0 0 0 0 0
+equiv "XRA2/tspc9_0/d" "a2"
+node "XRA3/tspc9_0/qb9" 267 -1.37224e-13 85 439 ndc 100 50 100 50 0 0 0 0 0 0 146 130 0 0 395 232 0 0 0 0 0 0 0 0 0 0
+equiv "XRA3/tspc9_0/qb9" "XRA3/inv_0/in"
+node "a_74_439#" 359 -8.52651e-14 74 439 ndif 100 50 100 50 0 0 0 0 0 0 164 164 0 0 344 212 0 0 0 0 0 0 0 0 0 0
+node "a_51_449#" 190 -7.10543e-14 51 449 ndc 50 30 200 90 0 0 0 0 0 0 68 68 0 0 351 190 0 0 0 0 0 0 0 0 0 0
+node "XRA3/tspc9_0/d" 301 24.2532 55 431 pc 0 0 0 0 0 0 0 0 0 0 164 164 0 0 68 40 175 80 0 0 0 0 0 0 0 0
+equiv "XRA3/tspc9_0/d" "a3"
+node "XRA0/tspc9_0/clk" 10483 531.274 51 8 p 0 0 0 0 0 0 0 0 0 0 5432 5432 0 0 770 448 3283 1410 11094 3734 0 0 0 0 0 0
+equiv "XRA0/tspc9_0/clk" "XRA1/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRA2/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRA3/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRCI/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRB0/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRB1/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRB2/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRB3/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRS0/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRS1/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRS2/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRS3/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "XRCO/tspc9_0/clk"
+equiv "XRA0/tspc9_0/clk" "clk"
+node "XLS0/vdd" 20738 7264.58 140 0 nw 80 80 500 250 6840 810 0 0 0 0 0 0 0 0 1820 750 340 230 3820 1538 0 0 0 0 0 0
+equiv "XLS0/vdd" "XLS1/vdd"
+equiv "XLS0/vdd" "XLS2/vdd"
+equiv "XLS0/vdd" "XLS3/vdd"
+equiv "XLS0/vdd" "XLCO/vdd"
+equiv "XLS0/vdd" "vddl"
+node "XRS0/tspc9_0/vdd" 18746 26657.1 32 0 nw 160 160 2100 960 25650 1470 0 0 0 0 0 0 0 0 5780 2070 325 180 6112 1544 0 0 0 0 0 0
+equiv "XRS0/tspc9_0/vdd" "XRS0/inv_0/vdd"
+equiv "XRS0/tspc9_0/vdd" "XRS1/tspc9_0/vdd"
+equiv "XRS0/tspc9_0/vdd" "XRS1/inv_0/vdd"
+equiv "XRS0/tspc9_0/vdd" "XRS2/tspc9_0/vdd"
+equiv "XRS0/tspc9_0/vdd" "XRS2/inv_0/vdd"
+equiv "XRS0/tspc9_0/vdd" "XRS3/tspc9_0/vdd"
+equiv "XRS0/tspc9_0/vdd" "XRS3/inv_0/vdd"
+equiv "XRS0/tspc9_0/vdd" "XRCO/tspc9_0/vdd"
+equiv "XRS0/tspc9_0/vdd" "XRCO/inv_0/vdd"
+equiv "XRS0/tspc9_0/vdd" "vddo"
+node "XCI/vdd" 9940 90259.3 0 131 nw 464 464 7000 3200 89832 1804 0 0 0 0 0 0 0 0 19692 5150 96 44 0 0 0 0 0 0 0 0
+equiv "XCI/vdd" "XG10/vdd"
+equiv "XCI/vdd" "XG1/vdd"
+equiv "XCI/vdd" "XP1/vdd"
+equiv "XCI/vdd" "XP21/vdd"
+equiv "XCI/vdd" "XG21/vdd"
+equiv "XCI/vdd" "XP2/vdd"
+equiv "XCI/vdd" "XG2/vdd"
+equiv "XCI/vdd" "XP32/vdd"
+equiv "XCI/vdd" "XG3/vdd"
+equiv "XCI/vdd" "XG32/vdd"
+equiv "XCI/vdd" "XP3/vdd"
+equiv "XCI/vdd" "XG43/vdd"
+equiv "XCI/vdd" "XP43/vdd"
+equiv "XCI/vdd" "XG4/vdd"
+equiv "XCI/vdd" "XP4/vdd"
+equiv "XCI/vdd" "XS0n/vdd"
+equiv "XCI/vdd" "XS0o/vdd"
+equiv "XCI/vdd" "XS1o/vdd"
+equiv "XCI/vdd" "XG20/vdd"
+equiv "XCI/vdd" "XS1n/vdd"
+equiv "XCI/vdd" "XS2n/vdd"
+equiv "XCI/vdd" "XG30/vdd"
+equiv "XCI/vdd" "XS2o/vdd"
+equiv "XCI/vdd" "XP41/vdd"
+equiv "XCI/vdd" "XG41/vdd"
+equiv "XCI/vdd" "XG40/vdd"
+equiv "XCI/vdd" "XS3n/vdd"
+equiv "XCI/vdd" "XS3o/vdd"
+equiv "XCI/vdd" "vddc"
+node "XRA0/tspc9_0/vdd" 8372 90259.3 0 319 nw 288 288 3780 1728 89832 1804 0 0 0 0 0 0 0 0 16532 3570 96 44 0 0 0 0 0 0 0 0
+equiv "XRA0/tspc9_0/vdd" "XRA0/inv_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRA1/tspc9_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRA1/inv_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRA2/tspc9_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRA2/inv_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRA3/tspc9_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRA3/inv_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRCI/tspc9_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRCI/inv_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRB0/tspc9_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRB0/inv_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRB1/tspc9_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRB1/inv_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRB2/tspc9_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRB2/inv_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRB3/tspc9_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "XRB3/inv_0/vdd"
+equiv "XRA0/tspc9_0/vdd" "vddi"
+node "XRA0/tspc9_0/gnd" 4966 953.256 0 57 pw 7210 3650 992 992 0 0 0 0 145780 5098 0 0 0 0 37168 7632 6144 1568 0 0 0 0 0 0 0 0
+equiv "XRA0/tspc9_0/gnd" "XRA0/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRA1/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRA1/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRA2/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRA2/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRA3/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRA3/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRCI/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRCI/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRB0/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRB0/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRB1/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRB1/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRB2/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRB2/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRB3/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRB3/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XCI/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG10/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG1/gnd"
+equiv "XRA0/tspc9_0/gnd" "XP1/gnd"
+equiv "XRA0/tspc9_0/gnd" "XP21/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG21/gnd"
+equiv "XRA0/tspc9_0/gnd" "XP2/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG2/gnd"
+equiv "XRA0/tspc9_0/gnd" "XP32/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG3/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG32/gnd"
+equiv "XRA0/tspc9_0/gnd" "XP3/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG43/gnd"
+equiv "XRA0/tspc9_0/gnd" "XP43/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG4/gnd"
+equiv "XRA0/tspc9_0/gnd" "XP4/gnd"
+equiv "XRA0/tspc9_0/gnd" "XLS0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XLS1/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRS0/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRS0/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XS0n/gnd"
+equiv "XRA0/tspc9_0/gnd" "XS0o/gnd"
+equiv "XRA0/tspc9_0/gnd" "XLS2/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRS1/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRS1/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XS1o/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG20/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRS2/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRS2/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XS1n/gnd"
+equiv "XRA0/tspc9_0/gnd" "XLS3/gnd"
+equiv "XRA0/tspc9_0/gnd" "XS2n/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG30/gnd"
+equiv "XRA0/tspc9_0/gnd" "XS2o/gnd"
+equiv "XRA0/tspc9_0/gnd" "XLCO/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRS3/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRS3/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XP41/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG41/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRCO/tspc9_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XRCO/inv_0/gnd"
+equiv "XRA0/tspc9_0/gnd" "XG40/gnd"
+equiv "XRA0/tspc9_0/gnd" "XS3n/gnd"
+equiv "XRA0/tspc9_0/gnd" "XS3o/gnd"
+equiv "XRA0/tspc9_0/gnd" "gnd"
+cap "a_575_137#" "XRCI/inv_0/out" 3.578
+cap "XCI/out" "XRA2/inv_0/out" 2.746
+cap "XCI/vdd" "a_160_137#" 944.157
+cap "a_568_105#" "XRA0/tspc9_0/gnd" 511.737
+cap "XRB3/inv_0/out" "XCI/out" 2.746
+cap "XRB2/inv_0/out" "XCI/out" 2.746
+cap "XRA0/tspc9_0/clk" "XRA2/tspc9_0/qb9" 169.622
+cap "XLS0/vdd" "a_195_11#" 5.922
+cap "a_125_105#" "XP41/y" 3.885
+cap "XRA0/tspc9_0/clk" "a_188_73#" 192.505
+cap "XRA0/tspc9_0/clk" "XRB3/tspc9_0/d" 284.12
+cap "XG32/y" "a_310_137#" 1.214
+cap "XRA3/inv_0/out" "XCI/out" 2.746
+cap "XP41/y" "XRCO/tspc9_0/d" 63.9336
+cap "XG32/y" "XCI/out" 101.816
+cap "XP21/y" "XG30/y" 356.813
+cap "XRCI/inv_0/out" "XG10/y" 49.476
+cap "XRA0/tspc9_0/clk" "XRS0/tspc9_0/vdd" 3377.17
+cap "XG10/c" "a_610_251#" 164.754
+cap "a_310_251#" "XRA0/tspc9_0/gnd" 511.737
+cap "XRS0/tspc9_0/d" "XLS1/in" 16.1
+cap "XP41/y" "a_41_105#" 321.811
+cap "XRA0/tspc9_0/clk" "a_501_449#" 192.169
+cap "XCI/vdd" "XG43/a" 4064.29
+cap "XRCI/inv_0/out" "a_568_105#" 132.189
+cap "XG43/a" "a_118_137#" 642.831
+cap "XRA1/tspc9_0/qb9" "XRA0/tspc9_0/clk" 169.622
+cap "XLS0/vdd" "XLS1/in" 292.32
+cap "XG20/y" "a_418_105#" 95.7726
+cap "a_338_73#" "XRS2/tspc9_0/d" 155.263
+cap "XG20/y" "XP32/y" 2.746
+cap "XRA0/tspc9_0/clk" "XRB0/tspc9_0/d" 284.12
+cap "XRB2/tspc9_0/d" "XRA0/tspc9_0/gnd" 652.66
+cap "a_65_293#" "XRA0/tspc9_0/vdd" 645.072
+cap "XRA0/tspc9_0/clk" "a_524_439#" 671.935
+cap "a_366_439#" "a_351_449#" 30.8445
+cap "a_268_251#" "XRA2/inv_0/out" 370.559
+cap "XRA0/tspc9_0/vdd" "XRA1/inv_0/out" 1469.5
+cap "XP43/y" "XG21/y" 285.626
+cap "XG43/a" "XRB3/inv_0/out" 5.028
+cap "XRA0/tspc9_0/gnd" "XG21/y" 434.557
+cap "XG43/a" "XRB2/inv_0/out" 63.4603
+cap "XRA0/tspc9_0/clk" "XRCO/tspc9_0/d" 78.3176
+cap "XP41/y" "XCI/out" 138.152
+cap "a_268_251#" "XRB2/inv_0/out" 429.729
+cap "XP43/y" "XRA0/tspc9_0/gnd" 652.568
+cap "a_74_439#" "XRA0/tspc9_0/gnd" 195.489
+cap "XRA0/tspc9_0/clk" "a_345_11#" 6.552
+cap "a_160_251#" "XRA0/tspc9_0/gnd" 511.737
+cap "a_211_63#" "XRS3/tspc9_0/qb9" 592.68
+cap "XP32/y" "XG21/c" 47.8128
+cap "XRA3/inv_0/out" "XRA3/tspc9_0/qb9" 82.476
+cap "XG43/y" "XG30/y" 0.464
+cap "XG43/a" "XRA3/inv_0/out" 18.774
+cap "XRA0/tspc9_0/clk" "XRB1/tspc9_0/d" 284.12
+cap "XP32/a" "XCI/vdd" 4781.26
+cap "XRA0/tspc9_0/gnd" "XLS2/out" 224.389
+cap "XG10/y" "XS0n/y" 49.9508
+cap "XCI/vdd" "XG10/c" 1181.83
+cap "a_418_105#" "XG10/y" 132.189
+cap "XG10/y" "XP32/y" 355.586
+cap "XRA0/tspc9_0/gnd" "XRCI/tspc9_0/qb9" 315.886
+cap "XRA0/tspc9_0/vdd" "a_224_439#" 645.072
+cap "XP32/a" "XS2n/y" 157.889
+cap "a_568_105#" "XS0n/y" 133.984
+cap "XP32/a" "XRA2/inv_0/out" 19.238
+cap "a_93_251#" "XG43/c" 24.9175
+cap "XRCI/inv_0/out" "XG21/y" 77.179
+cap "XCI/vdd" "XS1o/c" 850.265
+cap "XRA0/tspc9_0/vdd" "a_515_293#" 645.072
+cap "XG43/y" "XG3/y" 74.7786
+cap "a_215_293#" "XRB2/tspc9_0/qb9" 592.68
+cap "XCI/vdd" "XG41/y" 405.608
+cap "XRA0/tspc9_0/gnd" "XRA2/tspc9_0/qb9" 315.886
+cap "XP21/y" "a_393_105#" 4.662
+cap "XP32/a" "XRB2/inv_0/out" 5.492
+cap "XRCI/inv_0/out" "XRA0/tspc9_0/gnd" 1761.45
+cap "XG10/a" "a_617_199#" 17.674
+cap "XLS3/in" "XRS2/tspc9_0/d" 16.1
+cap "XRA0/tspc9_0/gnd" "a_188_73#" 387.964
+cap "XRA0/tspc9_0/gnd" "XRB3/tspc9_0/d" 652.66
+cap "a_617_199#" "XCI/out" 4.662
+cap "XRS1/tspc9_0/qb9" "XRA0/tspc9_0/clk" 183.685
+cap "XRA1/inv_0/out" "a_418_251#" 321.891
+cap "XG21/c" "XCI/out" 8.238
+cap "a_310_137#" "XG10/y" 437.682
+cap "XG10/a" "XG10/y" 539.333
+cap "XP32/a" "XG32/y" 334.881
+cap "XRA0/tspc9_0/clk" "XRB1/inv_0/out" 47.2668
+cap "XG43/a" "XP41/y" 5.492
+cap "XG10/y" "XCI/out" 112.733
+cap "XG21/c" "XRB1/inv_0/out" 336.306
+cap "XRCI/inv_0/out" "XRCI/tspc9_0/qb9" 225.495
+cap "XRA0/tspc9_0/clk" "XRB1/tspc9_0/qb9" 183.685
+cap "a_365_293#" "a_342_293#" 113.404
+cap "XRB0/inv_0/out" "XRA0/inv_0/out" 556.947
+cap "XRS2/tspc9_0/qb9" "XLS2/in" 82.476
+cap "a_211_63#" "XLS0/vdd" 65.533
+cap "XG10/a" "a_568_105#" 163.118
+cap "XRA0/tspc9_0/gnd" "a_501_449#" 387.964
+cap "a_492_293#" "a_515_293#" 113.404
+cap "XRA1/tspc9_0/qb9" "XRA0/tspc9_0/gnd" 315.886
+cap "XCI/vdd" "XP21/a" 5271.66
+cap "XRA0/tspc9_0/gnd" "XRB0/tspc9_0/d" 652.66
+cap "a_45_11#" "XLS0/vdd" 5.922
+cap "XRB2/tspc9_0/qb9" "XRB2/inv_0/out" 82.476
+cap "a_602_293#" "a_617_293#" 30.8445
+cap "XRS3/tspc9_0/d" "XLS0/vdd" 3.958
+cap "XS3n/y" "XG43/a" 157.889
+cap "XRA0/tspc9_0/vdd" "a_342_293#" 138.095
+cap "XRA0/tspc9_0/gnd" "a_524_439#" 195.489
+cap "XG10/a" "a_575_199#" 4.662
+cap "XG21/y" "a_243_137#" 4.662
+cap "a_425_137#" "XG10/y" 15.554
+cap "a_575_199#" "XCI/out" 4.662
+cap "XRA0/tspc9_0/clk" "a_49_325#" 6.552
+cap "XRA0/tspc9_0/qb9" "XRA0/inv_0/out" 82.476
+cap "XP32/y" "XG21/y" 76.483
+cap "a_418_105#" "XRA0/tspc9_0/gnd" 511.737
+cap "XRS0/tspc9_0/vdd" "a_188_73#" 138.095
+cap "XRA0/tspc9_0/gnd" "XRCO/tspc9_0/d" 1048.58
+cap "XRA0/tspc9_0/gnd" "XS0n/y" 675.047
+cap "XRA0/tspc9_0/clk" "XRA3/tspc9_0/qb9" 169.622
+cap "XRA0/tspc9_0/gnd" "XP32/y" 497.987
+cap "XRA0/tspc9_0/gnd" "a_41_105#" 511.737
+cap "XRA0/tspc9_0/gnd" "XLS0/in" 454.649
+cap "XRA0/tspc9_0/gnd" "XRB1/tspc9_0/d" 652.66
+cap "XLCO/in" "XLS0/vdd" 292.32
+cap "a_661_63#" "a_638_73#" 113.404
+cap "XG32/y" "XP21/a" 41.238
+cap "XP32/a" "XG20/y" 246.654
+cap "XP21/y" "a_460_137#" 132.189
+cap "a_310_137#" "XG21/y" 95.7726
+cap "XG10/a" "XG21/y" 41.238
+cap "XRB0/inv_0/out" "XRA0/tspc9_0/vdd" 249.844
+cap "XG41/y" "XP41/y" 666.184
+cap "XCI/vdd" "XG30/y" 416.942
+cap "XCI/out" "XG21/y" 48.2748
+cap "a_511_63#" "XRA0/tspc9_0/clk" 563.881
+cap "a_351_449#" "XRA0/tspc9_0/clk" 192.169
+cap "XG10/a" "XRA0/tspc9_0/gnd" 819.435
+cap "a_38_73#" "a_61_63#" 113.404
+cap "XG30/y" "a_118_137#" 132.189
+cap "XRCI/inv_0/out" "XS0n/y" 432.998
+cap "a_638_73#" "XLS0/vdd" 61.575
+cap "XP43/y" "XCI/out" 47.4978
+cap "a_661_63#" "XRS0/tspc9_0/qb9" 592.68
+cap "XRS0/tspc9_0/d" "a_638_73#" 155.263
+cap "XS2n/y" "XG30/y" 0.464
+cap "XG20/y" "XS1o/c" 109.644
+cap "XRA0/tspc9_0/gnd" "XCI/out" 527.702
+cap "a_38_73#" "XLS0/vdd" 61.575
+cap "XP21/y" "XRS1/tspc9_0/d" 147.376
+cap "a_501_449#" "a_524_439#" 113.404
+cap "XP32/a" "XG21/c" 146.39
+cap "XLS2/in" "XLS0/vdd" 292.32
+cap "XRS1/tspc9_0/qb9" "XRA0/tspc9_0/gnd" 315.886
+cap "XRA0/tspc9_0/vdd" "a_374_439#" 645.072
+cap "XP21/y" "a_317_105#" 2.016
+cap "a_488_73#" "XRS1/tspc9_0/d" 155.263
+cap "XS3n/y" "XG41/y" 51.0208
+cap "a_160_137#" "XG21/y" 532.485
+cap "XG10/c" "XG21/c" 124.879
+cap "XRS0/tspc9_0/vdd" "XRCO/tspc9_0/d" 121.157
+cap "XRA0/tspc9_0/vdd" "XRB3/tspc9_0/qb9" 576.437
+cap "XLS0/out" "XRA0/tspc9_0/gnd" 224.389
+cap "XCI/vdd" "XG3/y" 1181.83
+cap "XRA0/tspc9_0/gnd" "XRB1/inv_0/out" 1656.43
+cap "XRA0/tspc9_0/gnd" "XRB1/tspc9_0/qb9" 315.886
+cap "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/qb9" 576.437
+cap "XLS0/in" "XRS0/tspc9_0/vdd" 914.134
+cap "XP43/y" "a_160_137#" 321.282
+cap "XG10/c" "XG10/y" 284.154
+cap "a_425_137#" "XG21/y" 4.662
+cap "XRA0/tspc9_0/clk" "a_349_325#" 6.552
+cap "XRS0/tspc9_0/qb9" "XLS0/vdd" 61.575
+cap "a_361_63#" "a_338_73#" 113.404
+cap "XRA0/tspc9_0/clk" "a_195_11#" 6.552
+cap "XRA0/tspc9_0/clk" "XRB0/tspc9_0/qb9" 183.685
+cap "XCI/vdd" "XRS3/tspc9_0/d" 130.855
+cap "XG10/a" "XRCI/inv_0/out" 421.222
+cap "XP21/y" "a_275_105#" 4.662
+cap "a_268_137#" "XRS2/tspc9_0/d" 412.38
+cap "XRS3/tspc9_0/d" "a_118_137#" 412.38
+cap "XG32/y" "XG30/y" 405.417
+cap "XG3/y" "XRA2/inv_0/out" 690.516
+cap "XRA0/tspc9_0/vdd" "XRA0/inv_0/out" 1469.5
+cap "XS1o/c" "XG10/y" 631.039
+cap "XRCI/inv_0/out" "XCI/out" 253.67
+cap "a_203_63#" "a_188_73#" 30.8445
+cap "XG20/y" "XP21/a" 5.492
+cap "XRB2/tspc9_0/qb9" "XRA0/tspc9_0/clk" 183.685
+cap "a_338_73#" "XLS0/vdd" 61.575
+cap "XLS3/in" "XRS3/tspc9_0/qb9" 82.476
+cap "a_653_63#" "a_638_73#" 30.8445
+cap "XRB2/inv_0/out" "XG3/y" 465.699
+cap "XRCO/tspc9_0/qb9" "XLCO/in" 82.476
+cap "XP21/y" "XRS2/tspc9_0/d" 148.04
+cap "a_74_439#" "XRA3/tspc9_0/qb9" 592.68
+cap "a_268_251#" "XRA0/tspc9_0/gnd" 511.737
+cap "XRA0/tspc9_0/clk" "XLS1/in" 79.1012
+cap "XP43/y" "XG43/a" 603.641
+cap "XP32/a" "a_310_251#" 132.189
+cap "XRS1/tspc9_0/qb9" "XRS0/tspc9_0/vdd" 576.437
+cap "XG43/a" "XRA0/tspc9_0/gnd" 851.418
+cap "XRA0/tspc9_0/gnd" "XRA3/tspc9_0/qb9" 315.886
+cap "a_41_105#" "XRCO/tspc9_0/d" 206.19
+cap "a_192_293#" "a_207_293#" 30.8445
+cap "XG32/y" "XG3/y" 284.154
+cap "XG43/a" "a_160_251#" 132.189
+cap "XCI/vdd" "XRA1/inv_0/out" 350.853
+cap "a_275_199#" "XCI/out" 4.662
+cap "XRA0/tspc9_0/gnd" "a_568_251#" 511.737
+cap "XP21/a" "XG21/c" 681.969
+cap "XP41/y" "a_167_105#" 0.546
+cap "XP41/y" "XG30/y" 162.716
+cap "XG10/y" "XP21/a" 458.806
+cap "XRS1/tspc9_0/d" "XLS0/vdd" 3.958
+cap "XRA0/tspc9_0/vdd" "XRA1/tspc9_0/d" 120.693
+cap "XG10/a" "XS0n/y" 85.222
+cap "XG43/y" "XG43/c" 216.721
+cap "a_118_251#" "XRB3/inv_0/out" 439.449
+cap "XRA0/tspc9_0/vdd" "a_365_293#" 645.072
+cap "XRA0/tspc9_0/gnd" "a_351_449#" 387.964
+cap "XG10/c" "XG21/y" 50.6412
+cap "XP32/a" "XG21/y" 152.966
+cap "a_511_63#" "XRA0/tspc9_0/gnd" 195.489
+cap "XG20/y" "XG30/y" 128.907
+cap "a_310_137#" "XP32/y" 388.912
+cap "XS3n/y" "XG30/y" 654.948
+cap "XP32/y" "XCI/out" 47.4978
+cap "XP32/a" "XP43/y" 262.359
+cap "XG10/c" "XRA0/tspc9_0/gnd" 1005.26
+cap "XP32/a" "XRA0/tspc9_0/gnd" 1064.1
+cap "a_41_105#" "XCI/out" 163.118
+cap "XRA3/inv_0/out" "a_118_251#" 321.891
+cap "XLS0/out" "XLS0/in" 82.476
+cap "XS1o/c" "XG21/y" 2.746
+cap "XLS3/in" "XLS0/vdd" 292.32
+cap "a_65_293#" "a_42_293#" 113.404
+cap "XG41/y" "XG21/y" 205.913
+cap "XS1o/c" "XRA0/tspc9_0/gnd" 319.366
+cap "XP41/y" "XRS3/tspc9_0/d" 144.423
+cap "XRA0/tspc9_0/gnd" "XRB0/tspc9_0/qb9" 315.886
+cap "XP43/y" "XG41/y" 144.719
+cap "XG41/y" "XRA0/tspc9_0/gnd" 787.9
+cap "XLCO/out" "XLS0/vdd" 249.844
+cap "XRS2/tspc9_0/d" "XLS0/vdd" 3.958
+cap "XG10/a" "XCI/out" 652.996
+cap "XRA0/tspc9_0/vdd" "a_625_293#" 645.072
+cap "XG10/y" "XG30/y" 145.43
+cap "XS3n/y" "XRS3/tspc9_0/d" 276.299
+cap "XRB2/tspc9_0/qb9" "XRA0/tspc9_0/gnd" 315.886
+cap "XRA0/tspc9_0/vdd" "XRCI/tspc9_0/d" 1360.98
+cap "a_511_63#" "XRS0/tspc9_0/vdd" 645.536
+cap "a_492_293#" "XRA0/tspc9_0/vdd" 138.095
+cap "XLS3/out" "XLS3/in" 82.476
+cap "XCI/out" "XRB1/inv_0/out" 2.746
+cap "XCI/vdd" "a_460_137#" 944.157
+cap "a_211_63#" "XRA0/tspc9_0/clk" 563.881
+cap "XG3/y" "XG21/c" 125.253
+cap "XRA0/tspc9_0/gnd" "XLS1/in" 454.649
+cap "a_224_439#" "a_201_449#" 113.404
+cap "XP21/a" "XG21/y" 409.939
+cap "a_45_11#" "XRA0/tspc9_0/clk" 6.552
+cap "XRB1/tspc9_0/qb9" "XRB1/inv_0/out" 82.476
+cap "XRA0/tspc9_0/clk" "XRS3/tspc9_0/d" 75.5716
+cap "XRA0/tspc9_0/gnd" "XP21/a" 1032.12
+cap "XP32/a" "a_275_199#" 4.662
+cap "XLS3/out" "XRS2/tspc9_0/d" 165.981
+cap "a_460_251#" "XG21/c" 101.499
+cap "XCI/vdd" "XRS1/tspc9_0/d" 429.966
+cap "XG20/y" "a_393_105#" 3.507
+cap "a_501_449#" "a_516_439#" 30.8445
+cap "a_65_293#" "XRA0/tspc9_0/clk" 564.405
+cap "XRS0/tspc9_0/d" "XLS1/out" 165.981
+cap "XRA0/tspc9_0/clk" "XRA1/inv_0/out" 172.552
+cap "XLS1/out" "XLS0/vdd" 249.844
+cap "XCI/vdd" "XRB0/inv_0/out" 381.777
+cap "XG10/a" "a_568_251#" 206.19
+cap "XLCO/in" "XRA0/tspc9_0/clk" 79.1012
+cap "XG43/a" "XCI/out" 441.331
+cap "XRA1/inv_0/out" "XG21/c" 603.25
+cap "XP32/a" "XP32/y" 512.921
+cap "a_310_251#" "XG3/y" 134.574
+cap "XRS0/tspc9_0/vdd" "XLS1/in" 914.134
+cap "XCI/vdd" "XG43/c" 1378.62
+cap "XG41/y" "a_125_105#" 3.885
+cap "a_216_439#" "a_201_449#" 30.8445
+cap "XG30/y" "XG21/y" 47.9618
+cap "XG10/a" "a_509_199#" 4.662
+cap "XP43/y" "XG30/y" 0.928
+cap "XRA0/tspc9_0/clk" "a_224_439#" 681.089
+cap "XRA0/tspc9_0/gnd" "XG30/y" 2414.39
+cap "a_509_199#" "XCI/out" 4.662
+cap "XCI/vdd" "XRS2/tspc9_0/d" 130.855
+cap "XG41/y" "XRCO/tspc9_0/d" 539.63
+cap "XLS2/in" "XRA0/tspc9_0/clk" 79.1012
+cap "XRA0/tspc9_0/clk" "a_638_73#" 192.505
+cap "XRA0/tspc9_0/clk" "a_38_73#" 192.505
+cap "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/d" 120.693
+cap "a_93_251#" "XRB3/inv_0/out" 4.662
+cap "XG41/y" "a_41_105#" 7.923
+cap "a_511_63#" "XRS1/tspc9_0/qb9" 592.68
+cap "XRS2/tspc9_0/qb9" "a_361_63#" 592.68
+cap "XRB3/inv_0/out" "XG43/c" 132.72
+cap "XG10/a" "XG10/c" 510.355
+cap "XRA0/tspc9_0/clk" "a_515_293#" 564.405
+cap "XS2n/y" "XRS2/tspc9_0/d" 276.299
+cap "XP32/a" "XCI/out" 203.987
+cap "XCI/out" "a_167_199#" 4.662
+cap "XRB3/tspc9_0/qb9" "XRB3/inv_0/out" 82.476
+cap "XG10/c" "XCI/out" 9.308
+cap "XP43/y" "XG3/y" 46.7208
+cap "XRA0/tspc9_0/clk" "XRS0/tspc9_0/qb9" 104.697
+cap "XRA0/tspc9_0/gnd" "XG3/y" 1003.91
+cap "XP32/a" "XRB1/inv_0/out" 63.4603
+cap "a_460_251#" "XG21/y" 206.19
+cap "a_160_251#" "XG3/y" 406.994
+cap "XRA3/inv_0/out" "XG43/c" 411.419
+cap "a_211_63#" "XRA0/tspc9_0/gnd" 195.489
+cap "XCI/vdd" "XRA0/inv_0/out" 350.853
+cap "XRS2/tspc9_0/qb9" "XLS0/vdd" 61.575
+cap "XG20/y" "a_460_137#" 412.38
+cap "a_543_251#" "XG10/c" 50.989
+cap "a_460_251#" "XRA0/tspc9_0/gnd" 511.737
+cap "XRA0/tspc9_0/gnd" "XRS3/tspc9_0/d" 1611.87
+cap "a_488_73#" "XLS0/vdd" 61.575
+cap "a_418_105#" "XP21/a" 163.118
+cap "XP21/a" "XP32/y" 237.925
+cap "a_645_11#" "XLS0/vdd" 5.922
+cap "XRA0/tspc9_0/clk" "a_338_73#" 192.505
+cap "XLS0/vdd" "XRS3/tspc9_0/qb9" 61.575
+cap "XRA0/tspc9_0/clk" "a_342_293#" 192.505
+cap "a_65_293#" "XRA0/tspc9_0/gnd" 195.489
+cap "XG20/y" "XRS1/tspc9_0/d" 74.325
+cap "XG41/y" "a_160_137#" 412.38
+cap "XG20/y" "a_317_105#" 4.662
+cap "XS1o/c" "a_425_137#" 1.68
+cap "a_211_63#" "a_188_73#" 113.404
+cap "XRA0/tspc9_0/gnd" "XRA1/inv_0/out" 1387.94
+cap "XRS1/tspc9_0/qb9" "XLS1/in" 82.476
+cap "XRA0/tspc9_0/gnd" "a_118_251#" 511.737
+cap "XG10/a" "XP21/a" 184.985
+cap "XLCO/in" "XRA0/tspc9_0/gnd" 454.649
+cap "a_125_105#" "XG30/y" 10.6
+cap "XG43/a" "a_167_199#" 17.674
+cap "a_460_137#" "XG10/y" 95.7726
+cap "XP32/a" "a_268_251#" 206.19
+cap "XP32/a" "XG43/a" 272.405
+cap "XRA3/tspc9_0/d" "XRA0/tspc9_0/vdd" 120.693
+cap "XG10/c" "a_568_251#" 97.3502
+cap "XRS3/tspc9_0/d" "a_188_73#" 155.263
+cap "XP21/a" "XCI/out" 203.987
+cap "a_211_63#" "XRS0/tspc9_0/vdd" 645.536
+cap "a_215_293#" "XRA0/tspc9_0/vdd" 645.072
+cap "a_125_199#" "XCI/out" 4.662
+cap "XRA0/tspc9_0/clk" "XRS1/tspc9_0/d" 75.5716
+cap "a_361_63#" "XLS0/vdd" 65.533
+cap "XG20/y" "a_275_105#" 9.724
+cap "XP21/a" "XRB1/inv_0/out" 26.372
+cap "XRS3/tspc9_0/d" "XRS0/tspc9_0/vdd" 121.157
+cap "XRA0/tspc9_0/gnd" "a_224_439#" 195.489
+cap "a_661_63#" "XLS0/vdd" 65.533
+cap "XP32/y" "XG30/y" 112.652
+cap "a_192_293#" "XRA0/tspc9_0/vdd" 138.095
+cap "XG10/y" "XRS1/tspc9_0/d" 354.128
+cap "XG43/a" "XG41/y" 5.492
+cap "XRA0/tspc9_0/gnd" "a_638_73#" 387.964
+cap "XLS2/in" "XRA0/tspc9_0/gnd" 454.649
+cap "XRA0/tspc9_0/gnd" "a_38_73#" 387.964
+cap "XRB0/inv_0/out" "XRA0/tspc9_0/clk" 47.2668
+cap "XRA0/tspc9_0/gnd" "a_515_293#" 195.489
+cap "XG20/y" "XRS2/tspc9_0/d" 248.182
+cap "XCI/vdd" "a_268_137#" 944.157
+cap "XRA0/tspc9_0/vdd" "XRA2/inv_0/out" 1469.5
+cap "XLS0/vdd" "a_61_63#" 65.533
+cap "a_51_449#" "XRA0/tspc9_0/vdd" 138.095
+cap "a_199_325#" "XRA0/tspc9_0/clk" 6.552
+cap "XLS2/in" "XLS2/out" 82.476
+cap "XRA0/tspc9_0/vdd" "XRB3/inv_0/out" 249.844
+cap "XRS0/tspc9_0/d" "XLS0/vdd" 3.958
+cap "XLS3/in" "XRA0/tspc9_0/clk" 79.1012
+cap "XRA0/tspc9_0/gnd" "XRS0/tspc9_0/qb9" 315.886
+cap "XS2n/y" "a_268_137#" 116.647
+cap "XLCO/in" "XRS0/tspc9_0/vdd" 914.134
+cap "XRB2/inv_0/out" "XRA0/tspc9_0/vdd" 249.844
+cap "a_224_439#" "XRA2/tspc9_0/qb9" 592.68
+cap "XRA0/tspc9_0/clk" "a_374_439#" 681.089
+cap "a_310_137#" "XG30/y" 412.38
+cap "XRA0/tspc9_0/clk" "XRB3/tspc9_0/qb9" 183.685
+cap "XCI/vdd" "XP21/y" 1512.27
+cap "XRA0/tspc9_0/vdd" "XRA3/inv_0/out" 1469.5
+cap "XRA0/tspc9_0/clk" "XRS2/tspc9_0/d" 75.5716
+cap "XRA0/tspc9_0/clk" "XRA0/tspc9_0/qb9" 104.697
+cap "XLCO/out" "XRA0/tspc9_0/clk" 47.2668
+cap "XRA1/tspc9_0/qb9" "XRA1/inv_0/out" 82.476
+cap "a_42_293#" "a_57_293#" 30.8445
+cap "a_125_199#" "XG43/a" 4.662
+cap "XP21/y" "XS2n/y" 51.0208
+cap "XRA0/tspc9_0/gnd" "a_338_73#" 387.964
+cap "a_460_137#" "XG21/y" 113.617
+cap "XLS3/out" "XLS0/vdd" 249.844
+cap "XRS0/tspc9_0/vdd" "a_638_73#" 138.095
+cap "a_38_73#" "XRS0/tspc9_0/vdd" 138.095
+cap "XRA0/tspc9_0/gnd" "a_342_293#" 387.964
+cap "XLS2/in" "XRS0/tspc9_0/vdd" 914.134
+cap "XG3/y" "XCI/out" 8.238
+cap "a_509_199#" "XP21/a" 2.457
+cap "XRA0/tspc9_0/clk" "XRA0/inv_0/out" 104.274
+cap "XP43/y" "a_209_199#" 39.185
+cap "XRA0/tspc9_0/vdd" "a_42_293#" 138.095
+cap "XRA0/tspc9_0/vdd" "a_201_449#" 138.095
+cap "a_51_449#" "a_66_439#" 30.8445
+cap "XRS0/tspc9_0/vdd" "XRS0/tspc9_0/qb9" 576.437
+cap "XRS1/tspc9_0/d" "XG21/y" 48.2748
+cap "XG32/y" "XP21/y" 2.746
+cap "XG10/c" "XP21/a" 144.714
+cap "XP32/a" "XP21/a" 270.729
+cap "XRA0/tspc9_0/gnd" "XRS1/tspc9_0/d" 1239.36
+cap "XCI/vdd" "XG43/y" 1892.63
+cap "XRCI/tspc9_0/d" "a_609_325#" 117.319
+cap "XRCO/tspc9_0/qb9" "a_61_63#" 592.68
+cap "XRA0/tspc9_0/vdd" "XRA2/tspc9_0/d" 120.693
+cap "a_53_63#" "XRCO/tspc9_0/d" 4.662
+cap "XRS1/tspc9_0/d" "XLS2/out" 165.981
+cap "XRCO/tspc9_0/qb9" "XLS0/vdd" 61.575
+cap "XG43/a" "XG30/y" 269.115
+cap "XRA0/tspc9_0/clk" "XLS1/out" 47.2668
+cap "a_38_73#" "XRCO/tspc9_0/d" 320.242
+cap "XRCI/inv_0/out" "a_460_137#" 354.249
+cap "XP21/y" "a_209_105#" 0.336
+cap "XS1o/c" "XP21/a" 158.959
+cap "a_338_73#" "XRS0/tspc9_0/vdd" 138.095
+cap "XRB0/inv_0/out" "XRA0/tspc9_0/gnd" 1656.43
+cap "XCI/vdd" "XRS0/tspc9_0/d" 429.966
+cap "XRA1/inv_0/out" "XCI/out" 2.746
+cap "XRA0/tspc9_0/clk" "a_365_293#" 564.405
+cap "XRA1/tspc9_0/d" "XRA0/tspc9_0/clk" 75.5716
+cap "XLS3/in" "XRA0/tspc9_0/gnd" 454.649
+cap "XRA0/tspc9_0/gnd" "XG43/c" 450.292
+cap "XLS0/in" "XRS0/tspc9_0/qb9" 82.476
+cap "a_268_251#" "XG3/y" 97.3502
+cap "XP21/y" "XP41/y" 427.944
+cap "XG20/y" "a_268_137#" 132.189
+cap "XRA1/inv_0/out" "XRB1/inv_0/out" 535.669
+cap "XG43/a" "XG3/y" 144.714
+cap "XRA0/tspc9_0/gnd" "a_374_439#" 195.489
+cap "XRA0/tspc9_0/clk" "a_499_325#" 6.552
+cap "XRA0/tspc9_0/clk" "a_358_387#" 4.536
+cap "XRS2/tspc9_0/d" "XG21/y" 47.4978
+cap "XRA0/tspc9_0/gnd" "XRB3/tspc9_0/qb9" 315.886
+cap "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 7293.74
+cap "XRA0/tspc9_0/gnd" "XRS2/tspc9_0/d" 1611.87
+cap "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/qb9" 315.886
+cap "XLCO/out" "XRA0/tspc9_0/gnd" 224.389
+cap "XP32/a" "XG30/y" 0.928
+cap "XG20/y" "XP21/y" 696.708
+cap "XRS0/tspc9_0/vdd" "XRS1/tspc9_0/d" 121.157
+cap "a_602_293#" "XRA0/tspc9_0/vdd" 138.095
+cap "XRA0/tspc9_0/clk" "a_625_293#" 563.515
+cap "XG41/y" "a_167_105#" 38.465
+cap "XRB1/tspc9_0/d" "a_342_293#" 92.9147
+cap "XG41/y" "XG30/y" 258.34
+cap "XP32/a" "XG3/y" 532.853
+cap "XRA0/tspc9_0/clk" "XRCI/tspc9_0/d" 148.862
+cap "XRA0/tspc9_0/gnd" "XRA0/inv_0/out" 1508.21
+cap "a_602_293#" "a_625_293#" 113.404
+cap "XLS3/in" "XRS0/tspc9_0/vdd" 914.134
+cap "XRS2/tspc9_0/qb9" "XRA0/tspc9_0/clk" 183.685
+cap "a_488_73#" "XRA0/tspc9_0/clk" 192.505
+cap "a_492_293#" "XRA0/tspc9_0/clk" 192.505
+cap "XG43/a" "a_118_251#" 206.19
+cap "XS3n/y" "a_93_137#" 17.928
+cap "a_208_387#" "XRA0/tspc9_0/clk" 4.536
+cap "XP41/y" "XG43/y" 1.07
+cap "a_602_293#" "XRCI/tspc9_0/d" 467.493
+cap "XRA0/tspc9_0/clk" "a_645_11#" 6.552
+cap "XRA0/tspc9_0/clk" "XRS3/tspc9_0/qb9" 183.685
+cap "XP21/y" "XG10/y" 83.045
+cap "a_460_251#" "XG10/c" 406.994
+cap "a_418_105#" "XRS1/tspc9_0/d" 206.19
+cap "XRS0/tspc9_0/vdd" "XRS2/tspc9_0/d" 121.157
+cap "XG21/c" "a_418_251#" 71.318
+cap "XRA1/tspc9_0/qb9" "a_374_439#" 592.68
+cap "a_215_293#" "a_192_293#" 113.404
+cap "XRA0/tspc9_0/gnd" "XLS1/out" 224.389
+cap "XRB2/tspc9_0/d" "XRA0/tspc9_0/vdd" 1715.69
+cap "a_209_199#" "XCI/out" 4.662
+cap "XG41/y" "XRS3/tspc9_0/d" 130.723
+cap "XRA3/tspc9_0/d" "a_51_449#" 361.168
+cap "XRA0/tspc9_0/gnd" "a_365_293#" 195.489
+cap "XRA0/tspc9_0/gnd" "XRA1/tspc9_0/d" 518.922
+cap "XCI/vdd" "a_118_137#" 944.157
+cap "a_467_199#" "XG21/y" 17.7065
+cap "a_524_439#" "XRA0/tspc9_0/qb9" 592.68
+cap "a_361_63#" "XRA0/tspc9_0/clk" 563.881
+cap "XCI/vdd" "XS2n/y" 373.101
+cap "a_425_199#" "XCI/out" 4.662
+cap "XCI/vdd" "XRA2/inv_0/out" 350.853
+cap "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/vdd" 2889.88
+cap "a_393_251#" "XG21/c" 43.132
+cap "XRA0/tspc9_0/clk" "a_661_63#" 562.991
+cap "a_74_439#" "XRA0/tspc9_0/vdd" 645.072
+cap "XCI/vdd" "XRB3/inv_0/out" 381.777
+cap "XCI/vdd" "XRB2/inv_0/out" 381.777
+cap "a_268_137#" "XG21/y" 65.592
+cap "XRA0/tspc9_0/clk" "a_61_63#" 563.881
+cap "XG10/a" "XRB0/inv_0/out" 5.028
+cap "XS1o/c" "a_393_105#" 24.9175
+cap "XRS0/tspc9_0/d" "XRA0/tspc9_0/clk" 75.5716
+cap "XRB0/inv_0/out" "XCI/out" 2.746
+cap "a_460_251#" "XP21/a" 132.189
+cap "XRA0/tspc9_0/vdd" "XRCI/tspc9_0/qb9" 576.437
+cap "XRA0/tspc9_0/clk" "XLS0/vdd" 366.978
+cap "XCI/vdd" "XRA3/inv_0/out" 350.853
+cap "XRB2/inv_0/out" "XRA2/inv_0/out" 556.947
+cap "XRA0/tspc9_0/clk" "XRA0/tspc9_0/d" 75.5716
+cap "XCI/vdd" "XG32/y" 2050.89
+cap "XRA0/tspc9_0/gnd" "a_625_293#" 195.489
+cap "XRS0/tspc9_0/d" "XG10/y" 126.619
+cap "XP21/y" "XG21/y" 168.663
+cap "XG43/c" "XCI/out" 5.492
+cap "XRA0/tspc9_0/gnd" "XRCI/tspc9_0/d" 609.955
+cap "XRA0/tspc9_0/vdd" "XRA2/tspc9_0/qb9" 576.437
+cap "XG43/a" "a_209_199#" 4.662
+cap "XRCI/inv_0/out" "XRA0/tspc9_0/vdd" 249.844
+cap "a_357_293#" "a_342_293#" 30.8445
+cap "XP21/y" "XP43/y" 91.226
+cap "a_488_73#" "XRA0/tspc9_0/gnd" 387.964
+cap "XRS2/tspc9_0/qb9" "XRA0/tspc9_0/gnd" 315.886
+cap "XP21/y" "XRA0/tspc9_0/gnd" 1945.58
+cap "a_492_293#" "XRA0/tspc9_0/gnd" 387.964
+cap "XRA3/inv_0/out" "XRB3/inv_0/out" 561.109
+cap "a_625_293#" "XRCI/tspc9_0/qb9" 592.68
+cap "XRA0/tspc9_0/vdd" "XRB3/tspc9_0/d" 1715.69
+cap "XRS0/tspc9_0/d" "a_568_105#" 206.19
+cap "XRA1/inv_0/out" "XP21/a" 19.238
+cap "a_515_293#" "XRB0/tspc9_0/qb9" 592.68
+cap "XRA0/tspc9_0/gnd" "XRS3/tspc9_0/qb9" 315.886
+cap "XRA0/tspc9_0/clk" "a_58_387#" 4.536
+cap "XLS3/out" "XRA0/tspc9_0/clk" 47.2668
+cap "XRA0/tspc9_0/gnd" "a_418_251#" 511.737
+cap "XP21/y" "a_467_105#" 14.494
+cap "XRA0/tspc9_0/vdd" "a_501_449#" 138.095
+cap "XRA1/tspc9_0/qb9" "XRA0/tspc9_0/vdd" 576.437
+cap "XG10/a" "XRA0/inv_0/out" 18.774
+cap "XCI/vdd" "XP41/y" 594.547
+cap "XRS3/tspc9_0/d" "XG30/y" 283.039
+cap "XCI/out" "XRA0/inv_0/out" 2.746
+cap "XRA0/tspc9_0/vdd" "XRB0/tspc9_0/d" 1715.69
+cap "a_610_251#" "XG10/y" 206.19
+cap "XP21/y" "XRCI/inv_0/out" 216.311
+cap "XRA0/tspc9_0/vdd" "a_524_439#" 645.072
+cap "XP32/a" "a_209_199#" 4.662
+cap "XRA1/tspc9_0/d" "XRB1/tspc9_0/d" 91.35
+cap "XG43/y" "XG21/y" 315.879
+cap "XRB0/inv_0/out" "a_568_251#" 429.729
+cap "XP43/y" "XG43/y" 74.433
+cap "XCI/vdd" "XG20/y" 412.988
+cap "XCI/vdd" "XS3n/y" 373.279
+cap "a_508_387#" "XRA0/tspc9_0/clk" 4.536
+cap "a_160_251#" "XG43/y" 206.19
+cap "XG43/a" "XG43/c" 555.375
+cap "a_488_73#" "XRS0/tspc9_0/vdd" 138.095
+cap "XRS2/tspc9_0/qb9" "XRS0/tspc9_0/vdd" 576.437
+cap "a_361_63#" "XRA0/tspc9_0/gnd" 195.489
+cap "XRA0/tspc9_0/gnd" "XG43/y" 303.631
+cap "XS3n/y" "a_118_137#" 116.647
+cap "a_359_199#" "XP32/y" 39.185
+cap "XRA3/tspc9_0/d" "XRA0/tspc9_0/clk" 75.5716
+cap "XRA0/tspc9_0/gnd" "a_661_63#" 195.489
+cap "a_495_11#" "XLS0/vdd" 5.922
+cap "XRCO/tspc9_0/qb9" "XRA0/tspc9_0/clk" 183.685
+cap "XG20/y" "XS2n/y" 569.441
+cap "a_215_293#" "XRA0/tspc9_0/clk" 564.405
+cap "XRS0/tspc9_0/vdd" "XRS3/tspc9_0/qb9" 576.437
+cap "XRA0/tspc9_0/vdd" "XRB1/tspc9_0/d" 1715.69
+cap "XRA0/tspc9_0/gnd" "a_61_63#" 195.489
+cap "XCI/vdd" "XRA0/tspc9_0/clk" 1364.14
+cap "a_492_293#" "XRB0/tspc9_0/d" 92.9147
+cap "XRS0/tspc9_0/d" "XRA0/tspc9_0/gnd" 1205
+cap "XS0n/y" "a_543_105#" 17.928
+cap "XCI/vdd" "XG21/c" 1181.83
+cap "XS1o/c" "XRS1/tspc9_0/d" 209.56
+cap "XG10/c" "XRB0/inv_0/out" 465.699
+cap "a_192_293#" "XRA0/tspc9_0/clk" 192.505
+cap "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/d" 518.922
+cap "a_351_449#" "a_374_439#" 113.404
+cap "XLS2/out" "XLS0/vdd" 249.844
+cap "XCI/vdd" "XG10/y" 2631.3
+cap "XRA0/tspc9_0/clk" "XRA2/inv_0/out" 172.552
+cap "a_51_449#" "XRA0/tspc9_0/clk" 192.169
+cap "a_467_199#" "XCI/out" 4.662
+cap "a_359_199#" "XCI/out" 4.662
+cap "XG43/c" "a_167_199#" 3.885
+cap "XP21/y" "a_418_105#" 95.7726
+cap "XRA0/tspc9_0/clk" "XRB3/inv_0/out" 47.2668
+cap "XG20/y" "XG32/y" 1.07
+cap "a_365_293#" "XRB1/tspc9_0/qb9" 592.68
+cap "XP21/y" "XP32/y" 2.282
+cap "XRA0/inv_0/out" "a_568_251#" 370.559
+cap "XRB0/inv_0/out" "XRB0/tspc9_0/qb9" 82.476
+cap "XRB2/inv_0/out" "XRA0/tspc9_0/clk" 47.2668
+cap "XP41/y" "a_209_105#" 51.673
+cap "XRA2/tspc9_0/d" "a_201_449#" 361.168
+cap "a_361_63#" "XRS0/tspc9_0/vdd" 645.536
+cap "XRA0/tspc9_0/vdd" "XRB1/inv_0/out" 249.844
+cap "XLCO/in" "XRS3/tspc9_0/d" 16.1
+cap "XRS0/tspc9_0/vdd" "a_661_63#" 645.536
+cap "XRS0/tspc9_0/d" "XRCI/inv_0/out" 114.901
+cap "XRA0/tspc9_0/clk" "XRA3/inv_0/out" 172.552
+cap "XLS3/out" "XRA0/tspc9_0/gnd" 224.389
+cap "XRA0/tspc9_0/vdd" "XRB1/tspc9_0/qb9" 576.437
+cap "a_425_199#" "XP21/a" 4.662
+cap "XLS0/vdd" "a_188_73#" 61.575
+cap "XG32/y" "XG21/c" 47.4978
+cap "XRA0/tspc9_0/gnd" "a_610_251#" 511.737
+cap "XRS0/tspc9_0/vdd" "a_61_63#" 645.536
+cap "XRS0/tspc9_0/d" "XRS0/tspc9_0/vdd" 121.157
+cap "XRA0/tspc9_0/clk" "a_609_325#" 1.092
+cap "XRS0/tspc9_0/vdd" "XLS0/vdd" 3888.36
+cap "XG32/y" "XG10/y" 241.869
+cap "XG10/a" "XP21/y" 194.432
+cap "XP21/y" "XCI/out" 47.4978
+cap "XS3n/y" "XP41/y" 107.191
+cap "XG10/c" "XRA0/inv_0/out" 690.516
+cap "XRB0/inv_0/out" "XP21/a" 63.4603
+cap "XRA0/tspc9_0/clk" "a_42_293#" 192.505
+cap "XRA0/tspc9_0/clk" "a_201_449#" 192.169
+cap "a_501_449#" "XRA0/tspc9_0/d" 361.168
+cap "a_317_199#" "XCI/out" 4.662
+cap "XRB2/tspc9_0/d" "a_192_293#" 92.9147
+cap "XRA0/tspc9_0/vdd" "XRA3/tspc9_0/qb9" 576.437
+cap "XRB0/tspc9_0/d" "XRA0/tspc9_0/d" 91.35
+cap "XRCO/tspc9_0/qb9" "XRA0/tspc9_0/gnd" 315.886
+cap "a_215_293#" "XRA0/tspc9_0/gnd" 195.489
+cap "XRA3/tspc9_0/d" "XRA0/tspc9_0/gnd" 518.922
+cap "a_125_199#" "XG43/c" 4.662
+cap "XRCO/tspc9_0/d" "a_61_63#" 47.4978
+cap "XCI/vdd" "XG21/y" 2139.31
+cap "XCI/vdd" "XRA0/tspc9_0/gnd" 2889.88
+cap "XRCO/tspc9_0/d" "XLS0/vdd" 3.958
+cap "XRS0/tspc9_0/d" "XS0n/y" 327.488
+cap "XRB1/inv_0/out" "a_418_251#" 429.729
+cap "XRA1/tspc9_0/d" "a_351_449#" 361.168
+cap "XRA2/tspc9_0/d" "XRA0/tspc9_0/clk" 75.5716
+cap "XCI/vdd" "XP43/y" 1425.12
+cap "XG32/y" "a_310_251#" 206.19
+cap "XS2n/y" "XG21/y" 50.2438
+cap "a_345_11#" "XLS0/vdd" 5.922
+cap "XLS0/in" "XLS0/vdd" 292.32
+cap "a_192_293#" "XRA0/tspc9_0/gnd" 387.964
+cap "a_51_449#" "a_74_439#" 113.404
+cap "a_317_105#" "XG30/y" 21.257
+cap "XRA0/tspc9_0/gnd" "XS2n/y" 563.35
+cap "XG43/y" "XCI/out" 101.816
+cap "XRA0/tspc9_0/gnd" "XRA2/inv_0/out" 1508.21
+cap "XRA0/tspc9_0/vdd" "a_351_449#" 138.095
+cap "a_51_449#" "XRA0/tspc9_0/gnd" 387.964
+cap "XRA0/tspc9_0/gnd" "XRB3/inv_0/out" 1467.73
+cap "XP32/a" "a_359_199#" 4.662
+cap "a_488_73#" "a_503_63#" 30.8445
+cap "XG20/y" "XG10/y" 31.5984
+cap "a_575_137#" "XG10/y" 4.662
+cap "a_393_251#" "XRB1/inv_0/out" 2.016
+cap "XRA3/tspc9_0/d" "XRB3/tspc9_0/d" 91.35
+cap "XRB2/inv_0/out" "XRA0/tspc9_0/gnd" 1656.43
+cap "a_338_73#" "a_353_63#" 30.8445
+cap "a_53_63#" "a_38_73#" 30.8445
+cap "XG43/y" "a_160_137#" 8.675
+cap "XG32/y" "XG21/y" 76.483
+cap "XRCO/tspc9_0/qb9" "XRS0/tspc9_0/vdd" 576.437
+cap "XCI/vdd" "XRCI/inv_0/out" 3805.96
+cap "XRA0/tspc9_0/gnd" "XRA3/inv_0/out" 1387.94
+cap "XG32/y" "XRA0/tspc9_0/gnd" 303.631
+cap "XRA2/tspc9_0/qb9" "XRA2/inv_0/out" 82.476
+cap "XP32/a" "a_268_137#" 642.831
+cap "a_602_293#" "XRA0/tspc9_0/clk" 192.505
+cap "XRS1/tspc9_0/qb9" "XLS0/vdd" 61.575
+cap "XLS1/out" "XLS1/in" 82.476
+cap "XP21/y" "a_509_199#" 39.185
+cap "XRA0/tspc9_0/vdd" "XRB0/tspc9_0/qb9" 576.437
+cap "XRS2/tspc9_0/d" "XG30/y" 73.737
+cap "a_617_199#" "XG10/y" 21.257
+cap "a_511_63#" "a_488_73#" 113.404
+cap "XLS0/out" "XLS0/vdd" 249.844
+cap "XP32/a" "XP21/y" 5.492
+cap "XRB2/tspc9_0/qb9" "XRA0/tspc9_0/vdd" 576.437
+cap "XRB2/tspc9_0/d" "XRA2/tspc9_0/d" 91.35
+cap "XP21/y" "XG10/c" 46.7208
+cap "XG3/y" "XG43/c" 5.492
+cap "XRA0/tspc9_0/gnd" "a_42_293#" 387.964
+cap "XRA0/tspc9_0/gnd" "a_201_449#" 387.964
+cap "XRCO/tspc9_0/qb9" "XRCO/tspc9_0/d" 133.813
+cap "XG43/a" "XG43/y" 371.229
+cap "XP32/a" "a_317_199#" 12.904
+cap "XP41/y" "XG21/y" 2.282
+cap "XG10/a" "a_610_251#" 132.189
+cap "a_359_199#" "XP21/a" 2.457
+cap "a_467_199#" "XP21/a" 8.134
+cap "XS1o/c" "XP21/y" 50.2438
+cap "XP43/y" "XP41/y" 537.172
+cap "a_610_251#" "XCI/out" 163.118
+cap "XP21/y" "XG41/y" 41.238
+cap "XCI/vdd" "XRCO/tspc9_0/d" 429.966
+cap "XRA0/tspc9_0/gnd" "XP41/y" 756.951
+cap "XCI/vdd" "XS0n/y" 710.747
+cap "a_310_251#" "XG21/c" 439.166
+cap "XRA0/tspc9_0/gnd" "XRA2/tspc9_0/d" 518.922
+cap "XLCO/out" "XRS3/tspc9_0/d" 165.981
+cap "XG20/y" "XG21/y" 585.083
+cap "XCI/vdd" "XP32/y" 1350.06
+cap "XS2n/y" "a_243_137#" 17.928
+cap "XG20/y" "XRA0/tspc9_0/gnd" 1253.17
+cap "a_65_293#" "XRB3/tspc9_0/qb9" 592.68
+cap "XRB2/tspc9_0/d" "XRA0/tspc9_0/clk" 284.12
+cap "XS3n/y" "XRA0/tspc9_0/gnd" 584.754
+cap "XRA0/tspc9_0/clk" "a_495_11#" 6.552
+cap "XG3/y" "a_243_251#" 50.989
+cap "XRB3/tspc9_0/d" "a_42_293#" 92.9147
+cap "XP32/a" "XG43/y" 41.238
+cap "XLS2/in" "XRS1/tspc9_0/d" 16.1
+cap "XG21/c" "XG21/y" 381.655
+cap "XCI/vdd" "a_310_137#" 944.157
+cap "XP21/y" "XP21/a" 480.906
+cap "a_74_439#" "XRA0/tspc9_0/clk" 681.089
+cap "XG10/a" "XCI/vdd" 4775.95
+cap "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 13592.1
+cap "XG20/y" "a_467_105#" 3.885
+cap "XLCO/in" "XLCO/out" 82.476
+cap "a_511_63#" "XLS0/vdd" 65.533
+cap "XCI/vdd" "XCI/out" 4298.72
+cap "XRA0/tspc9_0/gnd" "XG21/c" 1038.63
+cap "XG10/y" "XG21/y" 348.635
+cap "XRA0/tspc9_0/clk" "XLS2/out" 47.2668
+cap "a_507_293#" "a_492_293#" 30.8445
+cap "XG20/y" "XRCI/inv_0/out" 59.1868
+cap "XG41/y" "XG43/y" 494.66
+cap "XG32/y" "XP32/y" 103.513
+cap "XRA0/tspc9_0/gnd" "XG10/y" 531.039
+cap "a_602_293#" "XRA0/tspc9_0/gnd" 387.964
+cap "XP21/a" "a_418_251#" 206.19
+cap "XRA0/tspc9_0/clk" "XRCI/tspc9_0/qb9" 104.697
+cap "XCI/vdd" "XRB1/inv_0/out" 381.777
+fet pfet 685 11 686 12 40 44 "XRS0/tspc9_0/vdd" "a_661_63#" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XRS0/tspc9_0/qb9" 20 0
+fet pfet 677 11 678 12 40 44 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_661_63#" 20 0 "XRS0/tspc9_0/vdd" 20 0
+fet pfet 751 31 752 32 40 44 "XLS0/vdd" "XLS0/in" 4 0 "XLS0/vdd" 20 0 "XLS0/out" 20 0
+fet pfet 709 31 710 32 40 44 "XRS0/tspc9_0/vdd" "XRS0/tspc9_0/qb9" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XLS0/in" 20 0
+fet pfet 651 11 652 12 80 84 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_645_11#" 40 0 "a_638_73#" 40 0
+fet pfet 643 11 644 12 80 84 "XRS0/tspc9_0/vdd" "XRS0/tspc9_0/d" 4 0 "XRS0/tspc9_0/vdd" 40 0 "a_645_11#" 40 0
+fet pfet 535 11 536 12 40 44 "XRS0/tspc9_0/vdd" "a_511_63#" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XRS1/tspc9_0/qb9" 20 0
+fet pfet 527 11 528 12 40 44 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_511_63#" 20 0 "XRS0/tspc9_0/vdd" 20 0
+fet pfet 601 31 602 32 40 44 "XLS0/vdd" "XLS1/in" 4 0 "XLS0/vdd" 20 0 "XLS1/out" 20 0
+fet pfet 559 31 560 32 40 44 "XRS0/tspc9_0/vdd" "XRS1/tspc9_0/qb9" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XLS1/in" 20 0
+fet nfet 751 73 752 74 20 24 "XRA0/tspc9_0/gnd" "XLS0/in" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLS0/out" 10 0
+fet nfet 709 73 710 74 20 24 "XRA0/tspc9_0/gnd" "XRS0/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLS0/in" 10 0
+fet nfet 685 63 686 64 40 44 "XRA0/tspc9_0/gnd" "a_661_63#" 4 0 "a_679_63#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 677 63 678 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRS0/tspc9_0/qb9" 20 0 "a_679_63#" 20 0
+fet nfet 659 63 660 64 40 44 "XRA0/tspc9_0/gnd" "a_638_73#" 4 0 "a_653_63#" 20 0 "a_661_63#" 20 0
+fet nfet 651 63 652 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_653_63#" 20 0
+fet pfet 501 11 502 12 80 84 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_495_11#" 40 0 "a_488_73#" 40 0
+fet pfet 493 11 494 12 80 84 "XRS0/tspc9_0/vdd" "XRS1/tspc9_0/d" 4 0 "XRS0/tspc9_0/vdd" 40 0 "a_495_11#" 40 0
+fet pfet 385 11 386 12 40 44 "XRS0/tspc9_0/vdd" "a_361_63#" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XRS2/tspc9_0/qb9" 20 0
+fet pfet 377 11 378 12 40 44 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_361_63#" 20 0 "XRS0/tspc9_0/vdd" 20 0
+fet pfet 451 31 452 32 40 44 "XLS0/vdd" "XLS2/in" 4 0 "XLS0/vdd" 20 0 "XLS2/out" 20 0
+fet pfet 409 31 410 32 40 44 "XRS0/tspc9_0/vdd" "XRS2/tspc9_0/qb9" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XLS2/in" 20 0
+fet nfet 643 73 644 74 20 24 "XRA0/tspc9_0/gnd" "XRS0/tspc9_0/d" 4 0 "a_638_73#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 601 73 602 74 20 24 "XRA0/tspc9_0/gnd" "XLS1/in" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLS1/out" 10 0
+fet nfet 559 73 560 74 20 24 "XRA0/tspc9_0/gnd" "XRS1/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLS1/in" 10 0
+fet nfet 535 63 536 64 40 44 "XRA0/tspc9_0/gnd" "a_511_63#" 4 0 "a_529_63#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 527 63 528 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRS1/tspc9_0/qb9" 20 0 "a_529_63#" 20 0
+fet nfet 509 63 510 64 40 44 "XRA0/tspc9_0/gnd" "a_488_73#" 4 0 "a_503_63#" 20 0 "a_511_63#" 20 0
+fet nfet 501 63 502 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_503_63#" 20 0
+fet pfet 351 11 352 12 80 84 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_345_11#" 40 0 "a_338_73#" 40 0
+fet pfet 343 11 344 12 80 84 "XRS0/tspc9_0/vdd" "XRS2/tspc9_0/d" 4 0 "XRS0/tspc9_0/vdd" 40 0 "a_345_11#" 40 0
+fet pfet 235 11 236 12 40 44 "XRS0/tspc9_0/vdd" "a_211_63#" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XRS3/tspc9_0/qb9" 20 0
+fet pfet 227 11 228 12 40 44 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_211_63#" 20 0 "XRS0/tspc9_0/vdd" 20 0
+fet pfet 301 31 302 32 40 44 "XLS0/vdd" "XLS3/in" 4 0 "XLS0/vdd" 20 0 "XLS3/out" 20 0
+fet pfet 259 31 260 32 40 44 "XRS0/tspc9_0/vdd" "XRS3/tspc9_0/qb9" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XLS3/in" 20 0
+fet nfet 493 73 494 74 20 24 "XRA0/tspc9_0/gnd" "XRS1/tspc9_0/d" 4 0 "a_488_73#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 451 73 452 74 20 24 "XRA0/tspc9_0/gnd" "XLS2/in" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLS2/out" 10 0
+fet nfet 409 73 410 74 20 24 "XRA0/tspc9_0/gnd" "XRS2/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLS2/in" 10 0
+fet nfet 385 63 386 64 40 44 "XRA0/tspc9_0/gnd" "a_361_63#" 4 0 "a_379_63#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 377 63 378 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRS2/tspc9_0/qb9" 20 0 "a_379_63#" 20 0
+fet nfet 359 63 360 64 40 44 "XRA0/tspc9_0/gnd" "a_338_73#" 4 0 "a_353_63#" 20 0 "a_361_63#" 20 0
+fet nfet 351 63 352 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_353_63#" 20 0
+fet pfet 201 11 202 12 80 84 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_195_11#" 40 0 "a_188_73#" 40 0
+fet pfet 193 11 194 12 80 84 "XRS0/tspc9_0/vdd" "XRS3/tspc9_0/d" 4 0 "XRS0/tspc9_0/vdd" 40 0 "a_195_11#" 40 0
+fet pfet 85 11 86 12 40 44 "XRS0/tspc9_0/vdd" "a_61_63#" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XRCO/tspc9_0/qb9" 20 0
+fet pfet 77 11 78 12 40 44 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_61_63#" 20 0 "XRS0/tspc9_0/vdd" 20 0
+fet pfet 151 31 152 32 40 44 "XLS0/vdd" "XLCO/in" 4 0 "XLS0/vdd" 20 0 "XLCO/out" 20 0
+fet pfet 109 31 110 32 40 44 "XRS0/tspc9_0/vdd" "XRCO/tspc9_0/qb9" 4 0 "XRS0/tspc9_0/vdd" 20 0 "XLCO/in" 20 0
+fet nfet 343 73 344 74 20 24 "XRA0/tspc9_0/gnd" "XRS2/tspc9_0/d" 4 0 "a_338_73#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 301 73 302 74 20 24 "XRA0/tspc9_0/gnd" "XLS3/in" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLS3/out" 10 0
+fet nfet 259 73 260 74 20 24 "XRA0/tspc9_0/gnd" "XRS3/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLS3/in" 10 0
+fet nfet 235 63 236 64 40 44 "XRA0/tspc9_0/gnd" "a_211_63#" 4 0 "a_229_63#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 227 63 228 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRS3/tspc9_0/qb9" 20 0 "a_229_63#" 20 0
+fet nfet 209 63 210 64 40 44 "XRA0/tspc9_0/gnd" "a_188_73#" 4 0 "a_203_63#" 20 0 "a_211_63#" 20 0
+fet nfet 201 63 202 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_203_63#" 20 0
+fet pfet 51 11 52 12 80 84 "XRS0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_45_11#" 40 0 "a_38_73#" 40 0
+fet pfet 43 11 44 12 80 84 "XRS0/tspc9_0/vdd" "XRCO/tspc9_0/d" 4 0 "XRS0/tspc9_0/vdd" 40 0 "a_45_11#" 40 0
+fet nfet 193 73 194 74 20 24 "XRA0/tspc9_0/gnd" "XRS3/tspc9_0/d" 4 0 "a_188_73#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 151 73 152 74 20 24 "XRA0/tspc9_0/gnd" "XLCO/in" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLCO/out" 10 0
+fet nfet 109 73 110 74 20 24 "XRA0/tspc9_0/gnd" "XRCO/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XLCO/in" 10 0
+fet nfet 85 63 86 64 40 44 "XRA0/tspc9_0/gnd" "a_61_63#" 4 0 "a_79_63#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 77 63 78 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRCO/tspc9_0/qb9" 20 0 "a_79_63#" 20 0
+fet nfet 59 63 60 64 40 44 "XRA0/tspc9_0/gnd" "a_38_73#" 4 0 "a_53_63#" 20 0 "a_61_63#" 20 0
+fet nfet 51 63 52 64 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_53_63#" 20 0
+fet nfet 43 73 44 74 20 24 "XRA0/tspc9_0/gnd" "XRCO/tspc9_0/d" 4 0 "a_38_73#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 589 105 590 106 40 44 "XRA0/tspc9_0/gnd" "XS0n/y" 4 0 "a_568_105#" 20 0 "XRS0/tspc9_0/d" 20 0
+fet nfet 581 105 582 106 40 44 "XRA0/tspc9_0/gnd" "XRCI/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_568_105#" 20 0
+fet nfet 573 105 574 106 40 44 "XRA0/tspc9_0/gnd" "XG10/a" 4 0 "a_568_105#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 549 105 550 106 40 44 "XRA0/tspc9_0/gnd" "XRCI/inv_0/out" 4 0 "a_543_105#" 20 0 "XS0n/y" 20 0
+fet nfet 541 105 542 106 40 44 "XRA0/tspc9_0/gnd" "XG10/a" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_543_105#" 20 0
+fet nfet 481 105 482 106 20 24 "XRA0/tspc9_0/gnd" "XG21/y" 4 0 "XG20/y" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 473 105 474 106 40 44 "XRA0/tspc9_0/gnd" "XP21/y" 4 0 "a_467_105#" 20 0 "XG20/y" 20 0
+fet nfet 465 105 466 106 40 44 "XRA0/tspc9_0/gnd" "XRCI/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_467_105#" 20 0
+fet nfet 439 105 440 106 40 44 "XRA0/tspc9_0/gnd" "XS1o/c" 4 0 "a_418_105#" 20 0 "XRS1/tspc9_0/d" 20 0
+fet nfet 431 105 432 106 40 44 "XRA0/tspc9_0/gnd" "XG10/y" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_418_105#" 20 0
+fet nfet 423 105 424 106 40 44 "XRA0/tspc9_0/gnd" "XP21/a" 4 0 "a_418_105#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 399 105 400 106 40 44 "XRA0/tspc9_0/gnd" "XG10/y" 4 0 "a_393_105#" 20 0 "XS1o/c" 20 0
+fet nfet 391 105 392 106 40 44 "XRA0/tspc9_0/gnd" "XP21/a" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_393_105#" 20 0
+fet nfet 331 105 332 106 20 24 "XRA0/tspc9_0/gnd" "XG32/y" 4 0 "XG30/y" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet pfet 589 157 590 158 40 44 "XCI/vdd" "XS0n/y" 4 0 "XRS0/tspc9_0/d" 20 0 "XCI/vdd" 20 0
+fet pfet 581 137 582 138 80 84 "XCI/vdd" "XRCI/inv_0/out" 4 0 "a_575_137#" 40 0 "XRS0/tspc9_0/d" 40 0
+fet pfet 573 137 574 138 80 84 "XCI/vdd" "XG10/a" 4 0 "XCI/vdd" 40 0 "a_575_137#" 40 0
+fet pfet 549 137 550 138 40 44 "XCI/vdd" "XRCI/inv_0/out" 4 0 "XS0n/y" 20 0 "XCI/vdd" 20 0
+fet pfet 541 137 542 138 40 44 "XCI/vdd" "XG10/a" 4 0 "XCI/vdd" 20 0 "XS0n/y" 20 0
+fet pfet 481 137 482 138 80 84 "XCI/vdd" "XG21/y" 4 0 "a_460_137#" 40 0 "XG20/y" 40 0
+fet pfet 473 137 474 138 80 84 "XCI/vdd" "XP21/y" 4 0 "XCI/vdd" 40 0 "a_460_137#" 40 0
+fet pfet 465 137 466 138 80 84 "XCI/vdd" "XRCI/inv_0/out" 4 0 "a_460_137#" 40 0 "XCI/vdd" 40 0
+fet nfet 323 105 324 106 40 44 "XRA0/tspc9_0/gnd" "XG10/y" 4 0 "a_317_105#" 20 0 "XG30/y" 20 0
+fet nfet 315 105 316 106 40 44 "XRA0/tspc9_0/gnd" "XP32/y" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_317_105#" 20 0
+fet nfet 289 105 290 106 20 24 "XRA0/tspc9_0/gnd" "XS2n/y" 4 0 "XRS2/tspc9_0/d" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 281 105 282 106 40 44 "XRA0/tspc9_0/gnd" "XG20/y" 4 0 "a_275_105#" 20 0 "XRS2/tspc9_0/d" 20 0
+fet nfet 273 105 274 106 40 44 "XRA0/tspc9_0/gnd" "XP32/a" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_275_105#" 20 0
+fet nfet 249 105 250 106 20 24 "XRA0/tspc9_0/gnd" "XG20/y" 4 0 "XS2n/y" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 241 105 242 106 20 24 "XRA0/tspc9_0/gnd" "XP32/a" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XS2n/y" 10 0
+fet nfet 215 105 216 106 40 44 "XRA0/tspc9_0/gnd" "XP43/y" 4 0 "a_209_105#" 20 0 "XP41/y" 20 0
+fet nfet 207 105 208 106 40 44 "XRA0/tspc9_0/gnd" "XP21/y" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_209_105#" 20 0
+fet nfet 181 105 182 106 20 24 "XRA0/tspc9_0/gnd" "XG43/y" 4 0 "XG41/y" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 173 105 174 106 40 44 "XRA0/tspc9_0/gnd" "XG21/y" 4 0 "a_167_105#" 20 0 "XG41/y" 20 0
+fet nfet 165 105 166 106 40 44 "XRA0/tspc9_0/gnd" "XP43/y" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_167_105#" 20 0
+fet nfet 139 105 140 106 20 24 "XRA0/tspc9_0/gnd" "XS3n/y" 4 0 "XRS3/tspc9_0/d" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 131 105 132 106 40 44 "XRA0/tspc9_0/gnd" "XG30/y" 4 0 "a_125_105#" 20 0 "XRS3/tspc9_0/d" 20 0
+fet nfet 123 105 124 106 40 44 "XRA0/tspc9_0/gnd" "XG43/a" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_125_105#" 20 0
+fet nfet 99 105 100 106 20 24 "XRA0/tspc9_0/gnd" "XG30/y" 4 0 "XS3n/y" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 91 105 92 106 20 24 "XRA0/tspc9_0/gnd" "XG43/a" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XS3n/y" 10 0
+fet nfet 62 105 63 106 40 44 "XRA0/tspc9_0/gnd" "XG41/y" 4 0 "a_41_105#" 20 0 "XRCO/tspc9_0/d" 20 0
+fet nfet 54 105 55 106 40 44 "XRA0/tspc9_0/gnd" "XP41/y" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_41_105#" 20 0
+fet nfet 46 105 47 106 40 44 "XRA0/tspc9_0/gnd" "XCI/out" 4 0 "a_41_105#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet pfet 439 157 440 158 40 44 "XCI/vdd" "XS1o/c" 4 0 "XRS1/tspc9_0/d" 20 0 "XCI/vdd" 20 0
+fet pfet 431 137 432 138 80 84 "XCI/vdd" "XG10/y" 4 0 "a_425_137#" 40 0 "XRS1/tspc9_0/d" 40 0
+fet pfet 423 137 424 138 80 84 "XCI/vdd" "XP21/a" 4 0 "XCI/vdd" 40 0 "a_425_137#" 40 0
+fet pfet 399 137 400 138 40 44 "XCI/vdd" "XG10/y" 4 0 "XS1o/c" 20 0 "XCI/vdd" 20 0
+fet pfet 391 137 392 138 40 44 "XCI/vdd" "XP21/a" 4 0 "XCI/vdd" 20 0 "XS1o/c" 20 0
+fet pfet 331 137 332 138 80 84 "XCI/vdd" "XG32/y" 4 0 "a_310_137#" 40 0 "XG30/y" 40 0
+fet pfet 323 137 324 138 80 84 "XCI/vdd" "XG10/y" 4 0 "XCI/vdd" 40 0 "a_310_137#" 40 0
+fet pfet 315 137 316 138 80 84 "XCI/vdd" "XP32/y" 4 0 "a_310_137#" 40 0 "XCI/vdd" 40 0
+fet pfet 289 137 290 138 80 84 "XCI/vdd" "XS2n/y" 4 0 "a_268_137#" 40 0 "XRS2/tspc9_0/d" 40 0
+fet pfet 281 137 282 138 80 84 "XCI/vdd" "XG20/y" 4 0 "XCI/vdd" 40 0 "a_268_137#" 40 0
+fet pfet 273 137 274 138 80 84 "XCI/vdd" "XP32/a" 4 0 "a_268_137#" 40 0 "XCI/vdd" 40 0
+fet pfet 249 137 250 138 80 84 "XCI/vdd" "XG20/y" 4 0 "a_243_137#" 40 0 "XS2n/y" 40 0
+fet pfet 241 137 242 138 80 84 "XCI/vdd" "XP32/a" 4 0 "XCI/vdd" 40 0 "a_243_137#" 40 0
+fet pfet 215 137 216 138 40 44 "XCI/vdd" "XP43/y" 4 0 "XP41/y" 20 0 "XCI/vdd" 20 0
+fet pfet 207 137 208 138 40 44 "XCI/vdd" "XP21/y" 4 0 "XCI/vdd" 20 0 "XP41/y" 20 0
+fet pfet 181 137 182 138 80 84 "XCI/vdd" "XG43/y" 4 0 "a_160_137#" 40 0 "XG41/y" 40 0
+fet pfet 173 137 174 138 80 84 "XCI/vdd" "XG21/y" 4 0 "XCI/vdd" 40 0 "a_160_137#" 40 0
+fet pfet 165 137 166 138 80 84 "XCI/vdd" "XP43/y" 4 0 "a_160_137#" 40 0 "XCI/vdd" 40 0
+fet pfet 139 137 140 138 80 84 "XCI/vdd" "XS3n/y" 4 0 "a_118_137#" 40 0 "XRS3/tspc9_0/d" 40 0
+fet pfet 131 137 132 138 80 84 "XCI/vdd" "XG30/y" 4 0 "XCI/vdd" 40 0 "a_118_137#" 40 0
+fet pfet 123 137 124 138 80 84 "XCI/vdd" "XG43/a" 4 0 "a_118_137#" 40 0 "XCI/vdd" 40 0
+fet pfet 99 137 100 138 80 84 "XCI/vdd" "XG30/y" 4 0 "a_93_137#" 40 0 "XS3n/y" 40 0
+fet pfet 91 137 92 138 80 84 "XCI/vdd" "XG43/a" 4 0 "XCI/vdd" 40 0 "a_93_137#" 40 0
+fet pfet 62 157 63 158 40 44 "XCI/vdd" "XG41/y" 4 0 "XRCO/tspc9_0/d" 20 0 "XCI/vdd" 20 0
+fet pfet 54 137 55 138 80 84 "XCI/vdd" "XP41/y" 4 0 "a_48_137#" 40 0 "XRCO/tspc9_0/d" 40 0
+fet pfet 46 137 47 138 80 84 "XCI/vdd" "XCI/out" 4 0 "XCI/vdd" 40 0 "a_48_137#" 40 0
+fet pfet 631 199 632 200 40 44 "XCI/vdd" "XG10/c" 4 0 "XG10/y" 20 0 "XCI/vdd" 20 0
+fet pfet 657 219 658 220 40 44 "XCI/vdd" "XRCI/inv_0/out" 4 0 "XCI/vdd" 20 0 "XCI/out" 20 0
+fet pfet 623 199 624 200 80 84 "XCI/vdd" "XG10/a" 4 0 "a_617_199#" 40 0 "XG10/y" 40 0
+fet pfet 615 199 616 200 80 84 "XCI/vdd" "XCI/out" 4 0 "XCI/vdd" 40 0 "a_617_199#" 40 0
+fet pfet 589 199 590 200 40 44 "XCI/vdd" "XG10/c" 4 0 "XG10/a" 20 0 "XCI/vdd" 20 0
+fet pfet 581 199 582 200 80 84 "XCI/vdd" "XRA0/inv_0/out" 4 0 "a_575_199#" 40 0 "XG10/a" 40 0
+fet pfet 573 199 574 200 80 84 "XCI/vdd" "XRB0/inv_0/out" 4 0 "XCI/vdd" 40 0 "a_575_199#" 40 0
+fet pfet 549 219 550 220 40 44 "XCI/vdd" "XRA0/inv_0/out" 4 0 "XG10/c" 20 0 "XCI/vdd" 20 0
+fet pfet 541 219 542 220 40 44 "XCI/vdd" "XRB0/inv_0/out" 4 0 "XCI/vdd" 20 0 "XG10/c" 20 0
+fet pfet 515 199 516 200 80 84 "XCI/vdd" "XP21/a" 4 0 "a_509_199#" 40 0 "XP21/y" 40 0
+fet pfet 507 199 508 200 80 84 "XCI/vdd" "XG10/a" 4 0 "XCI/vdd" 40 0 "a_509_199#" 40 0
+fet pfet 481 199 482 200 40 44 "XCI/vdd" "XG21/c" 4 0 "XG21/y" 20 0 "XCI/vdd" 20 0
+fet nfet 657 261 658 262 20 24 "XRA0/tspc9_0/gnd" "XRCI/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XCI/out" 10 0
+fet nfet 631 251 632 252 40 44 "XRA0/tspc9_0/gnd" "XG10/c" 4 0 "a_610_251#" 20 0 "XG10/y" 20 0
+fet nfet 623 251 624 252 40 44 "XRA0/tspc9_0/gnd" "XG10/a" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_610_251#" 20 0
+fet nfet 615 251 616 252 40 44 "XRA0/tspc9_0/gnd" "XCI/out" 4 0 "a_610_251#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 589 251 590 252 40 44 "XRA0/tspc9_0/gnd" "XG10/c" 4 0 "a_568_251#" 20 0 "XG10/a" 20 0
+fet nfet 581 251 582 252 40 44 "XRA0/tspc9_0/gnd" "XRA0/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_568_251#" 20 0
+fet nfet 573 251 574 252 40 44 "XRA0/tspc9_0/gnd" "XRB0/inv_0/out" 4 0 "a_568_251#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 549 251 550 252 40 44 "XRA0/tspc9_0/gnd" "XRA0/inv_0/out" 4 0 "a_543_251#" 20 0 "XG10/c" 20 0
+fet nfet 541 251 542 252 40 44 "XRA0/tspc9_0/gnd" "XRB0/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_543_251#" 20 0
+fet pfet 473 199 474 200 80 84 "XCI/vdd" "XP21/a" 4 0 "a_467_199#" 40 0 "XG21/y" 40 0
+fet pfet 465 199 466 200 80 84 "XCI/vdd" "XG10/c" 4 0 "XCI/vdd" 40 0 "a_467_199#" 40 0
+fet pfet 439 199 440 200 40 44 "XCI/vdd" "XG21/c" 4 0 "XP21/a" 20 0 "XCI/vdd" 20 0
+fet pfet 431 199 432 200 80 84 "XCI/vdd" "XRA1/inv_0/out" 4 0 "a_425_199#" 40 0 "XP21/a" 40 0
+fet pfet 423 199 424 200 80 84 "XCI/vdd" "XRB1/inv_0/out" 4 0 "XCI/vdd" 40 0 "a_425_199#" 40 0
+fet pfet 399 219 400 220 40 44 "XCI/vdd" "XRA1/inv_0/out" 4 0 "XG21/c" 20 0 "XCI/vdd" 20 0
+fet pfet 391 219 392 220 40 44 "XCI/vdd" "XRB1/inv_0/out" 4 0 "XCI/vdd" 20 0 "XG21/c" 20 0
+fet pfet 365 199 366 200 80 84 "XCI/vdd" "XP32/a" 4 0 "a_359_199#" 40 0 "XP32/y" 40 0
+fet pfet 357 199 358 200 80 84 "XCI/vdd" "XP21/a" 4 0 "XCI/vdd" 40 0 "a_359_199#" 40 0
+fet pfet 331 199 332 200 40 44 "XCI/vdd" "XG3/y" 4 0 "XG32/y" 20 0 "XCI/vdd" 20 0
+fet nfet 515 261 516 262 20 24 "XRA0/tspc9_0/gnd" "XP21/a" 4 0 "XP21/y" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 507 261 508 262 20 24 "XRA0/tspc9_0/gnd" "XG10/a" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XP21/y" 10 0
+fet nfet 481 251 482 252 40 44 "XRA0/tspc9_0/gnd" "XG21/c" 4 0 "a_460_251#" 20 0 "XG21/y" 20 0
+fet nfet 473 251 474 252 40 44 "XRA0/tspc9_0/gnd" "XP21/a" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_460_251#" 20 0
+fet nfet 465 251 466 252 40 44 "XRA0/tspc9_0/gnd" "XG10/c" 4 0 "a_460_251#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 439 251 440 252 40 44 "XRA0/tspc9_0/gnd" "XG21/c" 4 0 "a_418_251#" 20 0 "XP21/a" 20 0
+fet nfet 431 251 432 252 40 44 "XRA0/tspc9_0/gnd" "XRA1/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_418_251#" 20 0
+fet nfet 423 251 424 252 40 44 "XRA0/tspc9_0/gnd" "XRB1/inv_0/out" 4 0 "a_418_251#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 399 251 400 252 40 44 "XRA0/tspc9_0/gnd" "XRA1/inv_0/out" 4 0 "a_393_251#" 20 0 "XG21/c" 20 0
+fet nfet 391 251 392 252 40 44 "XRA0/tspc9_0/gnd" "XRB1/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_393_251#" 20 0
+fet pfet 323 199 324 200 80 84 "XCI/vdd" "XP32/a" 4 0 "a_317_199#" 40 0 "XG32/y" 40 0
+fet pfet 315 199 316 200 80 84 "XCI/vdd" "XG21/c" 4 0 "XCI/vdd" 40 0 "a_317_199#" 40 0
+fet pfet 289 199 290 200 40 44 "XCI/vdd" "XG3/y" 4 0 "XP32/a" 20 0 "XCI/vdd" 20 0
+fet pfet 281 199 282 200 80 84 "XCI/vdd" "XRA2/inv_0/out" 4 0 "a_275_199#" 40 0 "XP32/a" 40 0
+fet pfet 273 199 274 200 80 84 "XCI/vdd" "XRB2/inv_0/out" 4 0 "XCI/vdd" 40 0 "a_275_199#" 40 0
+fet pfet 249 219 250 220 40 44 "XCI/vdd" "XRA2/inv_0/out" 4 0 "XG3/y" 20 0 "XCI/vdd" 20 0
+fet pfet 241 219 242 220 40 44 "XCI/vdd" "XRB2/inv_0/out" 4 0 "XCI/vdd" 20 0 "XG3/y" 20 0
+fet pfet 215 199 216 200 80 84 "XCI/vdd" "XG43/a" 4 0 "a_209_199#" 40 0 "XP43/y" 40 0
+fet pfet 207 199 208 200 80 84 "XCI/vdd" "XP32/a" 4 0 "XCI/vdd" 40 0 "a_209_199#" 40 0
+fet pfet 181 199 182 200 40 44 "XCI/vdd" "XG43/c" 4 0 "XG43/y" 20 0 "XCI/vdd" 20 0
+fet nfet 365 261 366 262 20 24 "XRA0/tspc9_0/gnd" "XP32/a" 4 0 "XP32/y" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 357 261 358 262 20 24 "XRA0/tspc9_0/gnd" "XP21/a" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XP32/y" 10 0
+fet nfet 331 251 332 252 40 44 "XRA0/tspc9_0/gnd" "XG3/y" 4 0 "a_310_251#" 20 0 "XG32/y" 20 0
+fet nfet 323 251 324 252 40 44 "XRA0/tspc9_0/gnd" "XP32/a" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_310_251#" 20 0
+fet nfet 315 251 316 252 40 44 "XRA0/tspc9_0/gnd" "XG21/c" 4 0 "a_310_251#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 289 251 290 252 40 44 "XRA0/tspc9_0/gnd" "XG3/y" 4 0 "a_268_251#" 20 0 "XP32/a" 20 0
+fet nfet 281 251 282 252 40 44 "XRA0/tspc9_0/gnd" "XRA2/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_268_251#" 20 0
+fet nfet 273 251 274 252 40 44 "XRA0/tspc9_0/gnd" "XRB2/inv_0/out" 4 0 "a_268_251#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 249 251 250 252 40 44 "XRA0/tspc9_0/gnd" "XRA2/inv_0/out" 4 0 "a_243_251#" 20 0 "XG3/y" 20 0
+fet nfet 241 251 242 252 40 44 "XRA0/tspc9_0/gnd" "XRB2/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_243_251#" 20 0
+fet pfet 173 199 174 200 80 84 "XCI/vdd" "XG43/a" 4 0 "a_167_199#" 40 0 "XG43/y" 40 0
+fet pfet 165 199 166 200 80 84 "XCI/vdd" "XG3/y" 4 0 "XCI/vdd" 40 0 "a_167_199#" 40 0
+fet pfet 139 199 140 200 40 44 "XCI/vdd" "XG43/c" 4 0 "XG43/a" 20 0 "XCI/vdd" 20 0
+fet pfet 131 199 132 200 80 84 "XCI/vdd" "XRA3/inv_0/out" 4 0 "a_125_199#" 40 0 "XG43/a" 40 0
+fet pfet 123 199 124 200 80 84 "XCI/vdd" "XRB3/inv_0/out" 4 0 "XCI/vdd" 40 0 "a_125_199#" 40 0
+fet pfet 99 219 100 220 40 44 "XCI/vdd" "XRA3/inv_0/out" 4 0 "XG43/c" 20 0 "XCI/vdd" 20 0
+fet pfet 91 219 92 220 40 44 "XCI/vdd" "XRB3/inv_0/out" 4 0 "XCI/vdd" 20 0 "XG43/c" 20 0
+fet nfet 215 261 216 262 20 24 "XRA0/tspc9_0/gnd" "XG43/a" 4 0 "XP43/y" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 207 261 208 262 20 24 "XRA0/tspc9_0/gnd" "XP32/a" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XP43/y" 10 0
+fet nfet 181 251 182 252 40 44 "XRA0/tspc9_0/gnd" "XG43/c" 4 0 "a_160_251#" 20 0 "XG43/y" 20 0
+fet nfet 173 251 174 252 40 44 "XRA0/tspc9_0/gnd" "XG43/a" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_160_251#" 20 0
+fet nfet 165 251 166 252 40 44 "XRA0/tspc9_0/gnd" "XG3/y" 4 0 "a_160_251#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 139 251 140 252 40 44 "XRA0/tspc9_0/gnd" "XG43/c" 4 0 "a_118_251#" 20 0 "XG43/a" 20 0
+fet nfet 131 251 132 252 40 44 "XRA0/tspc9_0/gnd" "XRA3/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_118_251#" 20 0
+fet nfet 123 251 124 252 40 44 "XRA0/tspc9_0/gnd" "XRB3/inv_0/out" 4 0 "a_118_251#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 99 251 100 252 40 44 "XRA0/tspc9_0/gnd" "XRA3/inv_0/out" 4 0 "a_93_251#" 20 0 "XG43/c" 20 0
+fet nfet 91 251 92 252 40 44 "XRA0/tspc9_0/gnd" "XRB3/inv_0/out" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_93_251#" 20 0
+fet nfet 673 293 674 294 20 24 "XRA0/tspc9_0/gnd" "XRCI/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XRCI/inv_0/out" 10 0
+fet nfet 649 293 650 294 40 44 "XRA0/tspc9_0/gnd" "a_625_293#" 4 0 "a_643_293#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 641 293 642 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRCI/tspc9_0/qb9" 20 0 "a_643_293#" 20 0
+fet nfet 623 293 624 294 40 44 "XRA0/tspc9_0/gnd" "a_602_293#" 4 0 "a_617_293#" 20 0 "a_625_293#" 20 0
+fet nfet 615 293 616 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_617_293#" 20 0
+fet nfet 607 293 608 294 20 24 "XRA0/tspc9_0/gnd" "XRCI/tspc9_0/d" 4 0 "a_602_293#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 563 293 564 294 20 24 "XRA0/tspc9_0/gnd" "XRB0/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XRB0/inv_0/out" 10 0
+fet pfet 673 325 674 326 40 44 "XRA0/tspc9_0/vdd" "XRCI/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRCI/inv_0/out" 20 0
+fet nfet 539 293 540 294 40 44 "XRA0/tspc9_0/gnd" "a_515_293#" 4 0 "a_533_293#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 531 293 532 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRB0/tspc9_0/qb9" 20 0 "a_533_293#" 20 0
+fet nfet 513 293 514 294 40 44 "XRA0/tspc9_0/gnd" "a_492_293#" 4 0 "a_507_293#" 20 0 "a_515_293#" 20 0
+fet nfet 505 293 506 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_507_293#" 20 0
+fet nfet 497 293 498 294 20 24 "XRA0/tspc9_0/gnd" "XRB0/tspc9_0/d" 4 0 "a_492_293#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 413 293 414 294 20 24 "XRA0/tspc9_0/gnd" "XRB1/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XRB1/inv_0/out" 10 0
+fet pfet 649 345 650 346 40 44 "XRA0/tspc9_0/vdd" "a_625_293#" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRCI/tspc9_0/qb9" 20 0
+fet pfet 641 345 642 346 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_625_293#" 20 0 "XRA0/tspc9_0/vdd" 20 0
+fet pfet 615 325 616 326 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_609_325#" 40 0 "a_602_293#" 40 0
+fet pfet 607 325 608 326 80 84 "XRA0/tspc9_0/vdd" "XRCI/tspc9_0/d" 4 0 "XRA0/tspc9_0/vdd" 40 0 "a_609_325#" 40 0
+fet pfet 563 325 564 326 40 44 "XRA0/tspc9_0/vdd" "XRB0/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRB0/inv_0/out" 20 0
+fet nfet 389 293 390 294 40 44 "XRA0/tspc9_0/gnd" "a_365_293#" 4 0 "a_383_293#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 381 293 382 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRB1/tspc9_0/qb9" 20 0 "a_383_293#" 20 0
+fet nfet 363 293 364 294 40 44 "XRA0/tspc9_0/gnd" "a_342_293#" 4 0 "a_357_293#" 20 0 "a_365_293#" 20 0
+fet nfet 355 293 356 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_357_293#" 20 0
+fet nfet 347 293 348 294 20 24 "XRA0/tspc9_0/gnd" "XRB1/tspc9_0/d" 4 0 "a_342_293#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 263 293 264 294 20 24 "XRA0/tspc9_0/gnd" "XRB2/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XRB2/inv_0/out" 10 0
+fet pfet 539 345 540 346 40 44 "XRA0/tspc9_0/vdd" "a_515_293#" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRB0/tspc9_0/qb9" 20 0
+fet pfet 531 345 532 346 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_515_293#" 20 0 "XRA0/tspc9_0/vdd" 20 0
+fet pfet 505 325 506 326 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_499_325#" 40 0 "a_492_293#" 40 0
+fet pfet 497 325 498 326 80 84 "XRA0/tspc9_0/vdd" "XRB0/tspc9_0/d" 4 0 "XRA0/tspc9_0/vdd" 40 0 "a_499_325#" 40 0
+fet pfet 413 325 414 326 40 44 "XRA0/tspc9_0/vdd" "XRB1/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRB1/inv_0/out" 20 0
+fet nfet 239 293 240 294 40 44 "XRA0/tspc9_0/gnd" "a_215_293#" 4 0 "a_233_293#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 231 293 232 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRB2/tspc9_0/qb9" 20 0 "a_233_293#" 20 0
+fet nfet 213 293 214 294 40 44 "XRA0/tspc9_0/gnd" "a_192_293#" 4 0 "a_207_293#" 20 0 "a_215_293#" 20 0
+fet nfet 205 293 206 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_207_293#" 20 0
+fet nfet 197 293 198 294 20 24 "XRA0/tspc9_0/gnd" "XRB2/tspc9_0/d" 4 0 "a_192_293#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 113 293 114 294 20 24 "XRA0/tspc9_0/gnd" "XRB3/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XRB3/inv_0/out" 10 0
+fet pfet 389 345 390 346 40 44 "XRA0/tspc9_0/vdd" "a_365_293#" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRB1/tspc9_0/qb9" 20 0
+fet pfet 381 345 382 346 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_365_293#" 20 0 "XRA0/tspc9_0/vdd" 20 0
+fet pfet 355 325 356 326 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_349_325#" 40 0 "a_342_293#" 40 0
+fet pfet 347 325 348 326 80 84 "XRA0/tspc9_0/vdd" "XRB1/tspc9_0/d" 4 0 "XRA0/tspc9_0/vdd" 40 0 "a_349_325#" 40 0
+fet pfet 263 325 264 326 40 44 "XRA0/tspc9_0/vdd" "XRB2/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRB2/inv_0/out" 20 0
+fet nfet 89 293 90 294 40 44 "XRA0/tspc9_0/gnd" "a_65_293#" 4 0 "a_83_293#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 81 293 82 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRB3/tspc9_0/qb9" 20 0 "a_83_293#" 20 0
+fet nfet 63 293 64 294 40 44 "XRA0/tspc9_0/gnd" "a_42_293#" 4 0 "a_57_293#" 20 0 "a_65_293#" 20 0
+fet nfet 55 293 56 294 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_57_293#" 20 0
+fet nfet 47 293 48 294 20 24 "XRA0/tspc9_0/gnd" "XRB3/tspc9_0/d" 4 0 "a_42_293#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet pfet 239 345 240 346 40 44 "XRA0/tspc9_0/vdd" "a_215_293#" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRB2/tspc9_0/qb9" 20 0
+fet pfet 231 345 232 346 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_215_293#" 20 0 "XRA0/tspc9_0/vdd" 20 0
+fet pfet 205 325 206 326 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_199_325#" 40 0 "a_192_293#" 40 0
+fet pfet 197 325 198 326 80 84 "XRA0/tspc9_0/vdd" "XRB2/tspc9_0/d" 4 0 "XRA0/tspc9_0/vdd" 40 0 "a_199_325#" 40 0
+fet pfet 113 325 114 326 40 44 "XRA0/tspc9_0/vdd" "XRB3/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRB3/inv_0/out" 20 0
+fet pfet 89 345 90 346 40 44 "XRA0/tspc9_0/vdd" "a_65_293#" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRB3/tspc9_0/qb9" 20 0
+fet pfet 81 345 82 346 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_65_293#" 20 0 "XRA0/tspc9_0/vdd" 20 0
+fet pfet 55 325 56 326 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_49_325#" 40 0 "a_42_293#" 40 0
+fet pfet 47 325 48 326 80 84 "XRA0/tspc9_0/vdd" "XRB3/tspc9_0/d" 4 0 "XRA0/tspc9_0/vdd" 40 0 "a_49_325#" 40 0
+fet pfet 548 387 549 388 40 44 "XRA0/tspc9_0/vdd" "a_524_439#" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRA0/tspc9_0/qb9" 20 0
+fet pfet 540 387 541 388 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_524_439#" 20 0 "XRA0/tspc9_0/vdd" 20 0
+fet pfet 572 407 573 408 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRA0/inv_0/out" 20 0
+fet pfet 514 387 515 388 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_508_387#" 40 0 "a_501_449#" 40 0
+fet pfet 506 387 507 388 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/d" 4 0 "XRA0/tspc9_0/vdd" 40 0 "a_508_387#" 40 0
+fet pfet 398 387 399 388 40 44 "XRA0/tspc9_0/vdd" "a_374_439#" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRA1/tspc9_0/qb9" 20 0
+fet pfet 390 387 391 388 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_374_439#" 20 0 "XRA0/tspc9_0/vdd" 20 0
+fet pfet 422 407 423 408 40 44 "XRA0/tspc9_0/vdd" "XRA1/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRA1/inv_0/out" 20 0
+fet nfet 572 449 573 450 20 24 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XRA0/inv_0/out" 10 0
+fet nfet 548 439 549 440 40 44 "XRA0/tspc9_0/gnd" "a_524_439#" 4 0 "a_542_439#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 540 439 541 440 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/qb9" 20 0 "a_542_439#" 20 0
+fet nfet 522 439 523 440 40 44 "XRA0/tspc9_0/gnd" "a_501_449#" 4 0 "a_516_439#" 20 0 "a_524_439#" 20 0
+fet nfet 514 439 515 440 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_516_439#" 20 0
+fet pfet 364 387 365 388 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_358_387#" 40 0 "a_351_449#" 40 0
+fet pfet 356 387 357 388 80 84 "XRA0/tspc9_0/vdd" "XRA1/tspc9_0/d" 4 0 "XRA0/tspc9_0/vdd" 40 0 "a_358_387#" 40 0
+fet pfet 248 387 249 388 40 44 "XRA0/tspc9_0/vdd" "a_224_439#" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRA2/tspc9_0/qb9" 20 0
+fet pfet 240 387 241 388 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_224_439#" 20 0 "XRA0/tspc9_0/vdd" 20 0
+fet pfet 272 407 273 408 40 44 "XRA0/tspc9_0/vdd" "XRA2/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRA2/inv_0/out" 20 0
+fet nfet 506 449 507 450 20 24 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/d" 4 0 "a_501_449#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 422 449 423 450 20 24 "XRA0/tspc9_0/gnd" "XRA1/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XRA1/inv_0/out" 10 0
+fet nfet 398 439 399 440 40 44 "XRA0/tspc9_0/gnd" "a_374_439#" 4 0 "a_392_439#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 390 439 391 440 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA1/tspc9_0/qb9" 20 0 "a_392_439#" 20 0
+fet nfet 372 439 373 440 40 44 "XRA0/tspc9_0/gnd" "a_351_449#" 4 0 "a_366_439#" 20 0 "a_374_439#" 20 0
+fet nfet 364 439 365 440 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_366_439#" 20 0
+fet pfet 214 387 215 388 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_208_387#" 40 0 "a_201_449#" 40 0
+fet pfet 206 387 207 388 80 84 "XRA0/tspc9_0/vdd" "XRA2/tspc9_0/d" 4 0 "XRA0/tspc9_0/vdd" 40 0 "a_208_387#" 40 0
+fet pfet 98 387 99 388 40 44 "XRA0/tspc9_0/vdd" "a_74_439#" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRA3/tspc9_0/qb9" 20 0
+fet pfet 90 387 91 388 40 44 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_74_439#" 20 0 "XRA0/tspc9_0/vdd" 20 0
+fet pfet 122 407 123 408 40 44 "XRA0/tspc9_0/vdd" "XRA3/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/vdd" 20 0 "XRA3/inv_0/out" 20 0
+fet nfet 356 449 357 450 20 24 "XRA0/tspc9_0/gnd" "XRA1/tspc9_0/d" 4 0 "a_351_449#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 272 449 273 450 20 24 "XRA0/tspc9_0/gnd" "XRA2/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XRA2/inv_0/out" 10 0
+fet nfet 248 439 249 440 40 44 "XRA0/tspc9_0/gnd" "a_224_439#" 4 0 "a_242_439#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 240 439 241 440 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA2/tspc9_0/qb9" 20 0 "a_242_439#" 20 0
+fet nfet 222 439 223 440 40 44 "XRA0/tspc9_0/gnd" "a_201_449#" 4 0 "a_216_439#" 20 0 "a_224_439#" 20 0
+fet nfet 214 439 215 440 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_216_439#" 20 0
+fet pfet 64 387 65 388 80 84 "XRA0/tspc9_0/vdd" "XRA0/tspc9_0/clk" 4 0 "a_58_387#" 40 0 "a_51_449#" 40 0
+fet pfet 56 387 57 388 80 84 "XRA0/tspc9_0/vdd" "XRA3/tspc9_0/d" 4 0 "XRA0/tspc9_0/vdd" 40 0 "a_58_387#" 40 0
+fet nfet 206 449 207 450 20 24 "XRA0/tspc9_0/gnd" "XRA2/tspc9_0/d" 4 0 "a_201_449#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+fet nfet 122 449 123 450 20 24 "XRA0/tspc9_0/gnd" "XRA3/tspc9_0/qb9" 4 0 "XRA0/tspc9_0/gnd" 10 0 "XRA3/inv_0/out" 10 0
+fet nfet 98 439 99 440 40 44 "XRA0/tspc9_0/gnd" "a_74_439#" 4 0 "a_92_439#" 20 0 "XRA0/tspc9_0/gnd" 20 0
+fet nfet 90 439 91 440 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA3/tspc9_0/qb9" 20 0 "a_92_439#" 20 0
+fet nfet 72 439 73 440 40 44 "XRA0/tspc9_0/gnd" "a_51_449#" 4 0 "a_66_439#" 20 0 "a_74_439#" 20 0
+fet nfet 64 439 65 440 40 44 "XRA0/tspc9_0/gnd" "XRA0/tspc9_0/clk" 4 0 "XRA0/tspc9_0/gnd" 20 0 "a_66_439#" 20 0
+fet nfet 56 449 57 450 20 24 "XRA0/tspc9_0/gnd" "XRA3/tspc9_0/d" 4 0 "a_51_449#" 10 0 "XRA0/tspc9_0/gnd" 10 0
+subcap "XRCO/tspc9_0/qb9" -44.5134
+subcap "XRA0/tspc9_0/clk" -158.893
+subcap "XRS0/tspc9_0/vdd" -22699.7
+subcap "XRA0/tspc9_0/gnd" -1002.41
+subcap "a_188_73#" -86.6748
+subcap "XLS0/vdd" -5812.81
+subcap "XLS3/out" -65.7072
+subcap "XLS3/in" -1.956
+subcap "XRS2/tspc9_0/qb9" -44.5134
+subcap "a_488_73#" -86.6748
+subcap "XLS1/out" -65.7072
+subcap "XLS1/in" -1.956
+subcap "XRS0/tspc9_0/qb9" -44.5134
+subcap "XG30/y" -38.7812
+subcap "XG30/y" -127.669
+subcap "XS1o/c" -12.636
+subcap "XG10/y" -33.2246
+subcap "XS1o/c" -25.2477
+subcap "XP32/a" -45.2592
+subcap "XG21/c" -8.628
+subcap "XG10/a" -45.2592
+subcap "XRA0/tspc9_0/vdd" -83733.3
+subcap "XRB2/tspc9_0/d" -85.9796
+subcap "XRCI/tspc9_0/d" -143.809
+subcap "XRB0/tspc9_0/d" -85.9796
+subcap "XRA3/tspc9_0/qb9" -14.4672
+subcap "a_201_449#" -5.0544
+subcap "XRA1/tspc9_0/qb9" -14.4672
+subcap "a_501_449#" -5.0544

@@ -1,0 +1,125 @@
+Step 5E AOI21 device-list comparison (independent of Netgen)
+reference     : .subckt aoi21 a b c y vdd gnd | 6 MOSFETs | nodes ['a', 'b', 'c', 'gnd', 'n1', 'p1', 'vdd', 'y'] | .global []
+extracted lvs : .subckt aoi21 a b c y vdd gnd | 6 MOSFETs | nodes ['a', 'a_13_11#', 'a_6_43#', 'b', 'c', 'gnd', 'vdd', 'y'] | .global ['Vdd', 'Gnd']
+extracted pex : .subckt aoi21 a b c y vdd gnd | 6 MOSFETs | nodes ['a', 'a_13_11#', 'a_6_43#', 'b', 'c', 'gnd', 'vdd', 'y'] | .global ['Vdd', 'Gnd']
+PASS | reference port order is ['a', 'b', 'c', 'y', 'vdd', 'gnd'] (cells_4f.sp)
+reference internal nets: ['n1', 'p1']
+PASS | reference has internal nets n1 and p1
+PASS | lvs: extracted subckt name is aoi21
+PASS | lvs: extracted port order ['a', 'b', 'c', 'y', 'vdd', 'gnd'] == ['a', 'b', 'c', 'y', 'vdd', 'gnd'] (E0-3)
+PASS | lvs: exactly two internal nets (found ['a_13_11#', 'a_6_43#']; reference ['n1', 'p1'])
+PASS | lvs: exactly one internal-net assignment makes every device match (1 found)
+lvs: internal-net mapping extracted -> reference: {'a_13_11#': 'n1', 'a_6_43#': 'p1'}
+PASS | pex: extracted subckt name is aoi21
+PASS | pex: extracted port order ['a', 'b', 'c', 'y', 'vdd', 'gnd'] == ['a', 'b', 'c', 'y', 'vdd', 'gnd'] (E0-3)
+PASS | pex: exactly two internal nets (found ['a_13_11#', 'a_6_43#']; reference ['n1', 'p1'])
+PASS | pex: exactly one internal-net assignment makes every device match (1 found)
+pex: internal-net mapping extracted -> reference: {'a_13_11#': 'n1', 'a_6_43#': 'p1'}
+PASS | lvs: device count 6 == reference 6
+PASS | lvs: M1000 nfet d=a_13_11# g=b s=gnd b=gnd w=1.8e-06 l=1.8e-07 matches reference MNB (type, gate, source/drain pair, bulk)
+PASS | lvs: M1000 w = 1.8000 um, reference 1.8000 um
+PASS | lvs: M1000 l = 0.1800 um, reference 0.1800 um
+PASS | lvs: M1001 pfet d=vdd g=b s=a_6_43# b=vdd w=3.6e-06 l=1.8e-07 matches reference MPB (type, gate, source/drain pair, bulk)
+PASS | lvs: M1001 w = 3.6000 um, reference 3.6000 um
+PASS | lvs: M1001 l = 0.1800 um, reference 0.1800 um
+PASS | lvs: M1002 nfet d=y g=a s=a_13_11# b=gnd w=1.8e-06 l=1.8e-07 matches reference MNA (type, gate, source/drain pair, bulk)
+PASS | lvs: M1002 w = 1.8000 um, reference 1.8000 um
+PASS | lvs: M1002 l = 0.1800 um, reference 0.1800 um
+PASS | lvs: M1003 pfet d=a_6_43# g=a s=vdd b=vdd w=3.6e-06 l=1.8e-07 matches reference MPA (type, gate, source/drain pair, bulk)
+PASS | lvs: M1003 w = 3.6000 um, reference 3.6000 um
+PASS | lvs: M1003 l = 0.1800 um, reference 0.1800 um
+PASS | lvs: M1004 nfet d=gnd g=c s=y b=gnd w=9e-07 l=1.8e-07 matches reference MNC (type, gate, source/drain pair, bulk)
+PASS | lvs: M1004 w = 0.9000 um, reference 0.9000 um
+PASS | lvs: M1004 l = 0.1800 um, reference 0.1800 um
+PASS | lvs: M1005 pfet d=y g=c s=a_6_43# b=vdd w=3.6e-06 l=1.8e-07 matches reference MPC (type, gate, source/drain pair, bulk)
+PASS | lvs: M1005 w = 3.6000 um, reference 3.6000 um
+PASS | lvs: M1005 l = 0.1800 um, reference 0.1800 um
+PASS | pex: device count 6 == reference 6
+PASS | pex: M1000 nfet d=a_13_11# g=b s=gnd b=gnd w=1.8e-06 l=1.8e-07 matches reference MNB (type, gate, source/drain pair, bulk)
+PASS | pex: M1000 w = 1.8000 um, reference 1.8000 um
+PASS | pex: M1000 l = 0.1800 um, reference 0.1800 um
+PASS | pex: M1001 pfet d=vdd g=b s=a_6_43# b=vdd w=3.6e-06 l=1.8e-07 matches reference MPB (type, gate, source/drain pair, bulk)
+PASS | pex: M1001 w = 3.6000 um, reference 3.6000 um
+PASS | pex: M1001 l = 0.1800 um, reference 0.1800 um
+PASS | pex: M1002 nfet d=y g=a s=a_13_11# b=gnd w=1.8e-06 l=1.8e-07 matches reference MNA (type, gate, source/drain pair, bulk)
+PASS | pex: M1002 w = 1.8000 um, reference 1.8000 um
+PASS | pex: M1002 l = 0.1800 um, reference 0.1800 um
+PASS | pex: M1003 pfet d=a_6_43# g=a s=vdd b=vdd w=3.6e-06 l=1.8e-07 matches reference MPA (type, gate, source/drain pair, bulk)
+PASS | pex: M1003 w = 3.6000 um, reference 3.6000 um
+PASS | pex: M1003 l = 0.1800 um, reference 0.1800 um
+PASS | pex: M1004 nfet d=gnd g=c s=y b=gnd w=9e-07 l=1.8e-07 matches reference MNC (type, gate, source/drain pair, bulk)
+PASS | pex: M1004 w = 0.9000 um, reference 0.9000 um
+PASS | pex: M1004 l = 0.1800 um, reference 0.1800 um
+PASS | pex: M1005 pfet d=y g=c s=a_6_43# b=vdd w=3.6e-06 l=1.8e-07 matches reference MPC (type, gate, source/drain pair, bulk)
+PASS | pex: M1005 w = 3.6000 um, reference 3.6000 um
+PASS | pex: M1005 l = 0.1800 um, reference 0.1800 um
+
+Bulk connections (explicit):
+PASS | lvs: M1000 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | lvs: M1001 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+PASS | lvs: M1002 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | lvs: M1003 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+PASS | lvs: M1004 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | lvs: M1005 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+PASS | pex: M1000 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | pex: M1001 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+PASS | pex: M1002 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | pex: M1003 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+PASS | pex: M1004 nfet bulk = gnd (expected gnd: p-well tied by the psc to the GND rail)
+PASS | pex: M1005 pfet bulk = vdd (expected vdd: n-well tied by the nsc to the VDD rail)
+
+Inner-input assignment (terminal set of each device, reference net names):
+INNER | PASS | lvs: nfet gate a: terminals ['n1', 'y'] (required ['n1', 'y']: nMOS series pair: A next to Y)
+INNER | PASS | lvs: nfet gate b: terminals ['gnd', 'n1'] (required ['gnd', 'n1']: nMOS series pair: B next to GND)
+INNER | PASS | lvs: pfet gate c: terminals ['p1', 'y'] (required ['p1', 'y']: pMOS series C next to Y)
+INNER | PASS | pex: nfet gate a: terminals ['n1', 'y'] (required ['n1', 'y']: nMOS series pair: A next to Y)
+INNER | PASS | pex: nfet gate b: terminals ['gnd', 'n1'] (required ['gnd', 'n1']: nMOS series pair: B next to GND)
+INNER | PASS | pex: pfet gate c: terminals ['p1', 'y'] (required ['p1', 'y']: pMOS series C next to Y)
+
+Junction geometry, extracted (pex netlist) [Meas] vs plan node area/perimeter [Derived]; plan internal nets {'n': 'n1', 'p': 'n2'}
+PASS | plan has one n-type and one p-type internal node: {'n1': 'n1', 'p1': 'n2'}
+dev     type  term node       area um2  perim um
+M1000   nfet  d    n1           0.9720     4.680
+M1000   nfet  s    gnd          1.2150     7.200
+M1001   pfet  d    vdd          1.9440     8.280
+M1001   pfet  s    n2           3.5640    16.380
+M1002   nfet  d    y            0.8910     4.680
+M1002   nfet  s    n1           0.0000     0.000
+M1003   pfet  d    n2           0.0000     0.000
+M1003   pfet  s    vdd          0.0000     0.000
+M1004   nfet  d    gnd          0.0000     0.000
+M1004   nfet  s    y            0.0000     0.000
+M1005   pfet  d    y            1.6200     8.100
+M1005   pfet  s    n2           0.0000     0.000
+
+node      type extr. sum A um2 plan A um2 extr. sum P um plan P um  (plan lambda units)
+gnd       n             1.2150     1.2150          7.200     7.200  (150 lambda^2, 80 lambda, gate edge 30 lambda)
+PASS | junction gnd (n): sum of the device terminals = plan node (2 terminal(s), 1 carrying area) [node counted once]
+n1        n             0.9720     0.9720          4.680     4.680  (120 lambda^2, 52 lambda, gate edge 40 lambda)
+PASS | junction n1 (n): sum of the device terminals = plan node (2 terminal(s), 1 carrying area) [node counted once]
+n2        p             3.5640     3.5640         16.380    16.380  (440 lambda^2, 182 lambda, gate edge 120 lambda)
+PASS | junction n2 (p): sum of the device terminals = plan node (3 terminal(s), 1 carrying area) [node counted once]
+vdd       p             1.9440     1.9440          8.280     8.280  (240 lambda^2, 92 lambda, gate edge 80 lambda)
+PASS | junction vdd (p): sum of the device terminals = plan node (2 terminal(s), 1 carrying area) [node counted once]
+y         n             0.8910     0.8910          4.680     4.680  (110 lambda^2, 52 lambda, gate edge 30 lambda)
+PASS | junction y (n): sum of the device terminals = plan node (2 terminal(s), 1 carrying area) [node counted once]
+y         p             1.6200     1.6200          8.100     8.100  (200 lambda^2, 90 lambda, gate edge 40 lambda)
+PASS | junction y (p): sum of the device terminals = plan node (1 terminal(s), 1 carrying area) [node counted once]
+
+Raw device lines in the .ext (Magic internal units: lambda, lambda^2):
+    fet nfet 27 11 28 12 20 24 "gnd" "c" 4 0 "y" 10 0 "gnd" 10 0
+    fet nfet 19 11 20 12 40 44 "gnd" "a" 4 0 "a_13_11#" 20 0 "y" 20 0
+    fet nfet 11 11 12 12 40 44 "gnd" "b" 4 0 "gnd" 20 0 "a_13_11#" 20 0
+    fet pfet 27 43 28 44 80 84 "vdd" "c" 4 0 "a_6_43#" 40 0 "y" 40 0
+    fet pfet 19 43 20 44 80 84 "vdd" "a" 4 0 "vdd" 40 0 "a_6_43#" 40 0
+    fet pfet 11 43 12 44 80 84 "vdd" "b" 4 0 "a_6_43#" 40 0 "vdd" 40 0
+Raw node lines in the .ext (R, C in aF, x, y, type, then area/perimeter per resistance class, lambda units):
+    node "a_13_11#" 22 0 13 11 ndif 120 52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    node "y" 88 -2.66454e-15 35 30 m1 110 52 200 90 0 0 0 0 0 0 0 0 0 0 341 188 0 0 0 0 0 0 0 0 0 0
+    node "a_6_43#" 128 -2.84217e-14 6 43 pdc 0 0 440 182 0 0 0 0 0 0 0 0 0 0 356 194 0 0 0 0 0 0 0 0 0 0
+    node "c" 295 -6.21725e-14 27 34 m1 0 0 0 0 0 0 0 0 0 0 171 166 0 0 30 22 25 20 0 0 0 0 0 0 0 0
+    node "a" 295 -3.37508e-14 18 34 m1 0 0 0 0 0 0 0 0 0 0 171 166 0 0 30 22 25 20 0 0 0 0 0 0 0 0
+    node "b" 300 7.54952e-14 9 34 m1 0 0 0 0 0 0 0 0 0 0 164 164 0 0 30 22 0 0 0 0 0 0 0 0 0 0
+    node "gnd" 66 58.116 0 0 m1 150 80 16 16 0 0 0 0 1554 158 0 0 0 0 472 168 0 0 0 0 0 0 0 0 0 0
+    node "vdd" 1319 2462.65 0 86 m1 16 16 240 92 2394 198 0 0 0 0 0 0 0 0 484 174 0 0 0 0 0 0 0 0 0 0
+RESULT: PASS, 0 failed check(s); inner inputs: PASS

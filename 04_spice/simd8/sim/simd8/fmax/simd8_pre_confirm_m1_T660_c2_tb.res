@@ -1,0 +1,1 @@
+CHECK_RESULT simd8_pre_confirm_m1_T660_c2 checks=1280 failures=0

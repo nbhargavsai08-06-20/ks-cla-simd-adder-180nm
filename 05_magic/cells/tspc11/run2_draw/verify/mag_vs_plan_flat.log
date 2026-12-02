@@ -1,0 +1,15 @@
+Step 5F-T tspc11_flat: tspc11_flat.mag vs the approved plan ../../plan_rev1/make_tspc11_plan.py
+mag header: magic | tech scmos | timestamp 1794173057
+plane well  : drawn area by type (lambda^2) {'nwell': 5130, 'pwell': 3330}; differing squares: 0
+plane active: drawn area by type (lambda^2) {'ndc': 400, 'ndiff': 400, 'nfet': 200, 'nsc': 32, 'pc': 80, 'pdc': 720, 'pdiff': 440, 'pfet': 280, 'poly': 370, 'psc': 32}; differing squares: 0
+plane metal : drawn area by type (lambda^2) {'m1': 2166, 'ndc': 400, 'nsc': 32, 'pc': 80, 'pdc': 720, 'psc': 32}; differing squares: 0
+painted extent (lambda): x 0..90, y 0..94 (plan cell 90 x 94 = 68.53 um^2)
+labels in the .mag (name, layer, x1, y1, x2, y2, port index):
+   ('d', 'metal1', 9, 34, 14, 40, 1)
+   ('clk', 'metal1', 44, 51, 49, 57, 2)
+   ('q', 'metal1', 80, 28, 84, 32, 3)
+   ('qb9', 'metal1', 59, 48, 62, 54, 4)
+   ('vdd', 'metal1', 0, 86, 90, 94, 5)
+   ('gnd', 'metal1', 0, 0, 90, 8, 6)
+port order from the .mag indices: d clk q qb9 vdd gnd | expected d clk q qb9 vdd gnd
+RESULT: PASS, tspc11_flat equals the approved plan

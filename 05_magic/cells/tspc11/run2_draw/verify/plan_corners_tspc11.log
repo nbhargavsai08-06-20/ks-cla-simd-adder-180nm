@@ -1,0 +1,8 @@
+Step 5F-T rev 1 concave-corner width check [Derived, plan geometry; not a Magic DRC result]
+== tspc11 plan: 05_magic/cells/tspc11/plan_rev1/make_tspc11_plan.py
+OK   | Metal1 width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Diffusion width < 3 (concave-corner extension, d = 3) | 0 corner(s) 
+OK   | Poly width < 2 (concave-corner extension, d = 2) | 0 corner(s) 
+OK   | N-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+OK   | P-well width < 12 (concave-corner extension, d = 12) | 0 corner(s) 
+RESULT: PASS, tspc11 plan has no concave-corner width error

@@ -1,0 +1,907 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * cla4_tpdscreen_tb.sp - step 4f re-measurement at 1 ps of the 8 slowest screened transitions, both directions (bhargav 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                           0
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                         1.8
+b1                                         1.8
+b2                                         1.8
+b3                                         1.8
+cin                                          0
+xdut.cinb                          7.08721e-09
+xdut.g41b                          1.26536e-08
+xdut.c4                                    1.8
+xdut.p41b                                  1.8
+xdut.p32                           1.80579e-09
+xdut.c3b                           1.26536e-08
+xdut.g10                                   1.8
+xdut.g32                                   1.8
+xdut.p43                           1.80578e-09
+xdut.g21                                   1.8
+xdut.g43                                   1.8
+xdut.gb1                           1.45646e-08
+xdut.pb1                                   1.8
+xdut.gb2                           1.45646e-08
+xdut.pb2                                   1.8
+xdut.gb3                           1.45646e-08
+xdut.pb3                                   1.8
+xdut.gb4                           1.46591e-08
+xdut.pb4                                   1.8
+xdut.qcin                              1.79979
+xdut.c2b                           1.26536e-08
+xdut.p21                           1.80577e-09
+xdut.qb0                               1.79979
+xdut.qa0                               1.79979
+xdut.qb1                               1.79979
+xdut.qa1                               1.79979
+xdut.qb2                               1.79979
+xdut.qa2                               1.79979
+xdut.s0                                    1.8
+xdut.xrs0/inv_0/in                    0.372201
+q0                                     1.79979
+xdut.qb3                               1.79979
+xdut.qa3                               1.79919
+xdut.s1                                    1.8
+xdut.xrs1/inv_0/in                    0.372201
+q1                                     1.79979
+xdut.s2                                    1.8
+xdut.xrs2/inv_0/in                    0.372201
+q2                                     1.79979
+xdut.s3                                    1.8
+xdut.xrs3/inv_0/in                    0.372201
+q3                                     1.79979
+xdut.z3                            1.17485e-08
+xdut.x1                             1.4499e-08
+xdut.z2                            1.17485e-08
+xdut.xrci/inv_0/in                    0.372202
+xdut.x0                            1.45318e-08
+xdut.xls0/out                      7.08721e-09
+xdut.xls1/out                      7.08721e-09
+xdut.xrco/inv_0/in                    0.372201
+qc                                     1.79979
+xdut.xls2/out                      7.08721e-09
+xdut.xls3/out                      7.08721e-09
+xdut.xrb0/inv_0/in                    0.372201
+xdut.xra0/inv_0/in                    0.372202
+xdut.xrb1/inv_0/in                    0.372201
+xdut.xra1/inv_0/in                    0.372201
+xdut.xra2/inv_0/in                    0.372201
+xdut.xrb2/inv_0/in                    0.372201
+xdut.xrb3/inv_0/in                    0.372201
+xdut.xra3/inv_0/in                    0.418877
+xdut.xlco/out                      7.14878e-09
+vcin#branch                                  0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -5.07661e-11
+vddo#branch                       -7.22985e-07
+vddc#branch                       -5.22276e-10
+vddi#branch                       -1.68435e-06
+
+ Reference value :  8.12800e-11 Reference value :  2.15280e-10 Reference value :  3.58280e-10 Reference value :  4.84280e-10 Reference value :  6.16280e-10 Reference value :  7.50280e-10 Reference value :  8.86280e-10 Reference value :  1.01628e-09 Reference value :  1.15928e-09 Reference value :  1.29828e-09 Reference value :  1.43328e-09 Reference value :  1.56628e-09 Reference value :  1.69828e-09 Reference value :  1.82828e-09 Reference value :  1.96128e-09 Reference value :  2.08350e-09 Reference value :  2.19250e-09 Reference value :  2.31450e-09 Reference value :  2.45250e-09 Reference value :  2.58450e-09 Reference value :  2.71350e-09 Reference value :  2.84850e-09 Reference value :  2.98350e-09 Reference value :  3.11850e-09 Reference value :  3.25650e-09 Reference value :  3.39250e-09 Reference value :  3.52550e-09 Reference value :  3.65950e-09 Reference value :  3.79150e-09 Reference value :  3.92250e-09 Reference value :  4.02500e-09 Reference value :  4.15350e-09 Reference value :  4.28650e-09 Reference value :  4.42250e-09 Reference value :  4.55750e-09 Reference value :  4.68750e-09 Reference value :  4.82350e-09 Reference value :  4.94850e-09 Reference value :  5.07850e-09 Reference value :  5.21850e-09 Reference value :  5.35250e-09 Reference value :  5.49050e-09 Reference value :  5.62450e-09 Reference value :  5.76250e-09 Reference value :  5.90550e-09 Reference value :  6.03950e-09 Reference value :  6.14850e-09 Reference value :  6.29050e-09 Reference value :  6.41750e-09 Reference value :  6.54850e-09 Reference value :  6.68150e-09 Reference value :  6.81150e-09 Reference value :  6.94150e-09 Reference value :  7.07250e-09 Reference value :  7.21350e-09 Reference value :  7.34850e-09 Reference value :  7.48950e-09 Reference value :  7.62950e-09 Reference value :  7.76250e-09 Reference value :  7.88650e-09 Reference value :  8.01850e-09 Reference value :  8.13950e-09 Reference value :  8.26550e-09 Reference value :  8.40050e-09 Reference value :  8.53750e-09 Reference value :  8.67050e-09 Reference value :  8.79950e-09 Reference value :  8.93050e-09 Reference value :  9.05250e-09 Reference value :  9.19150e-09 Reference value :  9.31950e-09 Reference value :  9.45550e-09 Reference value :  9.59150e-09 Reference value :  9.72450e-09 Reference value :  9.86350e-09 Reference value :  9.99750e-09 Reference value :  1.01185e-08 Reference value :  1.02435e-08 Reference value :  1.03785e-08 Reference value :  1.05125e-08 Reference value :  1.06485e-08 Reference value :  1.07855e-08 Reference value :  1.09235e-08 Reference value :  1.10615e-08 Reference value :  1.11875e-08 Reference value :  1.13245e-08 Reference value :  1.14665e-08 Reference value :  1.16045e-08 Reference value :  1.17425e-08 Reference value :  1.18785e-08 Reference value :  1.20105e-08 Reference value :  1.21325e-08 Reference value :  1.21965e-08 Reference value :  1.23015e-08 Reference value :  1.24305e-08 Reference value :  1.25585e-08 Reference value :  1.26965e-08 Reference value :  1.28205e-08 Reference value :  1.29605e-08 Reference value :  1.30965e-08 Reference value :  1.32345e-08 Reference value :  1.33675e-08 Reference value :  1.34855e-08 Reference value :  1.36075e-08 Reference value :  1.37435e-08 Reference value :  1.38755e-08 Reference value :  1.39825e-08 Reference value :  1.41055e-08 Reference value :  1.42285e-08 Reference value :  1.43525e-08 Reference value :  1.44875e-08 Reference value :  1.46225e-08 Reference value :  1.47525e-08 Reference value :  1.48865e-08 Reference value :  1.50115e-08 Reference value :  1.51345e-08 Reference value :  1.52425e-08 Reference value :  1.53365e-08 Reference value :  1.54415e-08 Reference value :  1.55415e-08 Reference value :  1.56275e-08 Reference value :  1.57145e-08 Reference value :  1.58055e-08 Reference value :  1.59045e-08 Reference value :  1.60015e-08 Reference value :  1.60875e-08 Reference value :  1.61775e-08 Reference value :  1.62805e-08 Reference value :  1.63865e-08 Reference value :  1.64875e-08 Reference value :  1.65905e-08 Reference value :  1.66935e-08 Reference value :  1.68015e-08 Reference value :  1.69055e-08 Reference value :  1.70125e-08 Reference value :  1.71195e-08 Reference value :  1.72295e-08 Reference value :  1.73415e-08 Reference value :  1.74535e-08 Reference value :  1.75615e-08 Reference value :  1.76755e-08 Reference value :  1.77835e-08 Reference value :  1.78945e-08 Reference value :  1.80025e-08 Reference value :  1.81005e-08 Reference value :  1.81925e-08 Reference value :  1.82925e-08 Reference value :  1.84035e-08 Reference value :  1.85065e-08 Reference value :  1.86175e-08 Reference value :  1.87315e-08 Reference value :  1.88345e-08 Reference value :  1.89495e-08 Reference value :  1.90605e-08 Reference value :  1.91735e-08 Reference value :  1.92785e-08 Reference value :  1.93745e-08 Reference value :  1.94745e-08 Reference value :  1.95745e-08 Reference value :  1.96785e-08 Reference value :  1.97845e-08 Reference value :  1.98875e-08 Reference value :  1.99865e-08 Reference value :  2.00775e-08 Reference value :  2.01715e-08 Reference value :  2.02765e-08 Reference value :  2.03885e-08 Reference value :  2.04955e-08 Reference value :  2.06025e-08 Reference value :  2.07085e-08 Reference value :  2.08195e-08 Reference value :  2.09315e-08 Reference value :  2.10435e-08 Reference value :  2.11475e-08 Reference value :  2.12505e-08 Reference value :  2.13585e-08 Reference value :  2.14705e-08 Reference value :  2.15855e-08 Reference value :  2.16865e-08 Reference value :  2.17955e-08 Reference value :  2.19045e-08 Reference value :  2.20175e-08 Reference value :  2.21175e-08 Reference value :  2.22275e-08 Reference value :  2.23395e-08 Reference value :  2.24545e-08 Reference value :  2.25595e-08 Reference value :  2.26675e-08 Reference value :  2.27615e-08 Reference value :  2.28605e-08 Reference value :  2.29675e-08 Reference value :  2.30755e-08 Reference value :  2.31865e-08 Reference value :  2.32945e-08 Reference value :  2.34015e-08 Reference value :  2.35035e-08 Reference value :  2.36085e-08 Reference value :  2.37145e-08 Reference value :  2.38205e-08 Reference value :  2.39245e-08 Reference value :  2.40245e-08 Reference value :  2.41185e-08 Reference value :  2.42225e-08 Reference value :  2.43295e-08 Reference value :  2.44385e-08 Reference value :  2.45455e-08 Reference value :  2.46545e-08 Reference value :  2.47675e-08 Reference value :  2.48775e-08 Reference value :  2.49915e-08 Reference value :  2.51045e-08 Reference value :  2.52055e-08 Reference value :  2.53155e-08 Reference value :  2.54245e-08 Reference value :  2.55355e-08 Reference value :  2.56425e-08 Reference value :  2.57535e-08 Reference value :  2.58655e-08 Reference value :  2.59750e-08 Reference value :  2.60395e-08 Reference value :  2.61325e-08 Reference value :  2.62395e-08 Reference value :  2.63485e-08 Reference value :  2.64625e-08 Reference value :  2.65755e-08 Reference value :  2.66895e-08 Reference value :  2.67975e-08 Reference value :  2.69105e-08 Reference value :  2.70165e-08 Reference value :  2.71325e-08 Reference value :  2.72495e-08 Reference value :  2.73645e-08 Reference value :  2.74795e-08 Reference value :  2.75935e-08 Reference value :  2.77095e-08 Reference value :  2.78305e-08 Reference value :  2.79435e-08 Reference value :  2.80485e-08 Reference value :  2.81505e-08 Reference value :  2.82685e-08 Reference value :  2.83885e-08 Reference value :  2.85025e-08 Reference value :  2.86205e-08 Reference value :  2.87355e-08 Reference value :  2.88485e-08 Reference value :  2.89635e-08 Reference value :  2.90795e-08 Reference value :  2.91955e-08 Reference value :  2.93005e-08 Reference value :  2.94145e-08 Reference value :  2.95145e-08 Reference value :  2.96255e-08 Reference value :  2.97375e-08 Reference value :  2.98485e-08 Reference value :  2.99605e-08 Reference value :  3.00615e-08 Reference value :  3.01515e-08 Reference value :  3.02615e-08 Reference value :  3.03715e-08 Reference value :  3.04835e-08 Reference value :  3.05935e-08 Reference value :  3.07075e-08 Reference value :  3.08095e-08 Reference value :  3.09175e-08 Reference value :  3.10295e-08 Reference value :  3.11405e-08 Reference value :  3.12525e-08 Reference value :  3.13685e-08 Reference value :  3.14845e-08 Reference value :  3.16025e-08 Reference value :  3.17095e-08 Reference value :  3.18215e-08 Reference value :  3.19295e-08 Reference value :  3.20365e-08 Reference value :  3.21355e-08 Reference value :  3.22485e-08 Reference value :  3.23625e-08 Reference value :  3.24745e-08 Reference value :  3.25885e-08 Reference value :  3.26855e-08 Reference value :  3.28015e-08 Reference value :  3.29145e-08 Reference value :  3.30115e-08 Reference value :  3.31205e-08 Reference value :  3.32305e-08 Reference value :  3.33385e-08 Reference value :  3.34485e-08 Reference value :  3.35585e-08 Reference value :  3.36695e-08 Reference value :  3.37795e-08 Reference value :  3.38955e-08 Reference value :  3.40055e-08 Reference value :  3.41035e-08 Reference value :  3.42035e-08 Reference value :  3.43125e-08 Reference value :  3.44205e-08 Reference value :  3.45325e-08 Reference value :  3.46385e-08 Reference value :  3.47395e-08 Reference value :  3.48515e-08 Reference value :  3.49675e-08 Reference value :  3.50815e-08 Reference value :  3.51905e-08 Reference value :  3.53055e-08 Reference value :  3.54185e-08 Reference value :  3.55285e-08 Reference value :  3.56355e-08 Reference value :  3.57415e-08 Reference value :  3.58535e-08 Reference value :  3.59605e-08 Reference value :  3.60655e-08 Reference value :  3.61615e-08 Reference value :  3.62725e-08 Reference value :  3.63845e-08 Reference value :  3.64945e-08 Reference value :  3.66065e-08 Reference value :  3.67185e-08 Reference value :  3.68335e-08 Reference value :  3.69465e-08 Reference value :  3.70605e-08 Reference value :  3.71735e-08 Reference value :  3.72865e-08 Reference value :  3.73985e-08 Reference value :  3.75085e-08 Reference value :  3.76135e-08 Reference value :  3.77145e-08 Reference value :  3.78245e-08 Reference value :  3.79285e-08 Reference value :  3.80235e-08 Reference value :  3.81195e-08 Reference value :  3.82195e-08 Reference value :  3.83315e-08 Reference value :  3.84335e-08 Reference value :  3.85385e-08 Reference value :  3.86375e-08 Reference value :  3.87445e-08 Reference value :  3.88485e-08 Reference value :  3.89415e-08 Reference value :  3.90365e-08 Reference value :  3.91355e-08 Reference value :  3.92405e-08 Reference value :  3.93375e-08 Reference value :  3.94435e-08 Reference value :  3.95475e-08 Reference value :  3.96545e-08 Reference value :  3.97625e-08 Reference value :  3.98405e-08 Reference value :  3.99385e-08 Reference value :  4.00385e-08 Reference value :  4.01415e-08 Reference value :  4.02585e-08 Reference value :  4.03735e-08 Reference value :  4.04835e-08 Reference value :  4.05905e-08 Reference value :  4.06935e-08 Reference value :  4.07985e-08 Reference value :  4.09075e-08 Reference value :  4.10205e-08 Reference value :  4.11345e-08 Reference value :  4.12325e-08 Reference value :  4.13345e-08 Reference value :  4.14375e-08 Reference value :  4.15335e-08 Reference value :  4.16405e-08 Reference value :  4.17405e-08 Reference value :  4.18475e-08 Reference value :  4.19555e-08 Reference value :  4.20485e-08 Reference value :  4.21355e-08 Reference value :  4.22365e-08 Reference value :  4.23425e-08 Reference value :  4.24535e-08 Reference value :  4.25585e-08 Reference value :  4.26685e-08 Reference value :  4.27695e-08 Reference value :  4.28745e-08 Reference value :  4.29895e-08 Reference value :  4.31005e-08 Reference value :  4.32165e-08 Reference value :  4.33345e-08 Reference value :  4.34475e-08 Reference value :  4.35625e-08 Reference value :  4.36735e-08 Reference value :  4.37865e-08 Reference value :  4.39015e-08 Reference value :  4.40145e-08 Reference value :  4.41155e-08 Reference value :  4.42285e-08 Reference value :  4.43455e-08 Reference value :  4.44505e-08 Reference value :  4.45625e-08 Reference value :  4.46755e-08 Reference value :  4.47935e-08 Reference value :  4.49085e-08 Reference value :  4.50165e-08 Reference value :  4.51305e-08 Reference value :  4.52455e-08 Reference value :  4.53615e-08 Reference value :  4.54755e-08 Reference value :  4.55805e-08 Reference value :  4.56915e-08 Reference value :  4.58055e-08 Reference value :  4.59205e-08 Reference value :  4.60257e-08 Reference value :  4.61265e-08 Reference value :  4.62375e-08 Reference value :  4.63525e-08 Reference value :  4.64675e-08 Reference value :  4.65825e-08 Reference value :  4.66935e-08 Reference value :  4.67965e-08 Reference value :  4.69065e-08 Reference value :  4.70145e-08 Reference value :  4.71275e-08 Reference value :  4.72365e-08 Reference value :  4.73435e-08 Reference value :  4.74505e-08 Reference value :  4.75515e-08 Reference value :  4.76605e-08 Reference value :  4.77695e-08 Reference value :  4.78805e-08 Reference value :  4.79825e-08 Reference value :  4.80835e-08 Reference value :  4.81955e-08 Reference value :  4.83135e-08 Reference value :  4.84315e-08 Reference value :  4.85455e-08 Reference value :  4.86595e-08 Reference value :  4.87755e-08 Reference value :  4.88935e-08 Reference value :  4.90085e-08 Reference value :  4.91215e-08 Reference value :  4.92425e-08 Reference value :  4.93645e-08 Reference value :  4.94855e-08 Reference value :  4.96035e-08 Reference value :  4.97115e-08 Reference value :  4.98175e-08 Reference value :  4.99295e-08 Reference value :  5.00295e-08 Reference value :  5.01155e-08 Reference value :  5.02155e-08 Reference value :  5.03285e-08 Reference value :  5.04405e-08 Reference value :  5.05485e-08 Reference value :  5.06555e-08 Reference value :  5.07685e-08 Reference value :  5.08725e-08 Reference value :  5.09795e-08 Reference value :  5.10845e-08 Reference value :  5.11875e-08 Reference value :  5.12885e-08 Reference value :  5.13915e-08 Reference value :  5.15045e-08 Reference value :  5.16175e-08 Reference value :  5.17285e-08 Reference value :  5.18235e-08 Reference value :  5.19305e-08 Reference value :  5.20335e-08 Reference value :  5.21285e-08 Reference value :  5.22395e-08 Reference value :  5.23405e-08 Reference value :  5.24505e-08 Reference value :  5.25625e-08 Reference value :  5.26765e-08 Reference value :  5.27925e-08 Reference value :  5.29055e-08 Reference value :  5.30125e-08 Reference value :  5.31275e-08 Reference value :  5.32415e-08 Reference value :  5.33545e-08 Reference value :  5.34675e-08 Reference value :  5.35775e-08 Reference value :  5.36885e-08 Reference value :  5.38025e-08 Reference value :  5.39125e-08 Reference value :  5.40175e-08 Reference value :  5.41165e-08 Reference value :  5.42145e-08 Reference value :  5.43285e-08 Reference value :  5.44275e-08 Reference value :  5.45245e-08 Reference value :  5.46105e-08 Reference value :  5.47035e-08 Reference value :  5.47945e-08 Reference value :  5.48965e-08 Reference value :  5.50005e-08 Reference value :  5.51045e-08 Reference value :  5.52135e-08 Reference value :  5.53185e-08 Reference value :  5.54235e-08 Reference value :  5.55335e-08 Reference value :  5.56405e-08 Reference value :  5.57425e-08 Reference value :  5.58555e-08 Reference value :  5.59655e-08 Reference value :  5.60645e-08 Reference value :  5.61555e-08 Reference value :  5.62625e-08 Reference value :  5.63695e-08 Reference value :  5.64695e-08 Reference value :  5.65745e-08 Reference value :  5.66865e-08 Reference value :  5.67915e-08 Reference value :  5.68965e-08 Reference value :  5.70065e-08 Reference value :  5.71175e-08 Reference value :  5.72225e-08 Reference value :  5.73235e-08 Reference value :  5.74365e-08 Reference value :  5.75415e-08 Reference value :  5.76555e-08 Reference value :  5.77645e-08 Reference value :  5.78765e-08 Reference value :  5.79805e-08 Reference value :  5.80795e-08 Reference value :  5.81755e-08 Reference value :  5.82915e-08 Reference value :  5.84025e-08 Reference value :  5.85125e-08 Reference value :  5.86215e-08 Reference value :  5.87355e-08 Reference value :  5.88455e-08 Reference value :  5.89595e-08 Reference value :  5.90665e-08 Reference value :  5.91845e-08 Reference value :  5.92915e-08 Reference value :  5.94075e-08 Reference value :  5.95145e-08 Reference value :  5.96225e-08 Reference value :  5.97205e-08 Reference value :  5.98195e-08 Reference value :  5.99075e-08 Reference value :  6.00015e-08 Reference value :  6.00825e-08 Reference value :  6.01745e-08 Reference value :  6.02635e-08 Reference value :  6.03145e-08 Reference value :  6.04195e-08 Reference value :  6.05255e-08 Reference value :  6.06185e-08 Reference value :  6.07135e-08 Reference value :  6.08125e-08 Reference value :  6.09195e-08 Reference value :  6.10195e-08 Reference value :  6.11295e-08 Reference value :  6.12385e-08 Reference value :  6.13435e-08 Reference value :  6.14515e-08 Reference value :  6.15625e-08 Reference value :  6.16785e-08 Reference value :  6.17815e-08 Reference value :  6.18975e-08 Reference value :  6.20095e-08 Reference value :  6.21095e-08 Reference value :  6.22035e-08 Reference value :  6.23185e-08 Reference value :  6.24395e-08 Reference value :  6.25375e-08 Reference value :  6.26325e-08 Reference value :  6.27475e-08 Reference value :  6.28635e-08 Reference value :  6.29795e-08 Reference value :  6.30985e-08 Reference value :  6.32145e-08 Reference value :  6.33345e-08 Reference value :  6.34515e-08 Reference value :  6.35705e-08 Reference value :  6.36825e-08 Reference value :  6.38025e-08 Reference value :  6.39215e-08 Reference value :  6.40315e-08 Reference value :  6.41325e-08 Reference value :  6.42495e-08 Reference value :  6.43665e-08 Reference value :  6.44785e-08 Reference value :  6.45945e-08 Reference value :  6.47015e-08 Reference value :  6.48105e-08 Reference value :  6.49215e-08 Reference value :  6.50305e-08 Reference value :  6.51415e-08 Reference value :  6.52525e-08 Reference value :  6.53575e-08 Reference value :  6.54695e-08 Reference value :  6.55805e-08 Reference value :  6.56935e-08 Reference value :  6.58075e-08 Reference value :  6.59205e-08 Reference value :  6.60250e-08 Reference value :  6.61155e-08 Reference value :  6.62135e-08 Reference value :  6.63215e-08 Reference value :  6.64265e-08 Reference value :  6.65295e-08 Reference value :  6.66405e-08 Reference value :  6.67535e-08 Reference value :  6.68695e-08 Reference value :  6.69865e-08 Reference value :  6.70975e-08 Reference value :  6.71965e-08 Reference value :  6.72935e-08 Reference value :  6.74025e-08 Reference value :  6.75165e-08 Reference value :  6.76295e-08 Reference value :  6.77375e-08 Reference value :  6.78565e-08 Reference value :  6.79725e-08 Reference value :  6.80753e-08 Reference value :  6.81865e-08 Reference value :  6.83005e-08 Reference value :  6.84155e-08 Reference value :  6.85305e-08 Reference value :  6.86475e-08 Reference value :  6.87535e-08 Reference value :  6.88685e-08 Reference value :  6.89735e-08 Reference value :  6.90825e-08 Reference value :  6.91935e-08 Reference value :  6.93115e-08 Reference value :  6.94235e-08 Reference value :  6.95325e-08 Reference value :  6.96455e-08 Reference value :  6.97585e-08 Reference value :  6.98675e-08 Reference value :  6.99765e-08 Reference value :  7.00765e-08 Reference value :  7.01645e-08 Reference value :  7.02775e-08 Reference value :  7.03905e-08 Reference value :  7.05005e-08 Reference value :  7.06115e-08 Reference value :  7.07225e-08 Reference value :  7.08305e-08 Reference value :  7.09425e-08 Reference value :  7.10575e-08 Reference value :  7.11725e-08 Reference value :  7.12855e-08 Reference value :  7.13885e-08 Reference value :  7.15025e-08 Reference value :  7.16135e-08 Reference value :  7.17315e-08 Reference value :  7.18425e-08 Reference value :  7.19585e-08 Reference value :  7.20625e-08 Reference value :  7.21755e-08 Reference value :  7.22865e-08 Reference value :  7.23955e-08 Reference value :  7.24985e-08 Reference value :  7.26025e-08 Reference value :  7.27145e-08 Reference value :  7.28265e-08 Reference value :  7.29405e-08 Reference value :  7.30475e-08 Reference value :  7.31655e-08 Reference value :  7.32835e-08 Reference value :  7.34035e-08 Reference value :  7.35235e-08 Reference value :  7.36435e-08 Reference value :  7.37615e-08 Reference value :  7.38745e-08 Reference value :  7.39815e-08 Reference value :  7.40825e-08 Reference value :  7.41855e-08 Reference value :  7.43035e-08 Reference value :  7.44205e-08 Reference value :  7.45305e-08 Reference value :  7.46435e-08 Reference value :  7.47595e-08 Reference value :  7.48785e-08 Reference value :  7.49915e-08 Reference value :  7.51015e-08 Reference value :  7.52085e-08 Reference value :  7.53225e-08 Reference value :  7.54305e-08 Reference value :  7.55445e-08 Reference value :  7.56605e-08 Reference value :  7.57735e-08 Reference value :  7.58825e-08 Reference value :  7.59885e-08 Reference value :  7.60895e-08 Reference value :  7.61995e-08 Reference value :  7.63135e-08 Reference value :  7.64195e-08 Reference value :  7.65295e-08 Reference value :  7.66395e-08 Reference value :  7.67565e-08 Reference value :  7.68715e-08 Reference value :  7.69895e-08 Reference value :  7.71045e-08 Reference value :  7.72245e-08 Reference value :  7.73375e-08 Reference value :  7.74565e-08 Reference value :  7.75745e-08 Reference value :  7.76865e-08 Reference value :  7.78065e-08 Reference value :  7.79255e-08 Reference value :  7.80251e-08 Reference value :  7.81235e-08 Reference value :  7.82195e-08 Reference value :  7.83265e-08 Reference value :  7.84355e-08 Reference value :  7.85465e-08 Reference value :  7.86585e-08 Reference value :  7.87645e-08 Reference value :  7.88655e-08 Reference value :  7.89715e-08 Reference value :  7.90805e-08 Reference value :  7.91915e-08 Reference value :  7.93015e-08 Reference value :  7.93955e-08 Reference value :  7.95025e-08 Reference value :  7.96135e-08 Reference value :  7.97245e-08 Reference value :  7.98225e-08 Reference value :  7.99265e-08 Reference value :  8.00295e-08 Reference value :  8.01305e-08 Reference value :  8.02385e-08 Reference value :  8.03385e-08 Reference value :  8.04375e-08 Reference value :  8.05495e-08 Reference value :  8.06585e-08 Reference value :  8.07645e-08 Reference value :  8.08745e-08 Reference value :  8.09805e-08 Reference value :  8.10875e-08 Reference value :  8.11965e-08 Reference value :  8.12985e-08 Reference value :  8.14085e-08 Reference value :  8.15135e-08 Reference value :  8.16175e-08 Reference value :  8.17255e-08 Reference value :  8.18325e-08 Reference value :  8.19405e-08 Reference value :  8.20385e-08 Reference value :  8.21375e-08 Reference value :  8.22405e-08 Reference value :  8.23515e-08 Reference value :  8.24625e-08 Reference value :  8.25765e-08 Reference value :  8.26855e-08 Reference value :  8.27965e-08 Reference value :  8.29005e-08 Reference value :  8.30115e-08 Reference value :  8.31305e-08 Reference value :  8.32365e-08 Reference value :  8.33515e-08 Reference value :  8.34645e-08 Reference value :  8.35815e-08 Reference value :  8.36965e-08 Reference value :  8.38105e-08 Reference value :  8.39145e-08 Reference value :  8.40185e-08 Reference value :  8.41185e-08 Reference value :  8.42295e-08 Reference value :  8.43445e-08 Reference value :  8.44635e-08 Reference value :  8.45805e-08 Reference value :  8.46965e-08 Reference value :  8.48105e-08 Reference value :  8.49245e-08 Reference value :  8.50425e-08 Reference value :  8.51605e-08 Reference value :  8.52785e-08 Reference value :  8.53945e-08 Reference value :  8.55085e-08 Reference value :  8.56145e-08 Reference value :  8.57275e-08 Reference value :  8.58415e-08 Reference value :  8.59575e-08 Reference value :  8.60585e-08 Reference value :  8.61545e-08 Reference value :  8.62575e-08 Reference value :  8.63685e-08 Reference value :  8.64765e-08 Reference value :  8.65875e-08 Reference value :  8.67025e-08 Reference value :  8.68125e-08 Reference value :  8.69225e-08 Reference value :  8.70335e-08 Reference value :  8.71415e-08 Reference value :  8.72475e-08 Reference value :  8.73525e-08 Reference value :  8.74645e-08 Reference value :  8.75775e-08 Reference value :  8.76905e-08 Reference value :  8.78035e-08 Reference value :  8.79125e-08 Reference value :  8.80215e-08 Reference value :  8.81175e-08 Reference value :  8.82305e-08 Reference value :  8.83515e-08 Reference value :  8.84645e-08 Reference value :  8.85835e-08 Reference value :  8.86985e-08 Reference value :  8.88145e-08 Reference value :  8.89215e-08 Reference value :  8.90415e-08 Reference value :  8.91605e-08 Reference value :  8.92635e-08 Reference value :  8.93795e-08 Reference value :  8.94945e-08 Reference value :  8.96065e-08 Reference value :  8.97215e-08 Reference value :  8.98375e-08 Reference value :  8.99595e-08 Reference value :  9.00625e-08 Reference value :  9.01575e-08 Reference value :  9.02665e-08 Reference value :  9.03675e-08 Reference value :  9.04725e-08 Reference value :  9.05855e-08 Reference value :  9.06925e-08 Reference value :  9.08075e-08 Reference value :  9.09195e-08 Reference value :  9.10285e-08 Reference value :  9.11415e-08 Reference value :  9.12505e-08 Reference value :  9.13465e-08 Reference value :  9.14575e-08 Reference value :  9.15685e-08 Reference value :  9.16805e-08 Reference value :  9.17945e-08 Reference value :  9.19085e-08 Reference value :  9.20125e-08 Reference value :  9.21165e-08 Reference value :  9.22275e-08 Reference value :  9.23375e-08 Reference value :  9.24495e-08 Reference value :  9.25635e-08 Reference value :  9.26645e-08 Reference value :  9.27705e-08 Reference value :  9.28845e-08 Reference value :  9.29865e-08 Reference value :  9.30965e-08 Reference value :  9.32105e-08 Reference value :  9.33105e-08 Reference value :  9.34145e-08 Reference value :  9.35245e-08 Reference value :  9.36395e-08 Reference value :  9.37505e-08 Reference value :  9.38585e-08 Reference value :  9.39635e-08 Reference value :  9.40615e-08 Reference value :  9.41515e-08 Reference value :  9.42645e-08 Reference value :  9.43785e-08 Reference value :  9.44925e-08 Reference value :  9.46055e-08 Reference value :  9.47175e-08 Reference value :  9.48255e-08 Reference value :  9.49345e-08 Reference value :  9.50485e-08 Reference value :  9.51595e-08 Reference value :  9.52625e-08 Reference value :  9.53745e-08 Reference value :  9.54795e-08 Reference value :  9.55845e-08 Reference value :  9.56935e-08 Reference value :  9.57985e-08 Reference value :  9.59105e-08 Reference value :  9.60135e-08 Reference value :  9.61005e-08 Reference value :  9.62015e-08 Reference value :  9.63065e-08 Reference value :  9.64145e-08 Reference value :  9.65185e-08 Reference value :  9.66295e-08 Reference value :  9.67405e-08 Reference value :  9.68535e-08 Reference value :  9.69605e-08 Reference value :  9.70615e-08 Reference value :  9.71675e-08 Reference value :  9.72775e-08 Reference value :  9.73785e-08 Reference value :  9.74865e-08 Reference value :  9.75925e-08 Reference value :  9.77035e-08 Reference value :  9.78175e-08 Reference value :  9.79305e-08 Reference value :  9.80305e-08 Reference value :  9.81295e-08 Reference value :  9.82365e-08 Reference value :  9.83465e-08 Reference value :  9.84605e-08 Reference value :  9.85655e-08 Reference value :  9.86795e-08 Reference value :  9.87895e-08 Reference value :  9.88955e-08 Reference value :  9.89985e-08 Reference value :  9.91025e-08 Reference value :  9.92095e-08 Reference value :  9.93115e-08 Reference value :  9.94325e-08 Reference value :  9.95385e-08 Reference value :  9.96525e-08 Reference value :  9.97635e-08 Reference value :  9.98825e-08 Reference value :  9.99925e-08 Reference value :  1.00107e-07 Reference value :  1.00224e-07 Reference value :  1.00343e-07 Reference value :  1.00460e-07 Reference value :  1.00570e-07 Reference value :  1.00686e-07 Reference value :  1.00796e-07 Reference value :  1.00906e-07 Reference value :  1.01018e-07 Reference value :  1.01124e-07 Reference value :  1.01235e-07 Reference value :  1.01344e-07 Reference value :  1.01456e-07 Reference value :  1.01569e-07 Reference value :  1.01684e-07 Reference value :  1.01798e-07 Reference value :  1.01912e-07 Reference value :  1.02025e-07 Reference value :  1.02117e-07 Reference value :  1.02223e-07 Reference value :  1.02340e-07 Reference value :  1.02451e-07 Reference value :  1.02569e-07 Reference value :  1.02691e-07 Reference value :  1.02811e-07 Reference value :  1.02918e-07 Reference value :  1.03036e-07 Reference value :  1.03155e-07 Reference value :  1.03273e-07 Reference value :  1.03382e-07 Reference value :  1.03501e-07 Reference value :  1.03613e-07 Reference value :  1.03728e-07 Reference value :  1.03841e-07 Reference value :  1.03955e-07 Reference value :  1.04064e-07 Reference value :  1.04167e-07 Reference value :  1.04280e-07 Reference value :  1.04401e-07 Reference value :  1.04521e-07 Reference value :  1.04641e-07 Reference value :  1.04763e-07 Reference value :  1.04885e-07 Reference value :  1.05005e-07 Reference value :  1.05120e-07 Reference value :  1.05237e-07 Reference value :  1.05350e-07 Reference value :  1.05469e-07 Reference value :  1.05587e-07 Reference value :  1.05706e-07 Reference value :  1.05824e-07 Reference value :  1.05936e-07 Reference value :  1.06037e-07 Reference value :  1.06131e-07 Reference value :  1.06236e-07 Reference value :  1.06351e-07 Reference value :  1.06467e-07 Reference value :  1.06583e-07 Reference value :  1.06696e-07 Reference value :  1.06809e-07 Reference value :  1.06925e-07 Reference value :  1.07041e-07 Reference value :  1.07154e-07 Reference value :  1.07268e-07 Reference value :  1.07382e-07 Reference value :  1.07493e-07 Reference value :  1.07601e-07 Reference value :  1.07721e-07 Reference value :  1.07812e-07 Reference value :  1.07917e-07 Reference value :  1.08009e-07 Reference value :  1.08103e-07 Reference value :  1.08195e-07 Reference value :  1.08293e-07 Reference value :  1.08406e-07 Reference value :  1.08505e-07 Reference value :  1.08615e-07 Reference value :  1.08721e-07 Reference value :  1.08831e-07 Reference value :  1.08919e-07 Reference value :  1.09025e-07 Reference value :  1.09116e-07 Reference value :  1.09222e-07 Reference value :  1.09317e-07 Reference value :  1.09417e-07 Reference value :  1.09520e-07 Reference value :  1.09622e-07 Reference value :  1.09731e-07 Reference value :  1.09837e-07 Reference value :  1.09945e-07 Reference value :  1.10040e-07 Reference value :  1.10138e-07 Reference value :  1.10245e-07 Reference value :  1.10353e-07 Reference value :  1.10465e-07 Reference value :  1.10573e-07 Reference value :  1.10685e-07 Reference value :  1.10801e-07 Reference value :  1.10915e-07 Reference value :  1.11030e-07 Reference value :  1.11147e-07 Reference value :  1.11253e-07 Reference value :  1.11360e-07 Reference value :  1.11475e-07 Reference value :  1.11588e-07 Reference value :  1.11700e-07 Reference value :  1.11812e-07 Reference value :  1.11929e-07
+No. of Data Rows : 112479
+clkchk              =  1.000000e-08
+l_2_a0              =  1.010817e-08
+l_2_a3              =  1.018426e-08
+l_2_b1              =  1.018468e-08
+l_2_b2              =  1.018497e-08
+o_2_s0              =  1.045485e-08
+f_2_s0              =  1.045485e-08
+r_2_s0              =  1.415432e-08
+gx_2_s1             =  1.404797e+00 at=  1.054750e-08
+gn_2_s1             =  -3.239425e-02 at=  1.039350e-08
+o_2_s2              =  1.073884e-08
+f_2_s2              =  1.073884e-08
+r_2_s2              =  1.415477e-08
+o_2_s3              =  1.084202e-08
+f_2_s3              =  1.084202e-08
+r_2_s3              =  1.415477e-08
+gx_2_c4             =  1.864262e+00 at=  1.040950e-08
+gn_2_c4             =  -3.325799e-02 at=  1.067050e-08
+l_3_a0              =  1.418650e-08
+l_3_a3              =  1.410839e-08
+l_3_b1              =  1.411397e-08
+l_3_b2              =  1.411427e-08
+o_3_s0              =  1.456979e-08
+f_3_s0              =  1.456979e-08
+r_3_s0              =  1.808053e-08
+gx_3_s1             =  5.864517e-02 at=  1.446750e-08
+gn_3_s1             =  -2.803635e-02 at=  1.439150e-08
+o_3_s2              =  1.459781e-08
+f_3_s2              =  1.459781e-08
+r_3_s2              =  1.808113e-08
+o_3_s3              =  1.452260e-08
+f_3_s3              =  1.452260e-08
+r_3_s3              =  1.808113e-08
+gx_3_c4             =  1.826909e+00 at=  1.402500e-08
+gn_3_c4             =  1.772059e+00 at=  1.602500e-08
+l_4_a0              =  1.810812e-08
+l_4_a1              =  1.818362e-08
+l_4_b1              =  1.818197e-08
+l_4_b2              =  1.818449e-08
+l_4_b3              =  1.818407e-08
+l_4_cin             =  1.815668e-08
+gx_4_s0             =  1.868432e+00 at=  1.813550e-08
+gn_4_s0             =  -4.534431e-02 at=  1.840850e-08
+o_4_s1              =  1.847338e-08
+f_4_s1              =  1.847338e-08
+r_4_s1              =  2.208113e-08
+gx_4_s2             =  1.825239e+00 at=  1.842050e-08
+gn_4_s2             =  1.668028e+00 at=  1.849750e-08
+gx_4_s3             =  1.841753e+00 at=  1.845550e-08
+gn_4_s3             =  1.771102e+00 at=  1.853950e-08
+o_4_c4              =  1.847474e-08
+f_4_c4              =  1.847474e-08
+r_4_c4              =  2.215528e-08
+l_5_a2              =  2.217827e-08
+l_5_b0              =  2.218511e-08
+l_5_b1              =  2.211298e-08
+l_5_b2              =  2.211431e-08
+o_5_s0              =  2.261765e-08
+f_5_s0              =  2.261765e-08
+r_5_s0              =  2.615432e-08
+o_5_s1              =  2.246119e-08
+f_5_s1              =  2.246119e-08
+r_5_s1              =  2.615469e-08
+o_5_s2              =  2.285173e-08
+f_5_s2              =  2.285173e-08
+r_5_s2              =  2.615477e-08
+o_5_s3              =  2.277215e-08
+f_5_s3              =  2.277215e-08
+r_5_s3              =  2.615477e-08
+o_5_c4              =  2.273883e-08
+f_5_c4              =  2.273883e-08
+r_5_c4              =  2.608147e-08
+l_6_a2              =  2.610855e-08
+l_6_b0              =  2.611426e-08
+l_6_b1              =  2.618461e-08
+l_6_b2              =  2.618722e-08
+o_6_s0              =  2.651816e-08
+f_6_s0              =  2.651816e-08
+r_6_s0              =  3.008053e-08
+o_6_s1              =  2.652633e-08
+f_6_s1              =  2.652633e-08
+r_6_s1              =  3.008113e-08
+o_6_s2              =  2.676904e-08
+f_6_s2              =  2.676904e-08
+r_6_s2              =  3.008113e-08
+o_6_s3              =  2.684954e-08
+f_6_s3              =  2.684954e-08
+r_6_s3              =  3.008113e-08
+o_6_c4              =  2.663747e-08
+f_6_c4              =  2.663747e-08
+r_6_c4              =  3.015520e-08
+l_7_a3              =  3.017498e-08
+l_7_b3              =  3.011314e-08
+gx_7_s0             =  1.826178e+00 at=  3.002500e-08
+gn_7_s0             =  1.772632e+00 at=  3.202500e-08
+gx_7_s1             =  1.825663e+00 at=  3.002500e-08
+gn_7_s1             =  1.773250e+00 at=  3.202500e-08
+gx_7_s2             =  1.824272e+00 at=  3.002500e-08
+gn_7_s2             =  1.774998e+00 at=  3.202500e-08
+gx_7_s3             =  1.824020e+00 at=  3.002500e-08
+gn_7_s3             =  1.775318e+00 at=  3.202500e-08
+gx_7_c4             =  1.648215e-02 at=  3.399250e-08
+gn_7_c4             =  -1.486728e-02 at=  3.201150e-08
+l_8_a0              =  3.418632e-08
+l_8_b1              =  3.411312e-08
+l_8_b3              =  3.418383e-08
+o_8_s0              =  3.461801e-08
+f_8_s0              =  3.461801e-08
+r_8_s0              =  3.815432e-08
+o_8_s1              =  3.452574e-08
+f_8_s1              =  3.452574e-08
+r_8_s1              =  3.815477e-08
+o_8_s2              =  3.484925e-08
+f_8_s2              =  3.484925e-08
+r_8_s2              =  3.815477e-08
+gx_8_s3             =  1.824197e+00 at=  3.434950e-08
+gn_8_s3             =  3.230776e-03 at=  3.462450e-08
+gx_8_c4             =  1.644884e-02 at=  3.799250e-08
+gn_8_c4             =  -1.485738e-02 at=  3.601150e-08
+l_9_a0              =  3.810818e-08
+l_9_b1              =  3.818462e-08
+l_9_b3              =  3.811221e-08
+o_9_s0              =  3.851282e-08
+f_9_s0              =  3.851282e-08
+r_9_s0              =  4.208053e-08
+o_9_s1              =  3.852627e-08
+f_9_s1              =  3.852627e-08
+r_9_s1              =  4.208113e-08
+o_9_s2              =  3.876569e-08
+f_9_s2              =  3.876569e-08
+r_9_s2              =  4.208113e-08
+gx_9_s3             =  1.873479e+00 at=  3.833550e-08
+gn_9_s3             =  -1.184761e-02 at=  3.875250e-08
+gx_9_c4             =  3.073574e-01 at=  3.851850e-08
+gn_9_c4             =  -4.424661e-02 at=  3.843050e-08
+l_10_a2             =  4.217820e-08
+l_10_a3             =  4.210839e-08
+l_10_b2             =  4.211435e-08
+gx_10_s0            =  1.826179e+00 at=  4.202500e-08
+gn_10_s0            =  1.772631e+00 at=  4.402500e-08
+gx_10_s1            =  1.825664e+00 at=  4.202500e-08
+gn_10_s1            =  1.773251e+00 at=  4.402500e-08
+gx_10_s2            =  1.824311e+00 at=  4.202500e-08
+gn_10_s2            =  1.775007e+00 at=  4.402500e-08
+o_10_s3             =  4.242950e-08
+f_10_s3             =  4.242950e-08
+r_10_s3             =  4.615477e-08
+o_10_c4             =  4.242384e-08
+f_10_c4             =  4.242384e-08
+r_10_c4             =  4.608147e-08
+l_11_a3             =  4.618423e-08
+l_11_b0             =  4.618511e-08
+l_11_b1             =  4.611312e-08
+o_11_s0             =  4.661791e-08
+f_11_s0             =  4.661791e-08
+r_11_s0             =  5.015432e-08
+o_11_s1             =  4.645902e-08
+f_11_s1             =  4.645902e-08
+r_11_s1             =  5.015477e-08
+o_11_s2             =  4.684989e-08
+f_11_s2             =  4.684989e-08
+r_11_s2             =  5.015477e-08
+gx_11_s3            =  1.836595e+00 at=  4.670150e-08
+gn_11_s3            =  -2.673794e-02 at=  4.642150e-08
+gx_11_c4            =  1.880317e+00 at=  4.638450e-08
+gn_11_c4            =  -4.975311e-02 at=  4.663650e-08
+l_12_a3             =  5.010840e-08
+l_12_b0             =  5.011426e-08
+l_12_b1             =  5.018462e-08
+o_12_s0             =  5.051817e-08
+f_12_s0             =  5.051817e-08
+r_12_s0             =  5.408053e-08
+o_12_s1             =  5.052675e-08
+f_12_s1             =  5.052675e-08
+r_12_s1             =  5.408113e-08
+o_12_s2             =  5.076821e-08
+f_12_s2             =  5.076821e-08
+r_12_s2             =  5.408113e-08
+gx_12_s3            =  1.771555e+00 at=  5.064850e-08
+gn_12_s3            =  -3.044742e-02 at=  5.042450e-08
+gx_12_c4            =  1.880973e+00 at=  5.053750e-08
+gn_12_c4            =  1.738515e+00 at=  5.035150e-08
+l_13_a0             =  5.418629e-08
+l_13_a1             =  5.411279e-08
+l_13_a2             =  5.410853e-08
+l_13_b2             =  5.418730e-08
+l_13_b3             =  5.418407e-08
+o_13_s0             =  5.461820e-08
+f_13_s0             =  5.461820e-08
+r_13_s0             =  5.815424e-08
+o_13_s1             =  5.443825e-08
+f_13_s1             =  5.443825e-08
+r_13_s1             =  5.815469e-08
+o_13_s2             =  5.484622e-08
+f_13_s2             =  5.484622e-08
+r_13_s2             =  5.815469e-08
+gx_13_s3            =  1.838106e+00 at=  5.471450e-08
+gn_13_s3            =  -2.566285e-02 at=  5.441250e-08
+gx_13_c4            =  1.880326e+00 at=  5.439750e-08
+gn_13_c4            =  -4.563736e-02 at=  5.462950e-08
+l_14_a1             =  5.817747e-08
+l_14_b0             =  5.818499e-08
+l_14_b1             =  5.811402e-08
+o_14_s0             =  5.851697e-08
+f_14_s0             =  5.851697e-08
+r_14_s0             =  6.208053e-08
+o_14_s1             =  5.862210e-08
+f_14_s1             =  5.862210e-08
+r_14_s1             =  6.208113e-08
+o_14_s2             =  5.884727e-08
+f_14_s2             =  5.884727e-08
+r_14_s2             =  6.208113e-08
+o_14_s3             =  5.881629e-08
+f_14_s3             =  5.881629e-08
+r_14_s3             =  6.208113e-08
+o_14_c4             =  5.873108e-08
+f_14_c4             =  5.873108e-08
+r_14_c4             =  6.215528e-08
+l_15_a1             =  6.210795e-08
+l_15_b0             =  6.211334e-08
+l_15_b1             =  6.218702e-08
+o_15_s0             =  6.242463e-08
+f_15_s0             =  6.242463e-08
+r_15_s0             =  6.615424e-08
+o_15_s1             =  6.251834e-08
+f_15_s1             =  6.251834e-08
+r_15_s1             =  6.615469e-08
+o_15_s2             =  6.266112e-08
+f_15_s2             =  6.266112e-08
+r_15_s2             =  6.615469e-08
+o_15_s3             =  6.273502e-08
+f_15_s3             =  6.273502e-08
+r_15_s3             =  6.615469e-08
+o_15_c4             =  6.254822e-08
+f_15_c4             =  6.254822e-08
+r_15_c4             =  6.608147e-08
+l_16_a3             =  6.618067e-08
+l_16_b1             =  6.611398e-08
+l_16_b2             =  6.611430e-08
+gx_16_s0            =  1.629316e-02 at=  6.999350e-08
+gn_16_s0            =  -1.489702e-02 at=  6.801250e-08
+o_16_s1             =  6.653387e-08
+f_16_s1             =  6.653387e-08
+r_16_s1             =  7.008113e-08
+o_16_s2             =  6.660001e-08
+f_16_s2             =  6.660001e-08
+r_16_s2             =  7.008113e-08
+o_16_s3             =  6.655275e-08
+f_16_s3             =  6.655275e-08
+r_16_s3             =  7.008113e-08
+o_16_c4             =  6.661183e-08
+f_16_c4             =  6.661183e-08
+r_16_c4             =  7.015520e-08
+l_17_a0             =  7.010817e-08
+l_17_a2             =  7.018673e-08
+l_17_a3             =  7.011309e-08
+l_17_b1             =  7.018419e-08
+o_17_s0             =  7.051214e-08
+f_17_s0             =  7.051214e-08
+r_17_s0             =  7.408053e-08
+o_17_s1             =  7.063310e-08
+f_17_s1             =  7.063310e-08
+r_17_s1             =  7.415469e-08
+o_17_s2             =  7.076232e-08
+f_17_s2             =  7.076232e-08
+r_17_s2             =  7.415469e-08
+o_17_s3             =  7.081506e-08
+f_17_s3             =  7.041189e-08
+r_17_s3             =  7.415469e-08
+o_17_c4             =  7.078356e-08
+f_17_c4             =  7.078356e-08
+r_17_c4             =  7.408147e-08
+l_18_a0             =  7.418651e-08
+l_18_a2             =  7.410864e-08
+l_18_a3             =  7.418059e-08
+l_18_b1             =  7.411397e-08
+o_18_s0             =  7.462042e-08
+f_18_s0             =  7.462042e-08
+r_18_s0             =  7.815424e-08
+o_18_s1             =  7.465831e-08
+f_18_s1             =  7.465831e-08
+r_18_s1             =  7.808113e-08
+o_18_s2             =  7.459294e-08
+f_18_s2             =  7.459294e-08
+r_18_s2             =  7.808113e-08
+o_18_s3             =  7.455114e-08
+f_18_s3             =  7.455114e-08
+r_18_s3             =  7.808113e-08
+o_18_c4             =  7.461505e-08
+f_18_c4             =  7.461505e-08
+r_18_c4             =  7.815520e-08
+l_19_a0             =  7.810808e-08
+l_19_a1             =  7.818593e-08
+l_19_a2             =  7.818696e-08
+l_19_a3             =  7.811309e-08
+l_19_b0             =  7.818713e-08
+gx_19_s0            =  1.631294e-02 at=  8.199350e-08
+gn_19_s0            =  -1.490212e-02 at=  8.001250e-08
+o_19_s1             =  7.863462e-08
+f_19_s1             =  7.863462e-08
+r_19_s1             =  8.215469e-08
+o_19_s2             =  7.884343e-08
+f_19_s2             =  7.884343e-08
+r_19_s2             =  8.215469e-08
+o_19_s3             =  7.881181e-08
+f_19_s3             =  7.841186e-08
+r_19_s3             =  8.215469e-08
+o_19_c4             =  7.877111e-08
+f_19_c4             =  7.877111e-08
+r_19_c4             =  8.208147e-08
+l_20_a0             =  8.217766e-08
+l_20_a3             =  8.218066e-08
+l_20_b0             =  8.211430e-08
+l_20_b1             =  8.218473e-08
+gx_20_s0            =  1.629391e-02 at=  8.599350e-08
+gn_20_s0            =  -1.489547e-02 at=  8.401250e-08
+o_20_s1             =  8.253458e-08
+f_20_s1             =  8.253458e-08
+r_20_s1             =  8.608113e-08
+o_20_s2             =  8.284472e-08
+f_20_s2             =  8.284472e-08
+r_20_s2             =  8.608113e-08
+gx_20_s3            =  1.720848e+00 at=  8.265950e-08
+gn_20_s3            =  -2.899557e-02 at=  8.245250e-08
+o_20_c4             =  8.264150e-08
+f_20_c4             =  8.264150e-08
+r_20_c4             =  8.615520e-08
+l_21_a0             =  8.610807e-08
+l_21_a3             =  8.611308e-08
+l_21_b0             =  8.618700e-08
+l_21_b1             =  8.611308e-08
+gx_21_s0            =  1.631295e-02 at=  8.999350e-08
+gn_21_s0            =  -1.489959e-02 at=  8.801250e-08
+o_21_s1             =  8.644604e-08
+f_21_s1             =  8.644604e-08
+r_21_s1             =  9.015469e-08
+o_21_s2             =  8.667830e-08
+f_21_s2             =  8.667830e-08
+r_21_s2             =  9.015469e-08
+gx_21_s3            =  1.843328e+00 at=  8.656050e-08
+gn_21_s3            =  -1.717129e-02 at=  8.801350e-08
+o_21_c4             =  8.656843e-08
+f_21_c4             =  8.656843e-08
+r_21_c4             =  9.008147e-08
+l_22_a2             =  9.010854e-08
+l_22_b2             =  9.018730e-08
+l_22_b3             =  9.011312e-08
+gx_22_s0            =  1.630407e-02 at=  9.399350e-08
+gn_22_s0            =  -1.489681e-02 at=  9.201250e-08
+gx_22_s1            =  1.541652e-02 at=  9.399250e-08
+gn_22_s1            =  -1.447463e-02 at=  9.201250e-08
+gx_22_s2            =  1.660325e-02 at=  9.399150e-08
+gn_22_s2            =  -1.496560e-02 at=  9.201250e-08
+o_22_s3             =  9.053077e-08
+f_22_s3             =  9.053077e-08
+r_22_s3             =  9.408113e-08
+gx_22_c4            =  1.850188e+00 at=  9.055850e-08
+gn_22_c4            =  1.740500e+00 at=  9.035250e-08
+l_23_a2             =  9.417823e-08
+l_23_b1             =  9.418474e-08
+l_23_b2             =  9.411431e-08
+l_23_b3             =  9.418340e-08
+gx_23_s0            =  1.630195e-02 at=  9.799350e-08
+gn_23_s0            =  -1.489881e-02 at=  9.601250e-08
+o_23_s1             =  9.453547e-08
+f_23_s1             =  9.453547e-08
+r_23_s1             =  9.808113e-08
+o_23_s2             =  9.484542e-08
+f_23_s2             =  9.484542e-08
+r_23_s2             =  9.808113e-08
+gx_23_s3            =  1.875003e+00 at=  9.448550e-08
+gn_23_s3            =  -9.394978e-03 at=  9.475350e-08
+o_23_c4             =  9.445810e-08
+f_23_c4             =  9.445810e-08
+r_23_c4             =  9.815528e-08
+l_24_a2             =  9.810854e-08
+l_24_b1             =  9.811307e-08
+l_24_b2             =  9.818720e-08
+l_24_b3             =  9.811308e-08
+gx_24_s0            =  1.631162e-02 at=  1.019935e-07
+gn_24_s0            =  -1.489995e-02 at=  1.000125e-07
+o_24_s1             =  9.844502e-08
+f_24_s1             =  9.844502e-08
+r_24_s1             =  1.021547e-07
+o_24_s2             =  9.868069e-08
+f_24_s2             =  9.868069e-08
+r_24_s2             =  1.021547e-07
+gx_24_s3            =  1.826623e+00 at=  9.831750e-08
+gn_24_s3            =  6.686498e-01 at=  9.848650e-08
+o_24_c4             =  9.842771e-08
+f_24_c4             =  9.842771e-08
+Warning: r_24_c4 is a scalar - interpolation is not possible
+Warning: f_24_c4 is a scalar - interpolation is not possible
+Warning: o_24_c4 is a scalar - interpolation is not possible
+Warning: gn_24_s3 is a scalar - interpolation is not possible
+Warning: gx_24_s3 is a scalar - interpolation is not possible
+Warning: r_24_s2 is a scalar - interpolation is not possible
+Warning: f_24_s2 is a scalar - interpolation is not possible
+Warning: o_24_s2 is a scalar - interpolation is not possible
+Warning: r_24_s1 is a scalar - interpolation is not possible
+Warning: f_24_s1 is a scalar - interpolation is not possible
+Warning: o_24_s1 is a scalar - interpolation is not possible
+Warning: gn_24_s0 is a scalar - interpolation is not possible
+Warning: gx_24_s0 is a scalar - interpolation is not possible
+Warning: l_24_b3 is a scalar - interpolation is not possible
+Warning: l_24_b2 is a scalar - interpolation is not possible
+Warning: l_24_b1 is a scalar - interpolation is not possible
+Warning: l_24_a2 is a scalar - interpolation is not possible
+Warning: r_23_c4 is a scalar - interpolation is not possible
+Warning: f_23_c4 is a scalar - interpolation is not possible
+Warning: o_23_c4 is a scalar - interpolation is not possible
+Warning: gn_23_s3 is a scalar - interpolation is not possible
+Warning: gx_23_s3 is a scalar - interpolation is not possible
+Warning: r_23_s2 is a scalar - interpolation is not possible
+Warning: f_23_s2 is a scalar - interpolation is not possible
+Warning: o_23_s2 is a scalar - interpolation is not possible
+Warning: r_23_s1 is a scalar - interpolation is not possible
+Warning: f_23_s1 is a scalar - interpolation is not possible
+Warning: o_23_s1 is a scalar - interpolation is not possible
+Warning: gn_23_s0 is a scalar - interpolation is not possible
+Warning: gx_23_s0 is a scalar - interpolation is not possible
+Warning: l_23_b3 is a scalar - interpolation is not possible
+Warning: l_23_b2 is a scalar - interpolation is not possible
+Warning: l_23_b1 is a scalar - interpolation is not possible
+Warning: l_23_a2 is a scalar - interpolation is not possible
+Warning: gn_22_c4 is a scalar - interpolation is not possible
+Warning: gx_22_c4 is a scalar - interpolation is not possible
+Warning: r_22_s3 is a scalar - interpolation is not possible
+Warning: f_22_s3 is a scalar - interpolation is not possible
+Warning: o_22_s3 is a scalar - interpolation is not possible
+Warning: gn_22_s2 is a scalar - interpolation is not possible
+Warning: gx_22_s2 is a scalar - interpolation is not possible
+Warning: gn_22_s1 is a scalar - interpolation is not possible
+Warning: gx_22_s1 is a scalar - interpolation is not possible
+Warning: gn_22_s0 is a scalar - interpolation is not possible
+Warning: gx_22_s0 is a scalar - interpolation is not possible
+Warning: l_22_b3 is a scalar - interpolation is not possible
+Warning: l_22_b2 is a scalar - interpolation is not possible
+Warning: l_22_a2 is a scalar - interpolation is not possible
+Warning: r_21_c4 is a scalar - interpolation is not possible
+Warning: f_21_c4 is a scalar - interpolation is not possible
+Warning: o_21_c4 is a scalar - interpolation is not possible
+Warning: gn_21_s3 is a scalar - interpolation is not possible
+Warning: gx_21_s3 is a scalar - interpolation is not possible
+Warning: r_21_s2 is a scalar - interpolation is not possible
+Warning: f_21_s2 is a scalar - interpolation is not possible
+Warning: o_21_s2 is a scalar - interpolation is not possible
+Warning: r_21_s1 is a scalar - interpolation is not possible
+Warning: f_21_s1 is a scalar - interpolation is not possible
+Warning: o_21_s1 is a scalar - interpolation is not possible
+Warning: gn_21_s0 is a scalar - interpolation is not possible
+Warning: gx_21_s0 is a scalar - interpolation is not possible
+Warning: l_21_b1 is a scalar - interpolation is not possible
+Warning: l_21_b0 is a scalar - interpolation is not possible
+Warning: l_21_a3 is a scalar - interpolation is not possible
+Warning: l_21_a0 is a scalar - interpolation is not possible
+Warning: r_20_c4 is a scalar - interpolation is not possible
+Warning: f_20_c4 is a scalar - interpolation is not possible
+Warning: o_20_c4 is a scalar - interpolation is not possible
+Warning: gn_20_s3 is a scalar - interpolation is not possible
+Warning: gx_20_s3 is a scalar - interpolation is not possible
+Warning: r_20_s2 is a scalar - interpolation is not possible
+Warning: f_20_s2 is a scalar - interpolation is not possible
+Warning: o_20_s2 is a scalar - interpolation is not possible
+Warning: r_20_s1 is a scalar - interpolation is not possible
+Warning: f_20_s1 is a scalar - interpolation is not possible
+Warning: o_20_s1 is a scalar - interpolation is not possible
+Warning: gn_20_s0 is a scalar - interpolation is not possible
+Warning: gx_20_s0 is a scalar - interpolation is not possible
+Warning: l_20_b1 is a scalar - interpolation is not possible
+Warning: l_20_b0 is a scalar - interpolation is not possible
+Warning: l_20_a3 is a scalar - interpolation is not possible
+Warning: l_20_a0 is a scalar - interpolation is not possible
+Warning: r_19_c4 is a scalar - interpolation is not possible
+Warning: f_19_c4 is a scalar - interpolation is not possible
+Warning: o_19_c4 is a scalar - interpolation is not possible
+Warning: r_19_s3 is a scalar - interpolation is not possible
+Warning: f_19_s3 is a scalar - interpolation is not possible
+Warning: o_19_s3 is a scalar - interpolation is not possible
+Warning: r_19_s2 is a scalar - interpolation is not possible
+Warning: f_19_s2 is a scalar - interpolation is not possible
+Warning: o_19_s2 is a scalar - interpolation is not possible
+Warning: r_19_s1 is a scalar - interpolation is not possible
+Warning: f_19_s1 is a scalar - interpolation is not possible
+Warning: o_19_s1 is a scalar - interpolation is not possible
+Warning: gn_19_s0 is a scalar - interpolation is not possible
+Warning: gx_19_s0 is a scalar - interpolation is not possible
+Warning: l_19_b0 is a scalar - interpolation is not possible
+Warning: l_19_a3 is a scalar - interpolation is not possible
+Warning: l_19_a2 is a scalar - interpolation is not possible
+Warning: l_19_a1 is a scalar - interpolation is not possible
+Warning: l_19_a0 is a scalar - interpolation is not possible
+Warning: r_18_c4 is a scalar - interpolation is not possible
+Warning: f_18_c4 is a scalar - interpolation is not possible
+Warning: o_18_c4 is a scalar - interpolation is not possible
+Warning: r_18_s3 is a scalar - interpolation is not possible
+Warning: f_18_s3 is a scalar - interpolation is not possible
+Warning: o_18_s3 is a scalar - interpolation is not possible
+Warning: r_18_s2 is a scalar - interpolation is not possible
+Warning: f_18_s2 is a scalar - interpolation is not possible
+Warning: o_18_s2 is a scalar - interpolation is not possible
+Warning: r_18_s1 is a scalar - interpolation is not possible
+Warning: f_18_s1 is a scalar - interpolation is not possible
+Warning: o_18_s1 is a scalar - interpolation is not possible
+Warning: r_18_s0 is a scalar - interpolation is not possible
+Warning: f_18_s0 is a scalar - interpolation is not possible
+Warning: o_18_s0 is a scalar - interpolation is not possible
+Warning: l_18_b1 is a scalar - interpolation is not possible
+Warning: l_18_a3 is a scalar - interpolation is not possible
+Warning: l_18_a2 is a scalar - interpolation is not possible
+Warning: l_18_a0 is a scalar - interpolation is not possible
+Warning: r_17_c4 is a scalar - interpolation is not possible
+Warning: f_17_c4 is a scalar - interpolation is not possible
+Warning: o_17_c4 is a scalar - interpolation is not possible
+Warning: r_17_s3 is a scalar - interpolation is not possible
+Warning: f_17_s3 is a scalar - interpolation is not possible
+Warning: o_17_s3 is a scalar - interpolation is not possible
+Warning: r_17_s2 is a scalar - interpolation is not possible
+Warning: f_17_s2 is a scalar - interpolation is not possible
+Warning: o_17_s2 is a scalar - interpolation is not possible
+Warning: r_17_s1 is a scalar - interpolation is not possible
+Warning: f_17_s1 is a scalar - interpolation is not possible
+Warning: o_17_s1 is a scalar - interpolation is not possible
+Warning: r_17_s0 is a scalar - interpolation is not possible
+Warning: f_17_s0 is a scalar - interpolation is not possible
+Warning: o_17_s0 is a scalar - interpolation is not possible
+Warning: l_17_b1 is a scalar - interpolation is not possible
+Warning: l_17_a3 is a scalar - interpolation is not possible
+Warning: l_17_a2 is a scalar - interpolation is not possible
+Warning: l_17_a0 is a scalar - interpolation is not possible
+Warning: r_16_c4 is a scalar - interpolation is not possible
+Warning: f_16_c4 is a scalar - interpolation is not possible
+Warning: o_16_c4 is a scalar - interpolation is not possible
+Warning: r_16_s3 is a scalar - interpolation is not possible
+Warning: f_16_s3 is a scalar - interpolation is not possible
+Warning: o_16_s3 is a scalar - interpolation is not possible
+Warning: r_16_s2 is a scalar - interpolation is not possible
+Warning: f_16_s2 is a scalar - interpolation is not possible
+Warning: o_16_s2 is a scalar - interpolation is not possible
+Warning: r_16_s1 is a scalar - interpolation is not possible
+Warning: f_16_s1 is a scalar - interpolation is not possible
+Warning: o_16_s1 is a scalar - interpolation is not possible
+Warning: gn_16_s0 is a scalar - interpolation is not possible
+Warning: gx_16_s0 is a scalar - interpolation is not possible
+Warning: l_16_b2 is a scalar - interpolation is not possible
+Warning: l_16_b1 is a scalar - interpolation is not possible
+Warning: l_16_a3 is a scalar - interpolation is not possible
+Warning: r_15_c4 is a scalar - interpolation is not possible
+Warning: f_15_c4 is a scalar - interpolation is not possible
+Warning: o_15_c4 is a scalar - interpolation is not possible
+Warning: r_15_s3 is a scalar - interpolation is not possible
+Warning: f_15_s3 is a scalar - interpolation is not possible
+Warning: o_15_s3 is a scalar - interpolation is not possible
+Warning: r_15_s2 is a scalar - interpolation is not possible
+Warning: f_15_s2 is a scalar - interpolation is not possible
+Warning: o_15_s2 is a scalar - interpolation is not possible
+Warning: r_15_s1 is a scalar - interpolation is not possible
+Warning: f_15_s1 is a scalar - interpolation is not possible
+Warning: o_15_s1 is a scalar - interpolation is not possible
+Warning: r_15_s0 is a scalar - interpolation is not possible
+Warning: f_15_s0 is a scalar - interpolation is not possible
+Warning: o_15_s0 is a scalar - interpolation is not possible
+Warning: l_15_b1 is a scalar - interpolation is not possible
+Warning: l_15_b0 is a scalar - interpolation is not possible
+Warning: l_15_a1 is a scalar - interpolation is not possible
+Warning: r_14_c4 is a scalar - interpolation is not possible
+Warning: f_14_c4 is a scalar - interpolation is not possible
+Warning: o_14_c4 is a scalar - interpolation is not possible
+Warning: r_14_s3 is a scalar - interpolation is not possible
+Warning: f_14_s3 is a scalar - interpolation is not possible
+Warning: o_14_s3 is a scalar - interpolation is not possible
+Warning: r_14_s2 is a scalar - interpolation is not possible
+Warning: f_14_s2 is a scalar - interpolation is not possible
+Warning: o_14_s2 is a scalar - interpolation is not possible
+Warning: r_14_s1 is a scalar - interpolation is not possible
+Warning: f_14_s1 is a scalar - interpolation is not possible
+Warning: o_14_s1 is a scalar - interpolation is not possible
+Warning: r_14_s0 is a scalar - interpolation is not possible
+Warning: f_14_s0 is a scalar - interpolation is not possible
+Warning: o_14_s0 is a scalar - interpolation is not possible
+Warning: l_14_b1 is a scalar - interpolation is not possible
+Warning: l_14_b0 is a scalar - interpolation is not possible
+Warning: l_14_a1 is a scalar - interpolation is not possible
+Warning: gn_13_c4 is a scalar - interpolation is not possible
+Warning: gx_13_c4 is a scalar - interpolation is not possible
+Warning: gn_13_s3 is a scalar - interpolation is not possible
+Warning: gx_13_s3 is a scalar - interpolation is not possible
+Warning: r_13_s2 is a scalar - interpolation is not possible
+Warning: f_13_s2 is a scalar - interpolation is not possible
+Warning: o_13_s2 is a scalar - interpolation is not possible
+Warning: r_13_s1 is a scalar - interpolation is not possible
+Warning: f_13_s1 is a scalar - interpolation is not possible
+Warning: o_13_s1 is a scalar - interpolation is not possible
+Warning: r_13_s0 is a scalar - interpolation is not possible
+Warning: f_13_s0 is a scalar - interpolation is not possible
+Warning: o_13_s0 is a scalar - interpolation is not possible
+Warning: l_13_b3 is a scalar - interpolation is not possible
+Warning: l_13_b2 is a scalar - interpolation is not possible
+Warning: l_13_a2 is a scalar - interpolation is not possible
+Warning: l_13_a1 is a scalar - interpolation is not possible
+Warning: l_13_a0 is a scalar - interpolation is not possible
+Warning: gn_12_c4 is a scalar - interpolation is not possible
+Warning: gx_12_c4 is a scalar - interpolation is not possible
+Warning: gn_12_s3 is a scalar - interpolation is not possible
+Warning: gx_12_s3 is a scalar - interpolation is not possible
+Warning: r_12_s2 is a scalar - interpolation is not possible
+Warning: f_12_s2 is a scalar - interpolation is not possible
+Warning: o_12_s2 is a scalar - interpolation is not possible
+Warning: r_12_s1 is a scalar - interpolation is not possible
+Warning: f_12_s1 is a scalar - interpolation is not possible
+Warning: o_12_s1 is a scalar - interpolation is not possible
+Warning: r_12_s0 is a scalar - interpolation is not possible
+Warning: f_12_s0 is a scalar - interpolation is not possible
+Warning: o_12_s0 is a scalar - interpolation is not possible
+Warning: l_12_b1 is a scalar - interpolation is not possible
+Warning: l_12_b0 is a scalar - interpolation is not possible
+Warning: l_12_a3 is a scalar - interpolation is not possible
+Warning: gn_11_c4 is a scalar - interpolation is not possible
+Warning: gx_11_c4 is a scalar - interpolation is not possible
+Warning: gn_11_s3 is a scalar - interpolation is not possible
+Warning: gx_11_s3 is a scalar - interpolation is not possible
+Warning: r_11_s2 is a scalar - interpolation is not possible
+Warning: f_11_s2 is a scalar - interpolation is not possible
+Warning: o_11_s2 is a scalar - interpolation is not possible
+Warning: r_11_s1 is a scalar - interpolation is not possible
+Warning: f_11_s1 is a scalar - interpolation is not possible
+Warning: o_11_s1 is a scalar - interpolation is not possible
+Warning: r_11_s0 is a scalar - interpolation is not possible
+Warning: f_11_s0 is a scalar - interpolation is not possible
+Warning: o_11_s0 is a scalar - interpolation is not possible
+Warning: l_11_b1 is a scalar - interpolation is not possible
+Warning: l_11_b0 is a scalar - interpolation is not possible
+Warning: l_11_a3 is a scalar - interpolation is not possible
+Warning: r_10_c4 is a scalar - interpolation is not possible
+Warning: f_10_c4 is a scalar - interpolation is not possible
+Warning: o_10_c4 is a scalar - interpolation is not possible
+Warning: r_10_s3 is a scalar - interpolation is not possible
+Warning: f_10_s3 is a scalar - interpolation is not possible
+Warning: o_10_s3 is a scalar - interpolation is not possible
+Warning: gn_10_s2 is a scalar - interpolation is not possible
+Warning: gx_10_s2 is a scalar - interpolation is not possible
+Warning: gn_10_s1 is a scalar - interpolation is not possible
+Warning: gx_10_s1 is a scalar - interpolation is not possible
+Warning: gn_10_s0 is a scalar - interpolation is not possible
+Warning: gx_10_s0 is a scalar - interpolation is not possible
+Warning: l_10_b2 is a scalar - interpolation is not possible
+Warning: l_10_a3 is a scalar - interpolation is not possible
+Warning: l_10_a2 is a scalar - interpolation is not possible
+Warning: gn_9_c4 is a scalar - interpolation is not possible
+Warning: gx_9_c4 is a scalar - interpolation is not possible
+Warning: gn_9_s3 is a scalar - interpolation is not possible
+Warning: gx_9_s3 is a scalar - interpolation is not possible
+Warning: r_9_s2 is a scalar - interpolation is not possible
+Warning: f_9_s2 is a scalar - interpolation is not possible
+Warning: o_9_s2 is a scalar - interpolation is not possible
+Warning: r_9_s1 is a scalar - interpolation is not possible
+Warning: f_9_s1 is a scalar - interpolation is not possible
+Warning: o_9_s1 is a scalar - interpolation is not possible
+Warning: r_9_s0 is a scalar - interpolation is not possible
+Warning: f_9_s0 is a scalar - interpolation is not possible
+Warning: o_9_s0 is a scalar - interpolation is not possible
+Warning: l_9_b3 is a scalar - interpolation is not possible
+Warning: l_9_b1 is a scalar - interpolation is not possible
+Warning: l_9_a0 is a scalar - interpolation is not possible
+Warning: gn_8_c4 is a scalar - interpolation is not possible
+Warning: gx_8_c4 is a scalar - interpolation is not possible
+Warning: gn_8_s3 is a scalar - interpolation is not possible
+Warning: gx_8_s3 is a scalar - interpolation is not possible
+Warning: r_8_s2 is a scalar - interpolation is not possible
+Warning: f_8_s2 is a scalar - interpolation is not possible
+Warning: o_8_s2 is a scalar - interpolation is not possible
+Warning: r_8_s1 is a scalar - interpolation is not possible
+Warning: f_8_s1 is a scalar - interpolation is not possible
+Warning: o_8_s1 is a scalar - interpolation is not possible
+Warning: r_8_s0 is a scalar - interpolation is not possible
+Warning: f_8_s0 is a scalar - interpolation is not possible
+Warning: o_8_s0 is a scalar - interpolation is not possible
+Warning: l_8_b3 is a scalar - interpolation is not possible
+Warning: l_8_b1 is a scalar - interpolation is not possible
+Warning: l_8_a0 is a scalar - interpolation is not possible
+Warning: gn_7_c4 is a scalar - interpolation is not possible
+Warning: gx_7_c4 is a scalar - interpolation is not possible
+Warning: gn_7_s3 is a scalar - interpolation is not possible
+Warning: gx_7_s3 is a scalar - interpolation is not possible
+Warning: gn_7_s2 is a scalar - interpolation is not possible
+Warning: gx_7_s2 is a scalar - interpolation is not possible
+Warning: gn_7_s1 is a scalar - interpolation is not possible
+Warning: gx_7_s1 is a scalar - interpolation is not possible
+Warning: gn_7_s0 is a scalar - interpolation is not possible
+Warning: gx_7_s0 is a scalar - interpolation is not possible
+Warning: l_7_b3 is a scalar - interpolation is not possible
+Warning: l_7_a3 is a scalar - interpolation is not possible
+Warning: r_6_c4 is a scalar - interpolation is not possible
+Warning: f_6_c4 is a scalar - interpolation is not possible
+Warning: o_6_c4 is a scalar - interpolation is not possible
+Warning: r_6_s3 is a scalar - interpolation is not possible
+Warning: f_6_s3 is a scalar - interpolation is not possible
+Warning: o_6_s3 is a scalar - interpolation is not possible
+Warning: r_6_s2 is a scalar - interpolation is not possible
+Warning: f_6_s2 is a scalar - interpolation is not possible
+Warning: o_6_s2 is a scalar - interpolation is not possible
+Warning: r_6_s1 is a scalar - interpolation is not possible
+Warning: f_6_s1 is a scalar - interpolation is not possible
+Warning: o_6_s1 is a scalar - interpolation is not possible
+Warning: r_6_s0 is a scalar - interpolation is not possible
+Warning: f_6_s0 is a scalar - interpolation is not possible
+Warning: o_6_s0 is a scalar - interpolation is not possible
+Warning: l_6_b2 is a scalar - interpolation is not possible
+Warning: l_6_b1 is a scalar - interpolation is not possible
+Warning: l_6_b0 is a scalar - interpolation is not possible
+Warning: l_6_a2 is a scalar - interpolation is not possible
+Warning: r_5_c4 is a scalar - interpolation is not possible
+Warning: f_5_c4 is a scalar - interpolation is not possible
+Warning: o_5_c4 is a scalar - interpolation is not possible
+Warning: r_5_s3 is a scalar - interpolation is not possible
+Warning: f_5_s3 is a scalar - interpolation is not possible
+Warning: o_5_s3 is a scalar - interpolation is not possible
+Warning: r_5_s2 is a scalar - interpolation is not possible
+Warning: f_5_s2 is a scalar - interpolation is not possible
+Warning: o_5_s2 is a scalar - interpolation is not possible
+Warning: r_5_s1 is a scalar - interpolation is not possible
+Warning: f_5_s1 is a scalar - interpolation is not possible
+Warning: o_5_s1 is a scalar - interpolation is not possible
+Warning: r_5_s0 is a scalar - interpolation is not possible
+Warning: f_5_s0 is a scalar - interpolation is not possible
+Warning: o_5_s0 is a scalar - interpolation is not possible
+Warning: l_5_b2 is a scalar - interpolation is not possible
+Warning: l_5_b1 is a scalar - interpolation is not possible
+Warning: l_5_b0 is a scalar - interpolation is not possible
+Warning: l_5_a2 is a scalar - interpolation is not possible
+Warning: r_4_c4 is a scalar - interpolation is not possible
+Warning: f_4_c4 is a scalar - interpolation is not possible
+Warning: o_4_c4 is a scalar - interpolation is not possible
+Warning: gn_4_s3 is a scalar - interpolation is not possible
+Warning: gx_4_s3 is a scalar - interpolation is not possible
+Warning: gn_4_s2 is a scalar - interpolation is not possible
+Warning: gx_4_s2 is a scalar - interpolation is not possible
+Warning: r_4_s1 is a scalar - interpolation is not possible
+Warning: f_4_s1 is a scalar - interpolation is not possible
+Warning: o_4_s1 is a scalar - interpolation is not possible
+Warning: gn_4_s0 is a scalar - interpolation is not possible
+Warning: gx_4_s0 is a scalar - interpolation is not possible
+Warning: l_4_cin is a scalar - interpolation is not possible
+Warning: l_4_b3 is a scalar - interpolation is not possible
+Warning: l_4_b2 is a scalar - interpolation is not possible
+Warning: l_4_b1 is a scalar - interpolation is not possible
+Warning: l_4_a1 is a scalar - interpolation is not possible
+Warning: l_4_a0 is a scalar - interpolation is not possible
+Warning: gn_3_c4 is a scalar - interpolation is not possible
+Warning: gx_3_c4 is a scalar - interpolation is not possible
+Warning: r_3_s3 is a scalar - interpolation is not possible
+Warning: f_3_s3 is a scalar - interpolation is not possible
+Warning: o_3_s3 is a scalar - interpolation is not possible
+Warning: r_3_s2 is a scalar - interpolation is not possible
+Warning: f_3_s2 is a scalar - interpolation is not possible
+Warning: o_3_s2 is a scalar - interpolation is not possible
+Warning: gn_3_s1 is a scalar - interpolation is not possible
+Warning: gx_3_s1 is a scalar - interpolation is not possible
+Warning: r_3_s0 is a scalar - interpolation is not possible
+Warning: f_3_s0 is a scalar - interpolation is not possible
+Warning: o_3_s0 is a scalar - interpolation is not possible
+Warning: l_3_b2 is a scalar - interpolation is not possible
+Warning: l_3_b1 is a scalar - interpolation is not possible
+Warning: l_3_a3 is a scalar - interpolation is not possible
+Warning: l_3_a0 is a scalar - interpolation is not possible
+Warning: gn_2_c4 is a scalar - interpolation is not possible
+Warning: gx_2_c4 is a scalar - interpolation is not possible
+Warning: r_2_s3 is a scalar - interpolation is not possible
+Warning: f_2_s3 is a scalar - interpolation is not possible
+Warning: o_2_s3 is a scalar - interpolation is not possible
+Warning: r_2_s2 is a scalar - interpolation is not possible
+Warning: f_2_s2 is a scalar - interpolation is not possible
+Warning: o_2_s2 is a scalar - interpolation is not possible
+Warning: gn_2_s1 is a scalar - interpolation is not possible
+Warning: gx_2_s1 is a scalar - interpolation is not possible
+Warning: r_2_s0 is a scalar - interpolation is not possible
+Warning: f_2_s0 is a scalar - interpolation is not possible
+Warning: o_2_s0 is a scalar - interpolation is not possible
+Warning: l_2_b2 is a scalar - interpolation is not possible
+Warning: l_2_b1 is a scalar - interpolation is not possible
+Warning: l_2_a3 is a scalar - interpolation is not possible
+Warning: l_2_a0 is a scalar - interpolation is not possible
+Warning: clkchk is a scalar - interpolation is not possible
+r_24_c4             =  1.020815e-07
+FUNC_RESULT tpdscreen checks=240 failures=0
+Note: Simulation executed from .control section 
+ngspice exit code: 0

@@ -1,0 +1,128 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * fo4_tb.sp  --  step 4: fanout-of-4 (fo4) inverter delay
+
+==== RUN 1: ldiff = 0 (no diffusion capacitance, primary result) ====
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                          0
+a1                                         1.8
+d1a                                7.12264e-09
+d1b                                7.12264e-09
+d1c                                7.12264e-09
+a2                                 7.12264e-09
+d2a                                        1.8
+d2b                                        1.8
+d2c                                        1.8
+y                                          1.8
+z1                                 7.12264e-09
+z2                                 7.12264e-09
+z3                                 7.12264e-09
+z4                                 7.12264e-09
+w1                                         1.8
+w2                                         1.8
+w3                                         1.8
+w4                                         1.8
+w5                                         1.8
+w6                                         1.8
+w7                                         1.8
+w8                                         1.8
+w9                                         1.8
+w10                                        1.8
+w11                                        1.8
+w12                                        1.8
+w13                                        1.8
+w14                                        1.8
+w15                                        1.8
+w16                                        1.8
+vin#branch                                   0
+vdd#branch                        -3.62453e-10
+
+
+No. of Data Rows : 21068
+tpdf                =  9.042981e-11 targ=  9.274678e-09 trig=  9.184249e-09
+tpdr                =  1.002562e-10 targ=  1.128774e-08 trig=  1.118748e-08
+fo4 = 9.534301e-11
+tr_a2               =  1.514661e-10 targ=  9.274419e-09 trig=  9.122953e-09
+tf_a2               =  1.328455e-10 targ=  1.126112e-08 trig=  1.112828e-08
+tr_y                =  1.528085e-10 targ=  1.138046e-08 trig=  1.122765e-08
+tf_y                =  1.207863e-10 targ=  9.335733e-09 trig=  9.214946e-09
+vol_y               =  7.759640e-09 from=  1.050000e-08 to=  1.090050e-08
+voh_y               =  1.800000e+00 from=  1.250000e-08 to=  1.290050e-08
+binary raw file "fo4_tb.raw"
+
+Warning: command 'plot' is not available during batch simulation, ignored!
+    You may use Gnuplot instead.
+
+==== RUN 2: ldiff = 0.45u (5 lambda diffusion, ESTIMATE, sensitivity only) ====
+Reset re-loads circuit * fo4_tb.sp  --  step 4: fanout-of-4 (fo4) inverter delay
+
+Circuit: * fo4_tb.sp  --  step 4: fanout-of-4 (fo4) inverter delay
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                          0
+a1                                         1.8
+d1a                                7.11605e-09
+d1b                                7.11605e-09
+d1c                                7.11605e-09
+a2                                 7.11605e-09
+d2a                                        1.8
+d2b                                        1.8
+d2c                                        1.8
+y                                          1.8
+z1                                 7.11608e-09
+z2                                 7.11608e-09
+z3                                 7.11608e-09
+z4                                 7.11608e-09
+w1                                         1.8
+w2                                         1.8
+w3                                         1.8
+w4                                         1.8
+w5                                         1.8
+w6                                         1.8
+w7                                         1.8
+w8                                         1.8
+w9                                         1.8
+w10                                        1.8
+w11                                        1.8
+w12                                        1.8
+w13                                        1.8
+w14                                        1.8
+w15                                        1.8
+w16                                        1.8
+vin#branch                                   0
+vdd#branch                        -3.62164e-10
+
+
+No. of Data Rows : 21068
+tpdf_d              =  9.748877e-11 targ=  9.291227e-09 trig=  9.193739e-09
+tpdr_d              =  1.064535e-10 targ=  1.130475e-08 trig=  1.119829e-08
+fo4_d = 1.019711e-10
+Note: Simulation executed from .control section 

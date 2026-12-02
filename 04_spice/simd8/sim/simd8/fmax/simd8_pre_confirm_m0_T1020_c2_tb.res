@@ -1,0 +1,1 @@
+CHECK_RESULT simd8_pre_confirm_m0_T1020_c2 checks=1280 failures=0

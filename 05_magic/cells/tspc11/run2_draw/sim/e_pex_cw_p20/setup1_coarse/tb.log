@@ -1,0 +1,4092 @@
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  2.16050e-09 Reference value :  4.36450e-09 Reference value :  6.85650e-09 Reference value :  9.33250e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591250e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.379110e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739980e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.894096e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789109e-11 targ=  6.077891e-09 trig=  6.000000e-09
+NOMINAL setup1 tsu=1E-09 tcq_nom=7.78911E-11 limit=8.56802E-11
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  7.12280e-10 Reference value :  3.20050e-09 Reference value :  5.71650e-09 Reference value :  7.93950e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591226e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378981e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739960e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.895718e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789125e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=5E-10 qend=1.8 qb9end=-0.159123 tcq=7.78912E-11 fcap=1 pass=1 qmin=-0.0937898 qmax=1.8004 yhi=1.73996 qb9hi=2.89572E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.38950e-09 Reference value :  4.83750e-09 Reference value :  7.26550e-09 Reference value :  9.82950e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591225e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378977e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739958e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.895816e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789125e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4.9E-10 qend=1.8 qb9end=-0.159123 tcq=7.78912E-11 fcap=1 pass=1 qmin=-0.0937898 qmax=1.8004 yhi=1.73996 qb9hi=2.89582E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.52628e-09 Reference value :  3.64250e-09 Reference value :  5.94350e-09 Reference value :  8.30050e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591223e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378974e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739957e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.895921e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789126e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4.8E-10 qend=1.8 qb9end=-0.159122 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937897 qmax=1.8004 yhi=1.73996 qb9hi=2.89592E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.69550e-09 Reference value :  5.08350e-09 Reference value :  7.43850e-09 Reference value :  9.57550e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591222e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378970e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739956e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.896033e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789126e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4.7E-10 qend=1.8 qb9end=-0.159122 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937897 qmax=1.8004 yhi=1.73996 qb9hi=2.89603E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  9.50280e-10 Reference value :  3.25350e-09 Reference value :  5.61350e-09 Reference value :  8.05450e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591220e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378966e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739954e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.896153e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789127e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4.6E-10 qend=1.8 qb9end=-0.159122 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937897 qmax=1.8004 yhi=1.73995 qb9hi=2.89615E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.76450e-09 Reference value :  5.17250e-09 Reference value :  7.46750e-09 Reference value :  9.71350e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591218e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378963e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739953e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.896281e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789127e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4.5E-10 qend=1.8 qb9end=-0.159122 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937896 qmax=1.8004 yhi=1.73995 qb9hi=2.89628E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.47928e-09 Reference value :  4.02510e-09 Reference value :  6.62650e-09 Reference value :  9.04250e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591216e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378958e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739951e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.896420e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789128e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4.4E-10 qend=1.8 qb9end=-0.159122 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937896 qmax=1.8004 yhi=1.73995 qb9hi=2.89642E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  7.57280e-10 Reference value :  3.03150e-09 Reference value :  5.52850e-09 Reference value :  7.96550e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591214e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378954e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739949e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.896570e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789129e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4.3E-10 qend=1.8 qb9end=-0.159121 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937895 qmax=1.8004 yhi=1.73995 qb9hi=2.89657E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.37450e-09 Reference value :  5.02150e-09 Reference value :  7.57350e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591211e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378950e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739947e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.896732e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789129e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4.2E-10 qend=1.8 qb9end=-0.159121 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937895 qmax=1.8004 yhi=1.73995 qb9hi=2.89673E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.71250e-09 Reference value :  5.32850e-09 Reference value :  7.70150e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591209e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378945e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739945e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.896908e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789130e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4.1E-10 qend=1.8 qb9end=-0.159121 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937894 qmax=1.8004 yhi=1.73995 qb9hi=2.89691E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.83950e-09 Reference value :  4.99450e-09 Reference value :  7.26150e-09 Reference value :  9.62750e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591206e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378940e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739942e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.897100e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789131e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=4E-10 qend=1.8 qb9end=-0.159121 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937894 qmax=1.8004 yhi=1.73994 qb9hi=2.8971E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.36728e-09 Reference value :  3.77950e-09 Reference value :  6.09550e-09 Reference value :  8.24050e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591203e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378935e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739939e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.897310e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789132e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3.9E-10 qend=1.8 qb9end=-0.15912 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937894 qmax=1.8004 yhi=1.73994 qb9hi=2.89731E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.12450e-09 Reference value :  4.49650e-09 Reference value :  6.83450e-09 Reference value :  9.00450e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591200e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378929e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739936e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.897538e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789133e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3.8E-10 qend=1.8 qb9end=-0.15912 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937893 qmax=1.8004 yhi=1.73994 qb9hi=2.89754E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  5.88280e-10 Reference value :  2.95350e-09 Reference value :  5.38350e-09 Reference value :  7.76550e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591196e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378923e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739933e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.897791e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789134e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3.7E-10 qend=1.8 qb9end=-0.15912 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937892 qmax=1.8004 yhi=1.73993 qb9hi=2.89779E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.33250e-09 Reference value :  4.71850e-09 Reference value :  7.18050e-09 Reference value :  9.58050e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591192e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378916e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739930e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.898070e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789135e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3.6E-10 qend=1.8 qb9end=-0.159119 tcq=7.78913E-11 fcap=1 pass=1 qmin=-0.0937892 qmax=1.8004 yhi=1.73993 qb9hi=2.89807E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.41628e-09 Reference value :  3.74550e-09 Reference value :  6.33950e-09 Reference value :  8.67850e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591187e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378909e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739926e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.898380e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789136e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3.5E-10 qend=1.8 qb9end=-0.159119 tcq=7.78914E-11 fcap=1 pass=1 qmin=-0.0937891 qmax=1.8004 yhi=1.73993 qb9hi=2.89838E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  2.58280e-10 Reference value :  2.60050e-09 Reference value :  5.00550e-09 Reference value :  7.50050e-09 Reference value :  9.82050e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591182e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378901e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739921e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.898725e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789138e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3.4E-10 qend=1.8 qb9end=-0.159118 tcq=7.78914E-11 fcap=1 pass=1 qmin=-0.093789 qmax=1.8004 yhi=1.73992 qb9hi=2.89872E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.66028e-09 Reference value :  4.18050e-09 Reference value :  6.44850e-09 Reference value :  8.83350e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591177e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378893e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739916e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.899114e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789139e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3.3E-10 qend=1.8 qb9end=-0.159118 tcq=7.78914E-11 fcap=1 pass=1 qmin=-0.0937889 qmax=1.8004 yhi=1.73992 qb9hi=2.89911E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.15280e-10 Reference value :  2.62350e-09 Reference value :  5.23250e-09 Reference value :  7.52350e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591170e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378883e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739911e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.899556e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789141e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3.2E-10 qend=1.8 qb9end=-0.159117 tcq=7.78914E-11 fcap=1 pass=1 qmin=-0.0937888 qmax=1.8004 yhi=1.73991 qb9hi=2.89956E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.65650e-09 Reference value :  5.08550e-09 Reference value :  7.67550e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591163e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378873e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739904e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.900062e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789143e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3.1E-10 qend=1.8 qb9end=-0.159116 tcq=7.78914E-11 fcap=1 pass=1 qmin=-0.0937887 qmax=1.8004 yhi=1.7399 qb9hi=2.90006E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.37150e-09 Reference value :  4.73550e-09 Reference value :  7.04950e-09 Reference value :  9.33250e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591154e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378861e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739897e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.900649e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789145e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=3E-10 qend=1.8 qb9end=-0.159115 tcq=7.78914E-11 fcap=1 pass=1 qmin=-0.0937886 qmax=1.8004 yhi=1.7399 qb9hi=2.90065E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  8.80280e-10 Reference value :  3.26050e-09 Reference value :  5.53450e-09 Reference value :  8.01250e-09 Reference value :  9.76250e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591144e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378847e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739888e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.901341e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789148e-11 targ=  6.077891e-09 trig=  6.000000e-09
+RES setup1 tsu=2.9E-10 qend=1.8 qb9end=-0.159114 tcq=7.78915E-11 fcap=1 pass=1 qmin=-0.0937885 qmax=1.8004 yhi=1.73989 qb9hi=2.90134E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.32328e-09 Reference value :  3.89850e-09 Reference value :  6.40150e-09 Reference value :  8.88850e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591132e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378830e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739877e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.902171e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789151e-11 targ=  6.077892e-09 trig=  6.000000e-09
+RES setup1 tsu=2.8E-10 qend=1.8 qb9end=-0.159113 tcq=7.78915E-11 fcap=1 pass=1 qmin=-0.0937883 qmax=1.8004 yhi=1.73988 qb9hi=2.90217E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  5.99280e-10 Reference value :  3.15750e-09 Reference value :  5.53850e-09 Reference value :  8.03050e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591117e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378811e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739864e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.903187e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789156e-11 targ=  6.077892e-09 trig=  6.000000e-09
+RES setup1 tsu=2.7E-10 qend=1.8 qb9end=-0.159112 tcq=7.78916E-11 fcap=1 pass=1 qmin=-0.0937881 qmax=1.8004 yhi=1.73986 qb9hi=2.90319E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.79550e-09 Reference value :  5.41650e-09 Reference value :  8.02750e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591099e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378786e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739848e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.904464e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789161e-11 targ=  6.077892e-09 trig=  6.000000e-09
+RES setup1 tsu=2.6E-10 qend=1.8 qb9end=-0.15911 tcq=7.78916E-11 fcap=1 pass=1 qmin=-0.0937879 qmax=1.8004 yhi=1.73985 qb9hi=2.90446E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.50150e-09 Reference value :  5.06150e-09 Reference value :  7.45050e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591075e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378755e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739827e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.906111e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789168e-11 targ=  6.077892e-09 trig=  6.000000e-09
+RES setup1 tsu=2.5E-10 qend=1.8 qb9end=-0.159108 tcq=7.78917E-11 fcap=1 pass=1 qmin=-0.0937875 qmax=1.8004 yhi=1.73983 qb9hi=2.90611E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.57150e-09 Reference value :  5.05150e-09 Reference value :  7.59750e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.591043e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378715e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739799e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.908300e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789177e-11 targ=  6.077892e-09 trig=  6.000000e-09
+RES setup1 tsu=2.4E-10 qend=1.8 qb9end=-0.159104 tcq=7.78918E-11 fcap=1 pass=1 qmin=-0.0937871 qmax=1.8004 yhi=1.7398 qb9hi=2.9083E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.29850e-09 Reference value :  4.85050e-09 Reference value :  7.21150e-09 Reference value :  9.54850e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.590999e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378660e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739761e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.911298e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789190e-11 targ=  6.077892e-09 trig=  6.000000e-09
+RES setup1 tsu=2.3E-10 qend=1.8 qb9end=-0.1591 tcq=7.78919E-11 fcap=1 pass=1 qmin=-0.0937866 qmax=1.8004 yhi=1.73976 qb9hi=2.9113E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.39628e-09 Reference value :  3.92750e-09 Reference value :  6.49450e-09 Reference value :  9.08750e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.590938e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378583e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739708e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.915529e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789207e-11 targ=  6.077892e-09 trig=  6.000000e-09
+RES setup1 tsu=2.2E-10 qend=1.8 qb9end=-0.159094 tcq=7.78921E-11 fcap=1 pass=1 qmin=-0.0937858 qmax=1.8004 yhi=1.73971 qb9hi=2.91553E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  9.01280e-10 Reference value :  3.46650e-09 Reference value :  5.93650e-09 Reference value :  8.51550e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.590849e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378473e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739630e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.921655e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789234e-11 targ=  6.077892e-09 trig=  6.000000e-09
+RES setup1 tsu=2.1E-10 qend=1.8 qb9end=-0.159085 tcq=7.78923E-11 fcap=1 pass=1 qmin=-0.0937847 qmax=1.8004 yhi=1.73963 qb9hi=2.92165E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  9.62800e-11 Reference value :  2.33450e-09 Reference value :  4.79850e-09 Reference value :  7.39650e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.590717e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378311e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739515e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.930754e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789275e-11 targ=  6.077893e-09 trig=  6.000000e-09
+RES setup1 tsu=2E-10 qend=1.8 qb9end=-0.159072 tcq=7.78927E-11 fcap=1 pass=1 qmin=-0.0937831 qmax=1.8004 yhi=1.73951 qb9hi=2.93075E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.23550e-09 Reference value :  4.80750e-09 Reference value :  7.27150e-09 Reference value :  9.53350e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.590519e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.378067e-02 at=  6.034500e-09
+qmax                =  1.800401e+00 at=  8.065500e-09
+yhi                 =  1.739341e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.944570e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789338e-11 targ=  6.077893e-09 trig=  6.000000e-09
+RES setup1 tsu=1.9E-10 qend=1.8 qb9end=-0.159052 tcq=7.78934E-11 fcap=1 pass=1 qmin=-0.0937807 qmax=1.8004 yhi=1.73934 qb9hi=2.94457E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.11228e-09 Reference value :  3.38350e-09 Reference value :  5.69550e-09 Reference value :  7.99750e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.590212e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.377693e-02 at=  6.034500e-09
+qmax                =  1.800402e+00 at=  8.065500e-09
+yhi                 =  1.739073e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.965946e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789433e-11 targ=  6.077894e-09 trig=  6.000000e-09
+RES setup1 tsu=1.8E-10 qend=1.8 qb9end=-0.159021 tcq=7.78943E-11 fcap=1 pass=1 qmin=-0.0937769 qmax=1.8004 yhi=1.73907 qb9hi=2.96595E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.65150e-09 Reference value :  5.20950e-09 Reference value :  7.59950e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.589735e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.377110e-02 at=  6.034500e-09
+qmax                =  1.800403e+00 at=  8.065500e-09
+yhi                 =  1.738656e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.999558e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789585e-11 targ=  6.077896e-09 trig=  6.000000e-09
+RES setup1 tsu=1.7E-10 qend=1.8 qb9end=-0.158974 tcq=7.78958E-11 fcap=1 pass=1 qmin=-0.0937711 qmax=1.8004 yhi=1.73866 qb9hi=2.99956E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.93550e-09 Reference value :  5.58550e-09 Reference value :  8.08950e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.588983e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.376193e-02 at=  6.034500e-09
+qmax                =  1.800404e+00 at=  8.065500e-09
+yhi                 =  1.737999e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  3.053213e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.789824e-11 targ=  6.077898e-09 trig=  6.000000e-09
+RES setup1 tsu=1.6E-10 qend=1.8 qb9end=-0.158898 tcq=7.78982E-11 fcap=1 pass=1 qmin=-0.0937619 qmax=1.8004 yhi=1.738 qb9hi=3.05321E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.37450e-09 Reference value :  4.87150e-09 Reference value :  7.41750e-09 Reference value :  9.75050e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.587791e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.374738e-02 at=  6.034500e-09
+qmax                =  1.800406e+00 at=  8.065500e-09
+yhi                 =  1.736957e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  3.140244e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.790206e-11 targ=  6.077902e-09 trig=  6.000000e-09
+RES setup1 tsu=1.5E-10 qend=1.8 qb9end=-0.158779 tcq=7.79021E-11 fcap=1 pass=1 qmin=-0.0937474 qmax=1.80041 yhi=1.73696 qb9hi=3.14024E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.47328e-09 Reference value :  3.91650e-09 Reference value :  6.27750e-09 Reference value :  8.71550e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.585891e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.372417e-02 at=  6.034500e-09
+qmax                =  1.800410e+00 at=  8.065500e-09
+yhi                 =  1.735297e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  3.283816e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.790816e-11 targ=  6.077908e-09 trig=  6.000000e-09
+RES setup1 tsu=1.4E-10 qend=1.8 qb9end=-0.158589 tcq=7.79082E-11 fcap=1 pass=1 qmin=-0.0937242 qmax=1.80041 yhi=1.7353 qb9hi=3.28382E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  2.06280e-10 Reference value :  2.62050e-09 Reference value :  5.11650e-09 Reference value :  7.59650e-09 Reference value :  9.88950e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.582859e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.368698e-02 at=  6.034500e-09
+qmax                =  1.800416e+00 at=  8.065500e-09
+yhi                 =  1.732648e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  3.526183e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.791788e-11 targ=  6.077918e-09 trig=  6.000000e-09
+RES setup1 tsu=1.3E-10 qend=1.8 qb9end=-0.158286 tcq=7.79179E-11 fcap=1 pass=1 qmin=-0.093687 qmax=1.80042 yhi=1.73265 qb9hi=3.52618E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.59128e-09 Reference value :  4.09350e-09 Reference value :  6.33450e-09 Reference value :  8.70350e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.578032e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.362737e-02 at=  6.034500e-09
+qmax                =  1.800426e+00 at=  8.065500e-09
+yhi                 =  1.728429e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  3.948079e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.793323e-11 targ=  6.077933e-09 trig=  6.000000e-09
+RES setup1 tsu=1.2E-10 qend=1.8 qb9end=-0.157803 tcq=7.79332E-11 fcap=1 pass=1 qmin=-0.0936274 qmax=1.80043 yhi=1.72843 qb9hi=3.94808E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.51280e-10 Reference value :  2.52750e-09 Reference value :  5.02450e-09 Reference value :  7.32950e-09 Reference value :  9.67050e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.570432e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.353228e-02 at=  6.034500e-09
+qmax                =  1.800442e+00 at=  8.064500e-09
+yhi                 =  1.721788e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  4.713323e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.795672e-11 targ=  6.077957e-09 trig=  6.000000e-09
+RES setup1 tsu=1.1E-10 qend=1.8 qb9end=-0.157043 tcq=7.79567E-11 fcap=1 pass=1 qmin=-0.0935323 qmax=1.80044 yhi=1.72179 qb9hi=4.71332E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.38328e-09 Reference value :  3.74950e-09 Reference value :  6.13150e-09 Reference value :  8.29450e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.558788e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.338341e-02 at=  6.034500e-09
+qmax                =  1.800469e+00 at=  8.064500e-09
+yhi                 =  1.711610e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  6.174137e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.799049e-11 targ=  6.077990e-09 trig=  6.000000e-09
+RES setup1 tsu=1E-10 qend=1.8 qb9end=-0.155879 tcq=7.79905E-11 fcap=1 pass=1 qmin=-0.0933834 qmax=1.80047 yhi=1.71161 qb9hi=6.17414E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.38050e-09 Reference value :  4.78950e-09 Reference value :  7.13350e-09 Reference value :  9.35250e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.541937e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.316252e-02 at=  6.034500e-09
+qmax                =  1.800509e+00 at=  8.063500e-09
+yhi                 =  1.696869e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  9.106473e-08 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.803332e-11 targ=  6.078033e-09 trig=  6.000000e-09
+RES setup1 tsu=9E-11 qend=1.8 qb9end=-0.154194 tcq=7.80333E-11 fcap=1 pass=1 qmin=-0.0931625 qmax=1.80051 yhi=1.69687 qb9hi=9.10647E-08
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  9.64280e-10 Reference value :  3.41050e-09 Reference value :  5.84050e-09 Reference value :  8.34450e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.519857e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.287575e-02 at=  6.034500e-09
+qmax                =  1.800565e+00 at=  8.062500e-09
+yhi                 =  1.677500e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.512719e-07 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.807769e-11 targ=  6.078078e-09 trig=  6.000000e-09
+RES setup1 tsu=8E-11 qend=1.8 qb9end=-0.151986 tcq=7.80777E-11 fcap=1 pass=1 qmin=-0.0928758 qmax=1.80056 yhi=1.6775 qb9hi=1.51272E-07
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.79250e-09 Reference value :  4.96550e-09 Reference value :  7.37550e-09 Reference value :  9.69750e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.494782e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.260619e-02 at=  6.033500e-09
+qmax                =  1.800634e+00 at=  8.061500e-09
+yhi                 =  1.655407e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  2.690976e-07 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.811258e-11 targ=  6.078113e-09 trig=  6.000000e-09
+RES setup1 tsu=7E-11 qend=1.8 qb9end=-0.149478 tcq=7.81126E-11 fcap=1 pass=1 qmin=-0.0926062 qmax=1.80063 yhi=1.65541 qb9hi=2.69098E-07
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.14128e-09 Reference value :  3.58250e-09 Reference value :  5.99950e-09 Reference value :  8.36550e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.469888e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.255729e-02 at=  6.033500e-09
+qmax                =  1.800709e+00 at=  8.060500e-09
+yhi                 =  1.633302e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  4.777274e-07 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.812626e-11 targ=  6.078126e-09 trig=  6.000000e-09
+RES setup1 tsu=6E-11 qend=1.8 qb9end=-0.146989 tcq=7.81263E-11 fcap=1 pass=1 qmin=-0.0925573 qmax=1.80071 yhi=1.6333 qb9hi=4.77727E-07
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.04950e-09 Reference value :  4.54450e-09 Reference value :  6.98750e-09 Reference value :  9.27550e-09
+No. of Data Rows : 9935
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.445952e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.278319e-02 at=  6.033500e-09
+qmax                =  1.800788e+00 at=  8.059500e-09
+yhi                 =  1.611749e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  8.344087e-07 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.810924e-11 targ=  6.078109e-09 trig=  6.000000e-09
+RES setup1 tsu=5E-11 qend=1.8 qb9end=-0.144595 tcq=7.81092E-11 fcap=1 pass=1 qmin=-0.0927832 qmax=1.80079 yhi=1.61175 qb9hi=8.34409E-07
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  7.68280e-10 Reference value :  3.03250e-09 Reference value :  5.25950e-09 Reference value :  7.58750e-09 Reference value :  9.81950e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.362977e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.284709e-02 at=  6.033500e-09
+qmax                =  1.801103e+00 at=  8.056500e-09
+yhi                 =  1.537291e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  5.621129e-06 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.818102e-11 targ=  6.078181e-09 trig=  6.000000e-09
+RES setup1 tsu=4E-11 qend=1.8 qb9end=-0.136298 tcq=7.8181E-11 fcap=1 pass=1 qmin=-0.0928471 qmax=1.8011 yhi=1.53729 qb9hi=5.62113E-06
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.25528e-09 Reference value :  3.25450e-09 Reference value :  5.47750e-09 Reference value :  7.59450e-09 Reference value :  9.64650e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -1.140611e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.297628e-02 at=  6.032500e-09
+qmax                =  1.802048e+00 at=  8.051500e-09
+yhi                 =  1.369777e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  3.179469e-04 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.863318e-11 targ=  6.078633e-09 trig=  6.000000e-09
+RES setup1 tsu=3E-11 qend=1.8 qb9end=-0.114061 tcq=7.86332E-11 fcap=1 pass=1 qmin=-0.0929763 qmax=1.80205 yhi=1.36978 qb9hi=0.000317947
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.13428e-09 Reference value :  3.54050e-09 Reference value :  5.90650e-09 Reference value :  8.17250e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  -5.418970e-02 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.397056e-02 at=  6.032500e-09
+qmax                =  1.803820e+00 at=  8.045500e-09
+yhi                 =  1.185963e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  9.289743e-03 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  7.973795e-11 targ=  6.079738e-09 trig=  6.000000e-09
+RES setup1 tsu=2E-11 qend=1.8 qb9end=-0.0541897 tcq=7.97379E-11 fcap=1 pass=1 qmin=-0.0939706 qmax=1.80382 yhi=1.18596 qb9hi=0.00928974
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.30150e-09 Reference value :  4.53050e-09 Reference value :  6.77850e-09 Reference value :  8.96850e-09
+No. of Data Rows : 9938
+qend                =  1.800000e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  5.968750e-02 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.497561e-02 at=  6.032500e-09
+qmax                =  1.807496e+00 at=  8.037500e-09
+yhi                 =  1.016949e+00 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  4.627446e-02 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  8.229007e-11 targ=  6.082290e-09 trig=  6.000000e-09
+RES setup1 tsu=1E-11 qend=1.8 qb9end=0.0596875 tcq=8.22901E-11 fcap=1 pass=1 qmin=-0.0949756 qmax=1.8075 yhi=1.01695 qb9hi=0.0462745
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  4.41280e-10 Reference value :  2.25150e-09 Reference value :  4.64150e-09 Reference value :  7.06750e-09 Reference value :  9.42150e-09
+No. of Data Rows : 9932
+qend                =  1.799981e+00 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.709422e-01 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.652962e-02 at=  6.031500e-09
+qmax                =  1.816138e+00 at=  8.032500e-09
+yhi                 =  8.466021e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.513455e-01 from=  7.800000e-09 to=  7.950500e-09
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+tcq                 =  8.927957e-11 targ=  6.089280e-09 trig=  6.000000e-09
+RES setup1 tsu=0 qend=1.79998 qb9end=0.270942 tcq=8.92796E-11 fcap=1 pass=0 qmin=-0.0965296 qmax=1.81614 yhi=0.846602 qb9hi=0.151346
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.05228e-09 Reference value :  3.47150e-09 Reference value :  5.77850e-09 Reference value :  7.98250e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  6.012208e-06 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.534651e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.823104e-02 at=  6.031500e-09
+qmax                =  6.857491e-01 at=  6.121500e-09
+yhi                 =  7.595823e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.164447e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1E-11 qend=6.01221E-06 qb9end=1.53465 tcq=-1 fcap=0 pass=0 qmin=-0.098231 qmax=0.685749 yhi=0.759582 qb9hi=1.16445
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.38750e-09 Reference value :  4.74650e-09 Reference value :  7.08350e-09 Reference value :  9.46150e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -3.310821e-08 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.941851e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.931261e-02 at=  6.031500e-09
+qmax                =  3.290753e-01 at=  6.075500e-09
+yhi                 =  5.384673e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.784738e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-2E-11 qend=-3.31082E-08 qb9end=1.94185 tcq=-1 fcap=0 pass=0 qmin=-0.0993126 qmax=0.329075 yhi=0.538467 qb9hi=1.78474
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.04728e-09 Reference value :  3.57950e-09 Reference value :  6.11550e-09 Reference value :  8.56050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -1.171038e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.978521e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.966533e-02 at=  6.031500e-09
+qmax                =  3.004161e-01 at=  6.071500e-09
+yhi                 =  2.586281e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799893e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-3E-11 qend=-1.17104E-07 qb9end=1.97852 tcq=-1 fcap=0 pass=0 qmin=-0.0996653 qmax=0.300416 yhi=0.258628 qb9hi=1.79989
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  2.23280e-10 Reference value :  2.85250e-09 Reference value :  5.40250e-09 Reference value :  7.75050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -1.758876e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.990776e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.954802e-02 at=  6.032500e-09
+qmax                =  3.061604e-01 at=  6.071500e-09
+yhi                 =  9.931723e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799911e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-4E-11 qend=-1.75888E-07 qb9end=1.99078 tcq=-1 fcap=0 pass=0 qmin=-0.099548 qmax=0.30616 yhi=0.0993172 qb9hi=1.79991
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.76550e-09 Reference value :  5.36650e-09 Reference value :  7.78550e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9935
+qend                =  -2.060603e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.995595e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.941855e-02 at=  6.032500e-09
+qmax                =  3.142432e-01 at=  6.072500e-09
+yhi                 =  1.732253e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799915e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-5E-11 qend=-2.0606E-07 qb9end=1.9956 tcq=-1 fcap=0 pass=0 qmin=-0.0994186 qmax=0.314243 yhi=0.0173225 qb9hi=1.79991
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.53550e-09 Reference value :  4.77750e-09 Reference value :  7.10150e-09 Reference value :  9.36750e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.241811e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.998172e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.164091e-01 at=  6.072500e-09
+yhi                 =  -3.363394e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-6E-11 qend=-2.24181E-07 qb9end=1.99817 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.316409 yhi=-0.0336339 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  8.90280e-10 Reference value :  3.11550e-09 Reference value :  5.29150e-09 Reference value :  7.63750e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.366136e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  1.999825e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.155305e-01 at=  6.072500e-09
+yhi                 =  -6.974664e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799917e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-7E-11 qend=-2.36614E-07 qb9end=1.99982 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.31553 yhi=-0.0697466 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.58250e-09 Reference value :  4.78850e-09 Reference value :  7.08250e-09 Reference value :  9.30950e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.454911e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.000956e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.153128e-01 at=  6.072500e-09
+yhi                 =  -9.627320e-02 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799918e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-8E-11 qend=-2.45491E-07 qb9end=2.00096 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315313 yhi=-0.0962732 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  5.76280e-10 Reference value :  2.94150e-09 Reference value :  5.19750e-09 Reference value :  7.55050e-09 Reference value :  9.80050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.517679e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.001732e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154013e-01 at=  6.072500e-09
+yhi                 =  -1.154666e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799918e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-9E-11 qend=-2.51768E-07 qb9end=2.00173 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315401 yhi=-0.115467 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.19628e-09 Reference value :  3.54650e-09 Reference value :  5.64150e-09 Reference value :  7.78350e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.560897e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.002255e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.289050e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799918e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1E-10 qend=-2.5609E-07 qb9end=2.00225 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.128905 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.35150e-09 Reference value :  4.72550e-09 Reference value :  7.18450e-09 Reference value :  9.59050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.589931e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.002602e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.380425e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799918e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.1E-10 qend=-2.58993E-07 qb9end=2.0026 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.138043 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.26028e-09 Reference value :  3.91850e-09 Reference value :  6.52450e-09 Reference value :  8.96950e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.609110e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.002829e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.441358e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799918e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.2E-10 qend=-2.60911E-07 qb9end=2.00283 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.144136 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  8.72280e-10 Reference value :  3.45850e-09 Reference value :  6.07050e-09 Reference value :  8.62450e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.621721e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.002977e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.481644e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799918e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.3E-10 qend=-2.62172E-07 qb9end=2.00298 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.148164 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.50280e-10 Reference value :  2.72550e-09 Reference value :  5.30050e-09 Reference value :  7.77850e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.630055e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.003075e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.508346e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799918e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.4E-10 qend=-2.63006E-07 qb9end=2.00307 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.150835 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.33450e-09 Reference value :  4.73850e-09 Reference value :  7.19450e-09 Reference value :  9.60850e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.635648e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.003141e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.526288e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799917e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.5E-10 qend=-2.63565E-07 qb9end=2.00314 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.152629 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.25928e-09 Reference value :  3.72550e-09 Reference value :  6.13570e-09 Reference value :  8.67850e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.639497e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.003186e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.538630e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799917e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.6E-10 qend=-2.6395E-07 qb9end=2.00319 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.153863 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  5.82800e-11 Reference value :  2.64650e-09 Reference value :  5.04150e-09 Reference value :  7.40250e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.642240e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.003218e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.547413e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799917e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.7E-10 qend=-2.64224E-07 qb9end=2.00322 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.154741 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.63350e-09 Reference value :  5.20750e-09 Reference value :  7.84350e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.644274e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.003241e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.553909e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.8E-10 qend=-2.64427E-07 qb9end=2.00324 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.155391 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  0.00000e+00 Reference value :  2.37350e-09 Reference value :  4.88150e-09 Reference value :  7.37050e-09 Reference value :  9.82050e-09
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+No. of Data Rows : 9938
+qend                =  -2.645851e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.003260e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.558926e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-1.9E-10 qend=-2.64585E-07 qb9end=2.00326 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.155893 qb9hi=1.79992
+Reset re-loads circuit * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Circuit: * tspc_setup1_sweep.sp  --  step 4e c setup-time sweep, case setup1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+clk                                          0
+d                                            0
+xdut.x                                     1.8
+xdut.s1                                    1.8
+xdut.y                                     1.8
+xdut.s3                             2.6348e-09
+xdut.s2                                1.41112
+q                                      1.79919
+qb9                                   0.418877
+ql                                 7.24993e-09
+vd#branch                                    0
+vclk#branch                                  0
+vddl#branch                       -1.09039e-11
+vdd#branch                        -5.27576e-07
+
+ Reference value :  1.47728e-09 Reference value :  4.02500e-09 Reference value :  6.43850e-09 Reference value :  8.84650e-09
+No. of Data Rows : 9938
+qend                =  -2.647124e-07 from=  9.000000e-09 to=  9.800500e-09
+qbend               =  2.003275e+00 from=  9.000000e-09 to=  9.800500e-09
+qmin                =  -9.940441e-02 at=  6.032500e-09
+qmax                =  3.154266e-01 at=  6.072500e-09
+yhi                 =  -1.562964e-01 from=  7.800000e-09 to=  7.950500e-09
+qbhi                =  1.799916e+00 from=  7.800000e-09 to=  7.950500e-09
+RES setup1 tsu=-2E-10 qend=-2.64712E-07 qb9end=2.00327 tcq=-1 fcap=0 pass=0 qmin=-0.0994044 qmax=0.315427 yhi=-0.156296 qb9hi=1.79992
+Note: Simulation executed from .control section 
+ngspice exit code: 0

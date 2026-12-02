@@ -1,0 +1,10 @@
+PASS | CTRL: hier 0 / flat 0 (expect 0 / 0) 
+PASS | E: hier 0 / flat 0 (expect 0 / 0) 
+PASS | EW: hier 0 / flat 0 (expect 0 / 0) 
+PASS | W5: hier 0 / flat 0 (expect 0 / 0) 
+PASS | H: hier 0 / flat 0 (expect 0 / 0) 
+PASS | NEG self-test: hier 1 / flat 1 (expect >= 1 each) | Metal2 spacing < 4 (Mosis #9.2) (1); 
+INFO | V3 partial 3-wide landing: hier 0 / flat 0 |  | 
+INFO | EW instance port map: {'a': 'na', 'b': 'aoi21_0/b', 'c': 'nc', 'y': 'aoi21_0/y', 'vdd': 'aoi21_0/vdd', 'gnd': 'aoi21_0/gnd'}
+PASS | EW connectivity: child a -> na, c -> nc (expect na, nc)
+RESULT: PASS, 0 failed check(s)

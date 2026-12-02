@@ -1,0 +1,45 @@
+#-----------------------------------------------------------
+# xsim v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Nov  6 22:14:49 2026
+# Process ID         : 69588
+# Current directory  : C:/Sem 3/vlsi_pro/03_vivado/cla4_reg/sim
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap_cla4_reg/xsim_script.tcl}
+# Log file           : C:/Sem 3/vlsi_pro/03_vivado/cla4_reg/sim/xsim.log
+# Journal file       : C:/Sem 3/vlsi_pro/03_vivado/cla4_reg/sim\xsim.jou
+# Running On         : Bhargav08
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-14650HX
+# CPU Frequency      : 2419 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 16869 MB
+# Swap memory        : 23870 MB
+# Total Virtual      : 40740 MB
+# Available Virtual  : 4280 MB
+#-----------------------------------------------------------
+source xsim.dir/snap_cla4_reg/xsim_script.tcl
+# xsim {snap_cla4_reg} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Phase 0: t=116000 edge 12: Cout=0 Sum=0000 (0+0+0 result, first check after GSR release at 100 ns)
+---- Phase 1: named vectors, each applied alone ----
+  A= 5 B= 3 Cin=0 | captured edge 13, result Cout=0 Sum= 8 at edge 14, latency=1  ok
+  A=15 B= 1 Cin=0 | captured edge 15, result Cout=1 Sum= 0 at edge 16, latency=1  ok
+  A=15 B= 0 Cin=0 | captured edge 17, result Cout=0 Sum=15 at edge 18, latency=1  ok
+  A=15 B= 0 Cin=1 | captured edge 19, result Cout=1 Sum= 0 at edge 20, latency=1  ok
+  A= 0 B= 0 Cin=1 | captured edge 21, result Cout=0 Sum= 1 at edge 22, latency=1  ok
+  A=15 B=15 Cin=1 | captured edge 23, result Cout=1 Sum=15 at edge 24, latency=1  ok
+  A= 0 B= 0 Cin=0 | captured edge 25, result Cout=0 Sum= 0 at edge 26, latency=1  ok
+---- Phase 2: exhaustive stream, 512 vectors, one per cycle ----
+--------------------------------------------------------------
+input vectors driven : 520 (hold 1, latency 7, exhaustive 512; flush dummy not counted)
+output checks        : 527 = first 1 + not-early 7 + latency results 7 + exhaustive 512
+failing checks       : 0 (Sum 0, Cout 0)
+PASS: cla4_reg post-synthesis netlist, 512/512 exhaustive results, 527/527 checks, latency = 1 rising edge
+$finish called at time : 5386 ns : File "C:/Sem 3/vlsi_pro/03_vivado/tb/tb_cla4_reg_postsynth.v" Line 170
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov  6 22:14:51 2026...

@@ -1,0 +1,144 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * regression copy of gates/xnor2/xnor2_tb.sp for step 4f (bhargav 2025102032).
+
+==== RUN 1: ldiff = 0 (no diffusion capacitance, primary) ====
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+a                                            0
+b                                            0
+xg.x                                       1.8
+xg.n0                                 0.037844
+y                                          1.8
+xg.n1                                  1.39843
+xg.p1                                      1.8
+yl                                 7.12265e-09
+vb#branch                                    0
+va#branch                                    0
+vddl#branch                       -1.07155e-11
+vdd#branch                        -4.17545e-11
+
+
+No. of Data Rows : 25152
+---- truth table: AVG v(y) 0.4-0.9 ns after each edge of cycle 2 (every state checked twice) ----
+vy_e1_10            =  2.219860e-07 from=  9.400000e-09 to=  9.900500e-09
+vy_e2_11            =  1.800176e+00 from=  1.040000e-08 to=  1.090050e-08
+vy_e3_01            =  2.830490e-04 from=  1.140000e-08 to=  1.190050e-08
+vy_e4_00            =  1.799685e+00 from=  1.240000e-08 to=  1.290050e-08
+vy_e5_01            =  2.593150e-04 from=  1.340000e-08 to=  1.390050e-08
+vy_e6_11            =  1.800000e+00 from=  1.440000e-08 to=  1.490050e-08
+vy_e7_10            =  1.744596e-06 from=  1.540000e-08 to=  1.590050e-08
+vy_e8_00            =  1.799690e+00 from=  1.640000e-08 to=  1.690050e-08
+edge 1 AB=10: expected y=0  PASS
+edge 2 AB=11: expected y=1  PASS
+edge 3 AB=01: expected y=0  PASS
+edge 4 AB=00: expected y=1  PASS
+edge 5 AB=01: expected y=0  PASS
+edge 6 AB=11: expected y=1  PASS
+edge 7 AB=10: expected y=0  PASS
+edge 8 AB=00: expected y=1  PASS
+TRUTH TABLE XNOR2: PASS (8/8)
+---- output levels ----
+voh                 =  1.800176e+00 from=  1.040000e-08 to=  1.090050e-08
+vol                 =  2.219860e-07 from=  9.400000e-09 to=  9.900500e-09
+voh_max             =  1.800288e+00 at=  1.040150e-08
+vol_min             =  -2.787200e-06 at=  9.401500e-09
+---- delays (50 %-50 %) and output transition times (10-90 %), cycle 2, all 8 single-input edges ----
+tp_e1_ar_yf         =  3.698800e-11 targ=  9.061988e-09 trig=  9.025000e-09
+tt_e1_yf            =  4.341127e-11 targ=  9.092279e-09 trig=  9.048868e-09
+tp_e2_br_yr         =  7.546350e-11 targ=  1.010046e-08 trig=  1.002500e-08
+tt_e2_yr            =  5.963107e-11 targ=  1.013841e-08 trig=  1.007878e-08
+tp_e3_af_yf         =  7.968392e-11 targ=  1.110468e-08 trig=  1.102500e-08
+tt_e3_yf            =  1.029787e-10 targ=  1.113908e-08 trig=  1.103610e-08
+tp_e4_bf_yr         =  5.884252e-11 targ=  1.208384e-08 trig=  1.202500e-08
+tt_e4_yr            =  7.394211e-11 targ=  1.213059e-08 trig=  1.205664e-08
+tp_e5_br_yf         =  4.765512e-11 targ=  1.307266e-08 trig=  1.302500e-08
+tt_e5_yf            =  5.638222e-11 targ=  1.310662e-08 trig=  1.305024e-08
+tp_e6_ar_yr         =  7.343498e-11 targ=  1.409843e-08 trig=  1.402500e-08
+tt_e6_yr            =  5.995665e-11 targ=  1.413653e-08 trig=  1.407658e-08
+tp_e7_bf_yf         =  8.328844e-11 targ=  1.510829e-08 trig=  1.502500e-08
+tt_e7_yf            =  5.066416e-11 targ=  1.513998e-08 trig=  1.508931e-08
+tp_e8_af_yr         =  5.254262e-11 targ=  1.607754e-08 trig=  1.602500e-08
+tt_e8_yr            =  7.312715e-11 targ=  1.612429e-08 trig=  1.605117e-08
+---- internal node x: 50 % delay from the switching input on edges that change x; extremes on edges that must not ----
+gx_e1_xhi           =  1.666668e+00 at=  9.069500e-09
+tx_e2_br_xf         =  3.344264e-11 targ=  1.005844e-08 trig=  1.002500e-08
+tx_e3_af_xr         =  4.131358e-11 targ=  1.106631e-08 trig=  1.102500e-08
+gx_e4_xhi           =  1.730613e+00 at=  1.204050e-08
+gx_e5_xhi           =  1.696804e+00 at=  1.308250e-08
+tx_e6_ar_xf         =  3.146030e-11 targ=  1.405646e-08 trig=  1.402500e-08
+tx_e7_bf_xr         =  4.964231e-11 targ=  1.507464e-08 trig=  1.502500e-08
+gx_e8_xhi           =  1.689745e+00 at=  1.602350e-08
+---- average power of the gate (VDD only), 9-25 ns = 2 whole 8 ns patterns ----
+idd_avg             =  -2.499966e-05 from=  9.000000e-09 to=  2.500000e-08
+pavg = 4.499939e-05
+binary raw file "xnor2_tb_lib.raw"
+==== RUN 2: ldiff = 5 lambda = 0.45u (ESTIMATED diffusion sensitivity, not MAGIC-extracted) ====
+Reset re-loads circuit * regression copy of gates/xnor2/xnor2_tb.sp for step 4f (bhargav 2025102032).
+
+Circuit: * regression copy of gates/xnor2/xnor2_tb.sp for step 4f (bhargav 2025102032).
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vddl                                       1.8
+a                                            0
+b                                            0
+xg.x                                       1.8
+xg.n0                                0.0379132
+y                                          1.8
+xg.n1                                  1.39841
+xg.p1                                      1.8
+yl                                 7.11605e-09
+vb#branch                                    0
+va#branch                                    0
+vddl#branch                       -1.07057e-11
+vdd#branch                        -4.16929e-11
+
+
+No. of Data Rows : 25152
+td_e1_ar_yf         =  5.435592e-11 targ=  9.079356e-09 trig=  9.025000e-09
+td_e2_br_yr         =  1.071627e-10 targ=  1.013216e-08 trig=  1.002500e-08
+td_e3_af_yf         =  1.137794e-10 targ=  1.113878e-08 trig=  1.102500e-08
+td_e4_bf_yr         =  8.840340e-11 targ=  1.211340e-08 trig=  1.202500e-08
+td_e5_br_yf         =  7.167392e-11 targ=  1.309667e-08 trig=  1.302500e-08
+td_e6_ar_yr         =  1.006062e-10 targ=  1.412561e-08 trig=  1.402500e-08
+td_e7_bf_yf         =  1.171945e-10 targ=  1.514219e-08 trig=  1.502500e-08
+td_e8_af_yr         =  7.471651e-11 targ=  1.609972e-08 trig=  1.602500e-08
+idd_avg_d           =  -3.845230e-05 from=  9.000000e-09 to=  2.500000e-08
+pavg_d = 6.921414e-05
+Note: Simulation executed from .control section 

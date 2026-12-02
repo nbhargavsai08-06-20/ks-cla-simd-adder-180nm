@@ -1,0 +1,210 @@
+Step 4F file inventory  (Bhargav Sai N, 2025102032)  generated 2026-11-07
+
+A. Verification of existing files (run on the PC folder C:\Sem 3\vlsi_pro, device VM)
+   Command: md5sum -c --quiet before_s4f.md5   (snapshot of all 340 files taken before Step 4F began)
+   Result : ALL 340 PRE-4F FILES UNCHANGED (0 mismatches, 0 missing)
+   04_spice/docs/step4f_cla_proposal.md  40dcee2a8120fb687121b5ac78c85a73  (unchanged since written)
+   TSMC_180nm.txt                        b67f9cb324395399500c2eaee7bc7d2e  (unchanged)
+   SCN6M_DEEP.09.tech27                  872a6ec078766e6bdc6affaa2c8690d7  (unchanged)
+   File count: 499 = 340 pre-4F + 1 proposal + 158 new Step 4F files in 04_spice/cla4 (+ this inventory = 159)
+   Files modified outside 04_spice/cla4 since the snapshot: only the proposal (created as a new file in the previous step).
+
+B. New Step 4F files (158), md5 and path relative to 04_spice/cla4
+16ba5ad97f74a07f349f202cb05158ac  analyze_trans.py
+84cdafa9b29aca85928445c2041515b8  build_lib.py
+86d99f0aa101eb4f8c2852183cdf351c  check_lib.py
+9f583364d979df3e09af76cde08087dd  check_netlist.py
+b07b84b9689ac614cfcfe8fab63359b2  cla4_confirm_T655_c0_tb.sp
+f89fc62c95e0e959a5a25762924890d8  cla4_confirm_T655_c1_tb.sp
+bef87bbedf8d834f69c5463534ab4698  cla4_confirm_T655_c2_tb.sp
+09dd6c4717d0c7ed5752fca96f095da9  cla4_confirm_T655_c3_tb.sp
+8bd2e7f3d7ce3971516075e9997edda7  cla4_confirm_T660_c0_tb.sp
+23c34ecc306e6cf02616d67cff887eda  cla4_confirm_T660_c1_tb.sp
+0e595c0d35f75941a2006bdf1e50c6c5  cla4_confirm_T660_c2_tb.sp
+8e34e185f90e43e4551272b7bf83c06d  cla4_confirm_T660_c3_tb.sp
+aea88cb516b0a35a4128ed513632c34b  cla4_confirm_T670_c0_tb.sp
+1a287f0321d7ccf26bfbcea14979c657  cla4_confirm_T670_c1_tb.sp
+65513a0ac4e1271c0031e4065794f30e  cla4_confirm_T670_c2_tb.sp
+4011d9e957f59afb6f74f912b84fb161  cla4_confirm_T670_c3_tb.sp
+e770e5b5ed0634442dcacdd8a8ba9abb  cla4_confirm_T680_c0_tb.sp
+87e456d73f2a94ae94005464678dfdcb  cla4_confirm_T680_c1_tb.sp
+37bdfec3648c5f09da705e68e5fa79c1  cla4_confirm_T680_c2_tb.sp
+f94da609f489a8939493e262f3b10579  cla4_confirm_T680_c3_tb.sp
+3a63bf2a556add0f6644b3b3f5194aba  cla4_confirm_handout_c0_tb.sp
+f5846a6771ab3a5b1d996feb6f18e623  cla4_confirm_handout_c1_tb.sp
+801f42f86730b312ab720f47eb0abcbe  cla4_confirm_handout_c2_tb.sp
+eb6fcbabd2fe32f5aaabb14a2397a4be  cla4_confirm_handout_c3_tb.sp
+bb4a021cc6d63614ed5e3c7db2c6e0d6  cla4_core_tb.sp
+fe141f18b724d776a14dc2615728b6c8  cla4_func_c0_tb.sp
+b575877cc22b491c00fc51e9a4dab7a3  cla4_func_c1_tb.sp
+9c06cfbb11233aae7e0ad7d1caf427c5  cla4_func_c2_tb.sp
+85d8762c0f67162e099ed7c69866ea06  cla4_func_c3_tb.sp
+c1458b7c4b7d2fc1ad20c7b455aea497  cla4_glitch_tb.sp
+344804913c2de5728059d52c3c18963d  cla4_hold_tb.sp
+f553e786f3b41cdbd7b70a91061ba45d  cla4_power_P1_250M_tb.sp
+a15608ff3ef32e9b953ebea156dbedf0  cla4_power_P1_fhandout_tb.sp
+87c188b320ce7dcd8ad3e70046656a4d  cla4_power_P1_fop_tb.sp
+7db344c52344789ceb6cd5ba4430890a  cla4_power_P2_250M_tb.sp
+6459c30e50a90fe23950c12835accbcb  cla4_power_P2_fhandout_tb.sp
+fe50a2040111056a5cde5912db84b7dd  cla4_power_P2_fop_tb.sp
+d18f635371be61afd12ecbd398ca2d3a  cla4_report.md
+01f89f82c9a7b05c0f416f5ed3545465  cla4_sweep_coarse_tb.sp
+643ad647738b75f7a826615b85b270bc  cla4_sweep_fine_tb.sp
+2dd62d7d033cc0ff6831838ab00e5e2b  cla4_tpd_tb.sp
+468c162ecdc11c6828cbc0675952a432  cla4_tpdscreen_tb.sp
+077e175567fbe3ac5ed699144710f66f  clock_limits.json
+02f555ae35012068c8117fe9eaa0dde7  compare_regress.py
+d2e0dee4ef838631c4c5fae68fab5a34  gen4f.py
+212f6e92f5524c3d044ba57f239e9f89  glitch_sequence.json
+0c8236f36cda17cc39aebe24b6487786  hold_sequence.json
+a1c8b7830fd73ca3b059712cc538227a  lib/cells_4f.sp
+11f65e379ae4413306e8c583f36b49e7  lib/cla4_core.sp
+2000db8d793ed35b26d534ef3ccd14a5  lib/cla4_reg.sp
+fe87008e16c64c9bfed93ec41e9278a6  logs/check_lib.log
+580a167a02a39a23924764d9c565eb72  logs/check_netlist.log
+a6a86bac85a295bc4698aba389febd9c  logs/cla4_confirm_T655_c0_tb.log
+79ffaaa40406c2721495c4f9278e5270  logs/cla4_confirm_T655_c1_tb.log
+db79d0e5e3521a92f91ffa4e74738190  logs/cla4_confirm_T655_c2_tb.log
+9eed8be74882d7732b0d5c59baf10fd7  logs/cla4_confirm_T655_c3_tb.log
+ef7bd98fa99fef77409e9e55730b1686  logs/cla4_confirm_T660_c0_tb.log
+329eb7a28cd1fc1a474c8a72b9a17b9d  logs/cla4_confirm_T660_c1_tb.log
+2dd7bad801af006ee42336bb3d98ada4  logs/cla4_confirm_T660_c2_tb.log
+f1148714ef376b23fb2e9eb679723d94  logs/cla4_confirm_T660_c3_tb.log
+d10427ed8567b983a24cdae5625755b1  logs/cla4_confirm_T670_c0_tb.log
+397c7b29de2baac00d04df8d18632ffc  logs/cla4_confirm_T670_c1_tb.log
+2488e6944db43c36994d08e274640cbd  logs/cla4_confirm_T670_c2_tb.log
+db952fc260f7982bfbcae26f275a152b  logs/cla4_confirm_T670_c3_tb.log
+dd0ec51003022bd3f88847ed4ca3e46b  logs/cla4_confirm_T680_c0_tb.log
+bc9030f4dcbf206e37bac426875cf30f  logs/cla4_confirm_T680_c1_tb.log
+8eac002994622a90511cabac7461d2bd  logs/cla4_confirm_T680_c2_tb.log
+76893ecfc33cf7fb2dc061512cb0223a  logs/cla4_confirm_T680_c3_tb.log
+724630e22097b81cb5bf97d264817ad7  logs/cla4_confirm_handout_c0_tb.log
+33efa47d82da7b76fc0b26054aca83bc  logs/cla4_confirm_handout_c1_tb.log
+27803a91bede392c480664d8097248d7  logs/cla4_confirm_handout_c2_tb.log
+92d2ac7159bb4fc6575a54739c031915  logs/cla4_confirm_handout_c3_tb.log
+04af12d03a0f9bd3ed1a3fa76a00a513  logs/cla4_core_tb.log
+0f6ba49503eede835db7809671a78901  logs/cla4_core_tb_b3v32check.log
+ab10a37f64f424382b0ab5beed58a2e8  logs/cla4_func_c0_tb.log
+712aca5a8c1fd2a6d97055b14aabf56b  logs/cla4_func_c1_tb.log
+b13389e92a67e4bc3398919133be3213  logs/cla4_func_c2_tb.log
+e4946ef3a2980b2d8f9c2a3596ccdce2  logs/cla4_func_c3_tb.log
+28b69f539bdc6cb8c6a413c9dc560373  logs/cla4_func_tb_aborted.log
+e8668d045f5b5c51b5959b3b1ef22c2c  logs/cla4_func_tb_aborted2.log
+0f6ba49503eede835db7809671a78901  logs/cla4_func_tb_b3v32check.log
+28d40950534c496d036015a8e84a1484  logs/cla4_glitch_tb.log
+7478e15c9295fdf0ffa9889988a9eed2  logs/cla4_hold_table.txt
+f1d30328d2c61c9a08184d58580e05c5  logs/cla4_hold_tb.log
+6c705ed9cbc0fec3cac5e5eff584bd70  logs/cla4_hold_tb_table.json
+4c906f6712ca34db04376ab237d46dd2  logs/cla4_power_P1_250M_tb.log
+92776715c23ed3753cb84ecdaa8bd692  logs/cla4_power_P1_fhandout_tb.log
+c0849bddbcfd2febbdc58194bb0cc08e  logs/cla4_power_P1_fop_tb.log
+a9de7c332f2bb40d6599487843014942  logs/cla4_power_P2_250M_tb.log
+e82264af87de731ffb8f65cc4ed05993  logs/cla4_power_P2_fhandout_tb.log
+b017159212277c00e8b19b609c5ad70a  logs/cla4_power_P2_fop_tb.log
+82024cd935939e6720ca16c9b8f42cc1  logs/cla4_sweep_coarse_tb.log
+1f741301573161a2272beb7778ef7da9  logs/cla4_sweep_fine_tb.log
+c921bfcb43defb6e3a857583d40e9fed  logs/cla4_tpd_table.txt
+4112ed318761f7ccbb5d6d01ba74b46c  logs/cla4_tpd_tb.log
+0f6ba49503eede835db7809671a78901  logs/cla4_tpd_tb_b3v32check.log
+73c1f19ef2bea15871598805f5e5d7c5  logs/cla4_tpd_tb_table.json
+9babcbef9bc488dffcd9cbf8cf6b3f61  logs/cla4_tpdscreen_table.txt
+e9232c8f4a8d97c3384ed0786f0ba0a7  logs/cla4_tpdscreen_tb.log
+a9a8be64eae2dbbdf3e274599b3c22cc  logs/cla4_tpdscreen_tb_table.json
+0bad93e19d73fcbf980b4d272a92b849  logs/compare_regress.log
+941bfc7b1b1a51f76d7398d5257aa28e  logs/screen_func.txt
+82f653d5838acf4ec3a62fd17cd95343  logs/screen_glitch.txt
+2c166be8e8c3b79af52735094455b220  logs/summary.txt
+996fbab393857a52778265988e9f9930  logs/verilog_xcheck.log
+ca1634476e997e9bb392eda0601b1e89  make_regress.py
+be08fea9b50bbf64739d04cd651daa15  plot_cla4.py
+f1dfaa2060f58f541ce6c24ab7f56b0b  plots/cla4_V1_handout.png
+d85307bf8d816f7060faf1f7b7b56e06  plots/cla4_func_excerpt.png
+b8c89530a09bad88f4ebf81b38a2be51  plots/cla4_period_sweep.png
+e9d6fffd1f98094e213a18b185faa19e  plots/cla4_worst_transition.png
+1a693e0274e5e699a07ad2cca980bdda  power_P1_250M_sequence.json
+7b141e5e5e7bf0eb02cb5b5b216cb6bc  power_P1_fhandout_sequence.json
+d77ebc0eea39d46a1fe9d35767aec931  power_P1_fop_sequence.json
+a87cb9b95f7871513f4e7a0d63796866  power_P2_250M_sequence.json
+68ccaebf7f4314528c255e146e259aed  power_P2_fhandout_sequence.json
+0629fb0d4b4d4f7ddb313a209203437b  power_P2_fop_sequence.json
+1335ce8cd8cdea231640fdce67c9fe0c  regress/aoi21_lib.sp
+d96d4a7cd0444f524d193ebfaee23121  regress/inverter_lib.sp
+8e86ec404ee1e356ff1e733cf8a5ac65  regress/logs/aoi21_lib.log
+6368db897fc8af73ed9b97b5bc806788  regress/logs/aoi21_lib_b3v32check.log
+225d48e006825f0a82cd7423b9f21363  regress/logs/inverter_lib.log
+0f6ba49503eede835db7809671a78901  regress/logs/inverter_lib_b3v32check.log
+ae01c7205b047e5bbf5b125d3475cc39  regress/logs/nand2_lib.log
+0f6ba49503eede835db7809671a78901  regress/logs/nand2_lib_b3v32check.log
+7a47f85592a45c781bf090cb28d3445f  regress/logs/nor2_lib.log
+0f6ba49503eede835db7809671a78901  regress/logs/nor2_lib_b3v32check.log
+478920882f0af887820f7c34f7dd4a2b  regress/logs/oai21_lib.log
+6368db897fc8af73ed9b97b5bc806788  regress/logs/oai21_lib_b3v32check.log
+e1525d94544732f91bceb0f2baf18740  regress/logs/tspc_tcq_lib.log
+0f6ba49503eede835db7809671a78901  regress/logs/tspc_tcq_lib_b3v32check.log
+e953cf075aaf2a6b738065eba000c539  regress/logs/xnor2_lib.log
+6368db897fc8af73ed9b97b5bc806788  regress/logs/xnor2_lib_b3v32check.log
+8b29bd2f6bcf77680b24eeab1934ba97  regress/logs/xor2_lib.log
+6368db897fc8af73ed9b97b5bc806788  regress/logs/xor2_lib_b3v32check.log
+4b0aa0ff16f95d7552dead0e7c7c5b35  regress/nand2_lib.sp
+172695dfb21268515688bc25fb726058  regress/nor2_lib.sp
+03540cefa797bba9f3153d05e213e9ab  regress/oai21_lib.sp
+174076e5459deb7de2b8aa625a6462e2  regress/tspc_tcq_lib.sp
+ffe985c00499d56dd9087482f87bf91d  regress/xnor2_lib.sp
+9c8ba50604b8bf3984d9f2046abf9dfb  regress/xnor2_tb_lib_waves_run2.txt
+0a8c8b37e0e337305d3bb08675171690  regress/xor2_lib.sp
+c49c78a99e957f3a9e8e978d3bca3c49  regress/xor2_tb_lib_waves_run2.txt
+08cbeac20bbcf28210fa7e63528bdebb  results_summary.json
+af1c684edaa08bdde1952b7cffd1d212  screen_func.py
+753fe35419c90f9cf27cdb19cd3b2951  screen_glitch.py
+4a8bb29f31355657c52925717bd9cfbc  screen_selected.json
+507afaeadb51c135b066b44bbd056d56  screen_top.json
+768f2fc42ad90276883759bc7aea0716  step4f_proposal_rev1_F3.md
+ccb12b6c40e0ba1d48b4902e375a3142  summarize.py
+0381abad8ae4854f9e190f57b2501431  sweep_coarse_sequence.json
+b2a37423d43666330bda6481a6b70717  sweep_fine_sequence.json
+cc6fbefdfe29992673dec7b8d6f00339  tpd_sequence.json
+6c47ef2c4314dc2cbaaf26141b735048  tpdscreen_sequence.json
+fcaf4315ed59748934c942e9706f815e  vectors_512.json
+0681b3ca1938365c28d5ef4ba4beb7f1  verilog/make_vectors.py
+4d797c30b31cfcbd71627459d8a1f91d  verilog/tb_cla4_reg_spicevec.v
+d33b1770696dab8f6656b89d2e5ae09e  verilog/vectors_512.hex
+
+   Note: the 4 PNGs list the md5 of the copy on the PC. The transfer to the PC adds about 5.8 kB of
+   PNG metadata to each image; the pixel data and image size (checked pixel by pixel) are the same as the
+   container originals, so the plots themselves are identical.
+
+C. Excluded large regenerable files (kept only in the simulation container, not copied to the PC): 33 files, 663 MB
+   Rerun the matching testbench (commands in cla4_report.md) to regenerate them.
+   __pycache__/gen4f.cpython-313.pyc                              33860 bytes
+   __pycache__/screen_func.cpython-313.pyc                         5971 bytes
+   cla4_func_c0_tb.raw                                         21184895 bytes
+   cla4_func_c1_tb.raw                                         21348495 bytes
+   cla4_func_c2_tb.raw                                         21348495 bytes
+   cla4_func_c3_tb.raw                                         21348495 bytes
+   cla4_glitch_tb_waves.txt                                    68456349 bytes
+   cla4_hold_tb_waves.txt                                     133325595 bytes
+   cla4_power_P1_250M_tb_waves.txt                             57669027 bytes
+   cla4_power_P1_fhandout_tb_waves.txt                          8269443 bytes
+   cla4_power_P1_fop_tb_waves.txt                               9733347 bytes
+   cla4_power_P2_250M_tb_waves.txt                             57660057 bytes
+   cla4_power_P2_fhandout_tb_waves.txt                          8260473 bytes
+   cla4_power_P2_fop_tb_waves.txt                               9724377 bytes
+   cla4_tpd_tb_waves.txt                                       64852203 bytes
+   cla4_tpdscreen_tb_waves.txt                                100893663 bytes
+   regress/aoi21_tb_lib.raw                                     2760854 bytes
+   regress/aoi21_tb_lib_waves.txt                               7936656 bytes
+   regress/inverter_tb_lib.raw                                   842973 bytes
+   regress/inverter_tb_lib_waves.txt                            2043596 bytes
+   regress/nand2_tb_lib.raw                                     1207558 bytes
+   regress/nand2_tb_lib_waves.txt                               3244608 bytes
+   regress/nor2_tb_lib.raw                                      1207557 bytes
+   regress/nor2_tb_lib_waves.txt                                3244608 bytes
+   regress/oai21_tb_lib.raw                                     2760854 bytes
+   regress/oai21_tb_lib_waves.txt                               7936656 bytes
+   regress/tspc_tcq_tb_lib.raw                                  4719104 bytes
+   regress/tspc_tcq_tb_lib_waves.txt                            9479475 bytes
+   regress/xnor2_tb_lib.raw                                     1811265 bytes
+   regress/xnor2_tb_lib_waves.txt                               4049472 bytes
+   regress/xor2_tb_lib.raw                                      1811264 bytes
+   regress/xor2_tb_lib_waves.txt                                4049472 bytes
+   verilog/xcheck.out                                             18367 bytes

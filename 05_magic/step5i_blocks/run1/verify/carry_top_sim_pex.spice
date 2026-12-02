@@ -1,0 +1,368 @@
+* NGSPICE file created from carry_top.ext - technology: scmos
+
+.subckt carry_top c2b c3b c4 cinb g10 gb1 gb2 gb3 gb4 pb1 pb2 pb3 pb4 qcin vddc gnd
+M1000 gnd cinb XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=11.745p pd=65.7u as=1.782p ps=9.18u
+M1001 XG40/a_13_43# cinb vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=24.462p ps=121.14u
+M1002 vddc XG41/y c4 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1003 XG40/a_6_11# XP41/y gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 c4 XP41/y XG40/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 c4 XG41/y XG40/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1006 XG30/a_13_11# XP32/y gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1007 vddc XP32/y XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1008 c3b g10 XG30/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1009 XG30/a_6_43# g10 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 gnd XG32/y c3b gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1011 c3b XG32/y XG30/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1012 XG41/a_13_11# XP43/y gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1013 vddc XP43/y XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1014 XG41/y XG41/a XG41/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1015 XG41/a_6_43# XG41/a vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1016 gnd XG43/y XG41/y gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1017 XG41/y XG43/y XG41/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1018 gnd cinb XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1019 XG10/a_13_43# cinb vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1020 vddc gb1 g10 vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1021 XG10/a_6_11# pb1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1022 g10 pb1 XG10/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1023 g10 gb1 XG10/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1024 XG20/a_13_11# qcin gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1025 vddc qcin XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=3.564p ps=16.38u
+M1026 c2b XP41/b XG20/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.891p pd=4.68u as=0p ps=0u
+M1027 XG20/a_6_43# XP41/b vddc vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1028 gnd XG41/a c2b gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1029 c2b XG41/a XG20/a_6_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1030 gnd gb1 XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1031 XG21/a_13_43# gb1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1032 vddc gb2 XG41/a vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1033 XG21/a_6_11# pb2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1034 XG41/a pb2 XG21/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1035 XG41/a gb2 XG21/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1036 gnd gb2 XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1037 XG32/a_13_43# gb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1038 vddc gb3 XG32/y vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1039 XG32/a_6_11# pb3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1040 XG32/y pb3 XG32/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1041 XG32/y gb3 XG32/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1042 gnd gb3 XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=9.18u
+M1043 XG43/a_13_43# gb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1044 vddc gb4 XG43/y vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=1.782p ps=8.28u
+M1045 XG43/a_6_11# pb4 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1046 XG43/y pb4 XG43/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1047 XG43/y gb4 XG43/a_6_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1048 XP41/a_13_11# XP41/b gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1049 XP41/y XP41/b vddc vddc CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1050 XP41/y XP43/y XP41/a_13_11# gnd CMOSN w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0p ps=0u
+M1051 vddc XP43/y XP41/y vddc CMOSP w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1052 XP41/b pb1 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1053 XP21/a_13_43# pb1 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1054 gnd pb2 XP41/b gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1055 XP41/b pb2 XP21/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1056 XP32/y pb2 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1057 XP32/a_13_43# pb2 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1058 gnd pb3 XP32/y gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1059 XP32/y pb3 XP32/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+M1060 XP43/y pb3 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1061 XP43/a_13_43# pb3 vddc vddc CMOSP w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1062 gnd pb4 XP43/y gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1063 XP43/y pb4 XP43/a_13_43# vddc CMOSP w=3.6u l=0.18u
++  ad=1.62p pd=8.1u as=0p ps=0u
+C0 gnd XG41/a 0.43fF
+C1 pb2 gb1 0.14fF
+C2 gnd XP41/b 1.73fF
+C3 pb3 XG43/y 0.04fF
+C4 pb4 gb4 0.25fF
+C5 gnd XP32/y 0.50fF
+C6 XG43/y XG41/a_6_43# 0.01fF
+C7 XG41/a_6_43# XG41/y 0.41fF
+C8 gnd pb3 0.67fF
+C9 g10 XG41/a 0.35fF
+C10 vddc pb4 2.92fF
+C11 cinb gb4 0.00fF
+C12 XP43/y gb3 0.05fF
+C13 g10 XP41/b 0.08fF
+C14 g10 XP32/y 0.36fF
+C15 vddc cinb 2.94fF
+C16 XP43/y XP41/y 0.54fF
+C17 XG41/a c3b 0.05fF
+C18 XG32/y c2b 0.00fF
+C19 XP41/b c3b 0.36fF
+C20 c4 XG40/a_6_11# 0.21fF
+C21 c3b XP32/y 0.11fF
+C22 vddc qcin 1.27fF
+C23 gnd XG32/y 0.30fF
+C24 XP21/a_13_43# cinb 0.00fF
+C25 XG21/a_13_43# pb2 0.01fF
+C26 XG41/a_13_11# XG41/y 0.04fF
+C27 gb3 XG43/y 0.07fF
+C28 XG21/a_6_11# gb1 0.41fF
+C29 XG10/a_13_43# cinb 0.00fF
+C30 pb4 cinb 0.39fF
+C31 vddc gb2 0.53fF
+C32 g10 XG32/y 0.24fF
+C33 XG43/y XP41/y 0.00fF
+C34 XP41/y XG41/y 0.67fF
+C35 pb1 gnd 0.45fF
+C36 gnd gb3 1.03fF
+C37 XG43/a_6_11# gb3 0.41fF
+C38 gnd XP41/y 0.73fF
+C39 XG32/a_13_43# cinb 0.00fF
+C40 XG32/y c3b 0.41fF
+C41 cinb qcin 0.06fF
+C42 pb1 g10 0.53fF
+C43 vddc XG41/a 1.82fF
+C44 XG21/a_6_11# pb2 0.13fF
+C45 vddc XP41/b 1.44fF
+C46 gnd gb1 1.03fF
+C47 vddc XP32/y 1.27fF
+C48 XG10/a_6_11# cinb 0.16fF
+C49 vddc pb3 3.79fF
+C50 XG20/a_6_43# c2b 0.41fF
+C51 gb2 cinb 0.01fF
+C52 XP21/a_13_43# XP41/b 0.04fF
+C53 gb1 g10 0.28fF
+C54 g10 XG30/a_6_43# 0.44fF
+C55 c3b XP41/y 0.16fF
+C56 XP43/a_13_43# pb4 0.00fF
+C57 vddc XG41/a_6_43# 0.94fF
+C58 XG43/a_13_43# gb4 0.00fF
+C59 XG30/a_13_11# c2b 0.00fF
+C60 c4 XP41/y 0.06fF
+C61 gnd XG32/a_6_11# 0.51fF
+C62 pb2 gnd 0.67fF
+C63 cinb XG40/a_6_11# 0.16fF
+C64 XP43/a_13_43# cinb 0.00fF
+C65 XG41/a cinb 0.05fF
+C66 XG30/a_6_43# c3b 0.41fF
+C67 XP41/b cinb 0.00fF
+C68 XG20/a_6_43# g10 0.10fF
+C69 pb4 pb3 0.27fF
+C70 vddc XG32/y 2.01fF
+C71 cinb XP32/y 0.05fF
+C72 XG41/a qcin 0.08fF
+C73 pb2 g10 0.25fF
+C74 XP41/b qcin 0.22fF
+C75 XG20/a_13_11# c2b 0.00fF
+C76 gb3 gb4 0.01fF
+C77 pb3 cinb 0.16fF
+C78 XP43/y XG43/y 0.07fF
+C79 XP43/y XG41/y 0.14fF
+C80 vddc pb1 3.27fF
+C81 XG32/a_13_43# pb3 0.01fF
+C82 vddc gb3 0.53fF
+C83 XG43/a_13_43# pb4 0.02fF
+C84 gb2 XG41/a 0.38fF
+C85 gnd XP43/y 0.65fF
+C86 vddc XP41/y 0.59fF
+C87 XG30/a_13_11# c3b 0.02fF
+C88 gb2 XP32/y 0.05fF
+C89 pb1 XP21/a_13_43# 0.00fF
+C90 XG43/a_13_43# cinb 0.00fF
+C91 XG32/y cinb 0.10fF
+C92 gb2 pb3 0.15fF
+C93 vddc gb1 0.53fF
+C94 XG21/a_6_11# gnd 0.51fF
+C95 vddc XG30/a_6_43# 0.94fF
+C96 pb1 XG10/a_13_43# 0.02fF
+C97 gb3 pb4 0.14fF
+C98 XG43/y XG41/y 0.49fF
+C99 XG41/a XP41/b 0.17fF
+C100 XG41/a XP32/y 0.08fF
+C101 XP41/b XP32/y 0.00fF
+C102 pb1 cinb 0.60fF
+C103 gb3 cinb 0.01fF
+C104 XP43/y c3b 0.00fF
+C105 XP43/a_13_43# pb3 0.00fF
+C106 gnd XG43/y 0.30fF
+C107 gnd XG41/y 0.63fF
+C108 XP32/a_13_43# cinb 0.00fF
+C109 XG41/a pb3 0.15fF
+C110 XG43/a_6_11# XG43/y 0.21fF
+C111 vddc XG20/a_6_43# 0.94fF
+C112 gnd c2b 1.02fF
+C113 pb1 qcin 0.21fF
+C114 cinb XP41/y 0.14fF
+C115 gb2 XG32/y 0.05fF
+C116 pb3 XP32/y 0.51fF
+C117 pb2 vddc 3.51fF
+C118 XG41/a XG41/a_6_43# 0.53fF
+C119 gnd XG43/a_6_11# 0.51fF
+C120 g10 c2b 0.03fF
+C121 gb1 cinb 0.01fF
+C122 pb1 XG10/a_6_11# 0.13fF
+C123 pb2 XP21/a_13_43# 0.00fF
+C124 gb2 gb3 0.13fF
+C125 XG41/a XG32/y 0.08fF
+C126 gnd g10 0.35fF
+C127 c3b XG41/y 0.26fF
+C128 XG43/y c3b 0.00fF
+C129 XG32/y XP41/b 0.00fF
+C130 c2b c3b 0.13fF
+C131 XG32/y XP32/y 0.10fF
+C132 c4 XG41/y 0.54fF
+C133 gb1 XG10/a_6_11# 0.14fF
+C134 gnd c3b 2.16fF
+C135 XG32/y pb3 0.33fF
+C136 pb1 XG41/a 0.04fF
+C137 vddc XP43/y 1.34fF
+C138 pb2 cinb 0.16fF
+C139 gb1 gb2 0.12fF
+C140 pb1 XP41/b 0.15fF
+C141 XG20/a_6_43# qcin 0.35fF
+C142 gnd c4 0.44fF
+C143 XP41/y XG40/a_6_11# 0.32fF
+C144 XG41/a XP41/y 0.00fF
+C145 XP32/a_13_43# XP32/y 0.04fF
+C146 g10 c3b 0.15fF
+C147 XP41/b XP41/y 0.38fF
+C148 XG21/a_13_43# cinb 0.00fF
+C149 gb3 pb3 0.16fF
+C150 XP32/a_13_43# pb3 0.00fF
+C151 XG43/y gb4 0.22fF
+C152 gb1 XG41/a 0.05fF
+C153 XG41/a XG30/a_6_43# 0.10fF
+C154 gb1 XP41/b 0.05fF
+C155 XP43/y pb4 0.55fF
+C156 XP41/a_13_11# XP41/b 0.00fF
+C157 XG32/a_6_11# gb2 0.44fF
+C158 pb2 gb2 0.17fF
+C159 XG30/a_6_43# XP32/y 0.39fF
+C160 vddc XG43/y 1.85fF
+C161 vddc XG41/y 0.41fF
+C162 vddc c2b 0.19fF
+C163 gnd gb4 0.35fF
+C164 XP43/y cinb 0.00fF
+C165 XG20/a_6_43# XG41/a 0.11fF
+C166 vddc gnd 1.33fF
+C167 gb3 XG32/y 0.28fF
+C168 XG20/a_6_43# XP41/b 0.13fF
+C169 pb2 XG41/a 0.41fF
+C170 pb2 XP41/b 0.42fF
+C171 pb2 XP32/y 0.24fF
+C172 pb4 XG43/y 0.37fF
+C173 vddc g10 2.29fF
+C174 XG21/a_13_43# XG41/a 0.02fF
+C175 pb2 pb3 0.27fF
+C176 XG32/a_6_11# pb3 0.13fF
+C177 XG32/y XG30/a_6_43# 0.00fF
+C178 XG43/y cinb 0.10fF
+C179 gnd pb4 0.45fF
+C180 XG43/a_6_11# pb4 0.13fF
+C181 XG41/a_13_11# XP41/y 0.00fF
+C182 vddc c3b 0.20fF
+C183 XG21/a_6_11# gb2 0.10fF
+C184 XG20/a_13_11# XP41/b 0.01fF
+C185 c2b qcin 0.06fF
+C186 gnd cinb 0.30fF
+C187 pb1 gb1 0.16fF
+C188 vddc c4 0.43fF
+C189 XP43/a_13_43# XP43/y 0.04fF
+C190 g10 XG10/a_13_43# 0.02fF
+C191 XP43/y XG41/a 0.29fF
+C192 XP43/y XP41/b 0.09fF
+C193 gnd qcin 0.33fF
+C194 XG32/a_6_11# XG32/y 0.21fF
+C195 pb2 XG32/y 0.04fF
+C196 XP41/a_13_11# XP41/y 0.05fF
+C197 g10 cinb 0.11fF
+C198 pb4 c3b 0.02fF
+C199 XG21/a_6_11# XG41/a 0.21fF
+C200 XP43/y pb3 0.22fF
+C201 gnd XG10/a_6_11# 0.51fF
+C202 g10 qcin 0.04fF
+C203 pb2 pb1 0.18fF
+C204 gnd gb2 1.07fF
+C205 vddc gb4 0.79fF
+C206 XG32/a_6_11# gb3 0.11fF
+C207 XP43/y XG41/a_6_43# 0.32fF
+C208 pb2 XP32/a_13_43# 0.00fF
+C209 XG41/y XG40/a_6_11# 0.01fF
+C210 XG41/a XG43/y 0.32fF
+C211 XG41/a XG41/y 0.21fF
+C212 XG41/a c2b 0.58fF
+C213 g10 XG10/a_6_11# 0.21fF
+C214 XP41/b XG41/y 0.04fF
+C215 c2b XP41/b 0.69fF
+C216 gnd XG40/a_6_11# 0.51fF
+C217 c2b XP32/y 0.00fF
+C218 gnd 0 0.77fF
+C219 vddc 0 33.50fF
+C220 pb3 0 0.00fF
+C221 pb2 0 0.00fF
+C222 pb1 0 0.00fF
+C223 gb4 0 0.00fF
+C224 pb4 0 0.00fF
+C225 gb3 0 0.00fF
+C226 XG43/a_6_11# 0 0.00fF
+C227 XG32/a_6_11# 0 0.00fF
+C228 gb1 0 0.00fF
+C229 XG21/a_6_11# 0 0.00fF
+C230 qcin 0 0.32fF
+C231 XG10/a_6_11# 0 0.00fF
+C232 c4 0 0.03fF
+C233 XG41/y 0 0.00fF
+C234 cinb 0 0.00fF
+C235 XG40/a_6_11# 0 0.00fF
+.ends

@@ -1,0 +1,1717 @@
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * simd8_pre_confirm_m1_t650_c2: fmax confirmation, 128 vectors, mode 1, t = 650 ps (bhargav sai n, 2025102032)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vddi                                       1.8
+vddc                                       1.8
+vddo                                       1.8
+vddl                                       1.8
+clk                                          0
+a0                                         1.8
+a1                                         1.8
+a2                                           0
+a3                                         1.8
+a4                                           0
+a5                                           0
+a6                                           0
+a7                                         1.8
+b0                                         1.8
+b1                                           0
+b2                                           0
+b3                                           0
+b4                                         1.8
+b5                                           0
+b6                                           0
+b7                                         1.8
+cin                                          0
+mode                                       1.8
+xdut.xra0.s1                          0.429502
+xdut.xra0.x                        1.17623e-08
+xdut.xra0.y                                1.8
+xdut.xra0.s2                          0.037844
+xdut.nqa0                             0.372201
+xdut.xra0.s3                       2.69565e-09
+xdut.qa0                               1.79979
+xdut.xra1.s1                          0.429502
+xdut.xra1.x                        1.17623e-08
+xdut.xra1.y                                1.8
+xdut.xra1.s2                          0.037844
+xdut.nqa1                             0.372201
+xdut.xra1.s3                       2.69565e-09
+xdut.qa1                               1.79979
+xdut.xra2.s1                               1.8
+xdut.xra2.x                                1.8
+xdut.xra2.y                                1.8
+xdut.xra2.s2                           1.41588
+xdut.nqa2                             0.372202
+xdut.xra2.s3                       2.69565e-09
+xdut.qa2                               1.79979
+xdut.xra3.s1                          0.429502
+xdut.xra3.x                        1.17623e-08
+xdut.xra3.y                                1.8
+xdut.xra3.s2                          0.037844
+xdut.nqa3                             0.372201
+xdut.xra3.s3                       2.69565e-09
+xdut.qa3                               1.79979
+xdut.xra4.s1                               1.8
+xdut.xra4.x                                1.8
+xdut.xra4.y                                1.8
+xdut.xra4.s2                           1.41588
+xdut.nqa4                             0.372202
+xdut.xra4.s3                       2.69565e-09
+xdut.qa4                               1.79979
+xdut.xra5.s1                               1.8
+xdut.xra5.x                                1.8
+xdut.xra5.y                                1.8
+xdut.xra5.s2                           1.41588
+xdut.nqa5                             0.372202
+xdut.xra5.s3                       2.69565e-09
+xdut.qa5                               1.79979
+xdut.xra6.s1                               1.8
+xdut.xra6.x                                1.8
+xdut.xra6.y                                1.8
+xdut.xra6.s2                           1.41588
+xdut.nqa6                             0.372202
+xdut.xra6.s3                       2.69565e-09
+xdut.qa6                               1.79979
+xdut.xra7.s1                          0.429502
+xdut.xra7.x                        1.17623e-08
+xdut.xra7.y                                1.8
+xdut.xra7.s2                          0.037844
+xdut.nqa7                             0.372201
+xdut.xra7.s3                       2.69565e-09
+xdut.qa7                               1.79979
+xdut.xrb0.s1                          0.429502
+xdut.xrb0.x                        1.17623e-08
+xdut.xrb0.y                                1.8
+xdut.xrb0.s2                          0.037844
+xdut.nqb0                             0.372201
+xdut.xrb0.s3                       2.69565e-09
+xdut.qb0                               1.79979
+xdut.xrb1.s1                               1.8
+xdut.xrb1.x                                1.8
+xdut.xrb1.y                                1.8
+xdut.xrb1.s2                           1.41588
+xdut.nqb1                             0.372202
+xdut.xrb1.s3                       2.69565e-09
+xdut.qb1                               1.79979
+xdut.xrb2.s1                               1.8
+xdut.xrb2.x                                1.8
+xdut.xrb2.y                                1.8
+xdut.xrb2.s2                           1.41588
+xdut.nqb2                             0.372202
+xdut.xrb2.s3                       2.69565e-09
+xdut.qb2                               1.79979
+xdut.xrb3.s1                               1.8
+xdut.xrb3.x                                1.8
+xdut.xrb3.y                                1.8
+xdut.xrb3.s2                           1.41588
+xdut.nqb3                             0.372202
+xdut.xrb3.s3                       2.69565e-09
+xdut.qb3                               1.79979
+xdut.xrb4.s1                          0.429502
+xdut.xrb4.x                        1.17623e-08
+xdut.xrb4.y                                1.8
+xdut.xrb4.s2                          0.037844
+xdut.nqb4                             0.372201
+xdut.xrb4.s3                       2.69565e-09
+xdut.qb4                               1.79979
+xdut.xrb5.s1                               1.8
+xdut.xrb5.x                                1.8
+xdut.xrb5.y                                1.8
+xdut.xrb5.s2                           1.41588
+xdut.nqb5                             0.372202
+xdut.xrb5.s3                       2.69565e-09
+xdut.qb5                               1.79979
+xdut.xrb6.s1                               1.8
+xdut.xrb6.x                                1.8
+xdut.xrb6.y                                1.8
+xdut.xrb6.s2                           1.41588
+xdut.nqb6                             0.372202
+xdut.xrb6.s3                       2.69565e-09
+xdut.qb6                               1.79979
+xdut.xrb7.s1                          0.429502
+xdut.xrb7.x                        1.17623e-08
+xdut.xrb7.y                                1.8
+xdut.xrb7.s2                          0.037844
+xdut.nqb7                             0.372201
+xdut.xrb7.s3                       2.69565e-09
+xdut.qb7                               1.79979
+xdut.xrci.s1                               1.8
+xdut.xrci.x                                1.8
+xdut.xrci.y                                1.8
+xdut.xrci.s2                           1.41588
+xdut.nqcin                            0.372202
+xdut.xrci.s3                       2.69565e-09
+xdut.qcin                              1.79979
+xdut.xrm.s1                           0.429502
+xdut.xrm.x                         1.17623e-08
+xdut.xrm.y                                 1.8
+xdut.xrm.s2                           0.037844
+xdut.nqmode                           0.372201
+xdut.xrm.s3                        2.69565e-09
+xdut.qmode                             1.79979
+xdut.xcore.cinb0                   7.09424e-09
+xdut.xcore.xc0.gb1                 1.45718e-08
+xdut.xcore.xc0.xg1.n1              7.28589e-09
+xdut.xcore.xc0.pb1                         1.8
+xdut.xcore.xc0.xp1.n1              3.33404e-09
+xdut.xcore.xc0.xp1.p1                      1.8
+xdut.xcore.xc0.gb2                 1.45718e-08
+xdut.xcore.xc0.xg2.n1              7.28589e-09
+xdut.xcore.xc0.pb2                         1.8
+xdut.xcore.xc0.xp2.n1              3.33404e-09
+xdut.xcore.xc0.xp2.p1                      1.8
+xdut.xcore.xc0.gb3                 1.45718e-08
+xdut.xcore.xc0.xg3.n1              7.28589e-09
+xdut.xcore.xc0.pb3                         1.8
+xdut.xcore.xc0.xp3.n1              3.33404e-09
+xdut.xcore.xc0.xp3.p1                      1.8
+xdut.xcore.xc0.gb4                 1.45718e-08
+xdut.xcore.xc0.xg4.n1              7.28589e-09
+xdut.xcore.xc0.pb4                         1.8
+xdut.xcore.xc0.xp4.n1              3.33404e-09
+xdut.xcore.xc0.xp4.p1                      1.8
+xdut.xcore.xc0.g10                         1.8
+xdut.xcore.xc0.xg10.n1             6.66767e-09
+xdut.xcore.xc0.xg10.p1                     1.8
+xdut.xcore.xc0.g21                         1.8
+xdut.xcore.xc0.xg21.n1             6.66767e-09
+xdut.xcore.xc0.xg21.p1                     1.8
+xdut.xcore.xc0.xp21.p1                  1.7563
+xdut.xcore.xc0.p21                 1.81156e-09
+xdut.xcore.xc0.g32                         1.8
+xdut.xcore.xc0.xg32.n1             6.66767e-09
+xdut.xcore.xc0.xg32.p1                     1.8
+xdut.xcore.xc0.xp32.p1                  1.7563
+xdut.xcore.xc0.p32                 1.81158e-09
+xdut.xcore.xc0.g43                         1.8
+xdut.xcore.xc0.xg43.n1             6.66767e-09
+xdut.xcore.xc0.xg43.p1                     1.8
+xdut.xcore.xc0.xp43.p1                  1.7563
+xdut.xcore.xc0.p43                 1.81156e-09
+xdut.xcore.xc0.c2b                 1.26606e-08
+xdut.xcore.xc0.xg20.n1             9.99555e-16
+xdut.xcore.xc0.xg20.p1                     1.8
+xdut.xcore.xc0.c3b                 1.26606e-08
+xdut.xcore.xc0.xg30.n1             1.26606e-08
+xdut.xcore.xc0.xg30.p1                     1.8
+xdut.xcore.xc0.g41b                1.26606e-08
+xdut.xcore.xc0.xg41.n1             1.26606e-08
+xdut.xcore.xc0.xg41.p1                     1.8
+xdut.xcore.xc0.p41b                        1.8
+xdut.xcore.xc0.xp41.n1                0.037844
+xdut.cout0                                 1.8
+xdut.xcore.xc0.xg40.n1             6.66767e-09
+xdut.xcore.xc0.xg40.p1                     1.8
+xdut.xcore.xc0.xs0.x                1.4539e-08
+xdut.xcore.xc0.xs0.n0              7.26927e-09
+xdut.s0                                    1.8
+xdut.xcore.xc0.xs0.n1              3.33394e-09
+xdut.xcore.xc0.xs0.p1                      1.8
+xdut.xcore.xc0.xs1.x               1.45062e-08
+xdut.xcore.xc0.xs1.n0               7.2531e-09
+xdut.s1                                    1.8
+xdut.xcore.xc0.xs1.n1              3.33384e-09
+xdut.xcore.xc0.xs1.p1                      1.8
+xdut.xcore.xc0.xs2.z               1.17623e-08
+xdut.xcore.xc0.xs2.q0                 0.429502
+xdut.s2                                    1.8
+xdut.xcore.xc0.xs2.n1              6.66767e-09
+xdut.xcore.xc0.xs2.p1                      1.8
+xdut.xcore.xc0.xs3.z               1.17623e-08
+xdut.xcore.xc0.xs3.q0                 0.429502
+xdut.s3                                    1.8
+xdut.xcore.xc0.xs3.n1              6.66767e-09
+xdut.xcore.xc0.xs3.p1                      1.8
+xdut.xcore.xgate.modeb             7.09424e-09
+xdut.xcore.cin1b                           1.8
+xdut.xcore.xgate.xng.n1                1.41588
+xdut.xcore.cin1                    7.06225e-09
+xdut.xcore.xc1.gb1                 1.45718e-08
+xdut.xcore.xc1.xg1.n1              7.28589e-09
+xdut.xcore.xc1.pb1                         1.8
+xdut.xcore.xc1.xp1.n1              3.33404e-09
+xdut.xcore.xc1.xp1.p1                      1.8
+xdut.xcore.xc1.gb2                 1.45718e-08
+xdut.xcore.xc1.xg2.n1              7.28589e-09
+xdut.xcore.xc1.pb2                         1.8
+xdut.xcore.xc1.xp2.n1              3.33404e-09
+xdut.xcore.xc1.xp2.p1                      1.8
+xdut.xcore.xc1.gb3                 1.45718e-08
+xdut.xcore.xc1.xg3.n1              7.28589e-09
+xdut.xcore.xc1.pb3                         1.8
+xdut.xcore.xc1.xp3.n1              3.33404e-09
+xdut.xcore.xc1.xp3.p1                      1.8
+xdut.xcore.xc1.gb4                 1.45718e-08
+xdut.xcore.xc1.xg4.n1              7.28589e-09
+xdut.xcore.xc1.pb4                         1.8
+xdut.xcore.xc1.xp4.n1              3.33404e-09
+xdut.xcore.xc1.xp4.p1                      1.8
+xdut.xcore.xc1.g10                         1.8
+xdut.xcore.xc1.xg10.n1             3.33384e-09
+xdut.xcore.xc1.xg10.p1                     1.8
+xdut.xcore.xc1.g21                         1.8
+xdut.xcore.xc1.xg21.n1             6.66767e-09
+xdut.xcore.xc1.xg21.p1                     1.8
+xdut.xcore.xc1.xp21.p1                  1.7563
+xdut.xcore.xc1.p21                 1.81157e-09
+xdut.xcore.xc1.g32                         1.8
+xdut.xcore.xc1.xg32.n1             6.66767e-09
+xdut.xcore.xc1.xg32.p1                     1.8
+xdut.xcore.xc1.xp32.p1                  1.7563
+xdut.xcore.xc1.p32                 1.81156e-09
+xdut.xcore.xc1.g43                         1.8
+xdut.xcore.xc1.xg43.n1             6.66767e-09
+xdut.xcore.xc1.xg43.p1                     1.8
+xdut.xcore.xc1.xp43.p1                  1.7563
+xdut.xcore.xc1.p43                 1.81157e-09
+xdut.xcore.xc1.c2b                 1.26606e-08
+xdut.xcore.xc1.xg20.n1              6.2907e-09
+xdut.xcore.xc1.xg20.p1                     1.8
+xdut.xcore.xc1.c3b                 1.26606e-08
+xdut.xcore.xc1.xg30.n1             1.26606e-08
+xdut.xcore.xc1.xg30.p1                     1.8
+xdut.xcore.xc1.g41b                1.26606e-08
+xdut.xcore.xc1.xg41.n1             1.26606e-08
+xdut.xcore.xc1.xg41.p1                     1.8
+xdut.xcore.xc1.p41b                        1.8
+xdut.xcore.xc1.xp41.n1                0.037844
+xdut.cout                                  1.8
+xdut.xcore.xc1.xg40.n1             3.33384e-09
+xdut.xcore.xc1.xg40.p1                     1.8
+xdut.xcore.xc1.xs0.x                       1.8
+xdut.xcore.xc1.xs0.n0              6.66767e-09
+xdut.s4                            1.93332e-08
+xdut.xcore.xc1.xs0.n1               9.6666e-09
+xdut.xcore.xc1.xs0.p1                 0.429502
+xdut.xcore.xc1.xs1.x               1.45062e-08
+xdut.xcore.xc1.xs1.n0               7.2531e-09
+xdut.s5                                    1.8
+xdut.xcore.xc1.xs1.n1              3.33384e-09
+xdut.xcore.xc1.xs1.p1                      1.8
+xdut.xcore.xc1.xs2.z               1.17623e-08
+xdut.xcore.xc1.xs2.q0                 0.429502
+xdut.s6                                    1.8
+xdut.xcore.xc1.xs2.n1              6.66767e-09
+xdut.xcore.xc1.xs2.p1                      1.8
+xdut.xcore.xc1.xs3.z               1.17623e-08
+xdut.xcore.xc1.xs3.q0                 0.429502
+xdut.s7                                    1.8
+xdut.xcore.xc1.xs3.n1              6.66767e-09
+xdut.xcore.xc1.xs3.p1                      1.8
+xdut.xrs0.s1                          0.429502
+xdut.xrs0.x                        1.17623e-08
+xdut.xrs0.y                                1.8
+xdut.xrs0.s2                          0.037844
+xdut.nq0                              0.372201
+xdut.xrs0.s3                       2.69565e-09
+s0                                     1.79979
+xdut.xrs1.s1                          0.429502
+xdut.xrs1.x                        1.17623e-08
+xdut.xrs1.y                                1.8
+xdut.xrs1.s2                          0.037844
+xdut.nq1                              0.372201
+xdut.xrs1.s3                       2.69565e-09
+s1                                     1.79979
+xdut.xrs2.s1                          0.429502
+xdut.xrs2.x                        1.17623e-08
+xdut.xrs2.y                                1.8
+xdut.xrs2.s2                          0.037844
+xdut.nq2                              0.372201
+xdut.xrs2.s3                       2.69565e-09
+s2                                     1.79979
+xdut.xrs3.s1                          0.429502
+xdut.xrs3.x                        1.17623e-08
+xdut.xrs3.y                                1.8
+xdut.xrs3.s2                          0.037844
+xdut.nq3                              0.372201
+xdut.xrs3.s3                       2.69565e-09
+s3                                     1.79979
+xdut.xrs4.s1                               1.8
+xdut.xrs4.x                                1.8
+xdut.xrs4.y                                1.8
+xdut.xrs4.s2                           1.41588
+xdut.nq4                              0.372202
+xdut.xrs4.s3                       2.69565e-09
+s4                                     1.79979
+xdut.xrs5.s1                          0.429502
+xdut.xrs5.x                        1.17623e-08
+xdut.xrs5.y                                1.8
+xdut.xrs5.s2                          0.037844
+xdut.nq5                              0.372201
+xdut.xrs5.s3                       2.69565e-09
+s5                                     1.79979
+xdut.xrs6.s1                          0.429502
+xdut.xrs6.x                        1.17623e-08
+xdut.xrs6.y                                1.8
+xdut.xrs6.s2                          0.037844
+xdut.nq6                              0.372201
+xdut.xrs6.s3                       2.69565e-09
+s6                                     1.79979
+xdut.xrs7.s1                          0.429502
+xdut.xrs7.x                        1.17623e-08
+xdut.xrs7.y                                1.8
+xdut.xrs7.s2                          0.037844
+xdut.nq7                              0.372201
+xdut.xrs7.s3                       2.69565e-09
+s7                                     1.79979
+xdut.xrc0.s1                          0.429502
+xdut.xrc0.x                        1.17623e-08
+xdut.xrc0.y                                1.8
+xdut.xrc0.s2                          0.037844
+xdut.nqc0                             0.372201
+xdut.xrc0.s3                       2.69565e-09
+co0                                    1.79979
+xdut.xrco.s1                          0.429502
+xdut.xrco.x                        1.17623e-08
+xdut.xrco.y                                1.8
+xdut.xrco.s2                          0.037844
+xdut.nqc                              0.418877
+xdut.xrco.s3                       2.79393e-09
+co                                     1.79919
+l_s0                               7.15538e-09
+l_s1                               7.15538e-09
+l_s2                               7.15538e-09
+l_s3                               7.15538e-09
+l_s4                               7.15538e-09
+l_s5                               7.15538e-09
+l_s6                               7.15538e-09
+l_s7                               7.15538e-09
+l_co0                              7.15538e-09
+l_co                               7.24968e-09
+vmode#branch                                 0
+vcin#branch                                  0
+vb7#branch                                   0
+vb6#branch                                   0
+vb5#branch                                   0
+vb4#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va7#branch                                   0
+va6#branch                                   0
+va5#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vclk#branch                                  0
+vddl#branch                       -1.07782e-10
+vddo#branch                       -1.82894e-06
+vddc#branch                       -1.08083e-09
+vddi#branch                       -2.60283e-06
+
+
+No. of Data Rows : 87486
+q_1_sc0             =  5.207247e-06
+q_1_sc1             =  1.259355e-04
+q_1_sc2             =  1.800012e+00
+q_1_sc3             =  1.800008e+00
+q_1_sc4             =  1.800005e+00
+q_1_sc5             =  -6.986707e-07
+q_1_sc6             =  -1.089256e-06
+q_1_sc7             =  -1.979924e-07
+q_1_cout0c          =  -6.233392e-07
+q_1_coutc           =  1.800005e+00
+q_2_sc0             =  -1.977687e-07
+q_2_sc1             =  1.800003e+00
+q_2_sc2             =  -1.393111e-07
+q_2_sc3             =  -5.123048e-07
+q_2_sc4             =  -3.645344e-07
+q_2_sc5             =  1.800006e+00
+q_2_sc6             =  1.800002e+00
+q_2_sc7             =  -7.300468e-07
+q_2_cout0c          =  1.800006e+00
+q_2_coutc           =  1.800005e+00
+q_3_sc0             =  -2.042211e-07
+q_3_sc1             =  -1.992616e-07
+q_3_sc2             =  1.800018e+00
+q_3_sc3             =  1.800424e+00
+q_3_sc4             =  1.800003e+00
+q_3_sc5             =  -2.034374e-07
+q_3_sc6             =  1.800018e+00
+q_3_sc7             =  1.799916e+00
+q_3_cout0c          =  -1.670014e-04
+q_3_coutc           =  1.800321e+00
+q_4_sc0             =  -1.984763e-07
+q_4_sc1             =  -1.976510e-07
+q_4_sc2             =  9.692059e-07
+q_4_sc3             =  -2.024675e-07
+q_4_sc4             =  -1.088098e-06
+q_4_sc5             =  -1.969878e-07
+q_4_sc6             =  -9.891703e-08
+q_4_sc7             =  2.684760e-07
+q_4_cout0c          =  1.800002e+00
+q_4_coutc           =  1.800005e+00
+q_5_sc0             =  -3.254220e-07
+q_5_sc1             =  -5.340222e-07
+q_5_sc2             =  1.800003e+00
+q_5_sc3             =  -1.974783e-07
+q_5_sc4             =  1.800002e+00
+q_5_sc5             =  -1.981312e-07
+q_5_sc6             =  1.800002e+00
+q_5_sc7             =  -1.979003e-07
+q_5_cout0c          =  1.800005e+00
+q_5_coutc           =  1.800005e+00
+q_6_sc0             =  -1.088026e-06
+q_6_sc1             =  1.800002e+00
+q_6_sc2             =  -1.988889e-07
+q_6_sc3             =  -1.977587e-07
+q_6_sc4             =  1.800005e+00
+q_6_sc5             =  -1.980212e-07
+q_6_sc6             =  1.800006e+00
+q_6_sc7             =  -6.303671e-07
+q_6_cout0c          =  1.800005e+00
+q_6_coutc           =  -8.421587e-07
+q_7_sc0             =  1.800002e+00
+q_7_sc1             =  1.800005e+00
+q_7_sc2             =  2.034374e-06
+q_7_sc3             =  -1.894057e-07
+q_7_sc4             =  1.800005e+00
+q_7_sc5             =  -1.938479e-07
+q_7_sc6             =  -9.127872e-08
+q_7_sc7             =  1.800230e+00
+q_7_cout0c          =  1.800005e+00
+q_7_coutc           =  1.800002e+00
+q_8_sc0             =  1.800005e+00
+q_8_sc1             =  1.800006e+00
+q_8_sc2             =  2.491748e-06
+q_8_sc3             =  5.818792e-07
+q_8_sc4             =  1.800005e+00
+q_8_sc5             =  -6.735667e-07
+q_8_sc6             =  -2.177550e-07
+q_8_sc7             =  1.800006e+00
+q_8_cout0c          =  -9.022283e-07
+q_8_coutc           =  1.800005e+00
+q_9_sc0             =  1.800004e+00
+q_9_sc1             =  4.441742e-06
+q_9_sc2             =  -1.043962e-07
+q_9_sc3             =  1.800360e+00
+q_9_sc4             =  -4.376136e-07
+q_9_sc5             =  1.800005e+00
+q_9_sc6             =  -1.054088e-06
+q_9_sc7             =  -1.093315e-06
+q_9_cout0c          =  1.800002e+00
+q_9_coutc           =  -2.364148e-07
+q_10_sc0            =  1.800005e+00
+q_10_sc1            =  -1.712741e-07
+q_10_sc2            =  2.885043e-07
+q_10_sc3            =  1.799684e+00
+q_10_sc4            =  1.800002e+00
+q_10_sc5            =  -9.353882e-07
+q_10_sc6            =  1.800003e+00
+q_10_sc7            =  1.800002e+00
+q_10_cout0c         =  1.800006e+00
+q_10_coutc          =  -2.622394e-07
+q_11_sc0            =  1.800005e+00
+q_11_sc1            =  -8.063688e-07
+q_11_sc2            =  1.800005e+00
+q_11_sc3            =  1.800004e+00
+q_11_sc4            =  1.800005e+00
+q_11_sc5            =  1.800004e+00
+q_11_sc6            =  -5.952148e-07
+q_11_sc7            =  1.800005e+00
+q_11_cout0c         =  -2.006148e-07
+q_11_coutc          =  -2.354714e-07
+q_12_sc0            =  -1.082229e-06
+q_12_sc1            =  1.800003e+00
+q_12_sc2            =  -2.967173e-07
+q_12_sc3            =  1.800009e+00
+q_12_sc4            =  1.800005e+00
+q_12_sc5            =  -1.254439e-07
+q_12_sc6            =  1.800005e+00
+q_12_sc7            =  1.800008e+00
+q_12_cout0c         =  -5.988216e-07
+q_12_coutc          =  -6.802504e-07
+q_13_sc0            =  1.800003e+00
+q_13_sc1            =  -2.078997e-07
+q_13_sc2            =  1.800018e+00
+q_13_sc3            =  -8.095329e-05
+q_13_sc4            =  1.800006e+00
+q_13_sc5            =  1.800002e+00
+q_13_sc6            =  -1.930118e-08
+q_13_sc7            =  1.393657e-06
+q_13_cout0c         =  1.799459e+00
+q_13_coutc          =  1.800004e+00
+q_14_sc0            =  -3.467581e-07
+q_14_sc1            =  -2.670817e-07
+q_14_sc2            =  -2.208591e-07
+q_14_sc3            =  -3.439320e-07
+q_14_sc4            =  -1.988677e-07
+q_14_sc5            =  1.800005e+00
+q_14_sc6            =  1.800002e+00
+q_14_sc7            =  1.800002e+00
+q_14_cout0c         =  1.800006e+00
+q_14_coutc          =  -2.361269e-07
+q_15_sc0            =  -1.979776e-07
+q_15_sc1            =  1.800002e+00
+q_15_sc2            =  -1.984435e-07
+q_15_sc3            =  1.472196e-06
+q_15_sc4            =  -1.980469e-07
+q_15_sc5            =  1.800005e+00
+q_15_sc6            =  1.800004e+00
+q_15_sc7            =  1.800005e+00
+q_15_cout0c         =  -5.422721e-07
+q_15_coutc          =  2.260883e-07
+q_16_sc0            =  -1.081075e-06
+q_16_sc1            =  1.800005e+00
+q_16_sc2            =  -1.979452e-07
+q_16_sc3            =  -1.091666e-07
+q_16_sc4            =  -1.980534e-07
+q_16_sc5            =  1.800006e+00
+q_16_sc6            =  1.800004e+00
+q_16_sc7            =  1.800005e+00
+q_16_cout0c         =  1.800003e+00
+q_16_coutc          =  -1.081416e-06
+q_17_sc0            =  1.800003e+00
+q_17_sc1            =  1.800007e+00
+q_17_sc2            =  -1.098566e-06
+q_17_sc3            =  1.800006e+00
+q_17_sc4            =  -1.090371e-06
+q_17_sc5            =  -1.993903e-07
+q_17_sc6            =  1.800004e+00
+q_17_sc7            =  -6.031189e-07
+q_17_cout0c         =  -6.170389e-07
+q_17_coutc          =  1.800003e+00
+q_18_sc0            =  -1.030547e-06
+q_18_sc1            =  -1.987042e-07
+q_18_sc2            =  1.800002e+00
+q_18_sc3            =  -1.940312e-07
+q_18_sc4            =  1.800002e+00
+q_18_sc5            =  -1.985908e-07
+q_18_sc6            =  1.800005e+00
+q_18_sc7            =  1.800019e+00
+q_18_cout0c         =  1.800002e+00
+q_18_coutc          =  -5.439387e-07
+q_19_sc0            =  4.594439e-06
+q_19_sc1            =  -2.039696e-07
+q_19_sc2            =  1.800007e+00
+q_19_sc3            =  -8.871107e-08
+q_19_sc4            =  1.800005e+00
+q_19_sc5            =  1.873971e-07
+q_19_sc6            =  4.807298e-06
+q_19_sc7            =  3.469411e-06
+q_19_cout0c         =  1.800010e+00
+q_19_coutc          =  1.800005e+00
+q_20_sc0            =  -1.081866e-06
+q_20_sc1            =  -1.918789e-07
+q_20_sc2            =  1.800005e+00
+q_20_sc3            =  -5.290582e-07
+q_20_sc4            =  1.800005e+00
+q_20_sc5            =  1.800002e+00
+q_20_sc6            =  1.800004e+00
+q_20_sc7            =  1.800002e+00
+q_20_cout0c         =  1.800009e+00
+q_20_coutc          =  -3.914656e-07
+q_21_sc0            =  1.800003e+00
+q_21_sc1            =  -1.988638e-07
+q_21_sc2            =  1.799465e+00
+q_21_sc3            =  1.800003e+00
+q_21_sc4            =  1.800005e+00
+q_21_sc5            =  1.800006e+00
+q_21_sc6            =  -2.012710e-07
+q_21_sc7            =  1.800008e+00
+q_21_cout0c         =  -1.947434e-07
+q_21_coutc          =  -6.638831e-07
+q_22_sc0            =  -6.199494e-07
+q_22_sc1            =  1.248513e-08
+q_22_sc2            =  1.799811e+00
+q_22_sc3            =  -1.986755e-07
+q_22_sc4            =  1.800006e+00
+q_22_sc5            =  -2.007854e-07
+q_22_sc6            =  4.596175e-06
+q_22_sc7            =  -1.984315e-07
+q_22_cout0c         =  -1.950915e-07
+q_22_coutc          =  1.800002e+00
+q_23_sc0            =  1.800002e+00
+q_23_sc1            =  1.800002e+00
+q_23_sc2            =  -1.976935e-07
+q_23_sc3            =  -1.092974e-06
+q_23_sc4            =  -3.536002e-07
+q_23_sc5            =  -1.906007e-07
+q_23_sc6            =  1.800017e+00
+q_23_sc7            =  2.834382e-04
+q_23_cout0c         =  -2.064248e-07
+q_23_coutc          =  1.800624e+00
+q_24_sc0            =  1.800014e+00
+q_24_sc1            =  1.800005e+00
+q_24_sc2            =  4.524882e-06
+q_24_sc3            =  1.800002e+00
+q_24_sc4            =  1.800002e+00
+q_24_sc5            =  1.109912e-07
+q_24_sc6            =  -2.297401e-07
+q_24_sc7            =  1.711668e-06
+q_24_cout0c         =  -7.684202e-07
+q_24_coutc          =  1.800007e+00
+q_25_sc0            =  -1.984789e-07
+q_25_sc1            =  1.800005e+00
+q_25_sc2            =  -1.972363e-07
+q_25_sc3            =  1.800005e+00
+q_25_sc4            =  1.800005e+00
+q_25_sc5            =  1.800002e+00
+q_25_sc6            =  -9.829437e-07
+q_25_sc7            =  1.800002e+00
+q_25_cout0c         =  1.800003e+00
+q_25_coutc          =  -2.396946e-07
+q_26_sc0            =  -8.500853e-07
+q_26_sc1            =  1.800005e+00
+q_26_sc2            =  5.964097e-06
+q_26_sc3            =  1.800049e+00
+q_26_sc4            =  1.800005e+00
+q_26_sc5            =  1.800006e+00
+q_26_sc6            =  1.800002e+00
+q_26_sc7            =  1.800005e+00
+q_26_cout0c         =  -2.006648e-07
+q_26_coutc          =  -9.308965e-07
+q_27_sc0            =  -1.082049e-06
+q_27_sc1            =  1.800005e+00
+q_27_sc2            =  1.800004e+00
+q_27_sc3            =  1.800008e+00
+q_27_sc4            =  -1.986840e-07
+q_27_sc5            =  -1.167528e-07
+q_27_sc6            =  1.800009e+00
+q_27_sc7            =  -8.597275e-08
+q_27_cout0c         =  -7.009576e-07
+q_27_coutc          =  1.800007e+00
+q_28_sc0            =  1.800003e+00
+q_28_sc1            =  1.800005e+00
+q_28_sc2            =  -2.330879e-07
+q_28_sc3            =  7.512818e-04
+q_28_sc4            =  -1.085280e-06
+q_28_sc5            =  1.800004e+00
+q_28_sc6            =  -5.762870e-07
+q_28_sc7            =  -5.790482e-07
+q_28_cout0c         =  1.799449e+00
+q_28_coutc          =  1.800005e+00
+q_29_sc0            =  -3.628734e-07
+q_29_sc1            =  -6.028846e-07
+q_29_sc2            =  2.520268e-05
+q_29_sc3            =  9.038512e-07
+q_29_sc4            =  1.800002e+00
+q_29_sc5            =  -1.668879e-08
+q_29_sc6            =  1.800007e+00
+q_29_sc7            =  1.800003e+00
+q_29_cout0c         =  1.800004e+00
+q_29_coutc          =  1.800005e+00
+q_30_sc0            =  1.800003e+00
+q_30_sc1            =  1.800004e+00
+q_30_sc2            =  1.800002e+00
+q_30_sc3            =  -7.756538e-07
+q_30_sc4            =  1.800005e+00
+q_30_sc5            =  1.800002e+00
+q_30_sc6            =  -9.708264e-07
+q_30_sc7            =  -1.088358e-06
+q_30_cout0c         =  1.800005e+00
+q_30_coutc          =  -2.439500e-07
+q_31_sc0            =  -1.019666e-06
+q_31_sc1            =  1.800018e+00
+q_31_sc2            =  1.800061e+00
+q_31_sc3            =  1.800002e+00
+q_31_sc4            =  1.800006e+00
+q_31_sc5            =  1.800004e+00
+q_31_sc6            =  1.800002e+00
+q_31_sc7            =  1.800002e+00
+q_31_cout0c         =  -1.997216e-07
+q_31_coutc          =  -1.128962e-06
+q_32_sc0            =  -3.673336e-07
+q_32_sc1            =  -2.001602e-07
+q_32_sc2            =  1.800012e+00
+q_32_sc3            =  1.800005e+00
+q_32_sc4            =  -4.385871e-07
+q_32_sc5            =  1.800005e+00
+q_32_sc6            =  1.800005e+00
+q_32_sc7            =  1.800008e+00
+q_32_cout0c         =  -1.991961e-07
+q_32_coutc          =  1.800002e+00
+q_33_sc0            =  1.800002e+00
+q_33_sc1            =  -1.072378e-06
+q_33_sc2            =  1.800006e+00
+q_33_sc3            =  -1.089788e-06
+q_33_sc4            =  1.800002e+00
+q_33_sc5            =  1.800005e+00
+q_33_sc6            =  1.800005e+00
+q_33_sc7            =  -1.987343e-07
+q_33_cout0c         =  -1.991629e-07
+q_33_coutc          =  1.800005e+00
+q_34_sc0            =  1.800004e+00
+q_34_sc1            =  1.800003e+00
+q_34_sc2            =  -2.382208e-07
+q_34_sc3            =  1.800016e+00
+q_34_sc4            =  1.800006e+00
+q_34_sc5            =  1.800004e+00
+q_34_sc6            =  1.800006e+00
+q_34_sc7            =  -6.771604e-07
+q_34_cout0c         =  -6.668855e-07
+q_34_coutc          =  -2.355333e-07
+q_35_sc0            =  1.800015e+00
+q_35_sc1            =  -1.945628e-07
+q_35_sc2            =  6.851587e-05
+q_35_sc3            =  -1.980157e-07
+q_35_sc4            =  -4.375327e-07
+q_35_sc5            =  1.800008e+00
+q_35_sc6            =  -1.324688e-07
+q_35_sc7            =  1.800641e+00
+q_35_cout0c         =  1.800002e+00
+q_35_coutc          =  -8.158040e-07
+q_36_sc0            =  -1.082281e-06
+q_36_sc1            =  1.326411e-07
+q_36_sc2            =  1.800002e+00
+q_36_sc3            =  5.593988e-06
+q_36_sc4            =  1.800003e+00
+q_36_sc5            =  -6.826622e-07
+q_36_sc6            =  -2.177676e-07
+q_36_sc7            =  1.800006e+00
+q_36_cout0c         =  1.800007e+00
+q_36_coutc          =  1.800003e+00
+q_37_sc0            =  1.800003e+00
+q_37_sc1            =  1.800004e+00
+q_37_sc2            =  1.799682e+00
+q_37_sc3            =  1.800002e+00
+q_37_sc4            =  -2.012370e-07
+q_37_sc5            =  1.800002e+00
+q_37_sc6            =  -1.049828e-06
+q_37_sc7            =  -1.988546e-07
+q_37_cout0c         =  -1.138833e-06
+q_37_coutc          =  -8.525133e-07
+q_38_sc0            =  -1.994388e-07
+q_38_sc1            =  1.800005e+00
+q_38_sc2            =  1.800003e+00
+q_38_sc3            =  1.800008e+00
+q_38_sc4            =  -1.981725e-07
+q_38_sc5            =  1.800005e+00
+q_38_sc6            =  1.800003e+00
+q_38_sc7            =  -1.979532e-07
+q_38_cout0c         =  -6.724209e-07
+q_38_coutc          =  1.800002e+00
+q_39_sc0            =  -1.029577e-06
+q_39_sc1            =  -6.207393e-07
+q_39_sc2            =  1.800019e+00
+q_39_sc3            =  4.382469e-05
+q_39_sc4            =  -1.931112e-07
+q_39_sc5            =  -6.185471e-07
+q_39_sc6            =  1.800021e+00
+q_39_sc7            =  -5.865388e-07
+q_39_cout0c         =  1.799465e+00
+q_39_coutc          =  1.800006e+00
+q_40_sc0            =  -1.082071e-06
+q_40_sc1            =  1.800016e+00
+q_40_sc2            =  -1.689397e-07
+q_40_sc3            =  -5.770630e-07
+q_40_sc4            =  -3.412228e-07
+q_40_sc5            =  1.800006e+00
+q_40_sc6            =  4.183428e-06
+q_40_sc7            =  1.800019e+00
+q_40_cout0c         =  1.800039e+00
+q_40_coutc          =  -5.164141e-07
+q_41_sc0            =  1.800002e+00
+q_41_sc1            =  -5.829482e-07
+q_41_sc2            =  -2.449647e-07
+q_41_sc3            =  1.073156e-04
+q_41_sc4            =  1.800002e+00
+q_41_sc5            =  2.456379e-07
+q_41_sc6            =  -2.315245e-07
+q_41_sc7            =  -5.835135e-07
+q_41_cout0c         =  1.800009e+00
+q_41_coutc          =  1.800002e+00
+q_42_sc0            =  1.800005e+00
+q_42_sc1            =  1.800002e+00
+q_42_sc2            =  -1.980447e-07
+q_42_sc3            =  1.800002e+00
+q_42_sc4            =  1.800005e+00
+q_42_sc5            =  1.800002e+00
+q_42_sc6            =  8.075670e-08
+q_42_sc7            =  1.800005e+00
+q_42_cout0c         =  -2.000113e-07
+q_42_coutc          =  1.800005e+00
+q_43_sc0            =  1.800006e+00
+q_43_sc1            =  1.800004e+00
+q_43_sc2            =  -9.530160e-07
+q_43_sc3            =  1.800005e+00
+q_43_sc4            =  -1.088934e-06
+q_43_sc5            =  1.800005e+00
+q_43_sc6            =  1.800004e+00
+q_43_sc7            =  -5.855841e-07
+q_43_cout0c         =  -1.949693e-07
+q_43_coutc          =  1.800005e+00
+q_44_sc0            =  -1.082025e-06
+q_44_sc1            =  1.800006e+00
+q_44_sc2            =  1.800002e+00
+q_44_sc3            =  1.800005e+00
+q_44_sc4            =  1.800003e+00
+q_44_sc5            =  1.800005e+00
+q_44_sc6            =  -1.999356e-07
+q_44_sc7            =  1.800002e+00
+q_44_cout0c         =  -8.151113e-07
+q_44_coutc          =  -2.363518e-07
+q_45_sc0            =  1.800003e+00
+q_45_sc1            =  -6.272594e-07
+q_45_sc2            =  1.800004e+00
+q_45_sc3            =  -5.880356e-07
+q_45_sc4            =  -1.088840e-06
+q_45_sc5            =  1.800005e+00
+q_45_sc6            =  -1.981254e-07
+q_45_sc7            =  1.800004e+00
+q_45_cout0c         =  1.800003e+00
+q_45_coutc          =  -1.101618e-06
+q_46_sc0            =  -1.081469e-06
+q_46_sc1            =  1.800015e+00
+q_46_sc2            =  1.800101e+00
+q_46_sc3            =  1.800002e+00
+q_46_sc4            =  1.800002e+00
+q_46_sc5            =  1.800006e+00
+q_46_sc6            =  -1.842907e-07
+q_46_sc7            =  1.800007e+00
+q_46_cout0c         =  -7.672572e-07
+q_46_coutc          =  1.800002e+00
+q_47_sc0            =  1.800013e+00
+q_47_sc1            =  -1.955602e-07
+q_47_sc2            =  1.800007e+00
+q_47_sc3            =  1.800005e+00
+q_47_sc4            =  1.800005e+00
+q_47_sc5            =  -1.989796e-07
+q_47_sc6            =  1.800004e+00
+q_47_sc7            =  -5.806226e-07
+q_47_cout0c         =  1.800003e+00
+q_47_coutc          =  1.800005e+00
+q_48_sc0            =  -6.172720e-07
+q_48_sc1            =  -6.169258e-07
+q_48_sc2            =  1.800005e+00
+q_48_sc3            =  1.800005e+00
+q_48_sc4            =  1.800006e+00
+q_48_sc5            =  -6.805226e-07
+q_48_sc6            =  -1.990631e-07
+q_48_sc7            =  1.800002e+00
+q_48_cout0c         =  -1.994512e-07
+q_48_coutc          =  -1.052269e-06
+q_49_sc0            =  1.800002e+00
+q_49_sc1            =  1.800004e+00
+q_49_sc2            =  1.800005e+00
+q_49_sc3            =  1.800004e+00
+q_49_sc4            =  -4.043795e-07
+q_49_sc5            =  1.800002e+00
+q_49_sc6            =  1.125016e-07
+q_49_sc7            =  1.800008e+00
+q_49_cout0c         =  -1.988318e-07
+q_49_coutc          =  1.800003e+00
+q_50_sc0            =  1.800005e+00
+q_50_sc1            =  -6.269945e-07
+q_50_sc2            =  1.800006e+00
+q_50_sc3            =  1.800005e+00
+q_50_sc4            =  1.800002e+00
+q_50_sc5            =  1.800005e+00
+q_50_sc6            =  1.800004e+00
+q_50_sc7            =  9.187543e-07
+q_50_cout0c         =  -1.996593e-07
+q_50_coutc          =  -6.401591e-07
+q_51_sc0            =  4.538438e-06
+q_51_sc1            =  1.800004e+00
+q_51_sc2            =  -6.759940e-06
+q_51_sc3            =  1.800278e+00
+q_51_sc4            =  1.800005e+00
+q_51_sc5            =  1.800006e+00
+q_51_sc6            =  -5.954430e-07
+q_51_sc7            =  -1.895116e-07
+q_51_cout0c         =  -1.974888e-07
+q_51_coutc          =  1.800003e+00
+q_52_sc0            =  -6.196159e-07
+q_52_sc1            =  -1.907442e-07
+q_52_sc2            =  1.179567e-06
+q_52_sc3            =  1.800005e+00
+q_52_sc4            =  1.800005e+00
+q_52_sc5            =  -1.989382e-07
+q_52_sc6            =  1.800003e+00
+q_52_sc7            =  1.653564e-07
+q_52_cout0c         =  -5.722294e-07
+q_52_coutc          =  -2.358964e-07
+q_53_sc0            =  1.800003e+00
+q_53_sc1            =  -1.234341e-07
+q_53_sc2            =  1.800007e+00
+q_53_sc3            =  -5.334900e-07
+q_53_sc4            =  -1.984657e-07
+q_53_sc5            =  1.787569e-07
+q_53_sc6            =  -2.296283e-07
+q_53_sc7            =  1.800008e+00
+q_53_cout0c         =  1.800004e+00
+q_53_coutc          =  -2.354215e-07
+q_54_sc0            =  -1.087229e-06
+q_54_sc1            =  1.800002e+00
+q_54_sc2            =  -1.988504e-07
+q_54_sc3            =  1.800006e+00
+q_54_sc4            =  -1.987617e-07
+q_54_sc5            =  1.800002e+00
+q_54_sc6            =  9.853664e-07
+q_54_sc7            =  1.800004e+00
+q_54_cout0c         =  -6.711769e-07
+q_54_coutc          =  -9.494319e-07
+q_55_sc0            =  1.800003e+00
+q_55_sc1            =  1.800005e+00
+q_55_sc2            =  2.228328e-07
+q_55_sc3            =  2.756315e-07
+q_55_sc4            =  -3.986551e-07
+q_55_sc5            =  1.800005e+00
+q_55_sc6            =  -2.324110e-07
+q_55_sc7            =  1.800005e+00
+q_55_cout0c         =  1.800004e+00
+q_55_coutc          =  1.800003e+00
+q_56_sc0            =  -1.994035e-07
+q_56_sc1            =  1.800004e+00
+q_56_sc2            =  1.800002e+00
+q_56_sc3            =  1.800002e+00
+q_56_sc4            =  1.800003e+00
+q_56_sc5            =  1.800006e+00
+q_56_sc6            =  -1.983200e-07
+q_56_sc7            =  1.800005e+00
+q_56_cout0c         =  -2.000987e-07
+q_56_coutc          =  -2.359784e-07
+q_57_sc0            =  -1.082249e-06
+q_57_sc1            =  1.800005e+00
+q_57_sc2            =  1.800007e+00
+q_57_sc3            =  1.800005e+00
+q_57_sc4            =  -1.990123e-07
+q_57_sc5            =  -1.994335e-07
+q_57_sc6            =  -5.517832e-07
+q_57_sc7            =  1.800005e+00
+q_57_cout0c         =  -8.210627e-07
+q_57_coutc          =  -2.352231e-07
+q_58_sc0            =  1.800013e+00
+q_58_sc1            =  1.263074e-04
+q_58_sc2            =  1.800005e+00
+q_58_sc3            =  3.205568e-07
+q_58_sc4            =  -1.088608e-06
+q_58_sc5            =  -1.192557e-07
+q_58_sc6            =  1.800002e+00
+q_58_sc7            =  1.800005e+00
+q_58_cout0c         =  1.800002e+00
+q_58_coutc          =  3.062896e-09
+q_59_sc0            =  -1.933860e-07
+q_59_sc1            =  1.800018e+00
+q_59_sc2            =  6.633413e-04
+q_59_sc3            =  1.800571e+00
+q_59_sc4            =  1.800003e+00
+q_59_sc5            =  1.800002e+00
+q_59_sc6            =  1.800006e+00
+q_59_sc7            =  1.800005e+00
+q_59_cout0c         =  1.799711e+00
+q_59_coutc          =  -2.333631e-07
+q_60_sc0            =  -1.081569e-06
+q_60_sc1            =  2.159442e-07
+q_60_sc2            =  -1.967666e-07
+q_60_sc3            =  -1.986085e-07
+q_60_sc4            =  -1.984845e-07
+q_60_sc5            =  1.800005e+00
+q_60_sc6            =  -1.988675e-07
+q_60_sc7            =  1.800005e+00
+q_60_cout0c         =  1.800004e+00
+q_60_coutc          =  -2.343089e-07
+q_61_sc0            =  1.800003e+00
+q_61_sc1            =  1.800003e+00
+q_61_sc2            =  -7.777460e-08
+q_61_sc3            =  3.648289e-04
+q_61_sc4            =  -1.088889e-06
+q_61_sc5            =  1.800006e+00
+q_61_sc6            =  -1.979058e-07
+q_61_sc7            =  -1.093700e-06
+q_61_cout0c         =  1.800005e+00
+q_61_coutc          =  -2.352738e-07
+q_62_sc0            =  -1.081899e-06
+q_62_sc1            =  -1.939900e-07
+q_62_sc2            =  -2.051561e-07
+q_62_sc3            =  1.799971e+00
+q_62_sc4            =  1.800003e+00
+q_62_sc5            =  -1.086761e-06
+q_62_sc6            =  -9.664578e-07
+q_62_sc7            =  1.800003e+00
+q_62_cout0c         =  1.800005e+00
+q_62_coutc          =  -2.352532e-07
+q_63_sc0            =  1.800002e+00
+q_63_sc1            =  -1.988609e-07
+q_63_sc2            =  1.800003e+00
+q_63_sc3            =  -3.360806e-07
+q_63_sc4            =  -1.084518e-06
+q_63_sc5            =  1.800003e+00
+q_63_sc6            =  1.800002e+00
+q_63_sc7            =  -1.992883e-07
+q_63_cout0c         =  1.800005e+00
+q_63_coutc          =  -8.447101e-07
+q_64_sc0            =  1.800005e+00
+q_64_sc1            =  -1.980705e-07
+q_64_sc2            =  -1.986535e-07
+q_64_sc3            =  1.800002e+00
+q_64_sc4            =  1.800003e+00
+q_64_sc5            =  -1.997389e-07
+q_64_sc6            =  1.800008e+00
+q_64_sc7            =  -1.978430e-07
+q_64_cout0c         =  -9.121431e-07
+q_64_coutc          =  1.800002e+00
+q_65_sc0            =  1.800005e+00
+q_65_sc1            =  -2.052728e-07
+q_65_sc2            =  1.031408e-06
+q_65_sc3            =  1.800009e+00
+q_65_sc4            =  -2.620773e-07
+q_65_sc5            =  -5.883380e-07
+q_65_sc6            =  1.800095e+00
+q_65_sc7            =  -1.969640e-07
+q_65_cout0c         =  1.800003e+00
+q_65_coutc          =  1.800005e+00
+q_66_sc0            =  -1.082329e-06
+q_66_sc1            =  -2.005593e-07
+q_66_sc2            =  1.800012e+00
+q_66_sc3            =  1.030876e-06
+q_66_sc4            =  1.800002e+00
+q_66_sc5            =  1.800002e+00
+q_66_sc6            =  1.800005e+00
+q_66_sc7            =  -1.980416e-07
+q_66_cout0c         =  -5.287822e-07
+q_66_coutc          =  1.800005e+00
+q_67_sc0            =  1.800002e+00
+q_67_sc1            =  -1.981625e-07
+q_67_sc2            =  1.800005e+00
+q_67_sc3            =  7.847677e-09
+q_67_sc4            =  1.800005e+00
+q_67_sc5            =  1.800005e+00
+q_67_sc6            =  1.800006e+00
+q_67_sc7            =  -1.985167e-07
+q_67_cout0c         =  1.800004e+00
+q_67_coutc          =  -2.362392e-07
+q_68_sc0            =  1.800005e+00
+q_68_sc1            =  -1.636926e-07
+q_68_sc2            =  1.800008e+00
+q_68_sc3            =  1.800006e+00
+q_68_sc4            =  1.800005e+00
+q_68_sc5            =  1.800005e+00
+q_68_sc6            =  -9.829070e-07
+q_68_sc7            =  -1.980140e-07
+q_68_cout0c         =  -6.911168e-07
+q_68_coutc          =  -8.476201e-07
+q_69_sc0            =  1.800005e+00
+q_69_sc1            =  1.800003e+00
+q_69_sc2            =  -2.788065e-04
+q_69_sc3            =  -2.124858e-07
+q_69_sc4            =  1.800005e+00
+q_69_sc5            =  1.800005e+00
+q_69_sc6            =  1.800002e+00
+q_69_sc7            =  -1.980261e-07
+q_69_cout0c         =  1.800004e+00
+q_69_coutc          =  1.800003e+00
+q_70_sc0            =  -9.158466e-07
+q_70_sc1            =  1.800005e+00
+q_70_sc2            =  1.800002e+00
+q_70_sc3            =  -7.285334e-07
+q_70_sc4            =  1.800005e+00
+q_70_sc5            =  1.800007e+00
+q_70_sc6            =  1.800011e+00
+q_70_sc7            =  1.851125e-06
+q_70_cout0c         =  -8.832025e-07
+q_70_coutc          =  -6.337487e-07
+q_71_sc0            =  3.770680e-06
+q_71_sc1            =  1.800012e+00
+q_71_sc2            =  1.800008e+00
+q_71_sc3            =  1.799645e+00
+q_71_sc4            =  -1.092524e-06
+q_71_sc5            =  3.845291e-07
+q_71_sc6            =  9.861528e-06
+q_71_sc7            =  -2.043573e-07
+q_71_cout0c         =  1.800002e+00
+q_71_coutc          =  1.800005e+00
+q_72_sc0            =  -6.167590e-07
+q_72_sc1            =  -1.942211e-07
+q_72_sc2            =  1.800002e+00
+q_72_sc3            =  1.799978e+00
+q_72_sc4            =  1.800002e+00
+q_72_sc5            =  1.800002e+00
+q_72_sc6            =  1.800002e+00
+q_72_sc7            =  -1.091585e-06
+q_72_cout0c         =  1.800005e+00
+q_72_coutc          =  -2.347771e-07
+q_73_sc0            =  1.800002e+00
+q_73_sc1            =  -2.060999e-07
+q_73_sc2            =  1.800008e+00
+q_73_sc3            =  -5.783028e-07
+q_73_sc4            =  1.800006e+00
+q_73_sc5            =  1.800005e+00
+q_73_sc6            =  1.800014e+00
+q_73_sc7            =  1.800016e+00
+q_73_cout0c         =  1.800006e+00
+q_73_coutc          =  -6.618267e-07
+q_74_sc0            =  1.800005e+00
+q_74_sc1            =  -2.012117e-07
+q_74_sc2            =  1.799902e+00
+q_74_sc3            =  1.800002e+00
+q_74_sc4            =  -3.601025e-07
+q_74_sc5            =  -6.049488e-07
+q_74_sc6            =  2.973432e-05
+q_74_sc7            =  1.014532e-04
+q_74_cout0c         =  -8.087115e-07
+q_74_coutc          =  1.800006e+00
+q_75_sc0            =  -1.989556e-07
+q_75_sc1            =  -2.091144e-07
+q_75_sc2            =  -1.974629e-07
+q_75_sc3            =  1.800005e+00
+q_75_sc4            =  1.800002e+00
+q_75_sc5            =  1.800004e+00
+q_75_sc6            =  1.800002e+00
+q_75_sc7            =  1.800003e+00
+q_75_cout0c         =  1.800002e+00
+q_75_coutc          =  -2.398122e-07
+q_76_sc0            =  -1.082678e-06
+q_76_sc1            =  -6.209310e-07
+q_76_sc2            =  -1.977560e-07
+q_76_sc3            =  1.800005e+00
+q_76_sc4            =  1.800005e+00
+q_76_sc5            =  -1.988522e-07
+q_76_sc6            =  1.800006e+00
+q_76_sc7            =  -1.090032e-06
+q_76_cout0c         =  1.800005e+00
+q_76_coutc          =  -2.352486e-07
+q_77_sc0            =  1.800003e+00
+q_77_sc1            =  1.800002e+00
+q_77_sc2            =  -7.940992e-08
+q_77_sc3            =  1.800021e+00
+q_77_sc4            =  -1.995232e-07
+q_77_sc5            =  -6.218931e-07
+q_77_sc6            =  -1.001507e-06
+q_77_sc7            =  1.800003e+00
+q_77_cout0c         =  1.800005e+00
+q_77_coutc          =  -2.352625e-07
+q_78_sc0            =  3.733637e-06
+q_78_sc1            =  1.800004e+00
+q_78_sc2            =  1.800004e+00
+q_78_sc3            =  8.234799e-07
+q_78_sc4            =  -1.979782e-07
+q_78_sc5            =  1.800003e+00
+q_78_sc6            =  1.800005e+00
+q_78_sc7            =  -1.092708e-06
+q_78_cout0c         =  -5.498585e-07
+q_78_coutc          =  -2.349736e-07
+q_79_sc0            =  -6.169668e-07
+q_79_sc1            =  1.800021e+00
+q_79_sc2            =  -3.915770e-08
+q_79_sc3            =  -2.271862e-07
+q_79_sc4            =  -1.979618e-07
+q_79_sc5            =  -2.131612e-07
+q_79_sc6            =  1.800007e+00
+q_79_sc7            =  1.800006e+00
+q_79_cout0c         =  1.800004e+00
+q_79_coutc          =  -7.678081e-07
+q_80_sc0            =  1.800003e+00
+q_80_sc1            =  -2.025510e-07
+q_80_sc2            =  1.799990e+00
+q_80_sc3            =  6.320401e-06
+q_80_sc4            =  -1.089620e-06
+q_80_sc5            =  -1.979920e-07
+q_80_sc6            =  -1.988589e-07
+q_80_sc7            =  -5.121077e-07
+q_80_cout0c         =  2.308057e-06
+q_80_coutc          =  1.800005e+00
+q_81_sc0            =  5.088761e-06
+q_81_sc1            =  -1.968625e-07
+q_81_sc2            =  5.558381e-05
+q_81_sc3            =  -1.969689e-07
+q_81_sc4            =  1.800002e+00
+q_81_sc5            =  -1.980819e-07
+q_81_sc6            =  -1.980149e-07
+q_81_sc7            =  1.800002e+00
+q_81_cout0c         =  1.800002e+00
+q_81_coutc          =  -2.360979e-07
+q_82_sc0            =  -1.082158e-06
+q_82_sc1            =  -2.575487e-08
+q_82_sc2            =  1.800003e+00
+q_82_sc3            =  -2.888850e-08
+q_82_sc4            =  1.800006e+00
+q_82_sc5            =  -9.783875e-07
+q_82_sc6            =  1.208829e-07
+q_82_sc7            =  1.800005e+00
+q_82_cout0c         =  1.800005e+00
+q_82_coutc          =  -2.309351e-07
+q_83_sc0            =  1.800003e+00
+q_83_sc1            =  -3.379883e-07
+q_83_sc2            =  4.320293e-06
+q_83_sc3            =  1.800019e+00
+q_83_sc4            =  -1.089606e-06
+q_83_sc5            =  1.800002e+00
+q_83_sc6            =  1.800004e+00
+q_83_sc7            =  1.800005e+00
+q_83_cout0c         =  -2.201980e-07
+q_83_coutc          =  -2.280807e-07
+q_84_sc0            =  -1.081347e-06
+q_84_sc1            =  1.800013e+00
+q_84_sc2            =  -1.972680e-07
+q_84_sc3            =  -1.979163e-07
+q_84_sc4            =  1.800003e+00
+q_84_sc5            =  1.800005e+00
+q_84_sc6            =  -2.003785e-07
+q_84_sc7            =  1.800005e+00
+q_84_cout0c         =  1.800002e+00
+q_84_coutc          =  -6.308877e-07
+q_85_sc0            =  1.800002e+00
+q_85_sc1            =  4.488480e-06
+q_85_sc2            =  -1.267553e-07
+q_85_sc3            =  -2.395942e-05
+q_85_sc4            =  -2.089857e-07
+q_85_sc5            =  1.800004e+00
+q_85_sc6            =  -2.127330e-08
+q_85_sc7            =  -2.186461e-07
+q_85_cout0c         =  1.800591e+00
+q_85_coutc          =  1.800004e+00
+q_86_sc0            =  1.800005e+00
+q_86_sc1            =  -1.730750e-07
+q_86_sc2            =  -1.868537e-07
+q_86_sc3            =  -1.983298e-04
+q_86_sc4            =  -1.999885e-07
+q_86_sc5            =  1.800005e+00
+q_86_sc6            =  1.799978e+00
+q_86_sc7            =  5.013667e-06
+q_86_cout0c         =  1.799975e+00
+q_86_coutc          =  4.475417e-07
+q_87_sc0            =  -1.988342e-07
+q_87_sc1            =  -8.945752e-07
+q_87_sc2            =  1.800005e+00
+q_87_sc3            =  1.800002e+00
+q_87_sc4            =  -1.978388e-07
+q_87_sc5            =  -8.867223e-07
+q_87_sc6            =  -2.269512e-07
+q_87_sc7            =  -5.846870e-07
+q_87_cout0c         =  -1.993862e-07
+q_87_coutc          =  1.800002e+00
+q_88_sc0            =  -1.082650e-06
+q_88_sc1            =  1.800003e+00
+q_88_sc2            =  6.207676e-06
+q_88_sc3            =  1.800005e+00
+q_88_sc4            =  -1.085810e-06
+q_88_sc5            =  1.800004e+00
+q_88_sc6            =  7.724875e-08
+q_88_sc7            =  1.799909e+00
+q_88_cout0c         =  -1.986993e-07
+q_88_coutc          =  1.800005e+00
+q_89_sc0            =  1.800002e+00
+q_89_sc1            =  -2.072237e-07
+q_89_sc2            =  4.300712e-07
+q_89_sc3            =  1.800005e+00
+q_89_sc4            =  1.800003e+00
+q_89_sc5            =  -1.989837e-07
+q_89_sc6            =  8.908804e-07
+q_89_sc7            =  1.800009e+00
+q_89_cout0c         =  -3.844657e-07
+q_89_coutc          =  1.800015e+00
+q_90_sc0            =  1.800005e+00
+q_90_sc1            =  -1.231794e-07
+q_90_sc2            =  1.800007e+00
+q_90_sc3            =  -1.985993e-07
+q_90_sc4            =  -1.995303e-07
+q_90_sc5            =  -6.198316e-07
+q_90_sc6            =  1.800002e+00
+q_90_sc7            =  -1.984274e-07
+q_90_cout0c         =  1.800002e+00
+q_90_coutc          =  1.800005e+00
+q_91_sc0            =  -1.987312e-07
+q_91_sc1            =  1.800004e+00
+q_91_sc2            =  4.196683e-07
+q_91_sc3            =  -3.498677e-04
+q_91_sc4            =  -3.980120e-07
+q_91_sc5            =  1.800006e+00
+q_91_sc6            =  1.800004e+00
+q_91_sc7            =  4.570970e-06
+q_91_cout0c         =  1.800006e+00
+q_91_coutc          =  1.800007e+00
+q_92_sc0            =  -1.082848e-06
+q_92_sc1            =  7.672380e-07
+q_92_sc2            =  -1.818657e-04
+q_92_sc3            =  1.800006e+00
+q_92_sc4            =  1.800003e+00
+q_92_sc5            =  -1.989741e-07
+q_92_sc6            =  1.800004e+00
+q_92_sc7            =  1.800003e+00
+q_92_cout0c         =  -8.893154e-07
+q_92_coutc          =  -1.040589e-06
+q_93_sc0            =  1.800013e+00
+q_93_sc1            =  5.853083e-05
+q_93_sc2            =  1.800096e+00
+q_93_sc3            =  -1.973437e-07
+q_93_sc4            =  -1.088228e-06
+q_93_sc5            =  -1.981564e-07
+q_93_sc6            =  1.800006e+00
+q_93_sc7            =  -7.874606e-08
+q_93_cout0c         =  1.800002e+00
+q_93_coutc          =  1.800013e+00
+q_94_sc0            =  -1.081346e-06
+q_94_sc1            =  1.800002e+00
+q_94_sc2            =  1.800005e+00
+q_94_sc3            =  -2.001839e-07
+q_94_sc4            =  1.800002e+00
+q_94_sc5            =  -1.974794e-07
+q_94_sc6            =  5.920792e-08
+q_94_sc7            =  -7.372500e-05
+q_94_cout0c         =  1.800005e+00
+q_94_coutc          =  1.800638e+00
+q_95_sc0            =  1.800002e+00
+q_95_sc1            =  1.800005e+00
+q_95_sc2            =  1.800006e+00
+q_95_sc3            =  -1.988640e-07
+q_95_sc4            =  1.800005e+00
+q_95_sc5            =  1.636467e-07
+q_95_sc6            =  4.559893e-06
+q_95_sc7            =  3.130524e-06
+q_95_cout0c         =  1.800005e+00
+q_95_coutc          =  1.800007e+00
+q_96_sc0            =  1.800005e+00
+q_96_sc1            =  1.800007e+00
+q_96_sc2            =  -2.302506e-07
+q_96_sc3            =  5.332714e-05
+q_96_sc4            =  1.800006e+00
+q_96_sc5            =  1.800003e+00
+q_96_sc6            =  1.800002e+00
+q_96_sc7            =  1.800019e+00
+q_96_cout0c         =  -8.469936e-07
+q_96_coutc          =  3.189003e-07
+q_97_sc0            =  -1.081458e-06
+q_97_sc1            =  -1.874721e-07
+q_97_sc2            =  -1.964669e-07
+q_97_sc3            =  1.800007e+00
+q_97_sc4            =  -2.592434e-07
+q_97_sc5            =  -5.902204e-07
+q_97_sc6            =  1.800066e+00
+q_97_sc7            =  -1.091160e-06
+q_97_cout0c         =  1.800208e+00
+q_97_coutc          =  -1.768846e-07
+q_98_sc0            =  1.800002e+00
+q_98_sc1            =  -1.979881e-07
+q_98_sc2            =  -3.058815e-07
+q_98_sc3            =  -1.963450e-07
+q_98_sc4            =  1.800003e+00
+q_98_sc5            =  1.800004e+00
+q_98_sc6            =  1.800005e+00
+q_98_sc7            =  1.800002e+00
+q_98_cout0c         =  1.800006e+00
+q_98_coutc          =  -2.321809e-07
+q_99_sc0            =  1.800005e+00
+q_99_sc1            =  -2.506333e-07
+q_99_sc2            =  1.800004e+00
+q_99_sc3            =  1.010410e-06
+q_99_sc4            =  -1.994891e-07
+q_99_sc5            =  -6.203377e-07
+q_99_sc6            =  1.800006e+00
+q_99_sc7            =  1.800005e+00
+q_99_cout0c         =  -5.268276e-07
+q_99_coutc          =  -8.968629e-07
+q_100_sc0           =  -6.184091e-07
+q_100_sc1           =  1.800006e+00
+q_100_sc2           =  1.625221e-07
+q_100_sc3           =  6.585715e-06
+q_100_sc4           =  -3.980419e-07
+q_100_sc5           =  1.800006e+00
+q_100_sc6           =  -1.051610e-06
+q_100_sc7           =  -1.989016e-07
+q_100_cout0c        =  1.800004e+00
+q_100_coutc         =  1.800002e+00
+q_101_sc0           =  1.800003e+00
+q_101_sc1           =  1.800005e+00
+q_101_sc2           =  1.800002e+00
+q_101_sc3           =  1.800002e+00
+q_101_sc4           =  1.800002e+00
+q_101_sc5           =  -1.993343e-07
+q_101_sc6           =  1.800010e+00
+q_101_sc7           =  -5.618684e-08
+q_101_cout0c        =  -1.987768e-07
+q_101_coutc         =  1.800064e+00
+q_102_sc0           =  -6.131893e-07
+q_102_sc1           =  1.800005e+00
+q_102_sc2           =  1.800001e+00
+q_102_sc3           =  1.800013e+00
+q_102_sc4           =  1.800005e+00
+q_102_sc5           =  -1.980467e-07
+q_102_sc6           =  -2.063542e-07
+q_102_sc7           =  -3.604286e-07
+q_102_cout0c        =  2.163662e-06
+q_102_coutc         =  1.800006e+00
+q_103_sc0           =  1.800002e+00
+q_103_sc1           =  -1.999747e-07
+q_103_sc2           =  -2.325299e-07
+q_103_sc3           =  -5.632608e-07
+q_103_sc4           =  -1.092137e-06
+q_103_sc5           =  -1.989852e-07
+q_103_sc6           =  3.781301e-06
+q_103_sc7           =  1.800019e+00
+q_103_cout0c        =  1.800005e+00
+q_103_coutc         =  -5.444803e-07
+q_104_sc0           =  1.800004e+00
+q_104_sc1           =  -7.144711e-07
+q_104_sc2           =  -3.447706e-08
+q_104_sc3           =  1.800924e+00
+q_104_sc4           =  1.800002e+00
+q_104_sc5           =  1.041863e-07
+q_104_sc6           =  -2.273038e-07
+q_104_sc7           =  -6.027746e-07
+q_104_cout0c        =  -2.798619e-04
+q_104_coutc         =  1.800002e+00
+q_105_sc0           =  1.800004e+00
+q_105_sc1           =  1.800006e+00
+q_105_sc2           =  -2.097094e-07
+q_105_sc3           =  -2.200075e-07
+q_105_sc4           =  1.800005e+00
+q_105_sc5           =  1.800002e+00
+q_105_sc6           =  -1.980251e-07
+q_105_sc7           =  1.800002e+00
+q_105_cout0c        =  1.800003e+00
+q_105_coutc         =  1.800005e+00
+q_106_sc0           =  1.800006e+00
+q_106_sc1           =  -1.083311e-06
+q_106_sc2           =  -1.091366e-06
+q_106_sc3           =  -1.981013e-07
+q_106_sc4           =  1.800005e+00
+q_106_sc5           =  1.800006e+00
+q_106_sc6           =  1.102534e-07
+q_106_sc7           =  1.800006e+00
+q_106_cout0c        =  -8.369486e-07
+q_106_coutc         =  -2.332650e-07
+q_107_sc0           =  -1.081593e-06
+q_107_sc1           =  1.800003e+00
+q_107_sc2           =  1.800002e+00
+q_107_sc3           =  -1.984228e-07
+q_107_sc4           =  1.800006e+00
+q_107_sc5           =  -6.885712e-07
+q_107_sc6           =  1.800003e+00
+q_107_sc7           =  1.800005e+00
+q_107_cout0c        =  1.800002e+00
+q_107_coutc         =  -2.368907e-07
+q_108_sc0           =  1.800003e+00
+q_108_sc1           =  -4.171536e-07
+q_108_sc2           =  1.800005e+00
+q_108_sc3           =  -5.991769e-07
+q_108_sc4           =  -3.206349e-07
+q_108_sc5           =  1.800002e+00
+q_108_sc6           =  -1.088897e-06
+q_108_sc7           =  1.800005e+00
+q_108_cout0c        =  1.800005e+00
+q_108_coutc         =  -2.340809e-07
+q_109_sc0           =  -1.081341e-06
+q_109_sc1           =  -1.859348e-07
+q_109_sc2           =  1.800005e+00
+q_109_sc3           =  1.800002e+00
+q_109_sc4           =  1.800002e+00
+q_109_sc5           =  1.800006e+00
+q_109_sc6           =  1.800004e+00
+q_109_sc7           =  -1.090132e-06
+q_109_cout0c        =  -2.078202e-07
+q_109_coutc         =  -2.345877e-07
+q_110_sc0           =  1.800002e+00
+q_110_sc1           =  1.800002e+00
+q_110_sc2           =  1.800005e+00
+q_110_sc3           =  1.800005e+00
+q_110_sc4           =  1.800006e+00
+q_110_sc5           =  -2.024504e-07
+q_110_sc6           =  -2.659295e-05
+q_110_sc7           =  1.800019e+00
+q_110_cout0c        =  -1.986890e-07
+q_110_coutc         =  1.261247e-06
+q_111_sc0           =  1.800005e+00
+q_111_sc1           =  1.800006e+00
+q_111_sc2           =  1.800004e+00
+q_111_sc3           =  1.800005e+00
+q_111_sc4           =  -1.988669e-07
+q_111_sc5           =  -6.018394e-07
+q_111_sc6           =  6.639331e-07
+q_111_sc7           =  -1.983262e-07
+q_111_cout0c        =  -7.294154e-08
+q_111_coutc         =  1.800002e+00
+q_112_sc0           =  1.800005e+00
+q_112_sc1           =  -1.989508e-07
+q_112_sc2           =  1.800004e+00
+q_112_sc3           =  -1.989851e-07
+q_112_sc4           =  -3.444435e-07
+q_112_sc5           =  1.800006e+00
+q_112_sc6           =  1.800002e+00
+q_112_sc7           =  -3.772161e-07
+q_112_cout0c        =  -8.300178e-07
+q_112_coutc         =  1.800010e+00
+q_113_sc0           =  1.800005e+00
+q_113_sc1           =  -1.980492e-07
+q_113_sc2           =  1.800006e+00
+q_113_sc3           =  -6.248798e-07
+q_113_sc4           =  1.800003e+00
+q_113_sc5           =  -1.987598e-07
+q_113_sc6           =  1.800006e+00
+q_113_sc7           =  1.800002e+00
+q_113_cout0c        =  1.800002e+00
+q_113_coutc         =  -2.360839e-07
+q_114_sc0           =  1.800005e+00
+q_114_sc1           =  -2.601098e-07
+q_114_sc2           =  -1.990440e-07
+q_114_sc3           =  1.800007e+00
+q_114_sc4           =  -1.985974e-07
+q_114_sc5           =  -1.045953e-06
+q_114_sc6           =  -1.988691e-07
+q_114_sc7           =  1.800005e+00
+q_114_cout0c        =  1.800033e+00
+q_114_coutc         =  -2.358994e-07
+q_115_sc0           =  -1.081001e-06
+q_115_sc1           =  1.800014e+00
+q_115_sc2           =  2.618075e-07
+q_115_sc3           =  1.076800e-05
+q_115_sc4           =  -1.986226e-07
+q_115_sc5           =  1.800002e+00
+q_115_sc6           =  -1.062642e-06
+q_115_sc7           =  1.800005e+00
+q_115_cout0c        =  1.800007e+00
+q_115_coutc         =  -2.354878e-07
+q_116_sc0           =  1.800002e+00
+q_116_sc1           =  -1.987172e-07
+q_116_sc2           =  1.800002e+00
+q_116_sc3           =  1.800003e+00
+q_116_sc4           =  -4.025337e-07
+q_116_sc5           =  1.800004e+00
+q_116_sc6           =  1.800003e+00
+q_116_sc7           =  -1.089510e-06
+q_116_cout0c        =  -7.847298e-07
+q_116_coutc         =  -2.341748e-07
+q_117_sc0           =  1.800005e+00
+q_117_sc1           =  -8.870561e-08
+q_117_sc2           =  1.800009e+00
+q_117_sc3           =  -1.985641e-07
+q_117_sc4           =  1.800003e+00
+q_117_sc5           =  1.800006e+00
+q_117_sc6           =  -1.992809e-07
+q_117_sc7           =  1.800006e+00
+q_117_cout0c        =  1.800002e+00
+q_117_coutc         =  -6.599595e-07
+q_118_sc0           =  -1.988818e-07
+q_118_sc1           =  1.800003e+00
+q_118_sc2           =  -1.086680e-06
+q_118_sc3           =  -1.978756e-07
+q_118_sc4           =  -1.092234e-06
+q_118_sc5           =  -1.989784e-07
+q_118_sc6           =  -1.980277e-07
+q_118_sc7           =  -1.984067e-07
+q_118_cout0c        =  1.800005e+00
+q_118_coutc         =  1.800002e+00
+q_119_sc0           =  -1.990267e-07
+q_119_sc1           =  -1.174198e-07
+q_119_sc2           =  1.800004e+00
+q_119_sc3           =  9.206265e-07
+q_119_sc4           =  1.800002e+00
+q_119_sc5           =  -1.976916e-07
+q_119_sc6           =  -1.219437e-07
+q_119_sc7           =  -7.609510e-05
+q_119_cout0c        =  -4.644882e-07
+q_119_coutc         =  1.800631e+00
+q_120_sc0           =  -6.126084e-07
+q_120_sc1           =  1.800003e+00
+q_120_sc2           =  8.296972e-06
+q_120_sc3           =  -4.020393e-07
+q_120_sc4           =  1.800005e+00
+q_120_sc5           =  3.497244e-07
+q_120_sc6           =  8.981723e-06
+q_120_sc7           =  7.344542e-06
+q_120_cout0c        =  1.800007e+00
+q_120_coutc         =  1.800008e+00
+q_121_sc0           =  1.800003e+00
+q_121_sc1           =  -2.024841e-07
+q_121_sc2           =  1.800017e+00
+q_121_sc3           =  1.800634e+00
+q_121_sc4           =  1.800006e+00
+q_121_sc5           =  1.800002e+00
+q_121_sc6           =  1.800004e+00
+q_121_sc7           =  1.800003e+00
+q_121_cout0c        =  -2.026733e-07
+q_121_coutc         =  -8.362418e-07
+q_122_sc0           =  4.702641e-06
+q_122_sc1           =  -1.936994e-07
+q_122_sc2           =  1.654157e-04
+q_122_sc3           =  1.800004e+00
+q_122_sc4           =  -1.989936e-07
+q_122_sc5           =  1.800005e+00
+q_122_sc6           =  -1.988709e-07
+q_122_sc7           =  -1.989750e-07
+q_122_cout0c        =  -8.908747e-07
+q_122_coutc         =  1.800003e+00
+q_123_sc0           =  -6.167823e-07
+q_123_sc1           =  -6.172781e-07
+q_123_sc2           =  1.800002e+00
+q_123_sc3           =  1.800005e+00
+q_123_sc4           =  -1.986365e-07
+q_123_sc5           =  1.800005e+00
+q_123_sc6           =  5.560297e-06
+q_123_sc7           =  5.172187e-07
+q_123_cout0c        =  1.800003e+00
+q_123_coutc         =  -2.359957e-07
+q_124_sc0           =  1.800002e+00
+q_124_sc1           =  1.800002e+00
+q_124_sc2           =  1.800005e+00
+q_124_sc3           =  1.800006e+00
+q_124_sc4           =  -1.980877e-07
+q_124_sc5           =  -1.989344e-07
+q_124_sc6           =  -1.971857e-07
+q_124_sc7           =  1.800003e+00
+q_124_cout0c        =  -2.006080e-07
+q_124_coutc         =  -6.211619e-07
+q_125_sc0           =  1.800004e+00
+q_125_sc1           =  1.800006e+00
+q_125_sc2           =  1.800005e+00
+q_125_sc3           =  -5.972369e-07
+q_125_sc4           =  -1.980242e-07
+q_125_sc5           =  -5.520916e-07
+q_125_sc6           =  -1.978576e-07
+q_125_sc7           =  -1.990486e-07
+q_125_cout0c        =  -9.238519e-07
+q_125_coutc         =  1.800002e+00
+q_126_sc0           =  1.800005e+00
+q_126_sc1           =  -1.990550e-07
+q_126_sc2           =  4.057250e-07
+q_126_sc3           =  1.800007e+00
+q_126_sc4           =  -3.746117e-07
+q_126_sc5           =  1.800002e+00
+q_126_sc6           =  -2.388714e-07
+q_126_sc7           =  -2.069890e-07
+q_126_cout0c        =  1.800027e+00
+q_126_coutc         =  1.800007e+00
+q_127_sc0           =  1.800005e+00
+q_127_sc1           =  -1.898169e-07
+q_127_sc2           =  1.800002e+00
+q_127_sc3           =  -1.746965e-07
+q_127_sc4           =  1.800002e+00
+q_127_sc5           =  1.800005e+00
+q_127_sc6           =  -1.085633e-06
+q_127_sc7           =  -1.899395e-07
+q_127_cout0c        =  1.800005e+00
+q_127_coutc         =  -1.532385e-07
+q_128_sc0           =  1.800005e+00
+q_128_sc1           =  -1.899931e-07
+q_128_sc2           =  1.800005e+00
+q_128_sc3           =  -1.899256e-07
+q_128_sc4           =  1.800005e+00
+q_128_sc5           =  1.800005e+00
+q_128_sc6           =  1.800002e+00
+q_128_sc7           =  -1.899285e-07
+q_128_cout0c        =  1.800005e+00
+q_128_coutc         =  -1.290878e-07
+Note: Simulation executed from .control section 
+ngspice exit code: 0

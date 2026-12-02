@@ -1,0 +1,45 @@
+Capacitance totals from aoi21.ext [Meas, Magic extraction, style TSMC0.18um(tsmc18)from:t11b]
+
+Coupling capacitors (.ext aF | ext2spice fF as printed):
+   vdd        - a_6_43#   :   944.157 aF | 0.94 fF
+   y          - a_6_43#   :   412.380 aF | 0.41 fF
+   y          - gnd       :   281.322 aF | 0.28 fF
+   c          - y         :   220.905 aF | 0.22 fF
+   c          - gnd       :   189.026 aF | 0.19 fF
+   vdd        - c         :   158.553 aF | 0.16 fF
+   vdd        - a         :   158.553 aF | 0.16 fF
+   c          - a         :   152.336 aF | 0.15 fF
+   b          - a         :   138.152 aF | 0.14 fF
+   a          - a_6_43#   :   132.189 aF | 0.13 fF
+   b          - a_6_43#   :   132.189 aF | 0.13 fF
+   gnd        - a         :   130.926 aF | 0.13 fF
+   vdd        - y         :   130.855 aF | 0.13 fF
+   b          - gnd       :   115.195 aF | 0.12 fF
+   vdd        - b         :   106.947 aF | 0.11 fF
+   y          - a         :     8.248 aF | 0.01 fF
+
+Node capacitance to substrate (.ext node field), and subcap lines:
+   a_13_11#  :            0 aF
+   y         :   -2.665e-15 aF
+   a_6_43#   :   -2.842e-14 aF
+   c         :   -6.217e-14 aF
+   a         :   -3.375e-14 aF
+   b         :     7.55e-14 aF
+   gnd       :        58.12 aF
+   vdd       :         2463 aF
+
+Coupling capacitance attached to each net (.ext aF vs the rounded netlist), plus substrate capacitance:
+   net         .ext coupling aF  netlist fF  rounding diff aF  substrate aF (.ext)
+   a_13_11#               0.000       0.000             0.000                    0
+   y                   1053.710       1.050            -3.710           -2.665e-15
+   a_6_43#             1620.915       1.610           -10.915           -2.842e-14
+   c                    720.820       0.720            -0.820           -6.217e-14
+   a                    720.404       0.720            -0.404           -3.375e-14
+   b                    492.483       0.500             7.517             7.55e-14
+   gnd                  716.469       0.720             3.531                58.12
+   vdd                 1499.065       1.500             0.935                 2463
+
+Output net y wiring load (all caps on "y", .ext): 1053.710 aF = 1.0537 fF
+Internal net a_13_11# wiring load (.ext): 0.000 aF = 0.0000 fF
+Internal net a_6_43# wiring load (.ext): 1620.915 aF = 1.6209 fF
+RESULT: OK, 16 coupling caps in .ext, 16 capacitors in the netlist; y total 1.0537 fF, a_13_11# total 0.0000 fF, a_6_43# total 1.6209 fF

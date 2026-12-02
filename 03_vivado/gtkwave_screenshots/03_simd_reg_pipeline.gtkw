@@ -1,0 +1,53 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Bhargav Sai N, 2025102032 - saved GTKWave view
+[*]
+[dumpfile] "../../02_verilog/sim/tb_simd_adder8_reg.vcd"
+[timestart] 139500
+[size] 1600 900
+[pos] -1 -1
+*-14.441064 -1 185000 195000 205000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[markername] Ae19 in m0
+[markername] Be20 out 10
+[markername] Ce21 out 00
+[signals_width] 494
+@200
+---- clock ---
+@28
+tb_simd_adder8_reg.clk
+@24
+tb_simd_adder8_reg.edge_k
+@200
+---- inputs (driven at falling edges) ---
+@28
+tb_simd_adder8_reg.simd_mode
+@22
+tb_simd_adder8_reg.A[7:0]
+tb_simd_adder8_reg.B[7:0]
+@28
+tb_simd_adder8_reg.Cin
+@200
+---- input register: 18 DFF (mode registered with data) ---
+@28
+tb_simd_adder8_reg.dut.mode_r
+@22
+tb_simd_adder8_reg.dut.A_r[7:0]
+tb_simd_adder8_reg.dut.B_r[7:0]
+@28
+tb_simd_adder8_reg.dut.Cin_r
+@200
+---- combinational simd_adder8_core ---
+@22
+tb_simd_adder8_reg.dut.core_Sum[7:0]
+@28
+tb_simd_adder8_reg.dut.core_cout0
+tb_simd_adder8_reg.dut.core_Cout
+@200
+---- output register: 10 DFF ---
+@22
+tb_simd_adder8_reg.Sum[7:0]
+@28
+tb_simd_adder8_reg.cout0
+tb_simd_adder8_reg.Cout
+[pattern_trace] 1
+[pattern_trace] 0

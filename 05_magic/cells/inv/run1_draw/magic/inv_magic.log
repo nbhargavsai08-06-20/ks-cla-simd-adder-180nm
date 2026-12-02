@@ -1,0 +1,67 @@
+=== Step 5C INV, mode = draw ===
+--- 1. technology as loaded by -T ---
+OK   | version | 
+OK   | tech name | scmos
+OK   | tech version | 2001a {SCMOS: Submit as technology.lambda: SCN6M_DEEP.09 [to process: TSMC18]}
+OK   | tech filename | ../../../../../SCN6M_DEEP.09.tech27
+OK   | tech lambda | 1 1
+OK   | cif ostyle | 
+OK   | extract style | 
+OK   | drc style | 
+OK   | drc on | 
+--- 2. DRC self-test: a 1-lambda-wide poly line must be flagged (Poly width < 2, L12911) ---
+OK   | load inv_drc_selftest | 
+DRC  | inv_drc_selftest | box checked = 0 0 1 10
+DRC  | inv_drc_selftest | errors = 1
+SELFTEST | PASS | DRC engine flagged 1 error(s) on the deliberate violation
+--- 3. draw inv from the rev-1 table ---
+OK   | load inv | 
+PAINT| #1 | pwell | 0 0 24 37 | p-well | box now 0 0 24 37
+PAINT| #2 | nwell | 0 37 24 94 | n-well | box now 0 37 24 94
+PAINT| #3 | ndiff | 6 11 18 21 | nMOS diffusion (continuous) | box now 6 11 18 21
+PAINT| #4 | pdiff | 6 43 18 63 | pMOS diffusion (continuous) | box now 6 43 18 63
+PAINT| #5 | ndc | 6 11 10 21 | nMOS source contact | box now 6 11 10 21
+PAINT| #6 | ndc | 14 11 18 21 | nMOS drain contact | box now 14 11 18 21
+PAINT| #7 | pdc | 6 43 10 63 | pMOS source contact | box now 6 43 10 63
+PAINT| #8 | pdc | 14 43 18 63 | pMOS drain contact | box now 14 43 18 63
+PAINT| #9 | psc | 6 3 10 7 | p-substrate tie | box now 6 3 10 7
+PAINT| #10 | nsc | 6 87 10 91 | n-well tie | box now 6 87 10 91
+PAINT| #11 | poly | 11 8 13 66 | gate | box now 11 8 13 66
+PAINT| #12 | poly | 6 34 13 40 | input poly pad | box now 6 34 13 40
+PAINT| #13 | pc | 7 35 11 39 | input poly contact | box now 7 35 11 39
+PAINT| #14 | m1 | 0 0 24 8 | GND rail | box now 0 0 24 8
+PAINT| #15 | m1 | 0 86 24 94 | VDD rail | box now 0 86 24 94
+PAINT| #16 | m1 | 6 8 10 11 | nMOS source to GND | box now 6 8 10 11
+PAINT| #17 | m1 | 6 63 10 86 | pMOS source to VDD | box now 6 63 10 86
+PAINT| #18 | m1 | 14 21 18 43 | output strap | box now 14 21 18 43
+PAINT| #19 | m1 | 4 34 11 40 | input metal1 pad | box now 4 34 11 40
+OK   | label in center m1 | 
+OK   | port make | 
+PORT | expected index 1 | in | 4 34 11 40
+OK   | label out center m1 | 
+OK   | port make | 
+PORT | expected index 2 | out | 14 28 18 32
+OK   | label vdd center m1 | 
+OK   | port make | 
+PORT | expected index 3 | vdd | 0 86 24 94
+OK   | label gnd center m1 | 
+OK   | port make | 
+PORT | expected index 4 | gnd | 0 0 24 8
+OK   | save inv | 
+BBOX | inv | 0 0 24 94
+--- 4. DRC on inv ---
+DRC  | inv | box checked = 0 0 24 94
+DRC  | inv | errors = 0
+--- 5. extraction ---
+OK   | extract warn all | 
+OK   | extract all | 
+OK   | ext2spice lvs | 
+OK   | ext2spice -o inv_lvs.spice | 
+OK   | ext2spice cthresh 0 | 
+OK   | ext2spice format ngspice | 
+OK   | ext2spice scale off | 
+OK   | ext2spice -o inv_pex.spice | 
+--- 6. mask output (for the cut check) ---
+OK   | cif write inv | 
+OK   | gds write inv | 
+=== end: inv DRC errors = 0 ===

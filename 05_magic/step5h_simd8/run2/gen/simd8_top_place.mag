@@ -1,0 +1,25 @@
+magic
+tech scmos
+timestamp 0
+use cla4_blk  XC0
+transform 1 0 852 0 1 0
+box 0 0 788 470
+use cla4_blk  XC1
+transform 1 0 0 0 1 0
+box 0 0 788 470
+use inv  XCI0
+transform 1 0 1498 0 -1 282
+box 0 0 24 94
+use inv  XCI1
+transform 1 0 646 0 -1 282
+box 0 0 24 94
+use carry_gate  XGATE
+transform 1 0 792 0 1 94
+box 0 0 56 94
+use tspc11  XRCI0
+transform 1 0 1448 0 1 282
+box 0 0 90 94
+use tspc11  XRM
+transform 1 0 596 0 1 282
+box 0 0 90 94
+<< end >>
